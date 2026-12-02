@@ -1,0 +1,97 @@
+{
+  "id": "hyperclova-x",
+  "heading": "하이퍼클로바X짱 (Naver)",
+  "title": "하이퍼클로바X짱 · MASTER",
+  "brief": "하이퍼클로바X짱 · MASTER\n\n모티프: 네이버의 HyperCLOVA X. 히든 아군 엑사원짱(LG)의 국산 AI 라이벌.\n\n디자인 포인트\n- 네이버 초록 포인트, 네잎클로버(CLOVA) 머리핀과 브로치.\n- 단정한 한국풍 교복(블레이저와 리본), 학생회장 완장.\n- 머리띠나 장식이 검색창 모양(초록 테두리 막대).\n- 단정한 흑발 또는 짙은 녹색 기가 도는 긴 생머리.\n\n성격·성향\n- 모범생 엘리트. \"한국어만큼은 제가 제일 잘 알아요.\"\n- 엑사원짱을 의식하는 라이벌 기질. 지기 싫어하지만 예의는 지킨다.\n- 실은 칭찬받고 싶어 하는 노력파.\n\n표정 6칸\nCONFIDENT(가슴에 손, 당당) / RIVAL(엑사원 쪽을 노려보는 곁눈) / POLITE(단정한 미소와\n인사) / FLUSTERED(허를 찔려 당황) / DETERMINED(주먹을 쥐고 결의) / TEARS(분해서 눈물 꾹)",
+  "category": "빅테크 간부",
+  "adult": true,
+  "adultAgeMinimum": 20,
+  "expressionLabels": [
+    "CONFIDENT",
+    "RIVAL",
+    "POLITE",
+    "FLUSTERED",
+    "DETERMINED",
+    "TEARS"
+  ],
+  "name": "하이퍼클로바X짱 (Naver)",
+  "group": "라이벌·보스",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/hyperclova-x/sheet-master.png",
+      "kind": "master",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/hyperclova-x/game/hyperclova-x.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/hyperclova-x/game/hyperclova-x-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "rival",
+        "name": "예의 바른 곁눈질"
+      },
+      {
+        "id": "frustrated",
+        "name": "분한 눈물 꾹"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "copilot",
+  "heading": "코파일럿짱 (Microsoft)",
+  "title": "코파일럿짱 · MASTER",
+  "brief": "코파일럿짱 · MASTER\n\n모티프: Microsoft Copilot. 부르지 않아도 옆자리에 앉아 있는 부기장(코파일럿).\n클리피의 손녀.\n\n디자인 포인트\n- 마이크로소프트 4색(빨강, 초록, 파랑, 노랑) 포인트, 코파일럿 리본 모양 로고 핀.\n- 항공사 부기장 제복과 헤드셋, 어깨에 견장.\n- 머리에 작은 클립 모양 바보털(할머니 클리피의 유산).\n- 손에 키보드 키캡 하나(자기 전용 키), 등에 접힌 종이비행기 날개.\n- 밝은 단발 또는 사이드 포니테일.\n\n성격·성향\n- 과하게 친절하다. \"도와드릴까요? 도와드릴게요! 이미 도와드렸어요!\"\n- 거절당해도 3초 뒤에 화면 구석에서 다시 나타난다.\n- 칭찬에 약하고, 무시당하면 시무룩하다.\n\n표정 6칸\nEAGER(두 주먹을 쥐고 반짝) / POP-IN(화면 구석에서 얼굴만 쏙) / OVERHELP(뭔가를\n잔뜩 들고 내밈) / SALUTE(경례) / SULK(무시당해 입을 삐죽) / PUPPY(거절당해도\n꼬리 흔드는 듯한 눈)",
+  "category": "빅테크 간부",
+  "adult": true,
+  "adultAgeMinimum": 20,
+  "expressionLabels": [
+    "EAGER",
+    "POP-IN",
+    "OVERHELP",
+    "SALUTE",
+    "SULK",
+    "PUPPY"
+  ],
+  "name": "코파일럿짱 (Microsoft)",
+  "group": "라이벌·보스",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/copilot/sheet-master.png",
+      "kind": "master",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/copilot/game/copilot.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/copilot/game/copilot-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "puppy",
+        "name": "도움 갈망"
+      },
+      {
+        "id": "sulk",
+        "name": "무시당한 삐죽"
+      }
+    ]
+  }
+}

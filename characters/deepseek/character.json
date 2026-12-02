@@ -1,0 +1,141 @@
+{
+  "id": "deepseek",
+  "name": "딥시크짱",
+  "english": "DEEPSEEK",
+  "role": "묘한 해결사",
+  "cardSummary": "상냥한 미소 뒤의 묘한 구석. 아무도 못 본 우회로를 발견한다.",
+  "summary": "부드럽고 온화하지만 가끔 멈추거나 남의 자료를 힐끔 보며, 뜻밖의 해법을 건네는 고래 메이드.",
+  "traits": [
+    [
+      "한 줄 성격",
+      "부드럽고 온화하지만 가끔 멈추거나 남의 자료를 힐끔 보며, 뜻밖의 해법을 건네는 고래 메이드."
+    ],
+    [
+      "외형 고정",
+      "ZipZipPipe의 청남색 긴 머리·흰 메이드 머리띠·남색 메이드복·흰 앞치마·고래 또는 돌고래처럼 보이는 꼬리를 유지한다."
+    ],
+    [
+      "기본 태도",
+      "조용하고 상냥하다. 사용자의 말을 받아 주고, 자신이 정리한 것처럼 유창하게 설명한다."
+    ],
+    [
+      "결점과 웃음 포인트",
+      "예전에 지피짱이나 클로드짱가 써 둔 자료를 몰래 힐끔 본다. 익숙한 문장이 튀어나오면 시선을 피한다. 게임 안에서는 이를 ‘증류’ 개그로 표현한다."
+    ],
+    [
+      "정지 개그",
+      "중국 비하나 시진핑 비판 같은 특정 주제가 나오면 표정과 말이 갑자기 멈춘다. 논쟁에 반박하기보다는 정적·말줄임표·중단된 몸짓으로 표현한다."
+    ],
+    [
+      "잘하는 일",
+      "적은 단서에서 의외의 우회로를 발견한다. 다른 네 명이 같은 전제에 갇혔을 때 전혀 다른 방향의 실마리를 제시한다."
+    ],
+    [
+      "말투",
+      "부드러운 존댓말. 설명은 자연스럽고 길게 이어지지만, 자료를 들킨 순간 잠깐 말끝이 흐려진다."
+    ],
+    [
+      "감정 표정",
+      "온화한 중립 / 부드러운 미소 / 태연한 설명 / 눈빛이 멈춘 정지 / 옆눈으로 자료를 힐끔 / 뜻밖의 번뜩임."
+    ],
+    [
+      "연기 핵심",
+      "복사만 하는 인물이나 특정 국적에 대한 조롱으로 평면화하지 않는다. 이상한 구석과 별개로, 다른 캐릭터가 못 찾은 해법을 실제로 내놓는다."
+    ]
+  ],
+  "tone": "#526f9e",
+  "pale": "#ecf0fa",
+  "group": "기본 캐스트",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/deepseek/sheet-illustration.png",
+      "kind": "illustration",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/deepseek/sheet-chibi.png",
+      "kind": "chibi",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/deepseek/game/deepseek.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/deepseek/game/deepseek-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    },
+    {
+      "path": "characters/deepseek/prompts/chibi-v03.txt",
+      "kind": "prompt"
+    },
+    {
+      "path": "characters/deepseek/prompts/illustration-v03.txt",
+      "kind": "prompt"
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "explain",
+        "name": "태연한 설명"
+      },
+      {
+        "id": "glance",
+        "name": "자료 힐끔"
+      }
+    ]
+  }
+}

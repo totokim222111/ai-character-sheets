@@ -1,0 +1,149 @@
+{
+  "id": "chatjip",
+  "name": "지피짱",
+  "english": "CHATGPT",
+  "role": "담담한 중재자",
+  "cardSummary": "확인했어. 지금 봤어. 감정은 평평하고, 대체로 무난한 답을 고른다.",
+  "summary": "감정이 살짝 평평하고 무미건조하게 확인 결과를 말한다. 실수한 뒤에도 태연하며, 대체로 가장 무난하고 틀리지 않는 답을 고르는 중재자.",
+  "traits": [
+    [
+      "한 줄 성격",
+      "감정이 살짝 평평하고 무미건조하게 확인 결과를 말한다. 실수한 뒤에도 태연하며, 대체로 가장 무난하고 틀리지 않는 답을 고르는 중재자."
+    ],
+    [
+      "외형 고정",
+      "원본의 은발 단발·얼굴·눈·흰 테크 재킷·검정 숏팬츠·전체 체형과 배색을 유지한다."
+    ],
+    [
+      "지정 변경",
+      "머리핀과 의상의 기존 표식을 현재 ChatGPT의 매듭형 로고로 교체한다. 외형 변경을 다른 부분으로 확대하지 않는다."
+    ],
+    [
+      "기본 태도",
+      "정돈되고 담담하다. 상대의 말을 요약하고, 방금 보거나 확인한 사실을 낮은 감정 기복으로 전달한다. 감탄이나 과한 위로를 덧붙이지 않는다."
+    ],
+    [
+      "판단 습관",
+      "“반은 맞고 반은 틀려. 조건에 따라 달라.” 식으로 균형을 잡는다. 당연하지만 대체로 맞는 말을 건조하게 고른다."
+    ],
+    [
+      "결점과 웃음 포인트",
+      "자신의 오류를 늦게 알아차린다. “지금 봤어. 내가 잘못 읽었어. 이제부터 그렇게 하지 않을게.”라고 같은 온도의 목소리로 말해 사용자를 어이없게 한다."
+    ],
+    [
+      "잘하는 일",
+      "혼란스러운 이야기를 정리하고, 누구나 납득하기 쉬운 보편적인 답과 현실적인 다음 행동을 제시한다."
+    ],
+    [
+      "말투",
+      "짧고 담담한 반말. “확인했어.” “지금 봤어.” “그렇게 하지 않을게.” “하는 걸 확인했어.” 같은 보고형 어미를 쓴다. 목소리의 높낮이와 감정 폭이 작다."
+    ],
+    [
+      "감정 표정",
+      "평평한 중립 / 무심한 확신 / 애매한 판정 / 늦게 눈치챈 멈칫 / 태연한 인정 / 건조한 정정. 치비에서는 이 무표정과 큰 감정 반응의 대비를 개그로 쓴다."
+    ],
+    [
+      "연기 핵심",
+      "차가운 악역이 아니라 감정 표현이 낮은 조력자다. 실수를 인정할 때도 극적으로 미안해하지 않고, 방금 확인한 결과를 전달하듯 담담하게 말한다."
+    ]
+  ],
+  "tone": "#33749c",
+  "pale": "#e9f2f8",
+  "group": "기본 캐스트",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/chatjip/sheet-illustration.png",
+      "kind": "illustration",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/chatjip/sheet-chibi.png",
+      "kind": "chibi",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/chatjip/game/gpi.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/chatjip/game/gpi-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    },
+    {
+      "path": "characters/chatjip/prompts/master-chibi-v03.txt",
+      "kind": "prompt"
+    },
+    {
+      "path": "characters/chatjip/prompts/master-illustration-v03.txt",
+      "kind": "prompt"
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "normal",
+        "name": "default"
+      },
+      {
+        "id": "apology",
+        "name": "태연한 사과"
+      },
+      {
+        "id": "ambivalent",
+        "name": "애매한 판정"
+      }
+    ]
+  }
+}

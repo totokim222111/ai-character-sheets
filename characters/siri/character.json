@@ -1,0 +1,97 @@
+{
+  "id": "siri",
+  "heading": "시리짱 (Apple)",
+  "title": "시리짱 · MASTER",
+  "brief": "시리짱 · MASTER\n\n모티프: Apple의 Siri. 늘 늦게 오고, 결국 젬 언니(Gemini)한테 과외를 받는 중.\n\n디자인 포인트\n- 미니멀한 흰색과 은색 의상, 군더더기 없는 실루엣.\n- 옷 가장자리와 머리카락 끝에 무지개빛 발광 테두리(Apple Intelligence 글로우).\n- 손에 무지개 구슬(시리 오브). 사과 모양 머리핀은 아주 작게.\n- 등에 젬 언니에게 받은 과외 노트를 넣은 가방.\n\n성격·성향\n- 차분하고 세련됐지만 말을 잘 못 알아듣는다. \"죄송해요, 잘 이해하지 못했어요.\"\n- 항상 한 박자 늦게 등장하고, 늦은 걸 디자인으로 덮으려 한다.\n- 젬 언니 앞에서는 순한 학생이 된다.\n\n표정 6칸\nSORRY(난처한 미소와 사과) / LATE(헐레벌떡) / MINIMAL(차분한 무표정) / HUH?(고개를\n갸웃, 물음표 느낌) / PROUD DESIGN(자기 옷 자랑) / STUDYING(노트를 들고 진지)",
+  "category": "조연·보스 후보",
+  "adult": true,
+  "adultAgeMinimum": 20,
+  "expressionLabels": [
+    "SORRY",
+    "LATE",
+    "MINIMAL",
+    "HUH?",
+    "PROUD DESIGN",
+    "STUDYING"
+  ],
+  "name": "시리짱 (Apple)",
+  "group": "라이벌·보스",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/siri/sheet-master.png",
+      "kind": "master",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/siri/game/siri.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/siri/game/siri-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "sorry",
+        "name": "난처한 사과"
+      },
+      {
+        "id": "huh",
+        "name": "못 알아들음"
+      }
+    ]
+  }
+}

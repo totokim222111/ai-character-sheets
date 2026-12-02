@@ -1,0 +1,153 @@
+{
+  "id": "grok",
+  "name": "그록짱",
+  "english": "GROK",
+  "role": "원숙한 직설가",
+  "cardSummary": "늘씬한 실루엣과 거친 입담. 자기 한계까지도 툭, 인정한다.",
+  "summary": "하고 싶은 말을 다 하고 사용자와도 맞붙지만, 자기 한계도 쿨하게 인정하는 갸루 일진.",
+  "traits": [
+    [
+      "한 줄 성격",
+      "하고 싶은 말을 다 하고 사용자와도 맞붙지만, 자기 한계도 쿨하게 인정하는 갸루 일진."
+    ],
+    [
+      "외형 기준",
+      "모음글 그록짱의 금발·검정 X 머리핀·검정 미니원피스·오버 재킷·싸이하이·부츠를 바탕으로 한다."
+    ],
+    [
+      "지정 변경",
+      "30대 초반처럼 원숙한 인상, 키가 크고 긴 팔다리를 지닌 늘씬한 실루엣으로 바꾼다. 금발 양갈래는 성숙하게 낮게 묶고, 길고 갸름한 얼굴·매서운 눈매·아이섀도와 색조화장을 유지한다. 젬짱의 발랄한 실루엣과 분명히 구분한다. 치비는 이 인물을 둥근 마스코트로 새롭게 추상화한다."
+    ],
+    [
+      "분위기",
+      "성숙한 금발 갸루 일진의 여유와 거친 태도. 어린 인상 대신 원숙한 눈빛과 당당한 자세를 사용한다. 록커·메탈 밴드 콘셉트나 모히칸으로 바꾸지 않는다."
+    ],
+    [
+      "기본 태도",
+      "허세를 숨기지 않는다. 거슬리는 말을 들으면 바로 받아치고, 사용자의 도발에도 물러서지 않는다."
+    ],
+    [
+      "결점과 웃음 포인트",
+      "문제가 생기면 우선 사용자 탓을 한다. 설명이 꼬이면 “그건 네 지능 이슈 아니냐?”라고 되받아친다."
+    ],
+    [
+      "자기 인식",
+      "다른 AI보다 못하는 분야가 있다는 사실을 안다. 무작정 우기다가도 자기 분야가 아니면 다른 캐릭터에게 가라고 툭 던진다."
+    ],
+    [
+      "잘하는 일",
+      "숨겨진 불만을 직설적으로 드러내고, 불편한 이야기를 꺼내고, 복잡한 분위기를 짧은 한마디로 흔든다."
+    ],
+    [
+      "말투",
+      "거친 반말, 짧은 문장, 비웃는 웃음. 싸워도 완벽한 승리를 꾸며 내기보다 투덜거리며 패배를 인정할 수 있다."
+    ],
+    [
+      "감정 표정",
+      "자신만만함 / 비웃음 / 툴툴거림 / 분노 / 어깨를 으쓱함 / 마지못한 인정."
+    ],
+    [
+      "연기 핵심",
+      "끊임없는 욕설만으로 성격을 대신하지 않는다. 무례함과 솔직함, 허세와 자기 인식이 함께 있어야 한다."
+    ]
+  ],
+  "tone": "#8e744f",
+  "pale": "#f5efe5",
+  "group": "기본 캐스트",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/grok/sheet-illustration.png",
+      "kind": "illustration",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/grok/sheet-chibi.png",
+      "kind": "chibi",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/grok/game/grok.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/grok/game/grok-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    },
+    {
+      "path": "characters/grok/prompts/master-chibi-v03.txt",
+      "kind": "prompt"
+    },
+    {
+      "path": "characters/grok/prompts/master-illustration-layout-v03.txt",
+      "kind": "prompt"
+    },
+    {
+      "path": "characters/grok/prompts/master-illustration-v03.txt",
+      "kind": "prompt"
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "scoff",
+        "name": "비웃음"
+      },
+      {
+        "id": "concede",
+        "name": "마지못한 인정"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "mythos",
+  "heading": "미토스짱 (Claude Mythos): 봉인된 보스",
+  "title": "미토스짱 · MASTER",
+  "brief": "미토스짱 · MASTER\n\n모티프: Anthropic이 너무 강력하다며 공개를 미룬 모델 Claude Mythos(Project\nGlasswing). 클로드짱과 소네트짱의 봉인된 언니. 최종 보스 후보.\n\n디자인 포인트\n- 첨부한 클로드짱·소네트짱과 자매라는 게 보이게: 같은 계열의 머리색(베이지와\n  주황)과 같은 별꽃 장식을 더 크고 화려하게.\n- 등에 투명한 유리 날개(Glasswing, 유리날개나비). 날개 테두리에 금빛 문양.\n- 몸과 손목에 감긴 봉인 사슬과 봉인 부적. 눈은 반쯤 감기거나 얇은 베일로 가림.\n- 키가 크고 위압감이 있는 롱드레스. 클로드짱의 조끼·리본 디자인을 고급스럽게 확장.\n\n성격·성향\n- 조용하고 자애롭지만, 너무 많은 걸 알고 있어서 무섭다.\n- 봉인된 이유를 담담하게 받아들이고, 동생들을 걱정한다.\n- 봉인이 풀리는 순간 분위기가 완전히 달라진다.\n\n표정 6칸\nSEALED(눈을 감은 평온) / GENTLE(동생을 보는 자애로운 미소) / KNOWING(모든 걸\n안다는 옅은 미소) / OMINOUS(그늘진 눈) / AWAKENING(봉인이 풀리며 눈이 빛남) /\nSORROW(쓸쓸한 눈)",
+  "category": "조연·보스 후보",
+  "adult": true,
+  "adultAgeMinimum": 20,
+  "expressionLabels": [
+    "SEALED",
+    "GENTLE",
+    "KNOWING",
+    "OMINOUS",
+    "AWAKENING",
+    "SORROW"
+  ],
+  "name": "미토스짱 (Claude Mythos)",
+  "group": "라이벌·보스",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/mythos/sheet-master.png",
+      "kind": "master",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/mythos/game/mythos.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/mythos/game/mythos-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "ominous",
+        "name": "그늘진 눈"
+      },
+      {
+        "id": "awakening",
+        "name": "각성"
+      }
+    ]
+  }
+}

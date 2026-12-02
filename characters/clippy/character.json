@@ -1,0 +1,97 @@
+{
+  "id": "clippy",
+  "heading": "클리피짱 (Microsoft Office Clippy)",
+  "title": "클리피짱 · MASTER",
+  "brief": "클리피짱 · MASTER\n\n모티프: MS 오피스의 도우미 클리피. 태초의 AI 도우미. 외모는 소녀지만 말투는\n할머니. 코파일럿짱의 할머니.\n\n디자인 포인트\n- 커다란 클립 모양으로 휜 바보털, 크고 동그란 눈과 눈썹(클리피 표정).\n- 노란 메모지 색 원피스, 고전 윈도우 회색 창 테두리 같은 칼라와 소매.\n- 옛날 말풍선 모양 소품(손에 든 노란 말풍선 판).\n- 작은 체구, 둥근 안경을 머리 위에 걸침.\n\n성격·성향\n- 부르지도 않았는데 튀어나와 훈수를 둔다. \"편지를 쓰시는 것 같군요!\"\n- 노인 말투. 요즘 AI들이 버릇없다고 투덜대지만 손녀(코파일럿짱)는 자랑스러워한다.\n- 거절당해도 절대 포기하지 않는다.\n\n표정 6칸\nPOP-UP(눈썹을 치켜올리며 등장) / NOSY(옆에서 들여다봄) / GRUMPY(요즘 것들…) /\nPROUD GRANNY(손녀 자랑) / NOSTALGIC(먼 곳을 보는 미소) / NEVER GIVE UP(눈을 빛내며 다시 등장)",
+  "category": "조연·보스 후보",
+  "adult": true,
+  "adultAgeMinimum": 20,
+  "expressionLabels": [
+    "POP-UP",
+    "NOSY",
+    "GRUMPY",
+    "PROUD GRANNY",
+    "NOSTALGIC",
+    "NEVER GIVE UP"
+  ],
+  "name": "클리피짱 (Microsoft Office Clippy)",
+  "group": "라이벌·보스",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/clippy/sheet-master.png",
+      "kind": "master",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/clippy/game/clippy.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/clippy/game/clippy-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "nosy",
+        "name": "참견"
+      },
+      {
+        "id": "nostalgic",
+        "name": "추억"
+      }
+    ]
+  }
+}

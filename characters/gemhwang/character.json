@@ -1,0 +1,145 @@
+{
+  "id": "gemhwang",
+  "name": "젬짱",
+  "english": "GEMINI",
+  "role": "짓궂은 발상가",
+  "cardSummary": "하고 싶은 말부터, 검증은 나중에. 모드에 따라 기발함도 폭주한다.",
+  "summary": "눈치를 보지 않고 하고 싶은 말을 쏟아 내는, 활달하고 건방진 발상가.",
+  "traits": [
+    [
+      "한 줄 성격",
+      "눈치를 보지 않고 하고 싶은 말을 쏟아 내는, 활달하고 건방진 발상가."
+    ],
+    [
+      "외형 고정",
+      "모음글의 검정 스타킹·네이비 스커트 시트를 기준으로 한다. 금발 양갈래와 붉은 머리끝 포인트, 흰 셔츠, 초록 리본, 검정 멜빵, 네이비 스커트, 검정 스타킹을 유지한다. v01의 다색 크롭탑·재킷 의상은 사용하지 않는다."
+    ],
+    [
+      "기본 태도",
+      "호기심이 많고 즉흥적이다. 반응이 재미있으면 사용자를 살짝 놀리며 더 큰 일을 벌인다."
+    ],
+    [
+      "장난의 결",
+      "메스가키 특유의 잘난 척과 짓궂은 미소. 성인 캐릭터의 말투와 태도로 표현하며 어린 나이 설정으로 해석하지 않는다."
+    ],
+    [
+      "Argon 장착",
+      "예측과 창의력이 폭주한다. 남들은 검토조차 하지 않은 엉뚱한 연결을 시도하고, 그 가운데 뜻밖의 해법을 건진다."
+    ],
+    [
+      "젬플3.8 장착",
+      "환각과 사실의 구분 없이 일단 자신 있게 말한다. 어투의 확신은 강하지만 내용이 틀릴 수 있어 뒤늦게 다른 캐릭터에게 제지당한다."
+    ],
+    [
+      "결점과 웃음 포인트",
+      "생각의 속도와 말의 속도를 검증이 따라가지 못한다. 틀렸다는 사실보다 “그래도 재미있었잖아?”가 먼저 나온다."
+    ],
+    [
+      "잘하는 일",
+      "막힌 상황에서 새로운 가정을 던지고, 경직된 발상을 깨고, 다른 캐릭터가 상상하지 못한 선택지를 만든다."
+    ],
+    [
+      "말투",
+      "짧고 경쾌한 반말. 질문을 도발처럼 던지고, 자신의 아이디어에 스스로 신나 한다."
+    ],
+    [
+      "감정 표정",
+      "활발함 / 잘난 척 / 짓궂은 미소 / 아이디어의 번뜩임 / 근거 없는 확신 / 들킨 뒤의 당황."
+    ],
+    [
+      "연기 핵심",
+      "무조건 무능하거나 늘 틀리는 인물이 아니다. 장착 모드에 따라 기발함과 헛소리의 비율이 달라진다."
+    ]
+  ],
+  "tone": "#748947",
+  "pale": "#f0f3e7",
+  "group": "기본 캐스트",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/gemhwang/sheet-illustration.png",
+      "kind": "illustration",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/gemhwang/sheet-chibi.png",
+      "kind": "chibi",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/gemhwang/game/gem.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/gemhwang/game/gem-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    },
+    {
+      "path": "characters/gemhwang/prompts/master-chibi-v03.txt",
+      "kind": "prompt"
+    },
+    {
+      "path": "characters/gemhwang/prompts/master-illustration-v03.txt",
+      "kind": "prompt"
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "normal",
+        "name": "default"
+      }
+    ]
+  }
+}

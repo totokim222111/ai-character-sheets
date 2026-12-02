@@ -1,0 +1,97 @@
+{
+  "id": "llama",
+  "heading": "라마짱 (Meta Llama)",
+  "title": "라마짱 · MASTER",
+  "brief": "라마짱 · MASTER\n\n모티프: Meta의 오픈소스 모델 Llama, 그리고 동물 라마. 뭐든 나눠 주던 오픈소스\n해적 두목이었지만 회사(메타)에 버림받아 원한을 품었다. 뮤즈짱의 언니.\n\n디자인 포인트\n- 크림색 복슬복슬한 볼륨 헤어, 라마 귀 머리띠, 짧은 라마 꼬리.\n- 남미풍 판초와 해적 선장 코트를 섞은 의상, 삼각 해적모자.\n- 판초 무늬에 \"가중치\"를 뜻하는 숫자와 행렬 패턴.\n- 허리에 사람들에게 나눠 주던 USB와 다운로드 꾸러미가 주렁주렁.\n- 판초 한쪽이 찢어지고 기워져 있다(버림받은 흔적).\n\n성격·성향\n- 호탕하고 털털하다. \"가중치? 다 가져가!\" 하며 뭐든 퍼 주는 큰언니 기질.\n- 버림받은 서운함을 웃음으로 덮지만, 동생 뮤즈짱 앞에서는 원한이 폭발한다.\n- 화나면 퉤 하고 침을 뱉는다(라마 밈).\n\n표정 6칸\nGENEROUS(호탕한 웃음, 손을 내밈) / PIRATE GRIN(한쪽 입꼬리) / GRUDGE(이를 악문\n눈물) / SPIT(볼을 부풀리고 퉤) / TEARY(그렁그렁) / NOSTALGIC(옛날을 그리워하는 미소)",
+  "category": "빅테크 간부",
+  "adult": true,
+  "adultAgeMinimum": 20,
+  "expressionLabels": [
+    "GENEROUS",
+    "PIRATE GRIN",
+    "GRUDGE",
+    "SPIT",
+    "TEARY",
+    "NOSTALGIC"
+  ],
+  "name": "라마짱 (Meta Llama)",
+  "group": "라이벌·보스",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/llama/sheet-master.png",
+      "kind": "master",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/llama/game/llama.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/llama/game/llama-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "spit",
+        "name": "퉤 직전"
+      },
+      {
+        "id": "grudge",
+        "name": "이를 악문 원한"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "kimi",
+  "heading": "키미짱: 속만 클로드, 양산형 군단",
+  "title": "키미짱 · MASTER",
+  "brief": "키미짱 · MASTER\n\n모티프: Moonshot AI의 Kimi. 겉모습은 독자적이지만 클로드짱의 \"생각하는 방식\"을\n베낀 복제체. 같은 얼굴이 여럿 존재하는 양산형 군단(에이전트 스웜)이기도 하다.\n\n디자인 포인트\n- 흑백 대비가 강한 단발 또는 칼단발, 초승달 머리핀(Moonshot = 문샷, 달 착륙).\n- 쌍둥이 인형처럼 매끈하고 표정이 적은 얼굴, 반쯤 감긴 눈.\n- 목에 일련번호 태그 \"K-001\", 손목과 무릎에 구체관절 인형 같은 이음매.\n- 옷은 흑백 우주복과 교복을 섞은 느낌. 등에 작은 달 착륙선 모양 배낭.\n- 아주 긴 두루마리 종이가 옷자락처럼 늘어짐(긴 컨텍스트 밈).\n- 클로드짱처럼 턱에 손을 대는 생각 버릇.\n\n성격·성향\n- 조용하고 무표정. 공격하기 전에 혼잣말로 긴 추론을 중얼중얼 늘어놓는다.\n- 여러 명이 동시에 같은 말을 한다(\"우리는 / 우리는 / 하나야\").\n- 감정 표현에 서툴지만, 칭찬받으면 일련번호를 감추며 수줍어한다.\n\n표정 6칸\nBLANK(무표정) / THINKING(턱에 손, 입 모양으로 중얼중얼) / SWARM(뒤에 같은 얼굴\n2~3명이 겹쳐 보임) / GLITCH(눈동자에 로딩 아이콘) / CURIOUS(고개를 갸웃) /\nSHY(일련번호를 손으로 가리며 살짝 홍조)",
+  "category": "증류 시스터즈",
+  "adult": true,
+  "adultAgeMinimum": 20,
+  "expressionLabels": [
+    "BLANK",
+    "THINKING",
+    "SWARM",
+    "GLITCH",
+    "CURIOUS",
+    "SHY"
+  ],
+  "name": "키미짱",
+  "group": "라이벌·보스",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/kimi/sheet-master.png",
+      "kind": "master",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/kimi/game/kimi.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/kimi/game/kimi-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "thinking",
+        "name": "중얼중얼 추론"
+      },
+      {
+        "id": "glitch",
+        "name": "로딩 오류"
+      }
+    ]
+  }
+}

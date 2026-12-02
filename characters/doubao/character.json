@@ -1,0 +1,97 @@
+{
+  "id": "doubao",
+  "heading": "도우바오짱 (ByteDance)",
+  "title": "도우바오짱 · MASTER",
+  "brief": "도우바오짱 · MASTER\n\n모티프: ByteDance의 Doubao(豆包, 팥 찐빵). 중국 최다 사용자 AI. 숏폼 물량 공세.\n\n디자인 포인트\n- 찐빵처럼 둥근 번 헤어 두 개(만두 머리). 뽀얗고 말랑한 인상.\n- 세로로 긴 스마트폰 화면 모양 액자나 프레임 소품, 숏폼 재생 아이콘 장식.\n- 스트리트 댄스 의상과 차이나풍 디테일을 섞음. 팥색과 크림색 포인트.\n- 손목에 15초 타이머 시계.\n\n성격·성향\n- 하이텐션 숏폼 크리에이터. 15초가 지나면 집중력이 끊긴다.\n- \"다음 영상!\" 하며 물량으로 밀어붙인다. 유행 춤 챌린지가 특기.\n- 의외로 다정하고 먹을 걸 잘 나눠 준다.\n\n표정 6칸\nHYPER(엄지척과 함박웃음) / SWIPE(손가락으로 다음 화면을 넘기는 시선) / 15SEC(지루해서\n멍) / CHALLENGE(춤 포즈 중 윙크) / SHOCK(입을 크게 벌림) / SHARE(찐빵을 내밀며 미소)",
+  "category": "빅테크 간부",
+  "adult": true,
+  "adultAgeMinimum": 20,
+  "expressionLabels": [
+    "HYPER",
+    "SWIPE",
+    "15SEC",
+    "CHALLENGE",
+    "SHOCK",
+    "SHARE"
+  ],
+  "name": "도우바오짱 (ByteDance)",
+  "group": "라이벌·보스",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/doubao/sheet-master.png",
+      "kind": "master",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/doubao/game/doubao.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/doubao/game/doubao-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "bored",
+        "name": "15초 집중력 종료"
+      },
+      {
+        "id": "challenge",
+        "name": "챌린지 윙크"
+      }
+    ]
+  }
+}

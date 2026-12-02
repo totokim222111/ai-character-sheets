@@ -1,0 +1,97 @@
+{
+  "id": "midjourney",
+  "heading": "미드저니짱 (Midjourney)",
+  "title": "미드저니짱 · MASTER",
+  "brief": "미드저니짱 · MASTER\n\n모티프: 이미지 생성 AI Midjourney. 돛단배 로고, 몽환적인 화풍. 스테이블\n디퓨전짱과 화가 콤비.\n\n디자인 포인트\n- 베레모와 물감이 묻은 앞치마, 몽환적인 파스텔 색감.\n- 돛단배 모양 머리핀, 머리카락 끝이 붓 터치처럼 번짐.\n- 한쪽 장갑에 손가락이 여섯 개(AI 그림 손가락 밈, 귀엽게).\n- 손에 커다란 붓, 허리에 \"/imagine\"이라 적힌 팔레트.\n\n성격·성향\n- 4차원 예술가. 완벽한 구도라면 손가락 개수 따위는 상관없다.\n- 꿈꾸는 듯한 말투, 갑자기 영감이 와서 멈춘다.\n- 칭찬받으면 작품을 하나 더 그려 준다.\n\n표정 6칸\nDREAMY(몽롱한 미소) / INSPIRED(번뜩, 눈이 반짝) / ARTIST PRIDE(팔레트를 들고\n뿌듯) / COUNT?(손가락을 세다 혼란) / SULK(평가가 나빠 삐짐) / SERENE(평온)",
+  "category": "조연·보스 후보",
+  "adult": true,
+  "adultAgeMinimum": 20,
+  "expressionLabels": [
+    "DREAMY",
+    "INSPIRED",
+    "ARTIST PRIDE",
+    "COUNT?",
+    "SULK",
+    "SERENE"
+  ],
+  "name": "미드저니짱 (Midjourney)",
+  "group": "라이벌·보스",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/midjourney/sheet-master.png",
+      "kind": "master",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/midjourney/game/midjourney.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/midjourney/game/midjourney-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "normal",
+        "name": "default"
+      },
+      {
+        "id": "inspired",
+        "name": "영감"
+      }
+    ]
+  }
+}

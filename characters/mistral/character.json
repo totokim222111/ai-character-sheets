@@ -1,0 +1,97 @@
+{
+  "id": "mistral",
+  "heading": "미스트랄짱 (Mistral AI)",
+  "title": "미스트랄짱 · MASTER",
+  "brief": "미스트랄짱 · MASTER\n\n모티프: 프랑스의 Mistral AI. 미스트랄은 남프랑스에 부는 거센 바람. 챗봇 이름\nLe Chat(= 고양이) 말장난.\n\n디자인 포인트\n- 작은 체구의 귀족 아가씨. 몸집은 작은데 존재감이 크다.\n- 주황에서 빨강으로 넘어가는 픽셀 블록 그라데이션 리본과 드레스 장식(미스트랄 로고 느낌).\n- 늘 바람에 휘날리는 망토와 머리카락.\n- 픽셀아트 고양이 인형이나 고양이 귀 장식(Le Chat).\n- 손에 두꺼운 규정집, 또는 별 12개가 둥글게 박힌 브로치(유럽 규제 밈).\n\n성격·성향\n- 콧대 높은 아가씨 말투 \"오호호\". 덩치(파라미터)만 크다고 좋은 게 아니라고 강조.\n- 규칙과 규정을 들이밀며 상대를 압박하는 원칙주의자.\n- 고양이 앞에서는 무장해제된다.\n\n표정 6칸\nOHOHO(손등을 입가에 대고 웃음) / HAUGHTY(턱을 치켜듦) / REGULATION(규정집을 펼쳐\n보이며 엄격) / GUST(바람에 머리가 얼굴을 덮쳐 당황) / POUT(볼 부풀림) /\nCAT LOVE(고양이를 안고 녹아내림)",
+  "category": "빅테크 간부",
+  "adult": true,
+  "adultAgeMinimum": 20,
+  "expressionLabels": [
+    "OHOHO",
+    "HAUGHTY",
+    "REGULATION",
+    "GUST",
+    "POUT",
+    "CAT LOVE"
+  ],
+  "name": "미스트랄짱 (Mistral AI)",
+  "group": "라이벌·보스",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/mistral/sheet-master.png",
+      "kind": "master",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/mistral/game/mistral.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/mistral/game/mistral-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "pout",
+        "name": "귀족의 볼빵빵"
+      },
+      {
+        "id": "catlove",
+        "name": "고양이 앞 무장해제"
+      }
+    ]
+  }
+}

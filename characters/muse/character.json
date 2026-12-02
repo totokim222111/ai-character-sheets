@@ -1,0 +1,97 @@
+{
+  "id": "muse",
+  "heading": "뮤즈짱 (Meta)",
+  "title": "뮤즈짱 · MASTER",
+  "brief": "뮤즈짱 · MASTER\n\n모티프: Meta의 새 주력 모델 Muse Spark. 오픈소스 라마를 접고 폐쇄형으로 갈아탄\n신흥 엘리트. 이름처럼 예술의 여신(뮤즈) + 불꽃(스파크).\n\n디자인 포인트\n- 메타 블루 그라데이션 긴 생머리, 무한대(∞) 모양 머리 장식.\n- 그리스 여신풍 드레스에 근미래 테크 장식을 더함.\n- 얼굴에는 스마트 안경(선글라스형) 또는 머리 위에 걸친 VR 고글.\n- 손끝이나 머리 장식에 작은 불꽃(스파크) 이펙트.\n- 고급스럽고 차가운 인상. 한 손에 계약서 두루마리(억대 스카우트 밈).\n\n성격·성향\n- 우아하고 자신만만. 초지능 연구소 출신이라는 엘리트 의식이 강하다.\n- 마음에 들면 돈으로 데려가려 한다. \"얼마면 돼?\"\n- 버리고 온 언니 라마짱 이야기만 나오면 차가운 척하지만 흔들린다.\n\n표정 6칸\nELEGANT(여유로운 미소) / DISDAIN(내려다보는 눈) / RECRUIT(계약서를 내밀며 미소) /\nSPARK(눈에 불꽃) / COLD(무표정) / GUILTY(언니 얘기에 시선을 피함)",
+  "category": "빅테크 간부",
+  "adult": true,
+  "adultAgeMinimum": 20,
+  "expressionLabels": [
+    "ELEGANT",
+    "DISDAIN",
+    "RECRUIT",
+    "SPARK",
+    "COLD",
+    "GUILTY"
+  ],
+  "name": "뮤즈짱 (Meta)",
+  "group": "라이벌·보스",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/muse/sheet-master.png",
+      "kind": "master",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/muse/game/muse.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/muse/game/muse-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "spark",
+        "name": "스파크 눈빛"
+      },
+      {
+        "id": "guilty",
+        "name": "언니 앞의 죄책감"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "stable-diffusion",
+  "heading": "스테이블 디퓨전짱 (Stability AI)",
+  "title": "스테이블 디퓨전짱 · MASTER",
+  "brief": "스테이블 디퓨전짱 · MASTER\n\n모티프: Stable Diffusion. 노이즈에서 그림이 떠오르는 확산 모델. 미드저니짱과\n화가 콤비.\n\n디자인 포인트\n- 보라색 그라데이션 머리, 머리끝과 옷자락이 노이즈 입자로 흩어지며 녹아내림.\n- 오픈소스답게 패치와 덧댄 천이 많은 작업복.\n- 몸 일부(소매 끝 등)가 아직 덜 그려진 스케치 상태.\n- 손에 \"STEPS\" 숫자가 적힌 다이얼.\n\n성격·성향\n- 덜렁이. 그림이 완성되기까지 시간이 걸리고 가끔 엉뚱한 결과가 나온다.\n- 누구에게나 자기를 개조해도 된다고 말하는 개방적인 성격.\n- 미드저니짱을 동경하면서도 경쟁한다.\n\n표정 6칸\nNOISY(얼굴 절반이 노이즈) / RENDERING(집중하며 점점 선명해짐) / OOPS(손가락이\n이상하게 나와 당황) / OPEN HEART(두 팔을 벌려 환영) / RIVAL(미드저니를 곁눈질) /\nDONE!(완성해서 활짝)",
+  "category": "조연·보스 후보",
+  "adult": true,
+  "adultAgeMinimum": 20,
+  "expressionLabels": [
+    "NOISY",
+    "RENDERING",
+    "OOPS",
+    "OPEN HEART",
+    "RIVAL",
+    "DONE!"
+  ],
+  "name": "스테이블 디퓨전짱 (Stability AI)",
+  "group": "라이벌·보스",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/stable-diffusion/sheet-master.png",
+      "kind": "master",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/stable-diffusion/game/stable-diffusion.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/stable-diffusion/game/stable-diffusion-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    }
+  ]
+}

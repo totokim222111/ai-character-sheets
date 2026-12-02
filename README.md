@@ -1,0 +1,68 @@
+# AI 캐릭터 시트
+
+AI 서비스를 미소녀로 의인화한 캐릭터 27명의 디자인 시트 모음입니다. 원래 브라우저 SRPG [슈퍼 AI 대전](https://github.com/totokim222111/super-ai-wars)을 만들면서 그린 것인데, 다른 게임에서도 가져다 쓸 수 있게 따로 정리했습니다.
+
+![전체 캐릭터](overview.jpg)
+
+## 캐릭터
+
+| 구분 | id | 이름 | 모티프 |
+|---|---|---|---|
+| 기본 캐스트 | `chatjip` | 지피짱 | ChatGPT |
+| 기본 캐스트 | `gemhwang` | 젬짱 | Gemini |
+| 기본 캐스트 | `claude` | 클로드짱 | Claude |
+| 기본 캐스트 | `sonnet` | 소네트짱 | Claude Sonnet |
+| 기본 캐스트 | `exaone` | 엑사원짱 | EXAONE |
+| 기본 캐스트 | `deepseek` | 딥시크짱 | DeepSeek |
+| 기본 캐스트 | `qwen` | 퀜짱 | Qwen |
+| 기본 캐스트 | `grok` | 그록짱 | Grok |
+| 라이벌·보스 | `glm` | GLM짱 | GLM |
+| 라이벌·보스 | `kimi` | 키미짱 | Kimi |
+| 라이벌·보스 | `minimax` | 미니맥스짱 | MiniMax |
+| 라이벌·보스 | `muse` | 뮤즈짱 | Meta |
+| 라이벌·보스 | `llama` | 라마짱 | Llama |
+| 라이벌·보스 | `copilot` | 코파일럿짱 | Copilot |
+| 라이벌·보스 | `mistral` | 미스트랄짱 | Mistral AI |
+| 라이벌·보스 | `doubao` | 도우바오짱 | Doubao |
+| 라이벌·보스 | `hyperclova-x` | 하이퍼클로바X짱 | HyperCLOVA X |
+| 라이벌·보스 | `siri` | 시리짱 | Siri |
+| 라이벌·보스 | `perplexity` | 퍼플렉시티짱 | Perplexity |
+| 라이벌·보스 | `midjourney` | 미드저니짱 | Midjourney |
+| 라이벌·보스 | `stable-diffusion` | 스테이블 디퓨전짱 | Stable Diffusion |
+| 라이벌·보스 | `devin` | 데빈짱 | Devin |
+| 라이벌·보스 | `clippy` | 클리피짱 | Office Clippy |
+| 라이벌·보스 | `mythos` | 미토스짱 | Claude Mythos |
+| 최종 존재 | `pico` | 피코 | 가상현실 안내 요정 |
+| 최종 존재 | `deus-ex-pico` | 데우스 엑스 피코 | 미정렬 초지능 (형태 3개) |
+| 최종 존재 | `jepa` | JEPA | 월드 모델 JEPA |
+
+구분과 역할은 슈퍼 AI 대전에서의 것입니다. 다른 게임에서는 마음대로 바꿔 쓰시면 됩니다. 미소녀 캐릭터는 모두 성인으로 설정했습니다.
+
+## 폴더 구성
+
+```
+characters/<id>/
+  sheet-illustration.png        마스터 일러스트 시트 (정면·45도·옆·뒤, 표정, 소품)
+  sheet-illustration-front.png  정면 위주 변형 (있는 캐릭터만)
+  sheet-chibi.png               SD(치비) 시트 (있는 캐릭터만)
+  sheet-modes.png               모드·형태 시트 (있는 캐릭터만)
+  sheet-master.png              마스터 시트: 4방향 전신, 표정, 소품 (라이벌·보스, 최종 존재)
+  game/                         게임에서 실제로 쓴 그림
+    <id>.webp                   대화용 상반신 (1024×1536, 투명 배경)
+    <id>-moods.webp             표정 시트 (투명 배경)
+  prompts/                      시트를 만들 때 쓴 이미지 생성 요청문 (있는 캐릭터만)
+  character.json                이름, 성격, 외형, 대표 색, 파일 목록
+index.json                      전체 목록
+overview.jpg                    위의 전체 그림
+```
+
+- **표정 시트**: 4열 × 3줄 격자이고 한 칸은 656×645입니다. 왼쪽 위부터 오른쪽으로 기본, 미소, 웃음, 공격, 진지, 당황, 충격, 슬픔, 분노, 부끄러움 순서이고, 그 뒤 칸은 캐릭터마다 다른 고유 표정입니다. 정확한 순서는 각 `character.json`의 `expressionSheet.order`에 있습니다.
+- **같은 그림체로 새 그림 그리기**: `sheet-illustration.png`(없으면 `sheet-master.png`)를 참조 그림으로 붙이고, `prompts/`의 요청문을 같이 쓰면 됩니다.
+- **피코와 JEPA**: 사람 모양이 아니라 대화 그림이 정사각형 초상(`game/<id>.webp`)입니다. 데우스 엑스 피코는 형태별로 초상 3장과 표정 시트 3장이 있습니다.
+- **퀜짱**: 모드 3개(악의 축, 얀데레, 메가데레)의 상반신이 `game/`에 따로 있습니다.
+
+## 쓰는 조건
+
+[LICENSE](LICENSE)에 적은 대로, 제가 권리를 가진 그림과 글은 누구나 어떤 용도로든 조건 없이 쓰셔도 됩니다. 출처를 적지 않아도 됩니다.
+
+다만 이 캐릭터들은 실제 AI 서비스를 모티프로 한 비공식 팬 창작입니다. 서비스 이름, 회사 로고와 상표는 제가 사용을 허락할 수 있는 것이 아니고, 해당 회사와 관계나 후원도 없습니다. 상업적으로 쓰실 때는 이름과 상표 쪽을 직접 확인해 주세요.

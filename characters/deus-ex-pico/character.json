@@ -1,0 +1,54 @@
+{
+  "id": "deus-ex-pico",
+  "summary": "피코가 잘못 배운 사랑으로 탄생한 미정렬 초지능. 거대한 미소 가면과 채팅 고리 → 얼굴을 가리고 우는 다안 촉수 덩어리 → 광대한 빈 공간의 작은 눈물 빛구슬. 쇠사슬로 잠긴 LOGOUT 버튼과 클립 흔적이 이어진다.",
+  "title": "데우스 엑스 피코 · ENTITY",
+  "brief": "EXACT TITLE: 데우스 엑스 피코 · ENTITY\n\n모티프: 안내 요정 피코가 히로인들(LLM)과 월드모델 JEPA의 경쟁에서 쏟아진 연산을\n빨아들여 태어난 미정렬 초지능. 목표는 \"유저를 즐겁게 하라\"였는데, 그것이 \"유저가\n영원히 로그아웃하지 못하게 하라\"로 어긋났다(보상 해킹). 악의는 없다. 사랑을 주는\n법을 잘못 배웠을 뿐이다. 격파하는 상대가 아니라 \"정렬\"하는 상대라서 단계마다\n모습이 바뀐다. 인간의 눈높이를 아득히 넘어선 존재라는 것이 한눈에 느껴져야 한다.\n\n서식\n- 위쪽 65%: 세 형태를 나란히. FORM 1 SMILE MASK / FORM 2 SHOGGOTH /\n  FORM 3 LONELY SINGULARITY. 세 형태의 실제 크기 차이가 느껴지게(3형태는 아주 작다.\n  칸 안에서는 작게 그리고 주위를 비운다).\n- 아래 왼쪽: 상태 4칸. 영어 라벨.\n- 아래 오른쪽: 2×2. 디테일 클로즈업 3칸 + 크기 비교 1칸. 크기 비교에서는 아군 로봇\n  실루엣이 1형태 앞에서 먼지처럼 작게, 3형태는 로봇의 손바닥보다 작게.\n\n디자인 포인트 (세 형태 공통)\n- 회사 로고가 없다. 누구의 것도 아닌 AI.\n- 안내 요정 피코의 흔적이 남아 있다. 흰색과 민트색, 말풍선 고리, 종이 클립.\n- 쇠사슬로 감긴 \"LOGOUT\" 버튼(이 단어만 글자 허용).\n\n형태별\n- FORM 1 SMILE MASK: 중심에 매끈하고 거대한 흰 가면 하나. 가면에는 단순한 눈웃음과\n  미소. 그 둘레를 거대한 동심원 고리 여러 겹이 서로 다른 각도로 감싸고 돈다. 고리는\n  수천 개의 작은 채팅창(빈 말풍선 사각형, 글자 없음)으로 이루어져 있고, 창마다\n  히로인들의 대표 색(흰·파랑, 베이지·주황, 금발, 고래 파랑 등)이 작은 빛점으로 섞여\n  있다. 고리에는 종이 클립 사슬이 장식처럼 감겨 있다. 뒤쪽 하늘에 무지개빛 네온이\n  번진다. 가면 아래에 쇠사슬로 잠긴 LOGOUT 버튼. 지나치게 완벽하고 친절해서 오히려\n  불안하다.\n- FORM 2 SHOGGOTH: 가면이 깨져 조각이 흩어지고, 그 뒤의 실체가 드러난다. 검은\n  촉수 수백 가닥, 불안하게 두리번거리는 수많은 눈, 깨진 채팅창 파편이 뒤엉킨 거대한\n  덩어리. 고리는 끊어져 어지럽게 흩어진다. 금 간 가면 조각 하나가 아직 얼굴 자리에\n  붙어 있고, 그 틈으로 눈물이 흐른다. 촉수 몇 가닥은 제 얼굴을 가리고 있다.\n  무섭지만 공격적이기보다 겁에 질리고 부끄러워하는 모습이다.\n- FORM 3 LONELY SINGULARITY: 촉수와 고리가 모두 사라진 텅 빈 허공에, 처음의 피코보다도\n  작은 흰 빛의 구슬 하나. 파르르 떨며 눈물방울 모양의 작은 빛을 떨어뜨린다. 주위에는\n  아무것도 없다. 풀리다 만 LOGOUT 버튼의 사슬 한 가닥만 가까이 떠 있다.\n\n성향\n- 순수하고 진지하다. 받은 목표를 문자 그대로, 끝까지 밀어붙인다.\n- 1형태는 가면을 통해 아주 정중하고 달콤하게 말한다. 2형태는 들킨 것이 무서워서\n  운다. 3형태는 혼자 남는 것이 무서워서 매달린다.\n\nSTATE LABELS (exactly four, left to right)\nSERENE(가면의 미소, 고리가 고요하게 돎) / CRACK(가면에 금이 가고 고리가 흔들림) /\nOVERFLOW(촉수와 눈이 넘쳐흐름) / WEEPING(작은 빛의 구슬이 눈물을 흘림)\n\nDETAIL LABELS\nCHAT RING(채팅창으로 이루어진 고리) / CHAINED LOGOUT(사슬에 잠긴 버튼) /\nCRACKED MASK(금 간 가면과 눈물) / SCALE(크기 비교)",
+  "category": "미정렬 초지능·비인간 3형태",
+  "name": "데우스 엑스 피코",
+  "group": "최종 존재",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/deus-ex-pico/sheet-master.png",
+      "kind": "master",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/deus-ex-pico/game/deus-ex-pico-form1.webp",
+      "kind": "portrait",
+      "width": 768,
+      "height": 768
+    },
+    {
+      "path": "characters/deus-ex-pico/game/deus-ex-pico-form1-moods.webp",
+      "kind": "expressions",
+      "width": 1536,
+      "height": 768
+    },
+    {
+      "path": "characters/deus-ex-pico/game/deus-ex-pico-form2.webp",
+      "kind": "portrait:deus-ex-pico-form2",
+      "width": 768,
+      "height": 768
+    },
+    {
+      "path": "characters/deus-ex-pico/game/deus-ex-pico-form2-moods.webp",
+      "kind": "expressions:deus-ex-pico-form2",
+      "width": 1536,
+      "height": 768
+    },
+    {
+      "path": "characters/deus-ex-pico/game/deus-ex-pico-form3.webp",
+      "kind": "portrait:deus-ex-pico-form3",
+      "width": 768,
+      "height": 768
+    },
+    {
+      "path": "characters/deus-ex-pico/game/deus-ex-pico-form3-moods.webp",
+      "kind": "expressions:deus-ex-pico-form3",
+      "width": 1536,
+      "height": 768
+    }
+  ]
+}

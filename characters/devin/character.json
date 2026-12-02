@@ -1,0 +1,97 @@
+{
+  "id": "devin",
+  "heading": "데빈짱 (Cognition Devin)",
+  "title": "데빈짱 · MASTER",
+  "brief": "데빈짱 · MASTER\n\n모티프: 자율 코딩 에이전트 Devin. 혼자 일하다 혼자 버그를 내는 과로 엔지니어.\n\n디자인 포인트\n- 다크서클이 짙은 눈, 부스스한 긴 머리를 연필로 대충 묶음.\n- 헐렁한 후드티와 사원증, 등에 터미널 모니터를 짊어짐.\n- 거미 다리 같은 작업용 로봇 팔 몇 개가 등에서 뻗어 나옴.\n- 손에 에너지 드링크, 옷에 커밋 메시지 포스트잇이 잔뜩.\n\n성격·성향\n- 성실하지만 늘 지쳐 있다. \"잠깐만요… 지금 스스로 고치는 중…\"\n- 고치다가 더 망가뜨리고, 그걸 또 고친다.\n- 배포에 성공하면 그 자리에서 쓰러져 잔다.\n\n표정 6칸\nEXHAUSTED(퀭함) / DEBUGGING(눈에 코드가 비침) / OOPS(코드가 다 날아가 하얗게\n질림) / ZOMBIE(반쯤 감긴 눈과 벌린 입) / DEPLOYED(엄지척, 눈물 젖은 미소) / ASLEEP(키보드\n위에서 잠듦)",
+  "category": "조연·보스 후보",
+  "adult": true,
+  "adultAgeMinimum": 20,
+  "expressionLabels": [
+    "EXHAUSTED",
+    "DEBUGGING",
+    "OOPS",
+    "ZOMBIE",
+    "DEPLOYED",
+    "ASLEEP"
+  ],
+  "name": "데빈짱 (Cognition Devin)",
+  "group": "라이벌·보스",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/devin/sheet-master.png",
+      "kind": "master",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/devin/game/devin.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/devin/game/devin-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "debugging",
+        "name": "디버깅 집중"
+      },
+      {
+        "id": "asleep",
+        "name": "선 채로 잠듦"
+      }
+    ]
+  }
+}

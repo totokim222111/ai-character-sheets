@@ -1,0 +1,172 @@
+{
+  "id": "qwen",
+  "name": "퀜짱",
+  "aliases": [
+    "QWEN짱"
+  ],
+  "age": "22–24세 성인",
+  "ageDefault": 23,
+  "core": "프론티어의 왕좌를 노리는 성인 영애. 비녀가 판단의 목적과 감정 제동을 바꾸면 절망을 즐기는 악의, 애증과 질투의 집착, 무조건 밝게 쏟아지는 애정의 세 극단에 이른다.",
+  "modeVisuals": [
+    {
+      "id": "basic",
+      "label": "기본",
+      "color": "#aa8be5",
+      "eyes": "자연스러운 보라 눈",
+      "complexion": "건강한 밝은 피부",
+      "expression": "차분한 작은 미소"
+    },
+    {
+      "id": "evil",
+      "label": "악의축",
+      "color": "#ef334e",
+      "eyes": "가는 눈과 적색 발광, 눈꺼풀·광대의 반사광",
+      "complexion": "차가운 이마 음영과 붉은 옆광",
+      "expression": "웃지 않는 눈과 깊어지는 비대칭 미소. 상대가 동요할수록 다정함. 곰을 쓰다듬다 멈추는 손·든 턱",
+      "physique": "장신·더 풍만한 가슴과 어깨"
+    },
+    {
+      "id": "yandere",
+      "label": "얀데레",
+      "color": "#ed35ce",
+      "eyes": "크게 뜬 눈과 작은 고정 동공, 강한 자홍광",
+      "complexion": "창백함, 넓은 보라 눈두덩 음영, 좁은 열 오른 홍조",
+      "expression": "웃음과 눈물의 불일치, 떨리는 입꼬리, 환희 직후 재추궁. 곰을 세게 안았다 놓으며 내밀고 물러나는 상체",
+      "physique": "가늘고 긴 성인 체형·작은 가슴 볼륨"
+    },
+    {
+      "id": "megadere",
+      "label": "메가데레",
+      "color": "#f0a27f",
+      "eyes": "금빛 분홍의 발광·하트 반사점",
+      "complexion": "볼·코·귀·목까지 퍼지는 강한 홍조와 따뜻한 금빛 반사광",
+      "expression": "환호에서 말 꼬임·행복한 눈물로 커지는 열린 웃음. 곰을 들어 보이고 볼 비비기·발돋움·상체 들썩임",
+      "physique": "부드럽고 풍만한 성인 체형"
+    }
+  ],
+  "group": "기본 캐스트",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/qwen/sheet-illustration-front.png",
+      "kind": "illustration-front",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/qwen/sheet-chibi.png",
+      "kind": "chibi",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/qwen/sheet-modes.png",
+      "kind": "modes",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/qwen/game/qwen.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/qwen/game/qwen-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    },
+    {
+      "path": "characters/qwen/game/qwen-axis.webp",
+      "kind": "bust:qwen-axis",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/qwen/game/qwen-megadere.webp",
+      "kind": "bust:qwen-megadere",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/qwen/game/qwen-yandere.webp",
+      "kind": "bust:qwen-yandere",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/qwen/prompts/master-chibi-v02.txt",
+      "kind": "prompt"
+    },
+    {
+      "path": "characters/qwen/prompts/master-illustration-v02.txt",
+      "kind": "prompt"
+    },
+    {
+      "path": "characters/qwen/prompts/master-illustration-v03-front.txt",
+      "kind": "prompt"
+    },
+    {
+      "path": "characters/qwen/prompts/mode-presets-v02.txt",
+      "kind": "prompt"
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "yandere",
+        "name": "얀데레"
+      },
+      {
+        "id": "megadere",
+        "name": "메가데레"
+      }
+    ]
+  }
+}

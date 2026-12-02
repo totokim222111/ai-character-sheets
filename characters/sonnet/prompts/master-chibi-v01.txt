@@ -1,0 +1,21 @@
+Use case: stylized-concept / same-character mascot redesign / shared series.
+Asset type: SONNET-CHAN cute CHIBI master sheet, matched to our existing AI cast.
+Create a completely newly drawn wide landscape 16:9 mascot model sheet titled EXACTLY "소네트짱 · CHIBI".
+REFERENCE ROLES: Image1 newly approved SONNET MASTER is the character IDENTITY / COLOR / COSTUME anchor only. Image2 Claude CHIBI is ONLY the shared cute MASCOT DRAWING, level of abstraction, cheek marks, grid and title anchor. Sonnet is Claude's younger sister, both adult fictional cast members. Do NOT import Claude's LONG hair, braids, purple bow, black vest, black tights, mature anatomy, or repeated expression pictures. NEVER crop or paste an adult illustration into this sheet.
+Character identity: short softly wavy gray-beige/ash-gray BOB ending around jaw/neck, simplified into a few plump large locks, airy bangs, warm brown large clear eyes, simple thin round gold spectacles. Brick/rust red BERET with ONE simplified gold eight-ray star on character's LEFT (front viewer right), large RUST-red bow at a white collar, CREAM knit cardigan drawn as a simple cream block, one simple gold center zipper and tiny cross pull as iconic marks (not a detailed realistic knit pattern or a row of buttons). Tiny brown/rust/charcoal check pleated skirt with just a few bold pattern blocks. Large rounded boxy BROWN BACKPACK with simple pockets, two straps and a single little gold star/compass charm. Tiny cream sock shapes and round brown shoes. Front straps, side backpack bulge, clear full backpack in rear; backpack presence consistent.
+Mascot anatomy: about TWO heads total, enormous ROUND mochi head, full puffy lower CHEEKS, tiny dot nose and tiny mouth, small bean body and VERY SHORT rounded mitten arms/feet. Cute soft toy mascot silhouette. Not a human body compressed to short height; no mature body contours. SAME clean consistent warm dark grey-brown rounded outline width and flat pastel cell colors as Claude chibi. Every visible face has two prominent horizontal OVAL PINK CHEEK blush marks, including worried/angry/suspicious faces. No realistic skin shine, no anatomy shading, no glossy fabric, no strand-by-strand hair, no photorealistic details, no adult illustration inset.
+WHITE LANDSCAPE layout matching image2: TOP ROW four equally scaled complete two-head-tall mascot turnaround views FRONT / 45 DEG / SIDE / BACK, shoes inside frame. The top views occupy roughly the top half. BELOW exactly TWELVE distinct newly drawn expression/gesture bust icons in TWO ROWS OF SIX, with soft rounded cheeks and small mittens. Each expression readable small, with distinct eye/brow/mouth/gesture rather than twelve near-identical smiles. Row1 left to right:
+GREETING: sparkling open brown eyes, joyful open smile and one waving mitten;
+READY: focused cheerful look, tiny mitten adjusting spectacles;
+PROUD: knowing half-lidded eyes and little proud grin holding backpack straps;
+POUT: inflated round cheeks, comic displeased mouth, crossed tiny arms;
+SHOCK: perfectly round startled eyes, O mouth, raised mittens;
+PRAISED: delighted closed crescent eyes, huge happy smile, clasped mittens, small sparkles.
+Row2:
+TEARS: big flowing cartoon tears, wobbling tiny mouth and kneaded mittens;
+SLEEPY: closed eyes, cheek on one mitten, small sleep bubble;
+SUSPICIOUS: comical sideways stare through glasses, tiny mitten under chin;
+IDEA: suddenly bright eyes, raised tiny finger and small lightbulb;
+FLUSTERED: wavy eyes, blush and one or two simple sweat marks, worried mitten gesture;
+CONTEXT STOP: firm attentive OPEN eyes, tiny straight mouth and a small stop-mitten, a little pause sign (distinct from happy face).
+Use small English labels exactly as above. Thin warm grey-brown separators, bold rounded Korean title and lettering family matching Claude chibi. No dialogue, no original comic screenshots, no texture panels or adult detail strip. Keep ALL 16 drawings in identical round mascot style, retain iconic outfit palette in each view. Highest available native WIDE landscape resolution, no artificial upscale.

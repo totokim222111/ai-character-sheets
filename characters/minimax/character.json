@@ -1,0 +1,97 @@
+{
+  "id": "minimax",
+  "heading": "미니맥스짱: 최신판 추적형",
+  "title": "미니맥스짱 · MASTER",
+  "brief": "미니맥스짱 · MASTER\n\n모티프: MiniMax. 새로운 아군이 나타나면 24시간 안에 그 모습으로 갈아타는\n최신판 추적형 복제체. 유행에 집착하는 갸루 감성.\n\n디자인 포인트\n- 기본형은 마네킹처럼 무채색(흰·회색) 소녀. 머리카락 끝과 옷 패치만 원색으로\n  바뀌는 \"교체 파츠\" 구조.\n- 빨강에서 분홍으로 넘어가는 그라데이션 파형 모티프(머리핀, 귀걸이, 허리 라인).\n- 몸 곳곳에 단추처럼 끼우는 패치 슬롯. 지금은 다른 AI의 색 조각이 끼워져 있다.\n- 등에 \"UPDATED 24H\" 꼬리표, 손에 최신형 스마트폰.\n- 갸루풍 루즈 삭스, 네일, 반짝이 스티커.\n\n성격·성향\n- 신상만 좋아한다. \"새 모델 나왔다며? 바로 갈아탈게~\"\n- 구버전에는 관심이 없고 금방 질린다. 남의 필살기를 따라 하는 게 특기.\n- 본인 고유의 모습이 없다는 사실을 숨기려고 더 요란하게 군다.\n\n표정 6칸\nTRENDY(윙크와 브이) / MIMIC(다른 캐릭터 포즈를 따라 하는 얼굴) / SPARKLE(신상을\n보고 눈이 반짝) / BORED(구버전 앞에서 시큰둥) / SWITCHING(머리색이 바뀌는 순간,\n눈이 빙글) / BARE(패치가 빠져 무채색만 남은, 처음으로 진지한 얼굴)",
+  "category": "증류 시스터즈",
+  "adult": true,
+  "adultAgeMinimum": 20,
+  "expressionLabels": [
+    "TRENDY",
+    "MIMIC",
+    "SPARKLE",
+    "BORED",
+    "SWITCHING",
+    "BARE"
+  ],
+  "name": "미니맥스짱",
+  "group": "라이벌·보스",
+  "sourceGame": "슈퍼 AI 대전",
+  "files": [
+    {
+      "path": "characters/minimax/sheet-master.png",
+      "kind": "master",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "characters/minimax/game/minimax.webp",
+      "kind": "bust",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "characters/minimax/game/minimax-moods.webp",
+      "kind": "expressions",
+      "width": 2624,
+      "height": 1935
+    }
+  ],
+  "expressionSheet": {
+    "grid": "4열 × 3줄",
+    "cell": [
+      656,
+      645
+    ],
+    "order": [
+      {
+        "id": "default",
+        "name": "기본"
+      },
+      {
+        "id": "smile",
+        "name": "미소"
+      },
+      {
+        "id": "laugh",
+        "name": "웃음"
+      },
+      {
+        "id": "attack",
+        "name": "공격"
+      },
+      {
+        "id": "serious",
+        "name": "진지"
+      },
+      {
+        "id": "hit",
+        "name": "당황"
+      },
+      {
+        "id": "shock",
+        "name": "충격"
+      },
+      {
+        "id": "sad",
+        "name": "슬픔"
+      },
+      {
+        "id": "angry",
+        "name": "분노"
+      },
+      {
+        "id": "shy",
+        "name": "부끄러움"
+      },
+      {
+        "id": "sparkle",
+        "name": "신상 발견"
+      },
+      {
+        "id": "bored",
+        "name": "구버전 시큰둥"
+      }
+    ]
+  }
+}

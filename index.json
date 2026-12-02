@@ -1,0 +1,196 @@
+{
+  "title": "AI 캐릭터 시트",
+  "sourceGame": "슈퍼 AI 대전",
+  "count": 27,
+  "characters": [
+    {
+      "id": "chatjip",
+      "name": "지피짱",
+      "group": "기본 캐스트",
+      "cover": "characters/chatjip/sheet-illustration.png",
+      "fileCount": 6
+    },
+    {
+      "id": "gemhwang",
+      "name": "젬짱",
+      "group": "기본 캐스트",
+      "cover": "characters/gemhwang/sheet-illustration.png",
+      "fileCount": 6
+    },
+    {
+      "id": "claude",
+      "name": "클로드짱",
+      "group": "기본 캐스트",
+      "cover": "characters/claude/sheet-illustration.png",
+      "fileCount": 6
+    },
+    {
+      "id": "sonnet",
+      "name": "소네트짱",
+      "group": "기본 캐스트",
+      "cover": "characters/sonnet/sheet-illustration.png",
+      "fileCount": 7
+    },
+    {
+      "id": "exaone",
+      "name": "엑사원짱",
+      "group": "기본 캐스트",
+      "cover": "characters/exaone/sheet-illustration.png",
+      "fileCount": 6
+    },
+    {
+      "id": "deepseek",
+      "name": "딥시크짱",
+      "group": "기본 캐스트",
+      "cover": "characters/deepseek/sheet-illustration.png",
+      "fileCount": 6
+    },
+    {
+      "id": "qwen",
+      "name": "퀜짱",
+      "group": "기본 캐스트",
+      "cover": "characters/qwen/sheet-illustration-front.png",
+      "fileCount": 12
+    },
+    {
+      "id": "grok",
+      "name": "그록짱",
+      "group": "기본 캐스트",
+      "cover": "characters/grok/sheet-illustration.png",
+      "fileCount": 7
+    },
+    {
+      "id": "glm",
+      "name": "GLM짱",
+      "group": "라이벌·보스",
+      "cover": "characters/glm/sheet-master.png",
+      "fileCount": 3
+    },
+    {
+      "id": "kimi",
+      "name": "키미짱",
+      "group": "라이벌·보스",
+      "cover": "characters/kimi/sheet-master.png",
+      "fileCount": 3
+    },
+    {
+      "id": "minimax",
+      "name": "미니맥스짱",
+      "group": "라이벌·보스",
+      "cover": "characters/minimax/sheet-master.png",
+      "fileCount": 3
+    },
+    {
+      "id": "muse",
+      "name": "뮤즈짱 (Meta)",
+      "group": "라이벌·보스",
+      "cover": "characters/muse/sheet-master.png",
+      "fileCount": 3
+    },
+    {
+      "id": "llama",
+      "name": "라마짱 (Meta Llama)",
+      "group": "라이벌·보스",
+      "cover": "characters/llama/sheet-master.png",
+      "fileCount": 3
+    },
+    {
+      "id": "copilot",
+      "name": "코파일럿짱 (Microsoft)",
+      "group": "라이벌·보스",
+      "cover": "characters/copilot/sheet-master.png",
+      "fileCount": 3
+    },
+    {
+      "id": "mistral",
+      "name": "미스트랄짱 (Mistral AI)",
+      "group": "라이벌·보스",
+      "cover": "characters/mistral/sheet-master.png",
+      "fileCount": 3
+    },
+    {
+      "id": "doubao",
+      "name": "도우바오짱 (ByteDance)",
+      "group": "라이벌·보스",
+      "cover": "characters/doubao/sheet-master.png",
+      "fileCount": 3
+    },
+    {
+      "id": "hyperclova-x",
+      "name": "하이퍼클로바X짱 (Naver)",
+      "group": "라이벌·보스",
+      "cover": "characters/hyperclova-x/sheet-master.png",
+      "fileCount": 3
+    },
+    {
+      "id": "siri",
+      "name": "시리짱 (Apple)",
+      "group": "라이벌·보스",
+      "cover": "characters/siri/sheet-master.png",
+      "fileCount": 3
+    },
+    {
+      "id": "perplexity",
+      "name": "퍼플렉시티짱 (Perplexity)",
+      "group": "라이벌·보스",
+      "cover": "characters/perplexity/sheet-master.png",
+      "fileCount": 3
+    },
+    {
+      "id": "midjourney",
+      "name": "미드저니짱 (Midjourney)",
+      "group": "라이벌·보스",
+      "cover": "characters/midjourney/sheet-master.png",
+      "fileCount": 3
+    },
+    {
+      "id": "stable-diffusion",
+      "name": "스테이블 디퓨전짱 (Stability AI)",
+      "group": "라이벌·보스",
+      "cover": "characters/stable-diffusion/sheet-master.png",
+      "fileCount": 3
+    },
+    {
+      "id": "devin",
+      "name": "데빈짱 (Cognition Devin)",
+      "group": "라이벌·보스",
+      "cover": "characters/devin/sheet-master.png",
+      "fileCount": 3
+    },
+    {
+      "id": "clippy",
+      "name": "클리피짱 (Microsoft Office Clippy)",
+      "group": "라이벌·보스",
+      "cover": "characters/clippy/sheet-master.png",
+      "fileCount": 3
+    },
+    {
+      "id": "mythos",
+      "name": "미토스짱 (Claude Mythos)",
+      "group": "라이벌·보스",
+      "cover": "characters/mythos/sheet-master.png",
+      "fileCount": 3
+    },
+    {
+      "id": "pico",
+      "name": "피코",
+      "group": "최종 존재",
+      "cover": "characters/pico/sheet-master.png",
+      "fileCount": 3
+    },
+    {
+      "id": "deus-ex-pico",
+      "name": "데우스 엑스 피코",
+      "group": "최종 존재",
+      "cover": "characters/deus-ex-pico/sheet-master.png",
+      "fileCount": 7
+    },
+    {
+      "id": "jepa",
+      "name": "JEPA",
+      "group": "최종 존재",
+      "cover": "characters/jepa/sheet-master.png",
+      "fileCount": 3
+    }
+  ]
+}
