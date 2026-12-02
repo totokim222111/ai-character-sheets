@@ -1,7 +1,7 @@
 {
   "title": "AI 캐릭터 시트",
   "sourceGame": "슈퍼 AI 대전",
-  "count": 27,
+  "count": 25,
   "characters": [
     {
       "id": "chatjip",
@@ -172,25 +172,11 @@
       "fileCount": 3
     },
     {
-      "id": "pico",
-      "name": "피코",
-      "group": "최종 존재",
-      "cover": "characters/pico/sheet-master.png",
-      "fileCount": 3
-    },
-    {
       "id": "deus-ex-pico",
       "name": "데우스 엑스 피코",
       "group": "최종 존재",
       "cover": "characters/deus-ex-pico/sheet-master.png",
       "fileCount": 7
-    },
-    {
-      "id": "jepa",
-      "name": "JEPA",
-      "group": "최종 존재",
-      "cover": "characters/jepa/sheet-master.png",
-      "fileCount": 3
     }
   ]
 }
