@@ -36,6 +36,12 @@ AI 서비스를 미소녀로 의인화한 캐릭터 25명의 디자인 시트 �
 
 구분과 역할은 슈퍼 AI 대전에서의 것입니다. 다른 게임에서는 마음대로 바꿔 쓰시면 됩니다. 미소녀 캐릭터는 모두 성인으로 설정했습니다.
 
+## 3D 모델
+
+지피짱은 3D 모델도 있습니다. 자켓 입은/벗은 버전을 원본(고품질)과 게임용(휴대폰 웹게임용)으로 [`3d-models/chatjip`](3d-models/chatjip)에 두었습니다. 게임용은 [gp-sample-game](https://github.com/totokim222111/gp-sample-game)에서 씁니다. 이 폴더는 Unlicense입니다.
+
+![지피짱 3D](3d-models/chatjip/previews/original-turnaround.png)
+
 ## 폴더 구성
 
 ```
@@ -50,6 +56,7 @@ characters/<id>/
     <id>-moods.webp             표정 시트 (투명 배경)
   prompts/                      시트를 만들 때 쓴 이미지 생성 요청문 (있는 캐릭터만)
   character.json                이름, 성격, 외형, 대표 색, 파일 목록
+3d-models/chatjip/              지피짱 3D 모델 (원본·게임용, 자켓 입음/벗음)
 index.json                      전체 목록
 overview.jpg                    위의 전체 그림
 ```
