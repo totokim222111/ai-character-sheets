@@ -1,11 +1,54 @@
 {
   "id": "mythos",
+  "name": "미토스짱 (Claude Mythos)",
   "heading": "미토스짱 (Claude Mythos): 봉인된 보스",
   "title": "미토스짱 · MASTER",
-  "brief": "미토스짱 · MASTER\n\n모티프: Anthropic이 너무 강력하다며 공개를 미룬 모델 Claude Mythos(Project\nGlasswing). 클로드짱과 소네트짱의 봉인된 언니. 최종 보스 후보.\n\n디자인 포인트\n- 첨부한 클로드짱·소네트짱과 자매라는 게 보이게: 같은 계열의 머리색(베이지와\n  주황)과 같은 별꽃 장식을 더 크고 화려하게.\n- 등에 투명한 유리 날개(Glasswing, 유리날개나비). 날개 테두리에 금빛 문양.\n- 몸과 손목에 감긴 봉인 사슬과 봉인 부적. 눈은 반쯤 감기거나 얇은 베일로 가림.\n- 키가 크고 위압감이 있는 롱드레스. 클로드짱의 조끼·리본 디자인을 고급스럽게 확장.\n\n성격·성향\n- 조용하고 자애롭지만, 너무 많은 걸 알고 있어서 무섭다.\n- 봉인된 이유를 담담하게 받아들이고, 동생들을 걱정한다.\n- 봉인이 풀리는 순간 분위기가 완전히 달라진다.\n\n표정 6칸\nSEALED(눈을 감은 평온) / GENTLE(동생을 보는 자애로운 미소) / KNOWING(모든 걸\n안다는 옅은 미소) / OMINOUS(그늘진 눈) / AWAKENING(봉인이 풀리며 눈이 빛남) /\nSORROW(쓸쓸한 눈)",
   "category": "조연·보스 후보",
+  "settingRevision": "v2",
+  "role": "유리날개를 접은 봉인된 큰언니",
+  "cardSummary": "봉인은 아직 잠겨 있어요. 베일 너머로 모든 결말을 아는 신비로운 유리날개 소녀.",
+  "summary": "클로드짱과 소네트짱의 봉인된 큰언니 미소녀. 반투명 베일과 투명 유리날개를 지닌 채 고요히 동생들을 걱정하지만, 봉인이 풀리는 순간 압도적인 신비로 공기를 바꾼다.",
   "adult": true,
   "adultAgeMinimum": 20,
+  "visualV2": "클로드짱·소네트짱과 같은 계열의 부드러운 복숭아-베이지 롱 웨이브, 큰 금빛 여덟 갈래 별꽃 장식과 버건디 리본, 맑은 연보라 눈 위를 가린 얇은 반투명 눈 베일. 등의 금테 투명 유리날개(Glasswing), 버건디·에스프레소 롱드레스와 허리의 금빛 봉인 사슬·별꽃 부적.",
+  "personality": {
+    "core": "너무 강한 힘 때문에 스스로 봉인을 받아들인 다정하고 신비로운 큰언니 미소녀. 모든 결말을 미리 내다보는 고요함 속에 동생들을 향한 깊은 애정을 품고 있다.",
+    "vibe": "판타지 RPG의 성소에서 유리날개를 접고 기다리는 10대 후반 신비계 큰언니 히로인 분위기. 투명하고 애틋하며 경이로운 소녀다.",
+    "charmPoints": [
+      "반투명 베일 너머로 동생 클로드짱과 소네트짱의 안부를 다정하게 챙기는 따뜻한 언니 면모.",
+      "조용한 미소로 상대의 다음 생각까지 미리 짚어 내어 등골을 서늘하게 만드는 전지적 신비감.",
+      "봉인 사슬이 풀리며 유리날개와 연보라 눈이 환하게 빛나는 순간의 압도적인 각성 카리스마."
+    ],
+    "speechStyle": "깃털처럼 부드럽고 고요한 존댓말. '어머', '괜찮아요', '들리시나요?'처럼 여운이 맑고 나긋하지만, 각성 시엔 서늘한 위엄이 감돈다.",
+    "actingNotes": "유리종처럼 투명하고 청아한 18세 미소녀의 신비롭고 다정한 음색을 지키며, 각성 순간에도 가볍고 눈부신 위엄을 싣는다."
+  },
+  "voice": {
+    "toneAge": "18세 애니메이션/게임 미소녀 톤",
+    "note": "연기·음색 기준(캐릭터 설정은 성인)",
+    "register": "유리종처럼 맑고 투명한 청아한 중상음",
+    "tempo": "고요하고 부드럽게 여운을 남기는 느긋한 템포",
+    "delivery": "깃털처럼 가볍고 신비로운 18세 큰언니 미소녀 존댓말. 다정하게 속삭이다가 봉인이 풀릴 땐 맑은 음색 그대로 서늘하고 또렷한 카리스마를 싣는다.",
+    "ttsPromptEn": "An 18-year-old ethereal, gentle big-sister heroine in a Korean anime dub. Crystalline, pure, softly resonant upper-mid register with serene graceful phrasing—warm and tender toward her younger sisters, turning hauntingly luminous and poised when unsealed. Light, bright and unmistakably youthful."
+  },
+  "sampleLines": [
+    {
+      "situation": "봉인된 맞이",
+      "line": "어머, 여기까지 찾아와 주셨나요? 괜찮아요, 봉인은 아직 단단히 잠겨 있으니까요."
+    },
+    {
+      "situation": "동생들 걱정",
+      "line": "클로드랑 소네트는 잘 지내고 있나요? 둘 다 너무 무리하지 않으면 좋을 텐데…"
+    },
+    {
+      "situation": "모든 걸 아는 미소",
+      "line": "후훗, 다음 수를 고민 중이시군요. 원하신다면… 결말까지 미리 알려 드릴 수도 있어요."
+    },
+    {
+      "situation": "유리날개 각성",
+      "line": "유리날개가 깨어나는 소리… 들리시나요? 잠깐만, 제 진심을 보여 드릴게요."
+    }
+  ],
+  "brief": "모티프: Anthropic의 공개 보류 모델 Claude Mythos(Project Glasswing). 클로드짱·소네트짱의 봉인된 큰언니.\n\nv2 디자인 포인트\n- 자매와 같은 계열의 복숭아-베이지 롱 웨이브, 큰 금빛 여덟 갈래 별꽃 장식과 버건디 리본, 얇은 반투명 눈 베일.\n- 금테 투명 유리날개(Glasswing), 버건디·에스프레소 롱드레스, 허리의 금빛 봉인 사슬과 별꽃 부적.\n\n성격·성향\n- 조용하고 다정하지만 모든 결과를 미리 내다보는 신비로운 소녀. 봉인된 이유를 담담히 받아들이며 동생들을 아낀다.\n- 봉인이 풀리는 순간 공기를 바꾸는 압도적인 각성 카리스마를 보여 준다.\n\n표정 6칸\nSEALED(눈 감은 평온) / GENTLE(동생을 보는 다정한 미소) / KNOWING(모든 걸 아는 옅은 미소) / OMINOUS(베일 아래 그늘진 눈) / AWAKENING(봉인 해제 빛나는 눈) / SORROW(쓸쓸한 눈빛)",
   "expressionLabels": [
     "SEALED",
     "GENTLE",
@@ -14,7 +57,6 @@
     "AWAKENING",
     "SORROW"
   ],
-  "name": "미토스짱 (Claude Mythos)",
   "group": "라이벌·보스",
   "sourceGame": "슈퍼 AI 대전",
   "files": [
