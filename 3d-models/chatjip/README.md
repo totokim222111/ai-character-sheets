@@ -1,8 +1,10 @@
 # 지피짱 3D 모델
 
-[`characters/chatjip`](../../characters/chatjip)의 디자인 시트를 3D로 만든 지피짱입니다. 자켓을 입은 버전과 벗은 버전이 있고, 각각 **원본**(고품질)과 **게임용**(휴대폰 웹게임에 맞게 줄인 것)이 있습니다. 게임용은 웹 액션 게임 [gp-sample-game](https://github.com/totokim222111/gp-sample-game)([플레이](https://testlancegame.pages.dev))에서 실제로 쓰는 파일입니다.
+지피짱의 v1 디자인을 3D로 만든 모델입니다. 자켓을 입은 버전과 벗은 버전이 있고, 각각 **원본**(고품질)과 **게임용**(휴대폰 웹게임에 맞게 줄인 것)이 있습니다. 게임용은 웹 액션 게임 [gp-sample-game](https://github.com/totokim222111/gp-sample-game)([플레이](https://testlancegame.pages.dev))에서 실제로 쓰는 파일입니다.
 
-| 원본 | 게임용 |
+아래는 [v2 디자인 시트](../../characters/chatjip/sheet-illustration.png)의 외형을 적용한 일러스트입니다. 실제 3D 렌더는 [v1 미리보기](https://github.com/totokim222111/ai-character-sheets/tree/24f4b556e2d60c6a94a64052304325ca33bc5231/3d-models/chatjip/previews)에서 볼 수 있습니다.
+
+| 원본 포즈 일러스트 | 게임용 포즈 일러스트 |
 |---|---|
 | ![원본 앞·옆·뒤](previews/original-turnaround.png) | ![게임용 앞·옆·뒤](previews/game-turnaround.png) |
 
@@ -40,6 +42,6 @@ AI 도구들과 함께 만들었습니다. 캐릭터는 성인으로 설정했�
 
 # Chatjip 3D model (English)
 
-A 3D version of the Chatjip design sheet in [`characters/chatjip`](../../characters/chatjip), with and without the jacket, as a high-quality **original** and a mobile-optimised **game** build (used in [gp-sample-game](https://github.com/totokim222111/gp-sample-game)). Original files open directly in glTF tools; game files use meshopt + KTX2 compression and include 32 animations, a spear and a flask. Body pieces hidden under worn clothing are not included in any file.
+A 3D model based on the v1 Chatjip design, with and without the jacket, as a high-quality **original** and a mobile-optimised **game** build (used in [gp-sample-game](https://github.com/totokim222111/gp-sample-game)). The turnaround illustrations use the v2 character design. Original files open directly in glTF tools; game files use meshopt + KTX2 compression and include 32 animations, a spear and a flask. Body pieces hidden under worn clothing are not included in any file.
 
 Released under the [Unlicense](https://unlicense.org). The original character author is unknown; we will follow any request from the original author. Unofficial fan character, not affiliated with or endorsed by any company; logos and trademarks belong to their owners. Base motions: Quaternius Universal Animation Library (CC0). Parts were generated with Tripo Studio (paid plan) and TRELLIS.2, then assembled, sculpted and rigged in Blender with AI assistance.

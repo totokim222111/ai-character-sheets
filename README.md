@@ -2,7 +2,11 @@
 
 AI 서비스를 미소녀로 의인화한 캐릭터 25명의 디자인 시트 모음입니다. 원래 브라우저 SRPG [슈퍼 AI 대전](https://github.com/totokim222111/super-ai-wars)을 만들면서 그린 것인데, 다른 게임에서도 가져다 쓸 수 있게 따로 정리했습니다.
 
+현재 경로의 이미지는 만화풍으로 다시 그린 v2입니다. 게임용 초상화와 표정도 v2 디자인 시트의 얼굴, 헤어스타일, 의상을 기준으로 만들었습니다. 개정 전 이미지는 [원본 커밋](https://github.com/totokim222111/ai-character-sheets/tree/24f4b556e2d60c6a94a64052304325ca33bc5231)과 `v1` 태그에 있습니다.
+
 ![전체 캐릭터](overview.jpg)
+
+[v2 시트 모아보기](manga/README.md)
 
 ## 캐릭터
 
