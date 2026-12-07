@@ -42,9 +42,14 @@ AI 서비스를 미소녀로 의인화한 캐릭터 25명의 디자인 시트 �
 
 ## 3D 모델
 
-지피짱은 3D 모델도 있습니다. 자켓 입은/벗은 버전을 원본(고품질)과 게임용(휴대폰 웹게임용)으로 [`3d-models/chatjip`](3d-models/chatjip)에 두었습니다. 게임용은 [gp-sample-game](https://github.com/totokim222111/gp-sample-game)에서 씁니다. 이 폴더는 Unlicense입니다.
+[`3d-models/`](3d-models/README.md) 폴더에 캐릭터별 3D 모델을 나누어 정리했습니다. 이 폴더는 Unlicense입니다.
 
-![지피짱 3D](3d-models/chatjip/previews/original-turnaround.png)
+- **지피짱** ([`3d-models/chatjip`](3d-models/chatjip/README.md)): 자켓 입은/벗은 원본(고품질)과 게임용(휴대폰 웹게임용, [gp-sample-game](https://github.com/totokim222111/gp-sample-game) 사용).
+- **젬짱** ([`3d-models/gemhwang`](3d-models/gemhwang/README.md)): 작업 중인 최신 정리본 — 원본 PBR, 카툰+외곽선, 의상 교체용 공용 베이스 소체, 리타겟팅 모션 7종 및 달리기 10초 미리보기.
+
+| 지피짱 (`3d-models/chatjip`) | 젬짱 (`3d-models/gemhwang`) |
+|---|---|
+| [![지피짱 3D](3d-models/chatjip/previews/original-turnaround.png)](3d-models/chatjip/README.md) | [![젬짱 3D](3d-models/gemhwang/previews/pbr-turnaround.png)](3d-models/gemhwang/README.md) |
 
 ## 폴더 구성
 
@@ -60,7 +65,9 @@ characters/<id>/
     <id>-moods.webp             표정 시트 (투명 배경)
   prompts/                      v1 시트를 만들 때 쓴 원본 이미지 생성 요청문 (있는 캐릭터만)
   character.json                이름, v2 성격·외형 요약, 14~18세 보이스 톤, 대표 멘트, 파일 목록
-3d-models/chatjip/              지피짱 3D 모델 (원본·게임용, 자켓 입음/벗음)
+3d-models/                      3D 모델 모음 (Unlicense)
+  chatjip/                      지피짱 3D 모델 (원본·게임용, 자켓 입음/벗음)
+  gemhwang/                     젬짱 3D 모델 (원본 PBR·카툰·공용 베이스·모션 7종)
 index.json                      전체 목록
 overview.jpg                    위의 전체 그림
 ```
