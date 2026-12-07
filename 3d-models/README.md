@@ -1,8 +1,8 @@
-# 3D 모델 모음
+# 3D 모델 & 제작 스킬 모음
 
-캐릭터별 3D 모델을 캐릭터 ID 폴더(`chatjip`, `gemhwang`)로 나누어 정리했습니다. 이 폴더 아래의 모델은 [Unlicense](https://unlicense.org)로 공개합니다.
+캐릭터별 3D 모델(`chatjip`, `gemhwang`)과 제작에 사용한 AI 에이전트 3D 스킬(`skills_fable`, `skills_neon`)을 함께 정리했습니다. 이 폴더 아래의 모델과 스킬 문서는 [Unlicense](https://unlicense.org)로 공개합니다.
 
-## 캐릭터별 폴더
+## 캐릭터별 3D 모델
 
 | 캐릭터 | 폴더 | 상태 | 포함 파일 |
 |---|---|---|---|
@@ -12,6 +12,13 @@
 | 지피짱 (`chatjip`) | 젬짱 (`gemhwang`) |
 |---|---|
 | [![지피짱 3D](chatjip/previews/original-turnaround.png)](chatjip/README.md) | [![젬짱 3D](gemhwang/previews/pbr-turnaround.png)](gemhwang/README.md) |
+
+## 3D 제작 스킬
+
+| 구분 | 폴더 | 핵심 내용 |
+|---|---|---|
+| **Fable 스킬** | [`skills_fable/`](skills_fable/README.md) | ImageGen 4뷰 도면 → Tripo 멀티뷰 → VRoid 템플릿 감싸기(`S0~S7`) → T-포즈 겉옷 피팅·해석적 가슴 조형·체형 슬라이더·부채 본·실시간 치마 천 물리 규격 파이프라인 (`sheet-to-3d-character`) |
+| **Neon 스킬** | [`skills_neon/`](skills_neon/README.md) | VRChat Booth급 실제 3D 속눈썹·쌍꺼풀·눈썹·2층 보석 눈·구강 클램프·바스트/헤어/치마 실시간 물리·비율·여성화 포즈·라이브 매크로 QA (`booth-3d-character-polish`) + Gen 1 모듈러 팩토리(`anime-sheet-to-3d`) 및 리서치 문서 |
 
 ## 폴더 구성
 
@@ -25,15 +32,19 @@
   gemhwang/                 젬짱 3D 모델
     original/               고품질 원본 GLB (PBR · 카툰 · 공용 베이스 · 모션 7종)
     previews/               턴어라운드 · 표정 클로즈업 · 달리기 10초 WebP
+  skills_fable/             Fable 2D→3D 규격 파이프라인 스킬 (S0~S7 · 도면 프롬프트 · 천 물리 설계)
+  skills_neon/              Neon 3D 폴리싱 & 모듈러 팩토리 스킬 (Booth 3D 얼굴/속눈썹 · 물리 · QA · 벤치마크)
 ```
 
 ---
 
-# 3D Models (English)
+# 3D Models & Production Skills (English)
 
-Character 3D models are organized into per-character folders under `3d-models/`:
+Character 3D models and the AI agent 3D production skills used to build and polish them under `3d-models/`:
 
 - [`chatjip/`](chatjip/README.md) — Chatjip high-quality original GLBs (jacket on/off) and mobile-optimized game GLBs (meshopt + KTX2, 32 animations).
-- [`gemhwang/`](gemhwang/README.md) — Gemhwang work-in-progress release organized with standalone PBR, Toon (+ inverted-hull outline), shared base body, 7 retargeted CC0 motions, and turnaround/motion previews.
+- [`gemhwang/`](gemhwang/README.md) — Gemhwang release organized with standalone PBR, Toon (+ inverted-hull outline), shared base body, 7 retargeted CC0 motions, and turnaround/motion previews.
+- [`skills_fable/`](skills_fable/README.md) — Fable's deterministic `S0`–`S7` `sheet-to-3d-character` pipeline skill, S1 turnaround prompt specs, constants, and real-time skirt cloth physics design log.
+- [`skills_neon/`](skills_neon/README.md) — Neon's `booth-3d-character-polish` skill (true 3D curled eyelashes, double-eyelid crease, raycast-snapped 3D eyebrows, concave jewel iris & 3D parallax catchlights, lockstep bust/skirt/hair spring physics, proportion scaling, feminine pose retargeting, live WebGL macro QA), plus Gen 1 `anime-sheet-to-3d` skill and benchmark research docs.
 
-All models in this directory are released under the [Unlicense](https://unlicense.org).
+All models and skill documents in this directory are released under the [Unlicense](https://unlicense.org).

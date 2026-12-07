@@ -40,12 +40,14 @@ AI 서비스를 미소녀로 의인화한 캐릭터 25명의 디자인 시트 �
 
 구분과 역할은 슈퍼 AI 대전에서의 것입니다. 다른 게임에서는 마음대로 바꿔 쓰시면 됩니다. 미소녀 캐릭터는 모두 성인으로 설정했으며, 목소리·연기 음색 가이드는 v2 만화풍 외형에 맞춰 **14~18세 애니메이션/게임 미소녀 톤**을 기준으로 정리했습니다.
 
-## 3D 모델
+## 3D 모델 & 제작 스킬
 
-[`3d-models/`](3d-models/README.md) 폴더에 캐릭터별 3D 모델을 나누어 정리했습니다. 이 폴더는 Unlicense입니다.
+[`3d-models/`](3d-models/README.md) 폴더에 캐릭터별 3D 모델과 제작에 사용한 AI 에이전트 스킬을 정리했습니다. 이 폴더는 Unlicense입니다.
 
 - **지피짱** ([`3d-models/chatjip`](3d-models/chatjip/README.md)): 자켓 입은/벗은 원본(고품질)과 게임용(휴대폰 웹게임용, [gp-sample-game](https://github.com/totokim222111/gp-sample-game) 사용).
 - **젬짱** ([`3d-models/gemhwang`](3d-models/gemhwang/README.md)): 작업 중인 최신 정리본 — 원본 PBR, 카툰+외곽선, 의상 교체용 공용 베이스 소체, 리타겟팅 모션 7종 및 달리기 10초 미리보기.
+- **Fable 3D 스킬** ([`3d-models/skills_fable`](3d-models/skills_fable/README.md)): 4뷰 도면 → Tripo 멀티뷰 → 템플릿 감싸기(`S0~S7`) · T-포즈 겉옷 · 체형 슬라이더 · 실시간 천 물리 설계 스킬.
+- **Neon 3D 스킬** ([`3d-models/skills_neon`](3d-models/skills_neon/README.md)): Booth/VRChat급 실제 3D 속눈썹·눈썹·2층 보석 눈 · 바스트/헤어/치마 물리 · 비율·여성화 포즈 · 매크로 QA 폴리싱 스킬 및 모듈러 3D 리서치.
 
 | 지피짱 (`3d-models/chatjip`) | 젬짱 (`3d-models/gemhwang`) |
 |---|---|
@@ -65,9 +67,11 @@ characters/<id>/
     <id>-moods.webp             표정 시트 (투명 배경)
   prompts/                      v1 시트를 만들 때 쓴 원본 이미지 생성 요청문 (있는 캐릭터만)
   character.json                이름, v2 성격·외형 요약, 14~18세 보이스 톤, 대표 멘트, 파일 목록
-3d-models/                      3D 모델 모음 (Unlicense)
+3d-models/                      3D 모델 & 제작 스킬 모음 (Unlicense)
   chatjip/                      지피짱 3D 모델 (원본·게임용, 자켓 입음/벗음)
   gemhwang/                     젬짱 3D 모델 (원본 PBR·카툰·공용 베이스·모션 7종)
+  skills_fable/                 Fable 2D→3D 규격 파이프라인 스킬 (sheet-to-3d-character)
+  skills_neon/                  Neon 3D 폴리싱 & 모듈러 팩토리 스킬 (booth-3d-character-polish · anime-sheet-to-3d)
 index.json                      전체 목록
 overview.jpg                    위의 전체 그림
 ```
