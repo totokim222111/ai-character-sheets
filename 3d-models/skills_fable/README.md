@@ -26,7 +26,7 @@ skills_fable/
       cloth-design.md                      실시간 천 물리(주름치마) v0.1~v0.12 설계 및 계측 노트
       v2-v2r-trials.md                     채택하지 않은 두 시도(v2·v2r)의 기록과 그때 만든 보정 도구
       built-glb-detail-pass.md             빌드된 GLB를 제자리에서 다듬은 기록(젬짱 v2)
-      eye-swap-variants.md                 눈 둘레만 다른 빌드의 것으로 바꾼 기록(젬짱 v3)
+      eye-swap-variants.md                 눈 둘레만 다른 빌드의 것으로 바꾼 기록(젬짱 v3)과 체형 모프를 구운 기록(젬짱 v4)
 ```
 
 ## 사용 방법
