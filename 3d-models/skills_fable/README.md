@@ -25,7 +25,8 @@ skills_fable/
       chatjip-specific-constants.md        지피짱 전용 상수·character.json 키·타 캐릭터 이식 기준
       cloth-design.md                      실시간 천 물리(주름치마) v0.1~v0.12 설계 및 계측 노트
       v2-v2r-trials.md                     채택하지 않은 두 시도(v2·v2r)의 기록과 그때 만든 보정 도구
-      built-glb-detail-pass.md             빌드된 GLB를 제자리에서 다듬은 기록(젬짱)
+      built-glb-detail-pass.md             빌드된 GLB를 제자리에서 다듬은 기록(젬짱 v2)
+      eye-swap-variants.md                 눈 둘레만 다른 빌드의 것으로 바꾼 기록(젬짱 v3)
 ```
 
 ## 사용 방법
