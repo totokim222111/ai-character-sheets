@@ -6,7 +6,7 @@
 
 | 캐릭터 | 폴더 | 상태 | 포함 파일 |
 |---|---|---|---|
-| **지피짱** (`chatjip`) | [`chatjip/`](chatjip/README.md) | 원본·게임용 완성 | 원본 PBR 2종(자켓 입음/벗음), 휴대폰 웹게임용 2종(동작 32개 포함) |
+| **지피짱** (`chatjip`) | [`chatjip/`](chatjip/README.md) | 원본·게임용 완성(**v1 최종 권장**) | 원본 PBR 2종(자켓 입음/벗음), 휴대폰 웹게임용 2종(동작 32개 포함). 비교용 실험판 v2·v2r 각 2종(권장하지 않음) |
 | **젬짱** (`gemhwang`) | [`gemhwang/`](gemhwang/README.md) | 원본·모션 정리(작업 중) | 원본 PBR, 카툰+외곽선, 공용 베이스 소체, 리타겟팅 모션 7종 |
 
 | 지피짱 (`chatjip`) | 젬짱 (`gemhwang`) |
@@ -29,6 +29,7 @@
     original/               고품질 원본 GLB (자켓 입음/벗음)
     game/                   휴대폰 웹게임용 경량 GLB (meshopt + KTX2)
     previews/               턴어라운드 미리보기
+    v2/ · v2r/              실험판 GLB (비교용. 권장은 v1)
   gemhwang/                 젬짱 3D 모델
     original/               고품질 원본 GLB (PBR · 카툰 · 공용 베이스 · 모션 7종)
     previews/               턴어라운드 · 표정 클로즈업 · 달리기 10초 WebP
@@ -42,7 +43,7 @@
 
 Character 3D models and the AI agent 3D production skills used to build and polish them under `3d-models/`:
 
-- [`chatjip/`](chatjip/README.md) — Chatjip high-quality original GLBs (jacket on/off) and mobile-optimized game GLBs (meshopt + KTX2, 32 animations).
+- [`chatjip/`](chatjip/README.md) — Chatjip high-quality original GLBs (jacket on/off) and mobile-optimized game GLBs (meshopt + KTX2, 32 animations). v1 is the final recommended version; experimental `v2/` and `v2r/` builds are included for comparison only.
 - [`gemhwang/`](gemhwang/README.md) — Gemhwang release organized with standalone PBR, Toon (+ inverted-hull outline), shared base body, 7 retargeted CC0 motions, and turnaround/motion previews.
 - [`skills_fable/`](skills_fable/README.md) — Fable's deterministic `S0`–`S7` `sheet-to-3d-character` pipeline skill, S1 turnaround prompt specs, constants, and real-time skirt cloth physics design log.
 - [`skills_neon/`](skills_neon/README.md) — Neon's `booth-3d-character-polish` skill (true 3D curled eyelashes, double-eyelid crease, raycast-snapped 3D eyebrows, concave jewel iris & 3D parallax catchlights, lockstep bust/skirt/hair spring physics, proportion scaling, feminine pose retargeting, live WebGL macro QA), plus Gen 1 `anime-sheet-to-3d` skill and benchmark research docs.

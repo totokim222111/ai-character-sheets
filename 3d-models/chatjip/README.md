@@ -8,6 +8,29 @@
 |---|---|
 | ![원본 앞·옆·뒤](previews/original-turnaround.png) | ![게임용 앞·옆·뒤](previews/game-turnaround.png) |
 
+## 버전: v1이 최종 권장
+
+| 버전 | 폴더 | 상태 |
+|---|---|---|
+| **v1** | [`original/`](original), [`game/`](game) | **최종 권장.** 가져다 쓸 때는 이 버전을 씁니다 |
+| v2 | [`v2/`](v2) | 실험판(권장하지 않음). v2 디자인 시트로 처음부터 다시 만든 모델 |
+| v2r | [`v2r/`](v2r) | 실험판(권장하지 않음). v2의 몸·얼굴에 머리카락과 의상만 다시 생성한 모델 |
+
+- **v1**이 가장 예쁘고, 체형과 얼굴이 가장 잘 어울립니다.
+- **v2**는 그림(디자인 시트)은 더 예쁘지만 3D로 만들면 눈이 너무 크고 어깨가 넓게 나오고 의상 디테일이 떨어졌습니다. 그림으로 예쁜 것과 3D로 예쁜 것이 달랐습니다.
+- **v2r**은 v2 모델을 찍은 그림을 이미지 생성 모델에 넣어 도면을 다시 그리고, 그 도면으로 머리카락·자켓·반바지·부츠·파우치만 다시 생성한 것입니다. 의상 디테일은 올랐지만 얼굴과 체형은 v2와 같습니다.
+- 만든 절차와 시행착오는 [Fable 3D 스킬](../skills_fable/README.md)에 있습니다. 스킬의 기준 절차도 v1입니다.
+
+실험판의 실제 3D 렌더입니다.
+
+| v1(왼쪽)과 v2 | v1(왼쪽)과 v2r |
+|---|---|
+| ![v1과 v2](previews/v1-vs-v2.jpg) | ![v1과 v2r](previews/v1-vs-v2r.jpg) |
+
+| v2: 자켓 입음(앞·옆·뒤), 자켓 벗음 | v2r: 자켓 입음(앞·옆·뒤), 자켓 벗음 |
+|---|---|
+| ![v2](previews/v2-turnaround.jpg) | ![v2r](previews/v2r-turnaround.jpg) |
+
 ## 파일
 
 | 파일 | 옷 | 삼각형 | 크기 | 내용 |
@@ -16,10 +39,14 @@
 | `original/chatjip-no-jacket.glb` | 자켓 벗음 | 87,571 | 29.4 MB | 위와 같음 |
 | `game/chatjip-game-jacket.glb` | 자켓 입음 | 23,863 | 2.2 MB | 창·물약병 포함, 뼈 83개, 동작 32개(대기·이동·공격·피격 등) |
 | `game/chatjip-game-no-jacket.glb` | 자켓 벗음 | 29,345 | 2.1 MB | 위와 같음 |
+| `v2/chatjip-v2-jacket.glb` | 자켓 입음 | 122,379 | 41.5 MB | **실험판.** PBR 재질, 뼈 112개(머리카락·자켓·케이블 흔들림 뼈 포함), 모프 최대 57개, 애니메이션 없음. 망사와 스타킹은 실제로 비칩니다(알파 블렌드) |
+| `v2/chatjip-v2-no-jacket.glb` | 자켓 벗음 | 99,101 | 32.0 MB | 위와 같음 |
+| `v2r/chatjip-v2r-jacket.glb` | 자켓 입음 | 130,540 | 52.4 MB | **실험판.** PBR 재질, 뼈 67개, 모프 최대 57개, 애니메이션 없음. 망사와 스타킹은 실제로 비칩니다(알파 블렌드) |
+| `v2r/chatjip-v2r-no-jacket.glb` | 자켓 벗음 | 107,406 | 41.4 MB | 위와 같음 |
 
 - **원본**은 Blender, three.js 등 일반 glTF 도구에서 바로 열립니다(`KHR_materials_specular`만 씀).
 - **게임용**은 `EXT_meshopt_compression`, `KHR_mesh_quantization`, `KHR_texture_basisu`(KTX2)로 압축했습니다. three.js에서는 `MeshoptDecoder`와 `KTX2Loader`를 붙여 읽습니다. Blender로 열려면 먼저 [gltf-transform](https://gltf-transform.dev) 등으로 압축을 풀어 주세요.
-- 옷차림은 원본 모델의 규칙을 따랐습니다. 입은 옷이 가리는 몸 조각은 파일에 넣지 않았습니다(자켓을 벗으면 자켓만 가리던 팔·어깨 피부가 들어갑니다).
+- 옷차림은 원본 모델의 규칙을 따랐습니다. 입은 옷이 가리는 몸 조각은 파일에 넣지 않았습니다(자켓을 벗으면 자켓만 가리던 팔·어깨 피부가 들어갑니다). 실험판 v2·v2r도 같습니다. 비치는 망사와 스타킹 아래의 몸은 보여야 하므로 들어 있습니다.
 
 ## 만든 과정
 
@@ -43,5 +70,7 @@ AI 도구들과 함께 만들었습니다. 캐릭터는 성인으로 설정했�
 # Chatjip 3D model (English)
 
 A 3D model based on the v1 Chatjip design, with and without the jacket, as a high-quality **original** and a mobile-optimised **game** build (used in [gp-sample-game](https://github.com/totokim222111/gp-sample-game)). The turnaround illustrations use the v2 character design. Original files open directly in glTF tools; game files use meshopt + KTX2 compression and include 32 animations, a spear and a flask. Body pieces hidden under worn clothing are not included in any file.
+
+**Versions.** v1 (`original/`, `game/`) is the final recommended version. `v2/` and `v2r/` are experimental builds kept for comparison and are not recommended. v2 was rebuilt from the v2 design sheet: the drawing is prettier, but in 3D the eyes came out too large, the shoulders too wide and the outfit less detailed. v2r keeps v2's body and face and regenerates only the hair and the outfit. Both follow the same rule as v1: body pieces hidden under worn clothing are not included (the sheer mesh and stockings are alpha-blended, so the body under them is).
 
 Released under the [Unlicense](https://unlicense.org). The original character author is unknown; we will follow any request from the original author. Unofficial fan character, not affiliated with or endorsed by any company; logos and trademarks belong to their owners. Base motions: Quaternius Universal Animation Library (CC0). Parts were generated with Tripo Studio (paid plan) and TRELLIS.2, then assembled, sculpted and rigged in Blender with AI assistance.

@@ -44,7 +44,7 @@ AI 서비스를 미소녀로 의인화한 캐릭터 25명의 디자인 시트 �
 
 [`3d-models/`](3d-models/README.md) 폴더에 캐릭터별 3D 모델과 제작에 사용한 AI 에이전트 스킬을 정리했습니다. 이 폴더는 Unlicense입니다.
 
-- **지피짱** ([`3d-models/chatjip`](3d-models/chatjip/README.md)): 자켓 입은/벗은 원본(고품질)과 게임용(휴대폰 웹게임용, [gp-sample-game](https://github.com/totokim222111/gp-sample-game) 사용).
+- **지피짱** ([`3d-models/chatjip`](3d-models/chatjip/README.md)): 자켓 입은/벗은 원본(고품질)과 게임용(휴대폰 웹게임용, [gp-sample-game](https://github.com/totokim222111/gp-sample-game) 사용). **v1이 최종 권장**이고, 비교용 실험판 v2·v2r도 함께 있습니다.
 - **젬짱** ([`3d-models/gemhwang`](3d-models/gemhwang/README.md)): 작업 중인 최신 정리본 — 원본 PBR, 카툰+외곽선, 의상 교체용 공용 베이스 소체, 리타겟팅 모션 7종 및 달리기 10초 미리보기.
 - **Fable 3D 스킬** ([`3d-models/skills_fable`](3d-models/skills_fable/README.md)): 4뷰 도면 → Tripo 멀티뷰 → 템플릿 감싸기(`S0~S7`) · T-포즈 겉옷 · 체형 슬라이더 · 실시간 천 물리 설계 스킬.
 - **Neon 3D 스킬** ([`3d-models/skills_neon`](3d-models/skills_neon/README.md)): Booth/VRChat급 실제 3D 속눈썹·눈썹·2층 보석 눈 · 바스트/헤어/치마 물리 · 비율·여성화 포즈 · 매크로 QA 폴리싱 스킬 및 모듈러 3D 리서치.
