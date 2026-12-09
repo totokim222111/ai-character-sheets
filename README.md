@@ -45,13 +45,14 @@ AI 서비스를 미소녀로 의인화한 캐릭터 25명의 디자인 시트 �
 [`3d-models/`](3d-models/README.md) 폴더에 캐릭터별 3D 모델과 제작에 사용한 AI 에이전트 스킬을 정리했습니다. 이 폴더는 Unlicense입니다.
 
 - **지피짱** ([`3d-models/chatjip`](3d-models/chatjip/README.md)): 자켓 입은/벗은 원본(고품질)과 게임용(휴대폰 웹게임용, [gp-sample-game](https://github.com/totokim222111/gp-sample-game) 사용). **v1이 최종 권장**이고, 비교용 실험판 v2·v2r도 함께 있습니다.
+- **지피짱 치비** ([`3d-models/chatjip-chibi`](3d-models/chatjip-chibi/README.md)): 2.5등신 SD 모델(v3.1). 자켓 입은/벗은 원본 PBR, 카툰+외곽선, 의상 교체용 베이스 소체, 리타겟팅 모션 7종.
 - **젬짱** ([`3d-models/gemhwang`](3d-models/gemhwang/README.md)): 원본 PBR, 카툰+외곽선, 의상 교체용 공용 베이스 소체, 리타겟팅 모션 7종. **v4가 정본**(Neon 원본 v1에서 눈 모양을 바꾸고 다리를 디자인 시트 비율로 가늘게 한 판)이고, 비교용 v1·v2·v3도 함께 있습니다.
 - **Fable 3D 스킬** ([`3d-models/skills_fable`](3d-models/skills_fable/README.md)): 4뷰 도면 → Tripo 멀티뷰 → 템플릿 감싸기(`S0~S7`) · T-포즈 겉옷 · 체형 슬라이더 · 실시간 천 물리 설계 스킬.
 - **Neon 3D 스킬** ([`3d-models/skills_neon`](3d-models/skills_neon/README.md)): Booth/VRChat급 실제 3D 속눈썹·눈썹·2층 보석 눈 · 바스트/헤어/치마 물리 · 비율·여성화 포즈 · 매크로 QA 폴리싱 스킬 및 모듈러 3D 리서치.
 
-| 지피짱 (`3d-models/chatjip`) | 젬짱 (`3d-models/gemhwang`) |
-|---|---|
-| [![지피짱 3D](3d-models/chatjip/previews/original-turnaround.png)](3d-models/chatjip/README.md) | [![젬짱 3D](3d-models/gemhwang/previews/pbr-turnaround.png)](3d-models/gemhwang/README.md) |
+| 지피짱 (`3d-models/chatjip`) | 지피짱 치비 (`3d-models/chatjip-chibi`) | 젬짱 (`3d-models/gemhwang`) |
+|---|---|---|
+| [![지피짱 3D](3d-models/chatjip/previews/original-turnaround.png)](3d-models/chatjip/README.md) | [![지피짱 치비 3D](3d-models/chatjip-chibi/previews/original-turnaround.png)](3d-models/chatjip-chibi/README.md) | [![젬짱 3D](3d-models/gemhwang/previews/pbr-turnaround.png)](3d-models/gemhwang/README.md) |
 
 ## 폴더 구성
 
@@ -69,6 +70,7 @@ characters/<id>/
   character.json                이름, v2 성격·외형 요약, 14~18세 보이스 톤, 대표 멘트, 파일 목록
 3d-models/                      3D 모델 & 제작 스킬 모음 (Unlicense)
   chatjip/                      지피짱 3D 모델 (원본·게임용, 자켓 입음/벗음)
+  chatjip-chibi/                지피짱 치비(SD) 3D 모델 (원본 PBR 자켓 입음/벗음·카툰·베이스·모션 7종)
   gemhwang/                     젬짱 3D 모델 (원본 PBR·카툰·공용 베이스·모션 7종)
   skills_fable/                 Fable 2D→3D 규격 파이프라인 스킬 (sheet-to-3d-character)
   skills_neon/                  Neon 3D 폴리싱 & 모듈러 팩토리 스킬 (booth-3d-character-polish · anime-sheet-to-3d)
