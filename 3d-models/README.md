@@ -57,3 +57,5 @@ Character 3D models and the AI agent 3D production skills used to build and poli
 - [`skills_neon/`](skills_neon/README.md) — Neon's `booth-3d-character-polish` skill (true 3D curled eyelashes, double-eyelid crease, raycast-snapped 3D eyebrows, concave jewel iris & 3D parallax catchlights, lockstep bust/skirt/hair spring physics, proportion scaling, feminine pose retargeting, live WebGL macro QA), plus Gen 1 `anime-sheet-to-3d` skill and benchmark research docs.
 
 All models and skill documents in this directory are released under the [Unlicense](https://unlicense.org).
+
+[3D 마감 수정본과 전후 비교](polish-review/README.md)
