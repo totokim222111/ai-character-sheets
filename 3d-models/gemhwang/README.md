@@ -45,24 +45,24 @@
 
 | 파일 | 구성 | 삼각형 | 크기 | 내용 |
 |---|---|---:|---:|---|
-| `original/gemhwang-pbr.glb` | 풀착장 (PBR) | 89,528 | 42.9 MB | PBR 재질(`KHR_materials_specular`), 뼈 183개(치마 본클로스 96 · 헤어 스프링 20 · 가슴 보조본 포함), 얼굴 표정 모프 57개, 가려진 몸 조각 제거 |
-| `original/gemhwang-toon.glb` | 풀착장 (카툰) | 175,768 | 32.0 MB | 언릿 카툰 셰이딩(`KHR_materials_unlit`) + 반전 외곽선, 뼈 183개, 얼굴 표정 모프 57개, 가려진 몸 조각과 그 외곽선 제거 |
-| `original/gemhwang-base.glb` | 공용 베이스 소체 (PBR) | 30,446 | 11.6 MB | 의상 교체용 공용 베이스 바디, 뼈 183개, 모프 69개(표정 57 · 체형 12) |
-| `original/gemhwang-motions.glb` | 리타겟팅 모션 7종 | — | 0.5 MB | 같은 183본 리깅용 애니메이션 7종(`Idle`, `Walk`, `Jog`, `Sprint`, `Crouch`, `Sit`, `Talk`). 네 판이 뼈대가 같아 함께 씁니다 |
+| `original/gemhwang-pbr.glb` | 풀착장 (PBR) | 93,057 | 45.7 MiB | PBR 재질(`KHR_materials_specular`), 뼈 183개(치마 본클로스 96 · 헤어 스프링 20 · 가슴 보조본 포함), 얼굴 표정 모프 57개, 가려진 몸 조각 제거 |
+| `original/gemhwang-toon.glb` | 풀착장 (카툰) | 183,892 | 37.4 MiB | 언릿 카툰 셰이딩(`KHR_materials_unlit`) + 반전 외곽선, 뼈 183개, 얼굴 표정 모프 57개, 가려진 몸 조각과 그 외곽선 제거 |
+| `original/gemhwang-base.glb` | 공용 베이스 소체 (PBR) | 29,380 | 11.7 MiB | 의상 교체용 공용 베이스 바디, 뼈 183개, 모프 69개(표정 57 · 체형 12) |
+| `original/gemhwang-motions.glb` | 리타겟팅 모션 7종 | — | 0.5 MiB | 같은 183본 리깅용 애니메이션 7종(`Idle`, `Walk`, `Jog`, `Sprint`, `Crouch`, `Sit`, `Talk`). 네 판이 뼈대가 같아 함께 씁니다 |
 
 ### v1 · v2 · v3 (비교용)
 
 | 파일 | 구성 | 삼각형 | 크기 |
 |---|---|---:|---:|
-| `v1/gemhwang-v1-pbr.glb` | 풀착장 (PBR) | 94,332 | 41.5 MB |
-| `v1/gemhwang-v1-toon.glb` | 풀착장 (카툰) | 181,424 | 30.6 MB |
-| `v1/gemhwang-v1-base.glb` | 공용 베이스 소체 | 34,398 | 8.0 MB |
-| `v2/gemhwang-v2-pbr.glb` | 풀착장 (PBR) | 92,848 | 41.9 MB |
-| `v2/gemhwang-v2-toon.glb` | 풀착장 (카툰) | 183,176 | 35.5 MB |
-| `v2/gemhwang-v2-base.glb` | 공용 베이스 소체 | 29,630 | 13.1 MB |
-| `v3/gemhwang-v3-pbr.glb` | 풀착장 (PBR) | 89,528 | 42.9 MB |
-| `v3/gemhwang-v3-toon.glb` | 풀착장 (카툰) | 175,768 | 32.0 MB |
-| `v3/gemhwang-v3-base.glb` | 공용 베이스 소체 | 30,446 | 11.6 MB |
+| `v1/gemhwang-v1-pbr.glb` | 풀착장 (PBR) | 97,861 | 44.3 MiB |
+| `v1/gemhwang-v1-toon.glb` | 풀착장 (카툰) | 189,548 | 36.0 MiB |
+| `v1/gemhwang-v1-base.glb` | 공용 베이스 소체 | 33,332 | 8.1 MiB |
+| `v2/gemhwang-v2-pbr.glb` | 풀착장 (PBR) | 93,034 | 44.7 MiB |
+| `v2/gemhwang-v2-toon.glb` | 풀착장 (카툰) | 184,230 | 40.9 MiB |
+| `v2/gemhwang-v2-base.glb` | 공용 베이스 소체 | 28,948 | 13.2 MiB |
+| `v3/gemhwang-v3-pbr.glb` | 풀착장 (PBR) | 93,057 | 45.7 MiB |
+| `v3/gemhwang-v3-toon.glb` | 풀착장 (카툰) | 183,892 | 37.4 MiB |
+| `v3/gemhwang-v3-base.glb` | 공용 베이스 소체 | 29,380 | 11.7 MiB |
 
 - 모든 파일은 Blender, three.js 등 일반 glTF 2.0 도구에서 별도 압축 해제 없이 바로 열립니다.
 - PBR·카툰 파일은 입은 옷 아래로 가려지는 몸·두피 조각을 제거해 두어 단독으로 열어도 겹침이나 뚫림이 생기지 않습니다. 의상을 바꾸거나 새로 입힐 때는 베이스 파일을 사용하세요.

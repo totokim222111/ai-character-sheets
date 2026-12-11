@@ -1,6 +1,6 @@
 # 지피짱 3D 모델
 
-지피짱의 v1 디자인을 3D로 만든 모델입니다. 자켓을 입은 버전과 벗은 버전이 있고, 각각 **원본**(고품질)과 **게임용**(휴대폰 웹게임에 맞게 줄인 것)이 있습니다. 게임용은 웹 액션 게임 [gp-sample-game](https://github.com/totokim222111/gp-sample-game)([플레이](https://testlancegame.pages.dev))에서 실제로 쓰는 파일입니다.
+지피짱의 v1 디자인을 3D로 만든 모델입니다. 자켓을 입은 버전과 벗은 버전이 있고, 각각 **원본**(고품질)과 **게임용**(휴대폰 웹게임에 맞게 줄인 것)이 있습니다. 게임용은 웹 액션 게임 [gp-sample-game](https://github.com/totokim222111/gp-sample-game)([플레이](https://testlancegame.pages.dev))에서 사용하는 경량 규격입니다. 이 브랜치의 수정본은 웹게임 배포본을 변경하지 않습니다.
 
 아래는 [v2 디자인 시트](../../characters/chatjip/sheet-illustration.png)의 외형을 적용한 일러스트입니다. 실제 3D 렌더는 [v1 미리보기](https://github.com/totokim222111/ai-character-sheets/tree/24f4b556e2d60c6a94a64052304325ca33bc5231/3d-models/chatjip/previews)에서 볼 수 있습니다.
 
@@ -35,14 +35,14 @@
 
 | 파일 | 옷 | 삼각형 | 크기 | 내용 |
 |---|---|---:|---:|---|
-| `original/chatjip-jacket.glb` | 자켓 입음 | 111,145 | 39.5 MB | PBR 재질, 뼈 84개(스킨), 모프 최대 57개(얼굴 표정·체형 슬라이더), 애니메이션 없음 |
-| `original/chatjip-no-jacket.glb` | 자켓 벗음 | 87,571 | 29.4 MB | 위와 같음 |
-| `game/chatjip-game-jacket.glb` | 자켓 입음 | 23,863 | 2.2 MB | 창·물약병 포함, 뼈 83개, 동작 32개(대기·이동·공격·피격 등) |
-| `game/chatjip-game-no-jacket.glb` | 자켓 벗음 | 29,345 | 2.1 MB | 위와 같음 |
-| `v2/chatjip-v2-jacket.glb` | 자켓 입음 | 122,379 | 41.5 MB | **실험판.** PBR 재질, 뼈 112개(머리카락·자켓·케이블 흔들림 뼈 포함), 모프 최대 57개, 애니메이션 없음. 망사와 스타킹은 실제로 비칩니다(알파 블렌드) |
-| `v2/chatjip-v2-no-jacket.glb` | 자켓 벗음 | 99,101 | 32.0 MB | 위와 같음 |
-| `v2r/chatjip-v2r-jacket.glb` | 자켓 입음 | 130,540 | 52.4 MB | **실험판.** PBR 재질, 뼈 67개, 모프 최대 57개, 애니메이션 없음. 망사와 스타킹은 실제로 비칩니다(알파 블렌드) |
-| `v2r/chatjip-v2r-no-jacket.glb` | 자켓 벗음 | 107,406 | 41.4 MB | 위와 같음 |
+| `original/chatjip-jacket.glb` | 자켓 입음 | 111,723 | 39.9 MiB | PBR 재질, 뼈 84개(스킨), 모프 최대 57개(얼굴 표정·체형 슬라이더), 애니메이션 없음 |
+| `original/chatjip-no-jacket.glb` | 자켓 벗음 | 92,763 | 30.0 MiB | 위와 같음 |
+| `game/chatjip-game-jacket.glb` | 자켓 입음 | 25,933 | 2.1 MiB | 창·물약병 포함, 뼈 83개, 동작 32개(대기·이동·공격·피격 등) |
+| `game/chatjip-game-no-jacket.glb` | 자켓 벗음 | 34,493 | 2.0 MiB | 위와 같음 |
+| `v2/chatjip-v2-jacket.glb` | 자켓 입음 | 138,849 | 43.1 MiB | **실험판.** PBR 재질, 뼈 112개(머리카락·자켓·케이블 흔들림 뼈 포함), 모프 최대 57개, 애니메이션 없음. 망사와 스타킹은 실제로 비칩니다(알파 블렌드) |
+| `v2/chatjip-v2-no-jacket.glb` | 자켓 벗음 | 118,987 | 34.0 MiB | 위와 같음 |
+| `v2r/chatjip-v2r-jacket.glb` | 자켓 입음 | 147,018 | 53.9 MiB | **실험판.** PBR 재질, 뼈 67개, 모프 최대 57개, 애니메이션 없음. 망사와 스타킹은 실제로 비칩니다(알파 블렌드) |
+| `v2r/chatjip-v2r-no-jacket.glb` | 자켓 벗음 | 127,290 | 43.4 MiB | 위와 같음 |
 
 - **원본**은 Blender, three.js 등 일반 glTF 도구에서 바로 열립니다(`KHR_materials_specular`만 씀).
 - **게임용**은 `EXT_meshopt_compression`, `KHR_mesh_quantization`, `KHR_texture_basisu`(KTX2)로 압축했습니다. three.js에서는 `MeshoptDecoder`와 `KTX2Loader`를 붙여 읽습니다. Blender로 열려면 먼저 [gltf-transform](https://gltf-transform.dev) 등으로 압축을 풀어 주세요.
@@ -69,7 +69,7 @@ AI 도구들과 함께 만들었습니다. 캐릭터는 성인으로 설정했�
 
 # Chatjip 3D model (English)
 
-A 3D model based on the v1 Chatjip design, with and without the jacket, as a high-quality **original** and a mobile-optimised **game** build (used in [gp-sample-game](https://github.com/totokim222111/gp-sample-game)). The turnaround illustrations use the v2 character design. Original files open directly in glTF tools; game files use meshopt + KTX2 compression and include 32 animations, a spear and a flask. Body pieces hidden under worn clothing are not included in any file.
+A 3D model based on the v1 Chatjip design, with and without the jacket, as a high-quality **original** and a mobile-optimised **game** build (the asset format used by [gp-sample-game](https://github.com/totokim222111/gp-sample-game); the deployed build is unchanged). The turnaround illustrations use the v2 character design. Original files open directly in glTF tools; game files use meshopt + KTX2 compression and include 32 animations, a spear and a flask. Body pieces hidden under worn clothing are not included in any file.
 
 **Versions.** v1 (`original/`, `game/`) is the final recommended version. `v2/` and `v2r/` are experimental builds kept for comparison and are not recommended. v2 was rebuilt from the v2 design sheet: the drawing is prettier, but in 3D the eyes came out too large, the shoulders too wide and the outfit less detailed. v2r keeps v2's body and face and regenerates only the hair and the outfit. Both follow the same rule as v1: body pieces hidden under worn clothing are not included (the sheer mesh and stockings are alpha-blended, so the body under them is).
 

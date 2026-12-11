@@ -8,14 +8,14 @@
 
 | 파일 | 구성 | 삼각형 | 크기 | 내용 |
 |---|---|---:|---:|---|
-| `original/chatjip-chibi-jacket.glb` | 자켓 입음 (PBR) | 371,630 | 44.8 MB | PBR 재질, 뼈 65개(헤어 보조본 6개 포함), 모프 15개(표정·립싱크·시선 4방향), 애니메이션 없음 |
-| `original/chatjip-chibi-no-jacket.glb` | 자켓 벗음 (PBR) | 305,185 | 39.4 MB | 위와 같음 (자켓만 가리던 어깨·팔 피부 포함) |
-| `original/chatjip-chibi-toon.glb` | 자켓 입음 (카툰) | 731,993 | 69.6 MB | 언릿 카툰 셰이딩 + 반전 외곽선, 뼈 65개, 모프 15개 |
-| `original/chatjip-chibi-base.glb` | 공용 베이스 소체 (PBR) | 155,594 | 15.6 MB | 의상 교체용 베이스 바디 + 민머리 두상(`Face`), 뼈 65개, 모프 15개 |
-| `original/chatjip-chibi-motions.glb` | 기본 동작 7종 | — | 1.3 MB | `idle`, `walk`, `jog`, `sprint`, `crouch`, `sit`, `talk` (65본 리깅 애니메이션 전용) |
+| `original/chatjip-chibi-jacket.glb` | 자켓 입음 (PBR) | 371,630 | 44.8 MiB | PBR 재질, 뼈 65개(헤어 보조본 6개 포함), 모프 15개(표정·립싱크·시선 4방향), 애니메이션 없음 |
+| `original/chatjip-chibi-no-jacket.glb` | 자켓 벗음 (PBR) | 306,047 | 39.5 MiB | 위와 같음 (자켓만 가리던 어깨·팔 피부 포함) |
+| `original/chatjip-chibi-toon.glb` | 자켓 입음 (카툰) | 731,993 | 69.6 MiB | 언릿 카툰 셰이딩 + 반전 외곽선, 뼈 65개, 모프 15개 |
+| `original/chatjip-chibi-base.glb` | 공용 베이스 소체 (PBR) | 155,674 | 15.6 MiB | 의상 교체용 베이스 바디 + 민머리 두상(`Face`), 뼈 65개, 모프 15개 |
+| `original/chatjip-chibi-motions.glb` | 기본 동작 7종 | — | 1.3 MiB | `idle`, `walk`, `jog`, `sprint`, `crouch`, `sit`, `talk` (65본 리깅 애니메이션 전용) |
 
 - 모든 파일은 Blender, three.js, Unity, Godot 등 일반 glTF 2.0 도구에서 압축 해제 없이 바로 열립니다.
-- 착장 파일(PBR·카툰)은 입은 옷이 가리는 내부 피부 조각과 민머리 베이스(`Face`)를 제거해, 열자마자 겹침·뚫림 없이 바로 쓸 수 있습니다.
+- 착장 파일(PBR·카툰)은 입은 옷이 가리는 내부 피부 조각과 민머리 베이스(`Face`)를 제거해 겹침을 줄였습니다. 큰 동작의 의상 접촉은 엔진에서 별도로 확인하세요.
 - 모프 15개: `neutral`, `blink`, `joy`, `angry`, `sorrow`, `fun`, `aa`, `ih`, `ou`, `ee`, `oh`, `lookLeft`, `lookRight`, `lookUp`, `lookDown`.
 - 시선 이동 시 틈이 생기지 않도록 완만한 곡면 공막(`R=0.24 m`)과 눈둘레 밀착 마감을 적용했습니다.
 
