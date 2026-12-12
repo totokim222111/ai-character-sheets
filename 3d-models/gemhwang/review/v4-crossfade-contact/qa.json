@@ -1,0 +1,263 @@
+{
+  "three": "0.183.2",
+  "model_blob": "519efd5de385483cd1272ee75f07f0c3e4e041a2",
+  "model_sha256": "c82733f19b3c9a55591d309e5eb8164fe8dc0c9f79b7244545037141829a03a1",
+  "v2_blob": "415cb8b47ede6e2405781d7826b741c104e8e6d7",
+  "v2_sha256": "87a5a53542f0c23df8b85382ab96b4bdb76356946ec25e2607b1ffb795f7768a",
+  "motion_blob": "f5f34db8c9f43ae50d5f62e4ea18f0166657eac5",
+  "motion_sha256": "09601a01b46610099d7fc41ae785d14a4bf8667cbefa0f13cfa85a2e8fcea28f",
+  "checked_pairs": [
+    [
+      "hand",
+      "skirt"
+    ],
+    [
+      "sleeve",
+      "skirt"
+    ],
+    [
+      "skirt",
+      "stocking"
+    ],
+    [
+      "skirt",
+      "liner"
+    ],
+    [
+      "hand",
+      "skirtInk"
+    ],
+    [
+      "sleeve",
+      "skirtInk"
+    ],
+    [
+      "handInk",
+      "skirtInk"
+    ],
+    [
+      "sleeveInk",
+      "skirtInk"
+    ],
+    [
+      "handInk",
+      "skirt"
+    ],
+    [
+      "sleeveInk",
+      "skirt"
+    ],
+    [
+      "skirtInk",
+      "stocking"
+    ],
+    [
+      "skirtInk",
+      "stockingInk"
+    ],
+    [
+      "skirt",
+      "stockingInk"
+    ],
+    [
+      "skirtInk",
+      "liner"
+    ]
+  ],
+  "modules": {
+    "gem-v4-blend-pressure.mjs": "37fb7d1db565cc19ce82960b0af0a44afc1a17e3a36023d4fe735f41ff5d2bf2",
+    "gem-v4-gait-guard.mjs": "bd336e9ff3c5d592814998b1823e53ea6d7410be017d46259b90d3a6bad76f41"
+  },
+  "description": "Gem v4 Toon / optional two-clip hand pressure",
+  "primary_hz": 120,
+  "validation_model": "model_blob; v2 tested by microcheck separately",
+  "all": {
+    "paths": 592,
+    "samples": 19734,
+    "active_paths": 127,
+    "active_samples": 1021,
+    "routes": {
+      "Walk_Loop→Jog_Fwd_Loop": 8,
+      "Jog_Fwd_Loop→Sprint_Loop": 40,
+      "Sprint_Loop→Jog_Fwd_Loop": 40,
+      "Jog_Fwd_Loop→Walk_Loop": 8,
+      "Idle_Loop→Jog_Fwd_Loop": 39,
+      "Jog_Fwd_Loop→Idle_Loop": 38,
+      "Idle_Loop→Sprint_Loop": 103,
+      "Sprint_Loop→Idle_Loop": 102,
+      "Walk_Loop→Sprint_Loop": 102,
+      "Sprint_Loop→Walk_Loop": 102,
+      "Idle_Loop→Walk_Loop": 5,
+      "Walk_Loop→Idle_Loop": 5
+    },
+    "before": {
+      "paths": 99,
+      "samples": 721,
+      "pairs": {
+        "hand:skirt": 565,
+        "hand:skirtInk": 653,
+        "handInk:skirtInk": 721,
+        "handInk:skirt": 640
+      }
+    },
+    "after": {
+      "paths": 0,
+      "samples": 0,
+      "pairs": {}
+    },
+    "skirt": {
+      "samples_w_diff": 61,
+      "added_face_samples": 67,
+      "lost_face_samples": 6,
+      "max_added": 2,
+      "offset_ceiling_mm": 37.654
+    },
+    "skirtInk": {
+      "samples_w_diff": 669,
+      "added_face_samples": 3001,
+      "lost_face_samples": 711,
+      "max_added": 16,
+      "offset_ceiling_mm": 37.838
+    }
+  },
+  "mids_240Hz": {
+    "paths": 127,
+    "samples": 4307,
+    "paths_with_contacts": 0,
+    "samples_with_contacts": 0,
+    "details": []
+  },
+  "last_192": {
+    "paths": 192,
+    "samples": 6304,
+    "active_paths": 38,
+    "active_samples": 316,
+    "routes": {
+      "Sprint_Loop→Walk_Loop": 32,
+      "Idle_Loop→Sprint_Loop": 32,
+      "Sprint_Loop→Idle_Loop": 32,
+      "Walk_Loop→Sprint_Loop": 32,
+      "Jog_Fwd_Loop→Idle_Loop": 16,
+      "Jog_Fwd_Loop→Sprint_Loop": 16,
+      "Sprint_Loop→Jog_Fwd_Loop": 16,
+      "Idle_Loop→Jog_Fwd_Loop": 16
+    },
+    "before": {
+      "paths": 29,
+      "samples": 222,
+      "pairs": {
+        "hand:skirt": 179,
+        "hand:skirtInk": 204,
+        "handInk:skirtInk": 222,
+        "handInk:skirt": 200
+      }
+    },
+    "after": {
+      "paths": 0,
+      "samples": 0,
+      "pairs": {}
+    },
+    "skirt": {
+      "samples_w_diff": 22,
+      "added_face_samples": 26,
+      "lost_face_samples": 4,
+      "max_added": 2,
+      "offset_ceiling_mm": 37.519
+    },
+    "skirtInk": {
+      "samples_w_diff": 203,
+      "added_face_samples": 903,
+      "lost_face_samples": 226,
+      "max_added": 14,
+      "offset_ceiling_mm": 37.699
+    }
+  },
+  "direct_solo_240Hz_identical_to_gait_guard": 707,
+  "additional_checks_960Hz": {
+    "labels": [
+      "Idle_Loop→Sprint_Loop@0.395-0.212",
+      "Sprint_Loop→Idle_Loop@0.395-0.212",
+      "Sprint_Loop→Walk_Loop@0.395-0.212",
+      "Idle_Loop→Sprint_Loop@0.7805-0.5605",
+      "Sprint_Loop→Walk_Loop@0.3353-0.5887",
+      "Idle_Loop→Sprint_Loop@0.8605-0.6487",
+      "Idle_Loop→Sprint_Loop@0.9091-0.6084"
+    ],
+    "samples": 1839,
+    "contacts": 0
+  },
+  "cli_both_versions": {
+    "three": "183",
+    "passes": [
+      {
+        "src": "Idle_Loop",
+        "dst": "Sprint_Loop",
+        "samples": 24,
+        "changed": 10,
+        "pause": 0,
+        "reversed": 2.264922360772914e-08,
+        "reset": 0,
+        "geometric": {
+          "frame": 12,
+          "before": 196,
+          "after": 0
+        }
+      },
+      {
+        "src": "Sprint_Loop",
+        "dst": "Walk_Loop",
+        "samples": 46,
+        "changed": 12,
+        "pause": 0,
+        "reversed": 0,
+        "reset": 0,
+        "geometric": {
+          "frame": 30,
+          "before": 141,
+          "after": 0
+        }
+      },
+      {
+        "src": "Sprint_Loop",
+        "dst": "Idle_Loop",
+        "samples": 33,
+        "changed": 10,
+        "pause": 0,
+        "reversed": 0,
+        "reset": 0,
+        "geometric": {
+          "frame": 24,
+          "before": 74,
+          "after": 0
+        }
+      },
+      {
+        "src": "Walk_Loop",
+        "dst": "Jog_Fwd_Loop",
+        "samples": 41,
+        "changed": 0,
+        "pause": 0,
+        "reversed": 2.264922360772914e-08,
+        "reset": 0
+      }
+    ]
+  },
+  "paths_sha256": "c093ec7d6db5986690b463189f1576223816f1fd42196224ce2648300f6f4a4d",
+  "notes": [
+    "Counts are per sampled pose, not frame-rate-independent guarantees.",
+    "Reused unchanged matrices for identical poses. 14 separate mesh pairs exclude self-crossings.",
+    "Self-cross stats are indexed face-samples in the affected poses, relative to the core gait guard. Offset ceilings conservatively include the pre-limit candidate.",
+    "Independent CLI uses exact transversal triangle-pair counts, different from surface hit samples.",
+    "No authoring asset, gameplay file or network is modified."
+  ],
+  "optimized_local_transform_equivalence": {
+    "routes": 592,
+    "samples": 41533,
+    "mixed": 40826,
+    "single": 707,
+    "comparisons": 13955088,
+    "maximum": 0
+  },
+  "reference_unsorted_pressure_sha256": "eb84f858d8dcd37909ffb43b6dbe3c38acccd74c0d4892c5fcfdff8aa826a736",
+  "semantics": "The final accelerated solver matches the exhaustive search with the two side limits in place. Reused collision records only for identical transforms. The direct geometric microcheck is independent of these records."
+}
