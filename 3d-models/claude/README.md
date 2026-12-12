@@ -1,5 +1,14 @@
 # 클로드짱 · Claude
 
+[3D 뷰어 다운로드](review.html)　 [15초 동작 비교 영상](previews/claude-15s.mp4)
+
+GitHub에서는 `review.html`을 열고 **Download raw file**로 저장한 뒤 Chrome 또는 Edge에서 엽니다. 모델, 재질과 코드가 파일 하나에 들어 있어 로컬 서버나 인터넷 연결이 필요 없습니다. WebGL 2를 사용합니다.
+
+- 드래그로 위아래와 좌우를 돌리고, 휠이나 두 손가락으로 확대합니다. 좌하단에서 정면 복귀, 자동 회전, PNG 저장을 할 수 있습니다.
+- **동작**에서 클립을 바꾸고 재생 막대를 움직입니다. **표정**에서는 연기와 수동 표정 중 하나를 고를 수 있습니다. **체형**에서는 옷과 함께 변형합니다.
+- 같은 자세에서 PBR과 카툰을 전환할 수 있습니다. 뷰어와 비교 영상은 게임용 메시를 사용합니다. 카툰 선은 근접 촬영을 위해 헤어 부분을 얇게 조정했습니다. 고해상도 GLB는 아래에 따로 있습니다.
+- 데스크톱 환경을 기준으로 제작했습니다. 좁은 화면에서는 하단 조작 영역을 위아래로 스크롤할 수 있습니다.
+
 [게임용 GLB](game/claude-game_dots_polished.glb)　 [고해상도 PBR](original/claude-pbr_dots_polished.glb)　 [카툰 GLB](original/claude-toon_dots_polished.glb)　 [동작과 본 목록](manifest.json)
 
 ![클로드짱 정면과 옆모습](previews/claude-portrait.png)
