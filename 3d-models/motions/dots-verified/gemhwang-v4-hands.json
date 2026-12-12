@@ -1,0 +1,1889 @@
+{
+  "schema": "gem-v4-hand-articulation/1",
+  "clips": [
+    {
+      "file": "gemhwang-v4-gestures.glb",
+      "bytes": 262540,
+      "source_sha256": "f122b056ff13fe61a96d34eaecdae4441390eb703ef8d23946905e0f41888661",
+      "source_git_blob": "a471029ba525966e582af489c827786dd18528c1",
+      "target_sha256": "641dc11e3512de31aecc30d97de1aa8a3ca9e11e1dc3d7f6b88e660dd4753e5f",
+      "target_git_blob": "af21212c833a1d5b8c4296f6d2b65f076eaa4f8c",
+      "validator": {
+        "version": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 55
+      },
+      "only_finger_quaternion_samples_changed": true,
+      "clips": {
+        "GemV4_Disagree_Loop": {
+          "changed_tracks": 30,
+          "total_tracks": 54,
+          "moving_bones": 19,
+          "max_deg_per_key_all": 8.361774,
+          "max_deg_per_key_changed": 0.0,
+          "largest_angle_revision": 126.013,
+          "sig": "52dabc12b8221319130aa5fe161bf24034270d2ceedc3bc725bd009674dc088f"
+        },
+        "GemV4_PhoneTalk_Loop": {
+          "changed_tracks": 23,
+          "total_tracks": 54,
+          "moving_bones": 28,
+          "max_deg_per_key_all": 4.897753,
+          "max_deg_per_key_changed": 2.074197,
+          "largest_angle_revision": 84.073,
+          "sig": "0415c80fb9644876220c8c9bd931f7052356f30a40ced17b40d4888c3a6ad8db"
+        },
+        "GemV4_SpellFocus_Loop": {
+          "changed_tracks": 8,
+          "total_tracks": 53,
+          "moving_bones": 19,
+          "max_deg_per_key_all": 1.021099,
+          "max_deg_per_key_changed": 0.0,
+          "largest_angle_revision": 21.358,
+          "sig": "8573e04a2ef48ab7fc8acb8e9fae800c9c3f6c15ac7bf4211f37b7f1801dc7db"
+        }
+      }
+    },
+    {
+      "file": "gemhwang-v4-stand.glb",
+      "bytes": 104744,
+      "source_sha256": "57c9611c5a2dcdf64684974585f1df28af9e639639a61ee8551eca5c19924276",
+      "source_git_blob": "892c3c4b0ff1df734623ef88d88451a6a2a2e0fb",
+      "target_sha256": "ce1d2cc9f35fafb162a3115ebce076667277527ef76b3e89d56c06ca018ca699",
+      "target_git_blob": "530e8842c56ab01b99fb27dcae247557bc3b84a7",
+      "validator": {
+        "version": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 55
+      },
+      "only_finger_quaternion_samples_changed": true,
+      "clips": {
+        "GemV4_StandBreathe_Loop": {
+          "changed_tracks": 30,
+          "total_tracks": 54,
+          "moving_bones": 9,
+          "max_deg_per_key_all": 0.07797,
+          "max_deg_per_key_changed": 0.0,
+          "largest_angle_revision": 126.013,
+          "sig": "9b887b9119a7ab1b2db5e569ff29f3144e6d9f41da9c778bc3e9a26f2891f743"
+        }
+      }
+    },
+    {
+      "file": "gemhwang-v4-gait.glb",
+      "bytes": 1431720,
+      "source_sha256": "f6974bd5bb45621eacfc065c6c5fadb2b76eb345ad751e42998a595c4aef50f1",
+      "source_git_blob": "c211475d3f2748aecc4e755394479ecfc5e237d1",
+      "target_sha256": "1cceb02e3edce36d8f0a622dff5de9c4dab64d9c80ed194f2422e472d7ac5971",
+      "target_git_blob": "e84082218600c2e8bc0e3523e3be6fc7700abd86",
+      "validator": {
+        "version": "2.0.0-dev.3.10",
+        "errors": 0,
+        "warnings": 0,
+        "infos": 55
+      },
+      "only_finger_quaternion_samples_changed": true,
+      "clips": {
+        "GemV4_Walk_Loop": {
+          "changed_tracks": 30,
+          "total_tracks": 176,
+          "moving_bones": 112,
+          "max_deg_per_key_all": 5.533639,
+          "max_deg_per_key_changed": 0.0,
+          "largest_angle_revision": 26.017,
+          "sig": "48d7ad03a0673c8f7b6a6c79a58852a729096e69fca2936adb293800a5a7f5cf"
+        },
+        "GemV4_Jog_Loop": {
+          "changed_tracks": 30,
+          "total_tracks": 177,
+          "moving_bones": 111,
+          "max_deg_per_key_all": 7.736411,
+          "max_deg_per_key_changed": 0.0,
+          "largest_angle_revision": 63.905,
+          "sig": "df42eaef4d76d7f3f41673ec98d81b726041149a3bf5ea315f9643462dd41d94"
+        },
+        "GemV4_Sprint_Loop": {
+          "changed_tracks": 30,
+          "total_tracks": 178,
+          "moving_bones": 107,
+          "max_deg_per_key_all": 8.910825,
+          "max_deg_per_key_changed": 0.0,
+          "largest_angle_revision": 63.905,
+          "sig": "90896b90f2d710e7b6ab265093c35314c4f9147b464af28244c668b85c38f1f2"
+        },
+        "GemV4_ExitToWalk": {
+          "changed_tracks": 30,
+          "total_tracks": 169,
+          "moving_bones": 139,
+          "max_deg_per_key_all": 1.968107,
+          "max_deg_per_key_changed": 1.680117,
+          "largest_angle_revision": 26.017,
+          "sig": "1dc6e1bbe9746e7895fbc3604f3a2f9d90b85500134e98f7b6a35ad291a9a9fe"
+        }
+      }
+    }
+  ],
+  "engine": "Three.js r187 GLTFLoader + AnimationMixer on actual GitHub v4 rig (texture decode stubbed for numeric checks). Separate Cycles render with textures, cameras matched per pair.",
+  "coverage": {
+    "unit": "one skinned pose or bounded transition sample; includes both endpoints. Samples overlap at seeks and loop boundaries. L/R order for hand arrays.",
+    "method": "strict triangle-edge crossings; each hand scored on connected main skin component, excluding isolated nail islands, ink shell self-contact, shared bind vertices and same-surface neighboring triangles. Arm facets with >0.45 shoulder-to-finger weight, sleeves additionally limited to bind |X|>0.15m. Torso facets with arm weight <0.04 at every corner. Helper chair poses include the matching FabricDrape morph.",
+    "standalone": "8 animation-only GLB clips per model. Baseline @60 Hz, corrected @240 Hz. Standalone ExitToWalk intentionally retains first pose of the original UAL1 exit; its residual hand contacts occur only before 0.234 s.",
+    "runtime": "gemV4ChairWalk @120 Hz: 3 corrected UAL1 chair motions + temporary bridge copy. gemV4Standing: 0.35s fades, 0.1s neutral, regular stance and corrected chair exit. No additional spring or props.",
+    "limits": "Not a body geometry change. No claim about original standalone embedded UAL1 clips, untested crossfades, coplanar contact, nail insertions, ink self-contact, visible folds, springs, props or other rigs."
+  },
+  "transition_mjs_sha256": "227b293ca95015956165c0364022d704877181ad0f6ee5f085c207886784841d",
+  "toon": {
+    "style": "toon",
+    "sha256": "1496d32beeb699d2be145cd55c9cba27761b8562562526c278a38c88aee5e9b4",
+    "mesh_triangles_per_hand": [
+      1016,
+      1014
+    ],
+    "external_pairs": [
+      [
+        "hand",
+        "hair"
+      ],
+      [
+        "hand",
+        "skirt"
+      ],
+      [
+        "hand",
+        "stocking"
+      ],
+      [
+        "hand",
+        "face"
+      ],
+      [
+        "hand",
+        "shirtTorso"
+      ],
+      [
+        "hand",
+        "liner"
+      ],
+      [
+        "hand",
+        "bow"
+      ],
+      [
+        "hand",
+        "braces"
+      ],
+      [
+        "sleeve",
+        "hair"
+      ],
+      [
+        "sleeve",
+        "skirt"
+      ],
+      [
+        "sleeve",
+        "stocking"
+      ],
+      [
+        "sleeve",
+        "face"
+      ],
+      [
+        "sleeve",
+        "shirtTorso"
+      ],
+      [
+        "sleeve",
+        "liner"
+      ],
+      [
+        "sleeve",
+        "bow"
+      ],
+      [
+        "sleeve",
+        "braces"
+      ],
+      [
+        "skirt",
+        "stocking"
+      ],
+      [
+        "skirt",
+        "liner"
+      ],
+      [
+        "hand",
+        "hairInk"
+      ],
+      [
+        "hand",
+        "skirtInk"
+      ],
+      [
+        "hand",
+        "faceInk"
+      ],
+      [
+        "sleeve",
+        "hairInk"
+      ],
+      [
+        "sleeve",
+        "skirtInk"
+      ],
+      [
+        "sleeve",
+        "faceInk"
+      ],
+      [
+        "handInk",
+        "hairInk"
+      ],
+      [
+        "handInk",
+        "skirtInk"
+      ],
+      [
+        "handInk",
+        "faceInk"
+      ],
+      [
+        "sleeveInk",
+        "hairInk"
+      ],
+      [
+        "sleeveInk",
+        "skirtInk"
+      ],
+      [
+        "sleeveInk",
+        "faceInk"
+      ],
+      [
+        "handInk",
+        "hair"
+      ],
+      [
+        "handInk",
+        "skirt"
+      ],
+      [
+        "handInk",
+        "face"
+      ],
+      [
+        "sleeveInk",
+        "hair"
+      ],
+      [
+        "sleeveInk",
+        "skirt"
+      ],
+      [
+        "sleeveInk",
+        "face"
+      ],
+      [
+        "skirtInk",
+        "stocking"
+      ],
+      [
+        "skirtInk",
+        "stockingInk"
+      ],
+      [
+        "skirt",
+        "stockingInk"
+      ],
+      [
+        "skirtInk",
+        "liner"
+      ],
+      [
+        "hand",
+        "torso"
+      ],
+      [
+        "handInk",
+        "stockingInk"
+      ],
+      [
+        "hand",
+        "stockingInk"
+      ],
+      [
+        "handInk",
+        "liner"
+      ],
+      [
+        "handInk",
+        "braces"
+      ],
+      [
+        "handInk",
+        "bow"
+      ],
+      [
+        "handInk",
+        "shirtTorso"
+      ]
+    ],
+    "reference_hz": 60,
+    "before": {
+      "GemV4_Disagree_Loop": {
+        "samples": 151,
+        "self_frames": [
+          151,
+          151
+        ],
+        "max_faces": [
+          264,
+          276
+        ],
+        "min_faces": [
+          264,
+          276
+        ]
+      },
+      "GemV4_PhoneTalk_Loop": {
+        "samples": 177,
+        "self_frames": [
+          177,
+          177
+        ],
+        "max_faces": [
+          190,
+          22
+        ],
+        "min_faces": [
+          36,
+          20
+        ]
+      },
+      "GemV4_SpellFocus_Loop": {
+        "samples": 127,
+        "self_frames": [
+          127,
+          127
+        ],
+        "max_faces": [
+          10,
+          13
+        ],
+        "min_faces": [
+          10,
+          13
+        ]
+      },
+      "GemV4_StandBreathe_Loop": {
+        "samples": 145,
+        "self_frames": [
+          145,
+          145
+        ],
+        "max_faces": [
+          264,
+          276
+        ],
+        "min_faces": [
+          264,
+          276
+        ]
+      },
+      "GemV4_Walk_Loop": {
+        "samples": 81,
+        "self_frames": [
+          81,
+          81
+        ],
+        "max_faces": [
+          28,
+          28
+        ],
+        "min_faces": [
+          28,
+          28
+        ]
+      },
+      "GemV4_Jog_Loop": {
+        "samples": 57,
+        "self_frames": [
+          57,
+          57
+        ],
+        "max_faces": [
+          209,
+          209
+        ],
+        "min_faces": [
+          209,
+          209
+        ]
+      },
+      "GemV4_Sprint_Loop": {
+        "samples": 41,
+        "self_frames": [
+          41,
+          41
+        ],
+        "max_faces": [
+          209,
+          209
+        ],
+        "min_faces": [
+          209,
+          209
+        ]
+      },
+      "GemV4_ExitToWalk": {
+        "samples": 51,
+        "self_frames": [
+          51,
+          51
+        ],
+        "max_faces": [
+          28,
+          28
+        ],
+        "min_faces": [
+          9,
+          16
+        ]
+      }
+    },
+    "corrected_hz": 240,
+    "after": {
+      "GemV4_Disagree_Loop": {
+        "samples": 601,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "GemV4_PhoneTalk_Loop": {
+        "samples": 705,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "GemV4_SpellFocus_Loop": {
+        "samples": 505,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "GemV4_StandBreathe_Loop": {
+        "samples": 577,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "GemV4_Walk_Loop": {
+        "samples": 321,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "GemV4_Jog_Loop": {
+        "samples": 225,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "GemV4_Sprint_Loop": {
+        "samples": 161,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "GemV4_ExitToWalk": {
+        "samples": 201,
+        "self_frames": [
+          36,
+          57
+        ],
+        "max_faces": [
+          13,
+          19
+        ],
+        "first_last": [
+          0,
+          56
+        ],
+        "external_contacts": {}
+      }
+    },
+    "chair_hz": 120,
+    "transition_hz": 120,
+    "mjs_sha256": "f6ee4ad82331ba63e97b3deecccee973857fad9fe1af6f46ecf5b1df9255c155",
+    "chair": {
+      "UAL1_Sitting_Enter": {
+        "samples": 157,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "UAL1_Sitting_Idle_Loop": {
+        "samples": 201,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "UAL1_Sitting_Exit": {
+        "samples": 125,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "GemV4_ExitToWalk": {
+        "samples": 101,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      }
+    },
+    "blends": {
+      "regular:neutral": {
+        "samples": 13,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_Disagree_Loop-in": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_Disagree_Loop-hold": {
+        "samples": 217,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_Disagree_Loop-out": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_Disagree_Loop-rest": {
+        "samples": 13,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_PhoneTalk_Loop-in": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_PhoneTalk_Loop-hold": {
+        "samples": 269,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_PhoneTalk_Loop-out": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_PhoneTalk_Loop-rest": {
+        "samples": 13,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_SpellFocus_Loop-in": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_SpellFocus_Loop-hold": {
+        "samples": 169,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_SpellFocus_Loop-out": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_SpellFocus_Loop-rest": {
+        "samples": 13,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:exit": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:neutral": {
+        "samples": 13,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_Disagree_Loop-in": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_Disagree_Loop-hold": {
+        "samples": 217,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_Disagree_Loop-out": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_Disagree_Loop-rest": {
+        "samples": 13,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_PhoneTalk_Loop-in": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_PhoneTalk_Loop-hold": {
+        "samples": 269,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_PhoneTalk_Loop-out": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_PhoneTalk_Loop-rest": {
+        "samples": 13,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_SpellFocus_Loop-in": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_SpellFocus_Loop-hold": {
+        "samples": 169,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_SpellFocus_Loop-out": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_SpellFocus_Loop-rest": {
+        "samples": 13,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      }
+    },
+    "stance_test": {
+      "revision": "187",
+      "matched_track_count": 54,
+      "hold_pose_all_channels_exact": true,
+      "scenario": "Regular stand neutral -> loop x2 -> neutral. 0.35 s blends; no seat, no secondary physics; bitmap decoding stubbed.",
+      "samples": 312,
+      "fps": 60,
+      "foot_drift_mm": 2.9545245201357394e-06,
+      "head_delta_mm": 9.005789182362836,
+      "head_max_step_mm": 0.2327524544533096,
+      "end_head_delta_mm": 0
+    },
+    "seat_to_walk_test": {
+      "revision": "187",
+      "scenario": "1s seated -> exit -> bridge -> walk x2",
+      "fps": 120,
+      "bitmapStub": true,
+      "targetsResolved": [
+        "GemV4_Walk_Loop",
+        "GemV4_Jog_Loop",
+        "GemV4_Sprint_Loop",
+        "GemV4_ExitToWalk"
+      ],
+      "bones": 183,
+      "bootMeshes": [
+        "loafer_l",
+        "loafer_l__outline",
+        "loafer_r",
+        "loafer_r__outline"
+      ],
+      "counts": {
+        "UAL1_Sitting_Idle_Loop": 120,
+        "UAL1_Sitting_Exit": 124,
+        "GemV4_ExitToWalk": 100,
+        "GemV4_Walk_Loop": 322
+      },
+      "seams": [
+        {
+          "from": "UAL1_Sitting_Idle_Loop",
+          "to": "UAL1_Sitting_Exit",
+          "mm": 2.3937223571766672e-05,
+          "deg": 3.4150945850063755e-06,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "UAL1_Sitting_Exit",
+          "to": "GemV4_ExitToWalk",
+          "mm": 0.00012806792041909372,
+          "deg": 1.3976876963794275e-05,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "GemV4_ExitToWalk",
+          "to": "GemV4_Walk_Loop",
+          "mm": 0.00010633876243736603,
+          "deg": 5.762814003798663e-05,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "GemV4_Walk_Loop",
+          "to": "GemV4_Walk_Loop",
+          "mm": 1.3632219128050761e-05,
+          "deg": 2.9575586669421963e-06,
+          "maxWeightDelta": 0
+        }
+      ],
+      "observedChanges": [
+        {
+          "from": "UAL1_Sitting_Idle_Loop",
+          "to": "UAL1_Sitting_Exit",
+          "mm": 0.03366547916281388,
+          "deg": 0.007189601262322926,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "UAL1_Sitting_Exit",
+          "to": "GemV4_ExitToWalk",
+          "mm": 5.520884967261076,
+          "deg": 0.8429476916994547,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "GemV4_ExitToWalk",
+          "to": "GemV4_Walk_Loop",
+          "mm": 0.4422065552346219,
+          "deg": 0.07669383789947287,
+          "maxWeightDelta": 0
+        }
+      ],
+      "minBootYmm": 0.539524535023185,
+      "maxLowerBootYmm": 0.5404707039714431
+    }
+  },
+  "pbr": {
+    "style": "pbr",
+    "sha256": "69c046da508347ef8ad036854709039f8cc043c49301feddd3d7579386118b82",
+    "mesh_triangles_per_hand": [
+      1016,
+      1014
+    ],
+    "external_pairs": [
+      [
+        "hand",
+        "hair"
+      ],
+      [
+        "hand",
+        "skirt"
+      ],
+      [
+        "hand",
+        "stocking"
+      ],
+      [
+        "hand",
+        "face"
+      ],
+      [
+        "hand",
+        "shirtTorso"
+      ],
+      [
+        "hand",
+        "liner"
+      ],
+      [
+        "hand",
+        "bow"
+      ],
+      [
+        "hand",
+        "braces"
+      ],
+      [
+        "sleeve",
+        "hair"
+      ],
+      [
+        "sleeve",
+        "skirt"
+      ],
+      [
+        "sleeve",
+        "stocking"
+      ],
+      [
+        "sleeve",
+        "face"
+      ],
+      [
+        "sleeve",
+        "shirtTorso"
+      ],
+      [
+        "sleeve",
+        "liner"
+      ],
+      [
+        "sleeve",
+        "bow"
+      ],
+      [
+        "sleeve",
+        "braces"
+      ],
+      [
+        "skirt",
+        "stocking"
+      ],
+      [
+        "skirt",
+        "liner"
+      ],
+      [
+        "hand",
+        "torso"
+      ]
+    ],
+    "reference_hz": 60,
+    "before": {
+      "GemV4_Disagree_Loop": {
+        "samples": 151,
+        "self_frames": [
+          151,
+          151
+        ],
+        "max_faces": [
+          264,
+          276
+        ],
+        "min_faces": [
+          264,
+          276
+        ]
+      },
+      "GemV4_PhoneTalk_Loop": {
+        "samples": 177,
+        "self_frames": [
+          177,
+          177
+        ],
+        "max_faces": [
+          190,
+          22
+        ],
+        "min_faces": [
+          36,
+          20
+        ]
+      },
+      "GemV4_SpellFocus_Loop": {
+        "samples": 127,
+        "self_frames": [
+          127,
+          127
+        ],
+        "max_faces": [
+          10,
+          13
+        ],
+        "min_faces": [
+          10,
+          13
+        ]
+      },
+      "GemV4_StandBreathe_Loop": {
+        "samples": 145,
+        "self_frames": [
+          145,
+          145
+        ],
+        "max_faces": [
+          264,
+          276
+        ],
+        "min_faces": [
+          264,
+          276
+        ]
+      },
+      "GemV4_Walk_Loop": {
+        "samples": 81,
+        "self_frames": [
+          81,
+          81
+        ],
+        "max_faces": [
+          28,
+          28
+        ],
+        "min_faces": [
+          28,
+          28
+        ]
+      },
+      "GemV4_Jog_Loop": {
+        "samples": 57,
+        "self_frames": [
+          57,
+          57
+        ],
+        "max_faces": [
+          209,
+          209
+        ],
+        "min_faces": [
+          209,
+          209
+        ]
+      },
+      "GemV4_Sprint_Loop": {
+        "samples": 41,
+        "self_frames": [
+          41,
+          41
+        ],
+        "max_faces": [
+          209,
+          209
+        ],
+        "min_faces": [
+          209,
+          209
+        ]
+      },
+      "GemV4_ExitToWalk": {
+        "samples": 51,
+        "self_frames": [
+          51,
+          51
+        ],
+        "max_faces": [
+          28,
+          28
+        ],
+        "min_faces": [
+          9,
+          16
+        ]
+      }
+    },
+    "corrected_hz": 240,
+    "after": {
+      "GemV4_Disagree_Loop": {
+        "samples": 601,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "GemV4_PhoneTalk_Loop": {
+        "samples": 705,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "GemV4_SpellFocus_Loop": {
+        "samples": 505,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "GemV4_StandBreathe_Loop": {
+        "samples": 577,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "GemV4_Walk_Loop": {
+        "samples": 321,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "GemV4_Jog_Loop": {
+        "samples": 225,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "GemV4_Sprint_Loop": {
+        "samples": 161,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "GemV4_ExitToWalk": {
+        "samples": 201,
+        "self_frames": [
+          36,
+          57
+        ],
+        "max_faces": [
+          13,
+          19
+        ],
+        "first_last": [
+          0,
+          56
+        ],
+        "external_contacts": {}
+      }
+    },
+    "chair_hz": 120,
+    "transition_hz": 120,
+    "mjs_sha256": "f6ee4ad82331ba63e97b3deecccee973857fad9fe1af6f46ecf5b1df9255c155",
+    "chair": {
+      "UAL1_Sitting_Enter": {
+        "samples": 157,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "UAL1_Sitting_Idle_Loop": {
+        "samples": 201,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "UAL1_Sitting_Exit": {
+        "samples": 125,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "GemV4_ExitToWalk": {
+        "samples": 101,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      }
+    },
+    "blends": {
+      "regular:neutral": {
+        "samples": 13,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_Disagree_Loop-in": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_Disagree_Loop-hold": {
+        "samples": 217,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_Disagree_Loop-out": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_Disagree_Loop-rest": {
+        "samples": 13,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_PhoneTalk_Loop-in": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_PhoneTalk_Loop-hold": {
+        "samples": 269,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_PhoneTalk_Loop-out": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_PhoneTalk_Loop-rest": {
+        "samples": 13,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_SpellFocus_Loop-in": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_SpellFocus_Loop-hold": {
+        "samples": 169,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_SpellFocus_Loop-out": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "regular:GemV4_SpellFocus_Loop-rest": {
+        "samples": 13,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:exit": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:neutral": {
+        "samples": 13,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_Disagree_Loop-in": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_Disagree_Loop-hold": {
+        "samples": 217,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_Disagree_Loop-out": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_Disagree_Loop-rest": {
+        "samples": 13,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_PhoneTalk_Loop-in": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_PhoneTalk_Loop-hold": {
+        "samples": 269,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_PhoneTalk_Loop-out": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_PhoneTalk_Loop-rest": {
+        "samples": 13,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_SpellFocus_Loop-in": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_SpellFocus_Loop-hold": {
+        "samples": 169,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_SpellFocus_Loop-out": {
+        "samples": 43,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      },
+      "chair:GemV4_SpellFocus_Loop-rest": {
+        "samples": 13,
+        "self_frames": [
+          0,
+          0
+        ],
+        "max_faces": [
+          0,
+          0
+        ],
+        "first_last": [],
+        "external_contacts": {}
+      }
+    },
+    "stance_test": {
+      "revision": "187",
+      "matched_track_count": 54,
+      "hold_pose_all_channels_exact": true,
+      "scenario": "Regular stand neutral -> loop x2 -> neutral. 0.35 s blends; no seat, no secondary physics; bitmap decoding stubbed.",
+      "samples": 312,
+      "fps": 60,
+      "foot_drift_mm": 2.9545245201357394e-06,
+      "head_delta_mm": 9.005789182362836,
+      "head_max_step_mm": 0.2327524544533096,
+      "end_head_delta_mm": 0
+    },
+    "seat_to_walk_test": {
+      "revision": "187",
+      "scenario": "1s seated -> exit -> bridge -> walk x2",
+      "fps": 120,
+      "bitmapStub": true,
+      "targetsResolved": [
+        "GemV4_Walk_Loop",
+        "GemV4_Jog_Loop",
+        "GemV4_Sprint_Loop",
+        "GemV4_ExitToWalk"
+      ],
+      "bones": 183,
+      "bootMeshes": [
+        "loafer_l",
+        "loafer_r"
+      ],
+      "counts": {
+        "UAL1_Sitting_Idle_Loop": 120,
+        "UAL1_Sitting_Exit": 124,
+        "GemV4_ExitToWalk": 100,
+        "GemV4_Walk_Loop": 322
+      },
+      "seams": [
+        {
+          "from": "UAL1_Sitting_Idle_Loop",
+          "to": "UAL1_Sitting_Exit",
+          "mm": 2.3937223571766672e-05,
+          "deg": 3.4150945850063755e-06,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "UAL1_Sitting_Exit",
+          "to": "GemV4_ExitToWalk",
+          "mm": 0.00012806792041909372,
+          "deg": 1.3976876963794275e-05,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "GemV4_ExitToWalk",
+          "to": "GemV4_Walk_Loop",
+          "mm": 0.00010633876243736603,
+          "deg": 5.762814003798663e-05,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "GemV4_Walk_Loop",
+          "to": "GemV4_Walk_Loop",
+          "mm": 1.3632219128050761e-05,
+          "deg": 2.9575586669421963e-06,
+          "maxWeightDelta": 0
+        }
+      ],
+      "observedChanges": [
+        {
+          "from": "UAL1_Sitting_Idle_Loop",
+          "to": "UAL1_Sitting_Exit",
+          "mm": 0.03366547916281388,
+          "deg": 0.007189601262322926,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "UAL1_Sitting_Exit",
+          "to": "GemV4_ExitToWalk",
+          "mm": 5.520884967261076,
+          "deg": 0.8429476916994547,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "GemV4_ExitToWalk",
+          "to": "GemV4_Walk_Loop",
+          "mm": 0.4422065552346219,
+          "deg": 0.07669383789947287,
+          "maxWeightDelta": 0
+        }
+      ],
+      "minBootYmm": 1.6247848544544141,
+      "maxLowerBootYmm": 2.1397282317418087
+    }
+  }
+}

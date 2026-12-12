@@ -1,7 +1,7 @@
 {
   "schema": "gem-v4-gait-audit/1",
-  "motion_sha256": "f6974bd5bb45621eacfc065c6c5fadb2b76eb345ad751e42998a595c4aef50f1",
-  "three_module_sha256": "79720eb97803f29fb17d6f66ea69080af54f75798b4e1bf8af887dacd777d4e8",
+  "motion_sha256": "1cceb02e3edce36d8f0a622dff5de9c4dab64d9c80ed194f2422e472d7ac5971",
+  "three_module_sha256": "f6ee4ad82331ba63e97b3deecccee973857fad9fe1af6f46ecf5b1df9255c155",
   "model_reference": "9c5a8958b021b19885985aa3115f17f3c111f6e1",
   "sources": {
     "initial_base": "3d-models/gemhwang/original/gemhwang-motions.glb",
@@ -859,5 +859,11 @@
       "minBootYmm": 1.6247848544544141,
       "maxLowerBootYmm": 2.1397282317418087
     }
+  },
+  "hand_revision": {
+    "notes": "Only finger joint rotations changed. File hashes and clip signatures refer to this revision. Earlier base QA/source comparisons retain their original model hashes; current checks on Toon and PBR including hand self-contact are in gemhwang-v4-hands.json.",
+    "source_motion_sha256": "f6974bd5bb45621eacfc065c6c5fadb2b76eb345ad751e42998a595c4aef50f1",
+    "current_results": "gemhwang-v4-hands.json",
+    "guide": "gemhwang-v4-hands.md"
   }
 }
