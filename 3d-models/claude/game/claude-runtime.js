@@ -21,7 +21,13 @@ export function createClaudeRig(T,root) {
  for(const id of ['B180','L152','R152','L124','R124','L96','R96']){
    const rows=[2,3,4].map(k=>local(lookup('Sway_Hair_'+id+'_'+k)))
    const tip=lookup('Sway_Hair_'+id+'_end')
-   chains.push({rows,tip,phase:id[0]==='B'?0:Number(id.slice(1))*.011*(id[0]==='L'?1:-1)})
+   // Same independent tip joints as the baked groom. Air acts locally on each wave.
+   const [hz,damp,phase]={
+     R96:[4.17,.32,-2.54],R124:[2.08,.405,-.61],R152:[3.37,.286,-1.95],
+     B180:[1.76,.51,.2],L152:[2.67,.335,2.28],L124:[3.86,.285,.74],L96:[2.36,.32,3.36]
+   }[id]
+   rows.push(local(tip))
+   chains.push({rows,tip,phase,omega:hz*2*Math.PI,damp,air:0,rate:0})
  }
  for(const s of ['L','R'])locks.push(local(lookup('Sway_Hair_'+s+'42_4')))
  for(let i=0;i<24;i++){
@@ -51,7 +57,10 @@ export function createClaudeRig(T,root) {
    face.forEach((o,i)=>{for(let j=0;j<beforeFace[i].length;j++)o.morphTargetInfluences[j]=beforeFace[i][j]})
    changed=false
  }
- function reset(){restore();time=amp=speed=0}
+ function reset(){
+   restore();time=amp=speed=0
+   for(const c of chains)c.air=c.rate=0
+ }
  function setFit(values={}){
   for(const o of parts)for(const [k,i]of Object.entries(o.morphTargetDictionary)){
     o.morphTargetInfluences[i]=clamp(Number(values[k])||0,0,1)
@@ -93,6 +102,11 @@ export function createClaudeRig(T,root) {
      const h=Math.min(t,1/150)
      speed+=h*(91*(strength-amp)-16*speed)
      amp+=h*speed
+     for(const c of chains){
+       const t0=time-t, x=strength*(.78+.142*Math.sin(3.66*t0+c.phase)+.105*Math.sin(7.43*t0-1.9*c.phase))
+       c.rate+=h*(c.omega*c.omega*(x-c.air)-2*c.damp*c.omega*c.rate)
+       c.air+=h*c.rate
+     }
    }
    if(opts.expression&&opts.expression!=='auto'){
      for(const o of face){
@@ -120,16 +134,18 @@ export function createClaudeRig(T,root) {
       const muted=clamp(opts.attenuation??1,0,1)*upright
       const gust=muted*amp*(.71+.18*Math.sin(time*2.69)+.093*Math.sin(time*5.03+.68))
       for(const chain of chains){
-        const f=gust*(.89+.1*Math.sin(3.71*time+chain.phase))
-        const desired=a2.set(.076*f,.012*Math.abs(f),-.049*Math.abs(f)).applyQuaternion(space)
+        const f=.28*gust+.72*muted*clamp(chain.air,-1,1)
+        const lift=.014+.012*Math.sin(7.92*time+chain.phase*1.62)
+        const drag=.048+.012*Math.cos(6.48*time-chain.phase)
+        const desired=a2.set(.078*f,lift*Math.abs(f),-drag*Math.abs(f)).applyQuaternion(space)
         const tip=pOf(chain.tip)
         safeOffset(tip,desired,abrs,.039)
         // When the elbow sweeps behind the coat, keep the mid-lengths close
         // to their baked path. Give the remaining impulse to the free ends.
         const room=Math.min(...chain.rows.slice(0,2).map(a=>outside(pOf(a.obj),arms,0)))
         const free=.14+.86*T.MathUtils.smoothstep(room,.012,.102)
-        const ratios=[.122*free,.304*free,1-.426*free]
-        for(let j=0;j<3;j++)displace(chain.rows[j],a3.copy(desired).multiplyScalar(ratios[j]))
+        const ratios=[.079*free,.217*free,.385,.615-.296*free]
+        for(let j=0;j<4;j++)displace(chain.rows[j],a3.copy(desired).multiplyScalar(ratios[j]))
       }
       for(const petal of petals) {
         const th=petal.angle
