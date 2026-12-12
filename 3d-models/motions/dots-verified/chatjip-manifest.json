@@ -1,6 +1,6 @@
 {
   "schema": "chatjip-motion-catalog/v1",
-  "checked_commit": "8fd25ebb4a74ef3d2037cd88e7b22c05a9e97cc6",
+  "checked_commit": "26f30d90aa8d1cfdfdd0fce87ad3ee9bd1f8122c",
   "license": {
     "source": "CC0-1.0",
     "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -80,14 +80,14 @@
       "targets": [
         {
           "repo_path": "3d-models/chatjip/v2/chatjip-v2-jacket_dots_polished.glb",
-          "git_blob": "2904b8933cebf43c031d94a30c9e324a6b469774",
-          "model_sha256": "7e2e1e3ec3e8d61f384d2e7b32a1a8ca72f4f1784a167584848a86d8a4d1a126",
+          "git_blob": "1d59c47e39d370d08814da3764b9fb2dbe7a9061",
+          "model_sha256": "038554f4e32ed59893b4953414826e686c1bbd8a4bd484ca07e3c7079caf3cdb",
           "skin_joints": 112
         },
         {
           "repo_path": "3d-models/chatjip/v2/chatjip-v2-no-jacket_dots_polished.glb",
-          "git_blob": "06c1b7c0da5da3a9ff09aaf2289cfe284c3f8285",
-          "model_sha256": "ec24c4584527a937de6659ea91f4b6985ff8560721f671f668910ba063f967ca",
+          "git_blob": "8be70c0f6589c131acf8bbfa4fa215d2949e1c4f",
+          "model_sha256": "ef0b95d03bd48d5f2acda9dae646d17f778fc59ac19e687a54eee5ad7c1ba133",
           "skin_joints": 112
         }
       ],
@@ -137,14 +137,14 @@
       "targets": [
         {
           "repo_path": "3d-models/chatjip/v2r/chatjip-v2r-jacket_dots_polished.glb",
-          "git_blob": "c19f18bb0e5e65b8bcda132159a075e990c48ae6",
-          "model_sha256": "ee224ae8ead42c4cc36d9714b8a5bd95d18fda41f1eaf29ee397a841e6ad6c9a",
+          "git_blob": "01170eed998338ee13f395dfc4ae71081a0cbd4f",
+          "model_sha256": "0a06f6704fffe8a702fd17a7ba64b3afea5e23b50693fbc98b43046429e9f4d6",
           "skin_joints": 67
         },
         {
           "repo_path": "3d-models/chatjip/v2r/chatjip-v2r-no-jacket_dots_polished.glb",
-          "git_blob": "36334c4b5a2e44541528b7f4875c2c9d7664498b",
-          "model_sha256": "6273f8ba973859b807ba0235ffe89770ad8c04b7c34cebea5738f86b9a4d848d",
+          "git_blob": "3914c3288c725e63edfa6566c8bb8fbd1c97e70d",
+          "model_sha256": "0c64eeba071be141deb64e2e8587f7d84c4703a370e339b22e9fbba9ba5c6b6a",
           "skin_joints": 67
         }
       ],

@@ -1,0 +1,780 @@
+{
+  "schema": "chatjip-locomotion/v1",
+  "checked_commit": "26f30d90aa8d1cfdfdd0fce87ad3ee9bd1f8122c",
+  "file": "chatjip-v1-locomotion.glb",
+  "bytes": 278512,
+  "sha256": "3c2ff271a51cc99bcbcd5aae11ca22e1fc282a2ee2583b56cd32260f83ca23fb",
+  "git_blob": "fdc71f899b45611e89bf354acc07e93c2c525aac",
+  "status": "individual_loops_tested; transitions_require_foot_ik",
+  "targets": [
+    {
+      "repo_path": "3d-models/chatjip/original/chatjip-jacket_dots_polished.glb",
+      "git_blob": "3c642926d8755555e25c6da46fcbfe444c7215d7",
+      "model_sha256": "eee29a27f05f28a5be9a50eaca7b889408d491874ef912fe31c955b0348ee421",
+      "skin_joints": 84
+    },
+    {
+      "repo_path": "3d-models/chatjip/original/chatjip-no-jacket_dots_polished.glb",
+      "git_blob": "2a11c4f2b582908e7377a0aa16ca44be914824f3",
+      "model_sha256": "97b95f351b89795b6d8e5589f8271cae22409b847358fe8deee81005a82773bb",
+      "skin_joints": 84
+    }
+  ],
+  "license": {
+    "source": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "original_text": "Quaternius-CC0.txt",
+    "retargeted_rig": "Unlicense",
+    "rig_notice": "../../chatjip/README.md",
+    "author": "Quaternius"
+  },
+  "source": {
+    "title": "Universal Animation Library[Standard].zip",
+    "source": "https://quaternius.itch.io/universal-animation-library",
+    "archive_sha256": "cc73fc4e495b82958207316596317a3f40b9fa38065bde1027937452da537724",
+    "original_glb": "Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb",
+    "glb_sha256": "69591853d817488edaa8fd9bf8fc1d821eaeaf789f8627b3cd23b41c4ed67997",
+    "archive_crc_ok": true,
+    "archive_byte_source": "Archived Standard edition, digest checked against saved distribution manifest. No Pro or Source data."
+  },
+  "input_retarget_sha256": "99e91c001b2c8d4ab210261fa4c3e413429a0ff6ec403f26f88c2d74b32a0832",
+  "derivation": "Original CC0 Standard GLB retargeted to v1. The 28-clip intermediate was reproduced byte-for-byte before local edits. Only the three corrected loops below are included. No skin, mesh, material or character data is bundled beyond the v1 node hierarchy.",
+  "usage_ko": [
+    "모션 전용 파일입니다. v1 재킷 또는 민소매 모델에 클립을 연결해 재생하세요.",
+    "평지에서 각 동작을 따로 반복한 결과입니다. 1배속에서 진행 방향은 +Z입니다. 재생 배율에 맞춰 캐릭터의 이동 속도도 바꾸세요.",
+    "엔진이 자동으로 바닥을 잡지 않을 때는 모델 기준점을 바닥 위 0.04194945m에 두세요.",
+    "서기에서 걷기, 걷기에서 달리기로 섞을 때는 발을 고정하고 바닥 높이를 보정하세요. 재킷의 몸판과 소매는 연결부에 교차가 남습니다."
+  ],
+  "coordinates": {
+    "axis_up": "+Y",
+    "forward": "+Z",
+    "units": "metres",
+    "animation": "in place, hips translation and local rotations; no forward root motion",
+    "ground_y_m": -0.04194945
+  },
+  "edits": "Loop endpoints matched; finger curl with thumb opposition, wrist roll and arm clearance; two-bone leg IK targeting the weighted sole patch; heel angle on walk and softened landings on run. One hand pose per clip.",
+  "qa": {
+    "binding": {
+      "errors": 0,
+      "warnings": 0,
+      "info": 31,
+      "three": "187",
+      "clips": 6,
+      "steps": 540
+    },
+    "binding_method": "Khronos glTF Validator on the motion file. Three.js GLTFLoader and AnimationMixer, matrices of 52 bones checked at every key for both models. Textures stubbed for this binding test.",
+    "visual_review": "Blender Cycles 14 samples, matching camera and pose times. Idle 0.60 s, walk 0.47/0.70/1.03 s, run 0.10/0.15 s. Posed 84 joint matrices within 0.001 mm at joint origins.",
+    "sole_test": "240 Hz, both models, nominal scale, level ground. Left, right. Lowest is the minimum of all 7995 skinned boot vertices per side. Slide is summed horizontal travel of a near-ground patch within each support interval, assuming the listed speed, not maximum vertex displacement. Sampled 462 bind-sole vertices per boot, weights proportional to exp(-relative average height / 1 mm) per interval.",
+    "contact_test": "Before and after at the output sample rate including the closing key. [base, corrected] nonzero frame counts and summed transverse triangle intersection-curve lengths in mm (not penetration depth). Finger groups by dominant weights. Arm/garment groups by weights and bind position. Other pairs are arm, sleeve or liner vs shorts, hosiery, pouch, cable, top, exposed torso or jacket excluding arm_body and sleeve_coat groups. Surface tests omit cloth simulation and arbitrary shape changes.",
+    "crossfade_120hz": "Two 16-tick (0.133 s) examples, both loops advancing. Cubic smoothstep local translation and quaternion slerp; the IK required on transition is not baked into these clips. Each example evaluated at 17 poses per model. Screened hand and arm groups clear; sleeve/coat overlap remains.",
+    "transition_risk": [
+      {
+        "from": "Idle",
+        "to": "Walk",
+        "start_ticks_at_120Hz": [
+          64,
+          20
+        ],
+        "min_ground_clearance_mm": -17.653
+      },
+      {
+        "from": "Walk",
+        "to": "Run",
+        "start_ticks_at_120Hz": [
+          28,
+          0
+        ],
+        "min_ground_clearance_mm": -29.75
+      }
+    ]
+  },
+  "clips": [
+    {
+      "id": "ChatjipV1_Idle_Loop",
+      "source_clip": "Idle_Loop",
+      "retargeted_source_clip": "UAL1_Idle_Loop",
+      "speed_m_s": 0,
+      "support_L_R_frames_at_30Hz_wrap": [
+        [
+          0,
+          75
+        ],
+        [
+          0,
+          75
+        ]
+      ],
+      "keys": 76,
+      "fps": 30,
+      "duration_s": 2.5,
+      "channels": 53,
+      "unique_driven_bones": 52,
+      "closing_key_matches_exactly": true,
+      "ground_and_loop": {
+        "base": {
+          "max_local_loop_translation_mm": 0.168526,
+          "max_local_loop_rotation_deg": 0.391899,
+          "jacket": [
+            {
+              "lowest_mm": -0.0175,
+              "lowest_t_s": 2.5,
+              "max_abs_support_mm": 0.0164,
+              "slide_mm": 14.6509
+            },
+            {
+              "lowest_mm": 6.5067,
+              "lowest_t_s": 1.26667,
+              "max_abs_support_mm": 8.4405,
+              "slide_mm": 19.1677
+            }
+          ],
+          "sleeveless": [
+            {
+              "lowest_mm": -0.0175,
+              "lowest_t_s": 2.5,
+              "max_abs_support_mm": 0.0164,
+              "slide_mm": 14.6509
+            },
+            {
+              "lowest_mm": 6.5067,
+              "lowest_t_s": 1.26667,
+              "max_abs_support_mm": 8.4405,
+              "slide_mm": 19.1677
+            }
+          ]
+        },
+        "corrected": {
+          "max_local_loop_translation_mm": 0,
+          "max_local_loop_rotation_deg": 0,
+          "jacket": [
+            {
+              "lowest_mm": -0.0014,
+              "lowest_t_s": 1.58333,
+              "max_abs_support_mm": 0.0014,
+              "slide_mm": 0.0381
+            },
+            {
+              "lowest_mm": -0.0036,
+              "lowest_t_s": 0.28333,
+              "max_abs_support_mm": 0.0036,
+              "slide_mm": 0.0857
+            }
+          ],
+          "sleeveless": [
+            {
+              "lowest_mm": -0.0014,
+              "lowest_t_s": 1.58333,
+              "max_abs_support_mm": 0.0014,
+              "slide_mm": 0.0381
+            },
+            {
+              "lowest_mm": -0.0036,
+              "lowest_t_s": 0.28333,
+              "max_abs_support_mm": 0.0036,
+              "slide_mm": 0.0857
+            }
+          ]
+        }
+      },
+      "contact": {
+        "jacket": {
+          "finger_or_glove_vs_clothes_body": {
+            "frames": [
+              76,
+              0
+            ],
+            "length_mm": [
+              71237.54,
+              0
+            ],
+            "peak_mm": [
+              1472.2,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "other_arm_sleeve_body_clothes": {
+            "frames": [
+              42,
+              0
+            ],
+            "length_mm": [
+              26873.32,
+              0
+            ],
+            "peak_mm": [
+              1328.29,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "arm_body": {
+            "frames": [
+              76,
+              0
+            ],
+            "length_mm": [
+              4882.7,
+              0
+            ],
+            "peak_mm": [
+              84.7,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "sleeve_coat": {
+            "frames": [
+              76,
+              76
+            ],
+            "length_mm": [
+              368833.19,
+              86744.11
+            ],
+            "peak_mm": [
+              4994.26,
+              1963.8
+            ],
+            "peak_key_after": 57
+          },
+          "finger_finger": {
+            "frames": [
+              76,
+              0
+            ],
+            "length_mm": [
+              17193.48,
+              0
+            ],
+            "peak_mm": [
+              226.23,
+              0
+            ],
+            "peak_key_after": null
+          }
+        },
+        "sleeveless": {
+          "finger_or_glove_vs_clothes_body": {
+            "frames": [
+              76,
+              0
+            ],
+            "length_mm": [
+              36050.97,
+              0
+            ],
+            "peak_mm": [
+              919.79,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "other_arm_sleeve_body_clothes": {
+            "frames": [
+              0,
+              0
+            ],
+            "length_mm": [
+              0,
+              0
+            ],
+            "peak_mm": [
+              0,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "arm_body": {
+            "frames": [
+              76,
+              0
+            ],
+            "length_mm": [
+              4882.7,
+              0
+            ],
+            "peak_mm": [
+              84.7,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "finger_finger": {
+            "frames": [
+              76,
+              0
+            ],
+            "length_mm": [
+              17193.48,
+              0
+            ],
+            "peak_mm": [
+              226.23,
+              0
+            ],
+            "peak_key_after": null
+          }
+        }
+      }
+    },
+    {
+      "id": "ChatjipV1_Walk_Loop",
+      "source_clip": "Walk_Loop",
+      "retargeted_source_clip": "UAL1_Walk_Loop",
+      "speed_m_s": 0.985,
+      "support_L_R_frames_at_30Hz_wrap": [
+        [
+          0,
+          22
+        ],
+        [
+          20,
+          42
+        ]
+      ],
+      "keys": 81,
+      "fps": 60,
+      "duration_s": 1.3333333730697632,
+      "channels": 53,
+      "unique_driven_bones": 52,
+      "closing_key_matches_exactly": true,
+      "ground_and_loop": {
+        "base": {
+          "max_local_loop_translation_mm": 1.036048,
+          "max_local_loop_rotation_deg": 0,
+          "jacket": [
+            {
+              "lowest_mm": -30.4784,
+              "lowest_t_s": 0.025,
+              "max_abs_support_mm": 30.4784,
+              "slide_mm": 138.4808
+            },
+            {
+              "lowest_mm": -35.3327,
+              "lowest_t_s": 0.68333,
+              "max_abs_support_mm": 35.3327,
+              "slide_mm": 134.2597
+            }
+          ],
+          "sleeveless": [
+            {
+              "lowest_mm": -30.4784,
+              "lowest_t_s": 0.025,
+              "max_abs_support_mm": 30.4784,
+              "slide_mm": 138.4808
+            },
+            {
+              "lowest_mm": -35.3327,
+              "lowest_t_s": 0.68333,
+              "max_abs_support_mm": 35.3327,
+              "slide_mm": 134.2597
+            }
+          ]
+        },
+        "corrected": {
+          "max_local_loop_translation_mm": 0,
+          "max_local_loop_rotation_deg": 0,
+          "jacket": [
+            {
+              "lowest_mm": -0.1472,
+              "lowest_t_s": 0.025,
+              "max_abs_support_mm": 0.1656,
+              "slide_mm": 1.515
+            },
+            {
+              "lowest_mm": -0.2502,
+              "lowest_t_s": 0.04167,
+              "max_abs_support_mm": 1.2414,
+              "slide_mm": 1.3395
+            }
+          ],
+          "sleeveless": [
+            {
+              "lowest_mm": -0.1472,
+              "lowest_t_s": 0.025,
+              "max_abs_support_mm": 0.1656,
+              "slide_mm": 1.515
+            },
+            {
+              "lowest_mm": -0.2502,
+              "lowest_t_s": 0.04167,
+              "max_abs_support_mm": 1.2414,
+              "slide_mm": 1.3395
+            }
+          ]
+        }
+      },
+      "contact": {
+        "jacket": {
+          "finger_or_glove_vs_clothes_body": {
+            "frames": [
+              81,
+              0
+            ],
+            "length_mm": [
+              95615.96,
+              0
+            ],
+            "peak_mm": [
+              2220.19,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "other_arm_sleeve_body_clothes": {
+            "frames": [
+              81,
+              0
+            ],
+            "length_mm": [
+              167134.5,
+              0
+            ],
+            "peak_mm": [
+              4017.75,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "arm_body": {
+            "frames": [
+              81,
+              0
+            ],
+            "length_mm": [
+              4111.86,
+              0
+            ],
+            "peak_mm": [
+              73.1,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "sleeve_coat": {
+            "frames": [
+              81,
+              81
+            ],
+            "length_mm": [
+              338641.7,
+              74659.27
+            ],
+            "peak_mm": [
+              4843.01,
+              1597.85
+            ],
+            "peak_key_after": 30
+          },
+          "finger_finger": {
+            "frames": [
+              81,
+              0
+            ],
+            "length_mm": [
+              18324.63,
+              0
+            ],
+            "peak_mm": [
+              226.23,
+              0
+            ],
+            "peak_key_after": null
+          }
+        },
+        "sleeveless": {
+          "finger_or_glove_vs_clothes_body": {
+            "frames": [
+              81,
+              0
+            ],
+            "length_mm": [
+              33487.76,
+              0
+            ],
+            "peak_mm": [
+              1019.29,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "other_arm_sleeve_body_clothes": {
+            "frames": [
+              0,
+              0
+            ],
+            "length_mm": [
+              0,
+              0
+            ],
+            "peak_mm": [
+              0,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "arm_body": {
+            "frames": [
+              81,
+              0
+            ],
+            "length_mm": [
+              4111.86,
+              0
+            ],
+            "peak_mm": [
+              73.1,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "finger_finger": {
+            "frames": [
+              81,
+              0
+            ],
+            "length_mm": [
+              18324.63,
+              0
+            ],
+            "peak_mm": [
+              226.23,
+              0
+            ],
+            "peak_key_after": null
+          }
+        }
+      }
+    },
+    {
+      "id": "ChatjipV1_Run_Loop",
+      "source_clip": "Jog_Fwd_Loop",
+      "retargeted_source_clip": "UAL1_Jog_Fwd_Loop",
+      "speed_m_s": 5.66,
+      "support_L_R_frames_at_30Hz_wrap": [
+        [
+          2,
+          5
+        ],
+        [
+          16,
+          19
+        ]
+      ],
+      "keys": 113,
+      "fps": 120,
+      "duration_s": 0.9333333373069763,
+      "channels": 53,
+      "unique_driven_bones": 52,
+      "closing_key_matches_exactly": true,
+      "ground_and_loop": {
+        "base": {
+          "max_local_loop_translation_mm": 3.487349,
+          "max_local_loop_rotation_deg": 0.650501,
+          "jacket": [
+            {
+              "lowest_mm": -9.6324,
+              "lowest_t_s": 0.15417,
+              "max_abs_support_mm": 9.6324,
+              "slide_mm": 26.4068
+            },
+            {
+              "lowest_mm": -9.6244,
+              "lowest_t_s": 0.62083,
+              "max_abs_support_mm": 9.6244,
+              "slide_mm": 25.5809
+            }
+          ],
+          "sleeveless": [
+            {
+              "lowest_mm": -9.6324,
+              "lowest_t_s": 0.15417,
+              "max_abs_support_mm": 9.6324,
+              "slide_mm": 26.4068
+            },
+            {
+              "lowest_mm": -9.6244,
+              "lowest_t_s": 0.62083,
+              "max_abs_support_mm": 9.6244,
+              "slide_mm": 25.5809
+            }
+          ]
+        },
+        "corrected": {
+          "max_local_loop_translation_mm": 0,
+          "max_local_loop_rotation_deg": 0,
+          "jacket": [
+            {
+              "lowest_mm": -0.5861,
+              "lowest_t_s": 0.15417,
+              "max_abs_support_mm": 0.5861,
+              "slide_mm": 2.9296
+            },
+            {
+              "lowest_mm": -0.587,
+              "lowest_t_s": 0.6125,
+              "max_abs_support_mm": 0.587,
+              "slide_mm": 3.0128
+            }
+          ],
+          "sleeveless": [
+            {
+              "lowest_mm": -0.5861,
+              "lowest_t_s": 0.15417,
+              "max_abs_support_mm": 0.5861,
+              "slide_mm": 2.9296
+            },
+            {
+              "lowest_mm": -0.587,
+              "lowest_t_s": 0.6125,
+              "max_abs_support_mm": 0.587,
+              "slide_mm": 3.0128
+            }
+          ]
+        }
+      },
+      "contact": {
+        "jacket": {
+          "finger_or_glove_vs_clothes_body": {
+            "frames": [
+              0,
+              0
+            ],
+            "length_mm": [
+              0,
+              0
+            ],
+            "peak_mm": [
+              0,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "other_arm_sleeve_body_clothes": {
+            "frames": [
+              0,
+              0
+            ],
+            "length_mm": [
+              0,
+              0
+            ],
+            "peak_mm": [
+              0,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "arm_body": {
+            "frames": [
+              0,
+              0
+            ],
+            "length_mm": [
+              0,
+              0
+            ],
+            "peak_mm": [
+              0,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "sleeve_coat": {
+            "frames": [
+              113,
+              113
+            ],
+            "length_mm": [
+              42553.31,
+              41156.79
+            ],
+            "peak_mm": [
+              653.39,
+              638.13
+            ],
+            "peak_key_after": 100
+          },
+          "finger_finger": {
+            "frames": [
+              113,
+              0
+            ],
+            "length_mm": [
+              25563.99,
+              0
+            ],
+            "peak_mm": [
+              226.23,
+              0
+            ],
+            "peak_key_after": null
+          }
+        },
+        "sleeveless": {
+          "finger_or_glove_vs_clothes_body": {
+            "frames": [
+              0,
+              0
+            ],
+            "length_mm": [
+              0,
+              0
+            ],
+            "peak_mm": [
+              0,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "other_arm_sleeve_body_clothes": {
+            "frames": [
+              0,
+              0
+            ],
+            "length_mm": [
+              0,
+              0
+            ],
+            "peak_mm": [
+              0,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "arm_body": {
+            "frames": [
+              0,
+              0
+            ],
+            "length_mm": [
+              0,
+              0
+            ],
+            "peak_mm": [
+              0,
+              0
+            ],
+            "peak_key_after": null
+          },
+          "finger_finger": {
+            "frames": [
+              113,
+              0
+            ],
+            "length_mm": [
+              25563.99,
+              0
+            ],
+            "peak_mm": [
+              226.23,
+              0
+            ],
+            "peak_key_after": null
+          }
+        }
+      }
+    }
+  ]
+}
