@@ -1,0 +1,141 @@
+{
+  "three": "183",
+  "hairMeshes": [
+    "hair",
+    "hair__outline"
+  ],
+  "hairModule": "9d95d3a43f478f9b5c64a4abaa36a7b1800245c2d12a125e69b5940c2d07c38a",
+  "skirtModule": "ce6b3efff1c4b2a0d16aa60cf2a0f1ef066348901463b2ec88f3839a60d13ce7",
+  "results": [
+    {
+      "clip": "Walk_Loop",
+      "mode": "seek",
+      "count": 161,
+      "hairDelta": 0,
+      "skirtDelta": 0,
+      "otherBonesDelta": 0,
+      "morphDelta": 0,
+      "orderDelta": 0
+    },
+    {
+      "clip": "Walk_Loop",
+      "mode": "play",
+      "count": 161,
+      "hairDelta": 0,
+      "skirtDelta": 0,
+      "otherBonesDelta": 0,
+      "morphDelta": 0,
+      "orderDelta": 0
+    },
+    {
+      "clip": "Jog_Fwd_Loop",
+      "mode": "seek",
+      "count": 113,
+      "hairDelta": 0,
+      "skirtDelta": 0,
+      "otherBonesDelta": 0,
+      "morphDelta": 0,
+      "orderDelta": 0
+    },
+    {
+      "clip": "Jog_Fwd_Loop",
+      "mode": "play",
+      "count": 113,
+      "hairDelta": 0,
+      "skirtDelta": 0,
+      "otherBonesDelta": 0,
+      "morphDelta": 0,
+      "orderDelta": 0
+    },
+    {
+      "clip": "Sprint_Loop",
+      "mode": "seek",
+      "count": 81,
+      "hairDelta": 0,
+      "skirtDelta": 0,
+      "otherBonesDelta": 0,
+      "morphDelta": 0,
+      "orderDelta": 0
+    },
+    {
+      "clip": "Sprint_Loop",
+      "mode": "play",
+      "count": 81,
+      "hairDelta": 0,
+      "skirtDelta": 0,
+      "otherBonesDelta": 0,
+      "morphDelta": 0,
+      "orderDelta": 0
+    },
+    {
+      "clip": "UAL1_Sitting_Enter",
+      "mode": "seek",
+      "count": 157,
+      "hairDelta": 0,
+      "skirtDelta": 0,
+      "otherBonesDelta": 0,
+      "morphDelta": 0,
+      "orderDelta": 0
+    },
+    {
+      "clip": "UAL1_Sitting_Idle_Loop",
+      "mode": "seek",
+      "count": 201,
+      "hairDelta": 0,
+      "skirtDelta": 0,
+      "otherBonesDelta": 0,
+      "morphDelta": 0,
+      "orderDelta": 0
+    },
+    {
+      "clip": "UAL1_Sitting_Exit",
+      "mode": "seek",
+      "count": 125,
+      "hairDelta": 0,
+      "skirtDelta": 0,
+      "otherBonesDelta": 0,
+      "morphDelta": 0,
+      "orderDelta": 0
+    },
+    {
+      "clip": "GemV4_ExitToWalk",
+      "mode": "seek",
+      "count": 101,
+      "hairDelta": 0,
+      "skirtDelta": 0,
+      "otherBonesDelta": 0,
+      "morphDelta": 0,
+      "orderDelta": 0
+    },
+    {
+      "clip": "GemV4_Walk_Loop",
+      "mode": "seek",
+      "count": 161,
+      "hairDelta": 0,
+      "skirtDelta": 0,
+      "otherBonesDelta": 0,
+      "morphDelta": 0,
+      "orderDelta": 0
+    },
+    {
+      "clip": "Sprint_Loop",
+      "mode": "seek",
+      "count": 81,
+      "hairDelta": 0,
+      "skirtDelta": 0,
+      "otherBonesDelta": 0,
+      "morphDelta": 0,
+      "orderDelta": 0
+    },
+    {
+      "clip": "Sprint_Loop",
+      "mode": "play",
+      "count": 81,
+      "hairDelta": 0,
+      "skirtDelta": 0,
+      "otherBonesDelta": 0,
+      "morphDelta": 0,
+      "orderDelta": 0
+    }
+  ]
+}
