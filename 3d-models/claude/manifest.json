@@ -7,15 +7,15 @@
   "models": {
     "pbr": {
       "joints": 253,
-      "triangles": 249996,
+      "triangles": 249937,
       "primitives": 39,
-      "vertices": 167450,
+      "vertices": 167451,
       "images": 18,
       "degenerate": 0,
       "invalidWeights": 0,
       "file": "original/claude-pbr_dots_polished.glb",
-      "sha256": "29627e89ab99d32a020d1d9e1f56a6115f357e61b0654619afd88875825be5ba",
-      "bytes": 68585720,
+      "sha256": "378df9cd09f453201c137d49205f66ae4bd68c9124ed7e3f53b10fc6f59ad1da",
+      "bytes": 70173888,
       "heightInclInkM": 1.7878344,
       "weightedJoints": 236,
       "validator": {
@@ -31,15 +31,15 @@
     },
     "game": {
       "joints": 253,
-      "triangles": 111675,
+      "triangles": 111616,
       "primitives": 39,
-      "vertices": 85414,
+      "vertices": 85415,
       "images": 18,
       "degenerate": 0,
       "invalidWeights": 0,
       "file": "game/claude-game_dots_polished.glb",
-      "sha256": "1dbfce107f7a302294ddac9f1130aa7ec7667d8ec42b363d9163ecd4ae5fc59f",
-      "bytes": 29486424,
+      "sha256": "98155b07111e0401577a9656af540435c21bb96cf92154045ca58802f48f1df7",
+      "bytes": 30128000,
       "heightInclInkM": 1.7877874,
       "weightedJoints": 236,
       "validator": {
@@ -55,15 +55,15 @@
     },
     "toon": {
       "joints": 253,
-      "triangles": 449955,
+      "triangles": 449896,
       "primitives": 50,
-      "vertices": 307386,
+      "vertices": 307387,
       "images": 9,
       "degenerate": 0,
       "invalidWeights": 0,
       "file": "original/claude-toon_dots_polished.glb",
-      "sha256": "4b7f60668ac93264a83e2122aa6d57b2376f0341e7d55b6794e68f6b1ce086a1",
-      "bytes": 50758372,
+      "sha256": "d9954db6134426544557dd6290d09cce62c984a81b7d369b11dd0cf5ca45f142",
+      "bytes": 50797068,
       "heightInclInkM": 1.7902197,
       "weightedJoints": 236,
       "validator": {
@@ -75,6 +75,9 @@
   },
   "validation": {
     "surfaceGroups": {
+      "lining": [
+        "leg"
+      ],
       "skirt": [
         "leg",
         "lining",
@@ -155,7 +158,7 @@
     "method": "Baked animation at all keys and half steps. Triangle BVH, selected non-attachment zones. Separate iris projection. Default body proportions, no additional wind.",
     "toon": {
       "collisionSurfacesIdenticalToPBR": 39,
-      "identicalChannelSamplers": 7224,
+      "identicalChannelSamplers": 7234,
       "excludes": "ink hulls"
     }
   },
