@@ -28,3 +28,7 @@ Original filenames contain the original GitHub assets. Files ending in _dots_pol
 | [gemhwang-v3-toon.glb](../gemhwang/v3/gemhwang-v3-toon.glb) | [gemhwang-v3-toon_dots_polished.glb](../gemhwang/v3/gemhwang-v3-toon_dots_polished.glb) | 39.8 MiB |
 
 Gemhwang v2 seated motion sidecars: [Native](../gemhwang/v2/gemhwang-v2-seated-native.glb) / [UAL](../gemhwang/v2/gemhwang-v2-seated-ual.glb).
+
+### Verified reusable motions
+
+[Motion index, compatibility and reuse notes](../motions/dots-verified/README.md)

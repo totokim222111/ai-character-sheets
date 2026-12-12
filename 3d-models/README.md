@@ -59,3 +59,5 @@ Character 3D models and the AI agent 3D production skills used to build and poli
 All models and skill documents in this directory are released under the [Unlicense](https://unlicense.org).
 
 [3D 마감 수정본과 전후 비교](polish-review/README.md)
+
+[공용 모션과 재생 방법](motions/dots-verified/README.md)
