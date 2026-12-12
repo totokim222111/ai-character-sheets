@@ -33,9 +33,9 @@ Original filenames contain the original GitHub assets. Files ending in _dots_pol
 
 | Edition | Download | Size |
 | --- | --- | ---: |
-| PBR | [claude-pbr_dots_polished.glb](../claude/original/claude-pbr_dots_polished.glb) | 65.4 MiB |
+| PBR | [claude-pbr_dots_polished.glb](../claude/original/claude-pbr_dots_polished.glb) | 66.9 MiB |
 | Toon | [claude-toon_dots_polished.glb](../claude/original/claude-toon_dots_polished.glb) | 48.4 MiB |
-| Desktop game | [claude-game_dots_polished.glb](../claude/game/claude-game_dots_polished.glb) | 28.1 MiB |
+| Desktop game | [claude-game_dots_polished.glb](../claude/game/claude-game_dots_polished.glb) | 28.7 MiB |
 
 ### Motion files
 

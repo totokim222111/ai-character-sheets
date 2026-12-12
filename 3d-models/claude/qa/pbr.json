@@ -1,9 +1,9 @@
 {
   "file": "claude-pbr_dots_polished.glb",
-  "sha256": "29627e89ab99d32a020d1d9e1f56a6115f357e61b0654619afd88875825be5ba",
+  "sha256": "378df9cd09f453201c137d49205f66ae4bd68c9124ed7e3f53b10fc6f59ad1da",
   "details": {
-    "triangles": 249996,
-    "vertices": 167450,
+    "triangles": 249937,
+    "vertices": 167451,
     "invalidWeights": 0,
     "degenerate": 0,
     "primitives": 39,
@@ -56,7 +56,7 @@
     "folio": {
       "samples": 301,
       "testedFrames": 301,
-      "jointDelta": 1.0251127362248535e-07,
+      "jointDelta": 1.0257662495100073e-07,
       "shapeDelta": 2.952299649194856e-08,
       "loopMaxDelta": 0.0,
       "iris": {
@@ -80,7 +80,7 @@
     "idle": {
       "samples": 301,
       "testedFrames": 301,
-      "jointDelta": 1.0899558112315022e-07,
+      "jointDelta": 1.0196202038237345e-07,
       "shapeDelta": 8.67934468740117e-09,
       "loopMaxDelta": 0.0,
       "iris": {
@@ -104,7 +104,7 @@
     "walk": {
       "samples": 81,
       "testedFrames": 81,
-      "jointDelta": 8.71955101455768e-08,
+      "jointDelta": 9.558193464487275e-08,
       "shapeDelta": 0.0,
       "loopMaxDelta": 0.0,
       "iris": {
@@ -128,7 +128,7 @@
     "run": {
       "samples": 79,
       "testedFrames": 79,
-      "jointDelta": 1.47770033653849e-07,
+      "jointDelta": 1.3632283349385155e-07,
       "shapeDelta": 2.622604367008563e-08,
       "loopMaxDelta": 0.0,
       "iris": {
@@ -152,7 +152,7 @@
     "sprint": {
       "samples": 241,
       "testedFrames": 241,
-      "jointDelta": 1.4859090943786235e-07,
+      "jointDelta": 1.6110476752650982e-07,
       "shapeDelta": 2.6226043781107933e-08,
       "loopMaxDelta": 0.0,
       "iris": {
@@ -176,7 +176,7 @@
     "leap": {
       "samples": 243,
       "testedFrames": 243,
-      "jointDelta": 1.4364159378610353e-07,
+      "jointDelta": 1.669895531020149e-07,
       "shapeDelta": 2.622604367008563e-08,
       "iris": {
         "samples": 243,
@@ -223,7 +223,7 @@
     "low": {
       "samples": 121,
       "testedFrames": 121,
-      "jointDelta": 1.0542672701507882e-07,
+      "jointDelta": 1.1268636299077706e-07,
       "shapeDelta": 1.4305114759416426e-08,
       "loopMaxDelta": 0.0,
       "iris": {
@@ -247,7 +247,7 @@
     "sit": {
       "samples": 101,
       "testedFrames": 101,
-      "jointDelta": 1.4601328465757568e-07,
+      "jointDelta": 1.316335112994116e-07,
       "shapeDelta": 8.679342244910515e-09,
       "loopMaxDelta": 0.0,
       "iris": {
@@ -341,7 +341,7 @@
     "talk": {
       "samples": 177,
       "testedFrames": 177,
-      "jointDelta": 1.2249475178638392e-07,
+      "jointDelta": 1.099307321006382e-07,
       "shapeDelta": 2.8610229518832853e-08,
       "loopMaxDelta": 0.0,
       "iris": {
@@ -365,7 +365,7 @@
     "dance": {
       "samples": 61,
       "testedFrames": 61,
-      "jointDelta": 1.9239597559561616e-07,
+      "jointDelta": 1.932938075155377e-07,
       "shapeDelta": 2.908706675519568e-08,
       "loopMaxDelta": 0.0,
       "iris": {
@@ -389,7 +389,7 @@
     "interact": {
       "samples": 121,
       "testedFrames": 121,
-      "jointDelta": 1.8533975398860036e-07,
+      "jointDelta": 1.9027517483838352e-07,
       "shapeDelta": 1.4305114759416426e-08,
       "iris": {
         "samples": 121,
@@ -412,7 +412,7 @@
     "cast": {
       "samples": 127,
       "testedFrames": 127,
-      "jointDelta": 2.389107410932789e-07,
+      "jointDelta": 2.2375714613109832e-07,
       "shapeDelta": 2.9668516643432952e-08,
       "loopMaxDelta": 0.0,
       "iris": {
@@ -436,7 +436,7 @@
     "nod": {
       "samples": 151,
       "testedFrames": 151,
-      "jointDelta": 1.4880739995781767e-07,
+      "jointDelta": 1.685923335242867e-07,
       "shapeDelta": 2.8610229518832853e-08,
       "iris": {
         "samples": 151,
@@ -459,7 +459,7 @@
     "distance": {
       "samples": 1801,
       "testedFrames": 1801,
-      "jointDelta": 1.7761001441796154e-07,
+      "jointDelta": 1.4379897646243922e-07,
       "shapeDelta": 2.7190837692536718e-08,
       "iris": {
         "samples": 1801,

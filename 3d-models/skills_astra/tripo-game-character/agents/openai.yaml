@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tripo 게임 캐릭터 제작"
+  short_description: "원화와 Tripo 멀티뷰로 표정·의상·동작이 있는 3D 게임 캐릭터 제작"
+  default_prompt: "$tripo-game-character 스킬로 이 캐릭터 시트를 클로드짱 방식의 게임용 모델과 오프라인 리뷰어로 만들어줘."

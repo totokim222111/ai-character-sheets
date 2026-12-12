@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D 리뷰</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eeecea;color:#33252f;font:14px system-ui,sans-serif;display:flex;flex-direction:column;height:100vh;height:100dvh}
+main{position:relative;min-height:0;flex:1}canvas{display:block;width:100%;height:100%;touch-action:none}
+#status{position:absolute;top:44%;left:10%;width:80%;text-align:center;overflow-wrap:anywhere}
+nav{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;padding:12px 10px calc(12px + env(safe-area-inset-bottom));background:#fcfaf7;border-top:1px solid #d8d0d0}
+button,select{background:transparent;border:1px solid #cfc6c6;padding:8px 12px;font:inherit;color:inherit;max-width:min(12rem,44vw);min-height:40px;border-radius:0}
+button,select,input{cursor:pointer;accent-color:#793552}
+button:hover,button[aria-pressed=true]{background:#692f47;color:white}input{width:clamp(100px,15vw,290px)}
+:focus-visible{outline:2px solid #994769;outline-offset:2px}
+[hidden]{display:none!important}
+</style>
+<main><div role="status" id="status">모델 불러오는 중…</div></main>
+<nav aria-label="모델 보기">
+<button id="full">전신</button><button id="face">얼굴</button>
+<button id="spin" aria-pressed="false">회전</button>
+<select id="clips" hidden aria-label="동작"></select>
+<button id="play" hidden>재생</button>
+<input id="time" hidden type="range" step=".001" min="0" value="0" aria-label="재생 위치">
+<select id="keys" hidden aria-label="개별 변형 키"></select>
+<button id="save">PNG</button>
+</nav>
+<script id="data" type="application/octet-stream"><!-- MODEL --></script>
+<!-- PLAYER -->
+</html>
