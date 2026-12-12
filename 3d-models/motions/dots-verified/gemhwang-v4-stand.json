@@ -1,0 +1,259 @@
+{
+  "clip": "GemV4_StandBreathe_Loop",
+  "name": "gemhwang-v4-stand.glb",
+  "bytes": 104744,
+  "sha256": "57c9611c5a2dcdf64684974585f1df28af9e639639a61ee8551eca5c19924276",
+  "library_reference": "dots-verified README 640e759c524fcd17e4251fe7a447e3ba89c39e74",
+  "animation_only": true,
+  "seconds": 2.4,
+  "interpolation": "LINEAR",
+  "source": {
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "url": "https://kaylousberg.itch.io/kaykit-character-animations",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "archive": "KayKit-Character-Animations-Free-1.1.zip",
+    "archive_sha256": "65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f",
+    "member": "KayKit_Character_Animations_1.1/Animations/gltf/Rig_Medium/Rig_Medium_General.glb",
+    "member_sha256": "5f725c0f745f36078c7238968cd5c04843cbc6260689eb6e7f5e2bbd7ffdd7ad",
+    "clip": "Idle_A",
+    "source_seconds": 1.0666667222976685,
+    "source_license_sha256": "373b159044d1a886ed15f57ca5a7673ba14e2623c460283452705f2056912ed9"
+  },
+  "stance": {
+    "pack": "gemhwang-v4-gestures.glb",
+    "pack_sha256": "f122b056ff13fe61a96d34eaecdae4441390eb703ef8d23946905e0f41888661",
+    "clip": "GemV4_Disagree_Loop",
+    "pose": 0,
+    "source": "Quaternius / UAL2 Standard: Idle_No_Loop",
+    "url": "https://quaternius.itch.io/universal-animation-library-2",
+    "license": "CC0-1.0"
+  },
+  "changes": "Whole KayKit Idle_A weighted world orientation differences for torso and arms on the dots-verified stand anchor. Uniformly slowed to 2.4 seconds, periodic smoothing, rigid upper-chest to head relation, feet locked. First and last raw values exactly match each of the 54 stand anchor channels.",
+  "gltf_errors_warnings": [
+    0,
+    0
+  ],
+  "checks": {
+    "toon": {
+      "target_sha256": "15d91a8e3d8b42820fc5c6622da8dce4789d067ca4f5df39c33aceb27e043c06",
+      "channels": 54,
+      "animated_nonconstant_channels": 9,
+      "key_count": 73,
+      "tested_key_and_midpoints": 145,
+      "sole_min_max_mm": [
+        8.41886516011502e-06,
+        8.643237766606878e-05
+      ],
+      "registered_pairs": [
+        "skirt PBR : stockings PBR",
+        "skirt PBR : White modesty liner / opaque cotton",
+        "skirt PBR : hand",
+        "skirt PBR : sleeve",
+        "hand : stockings PBR",
+        "hand : shirt_torso",
+        "hand : bow PBR",
+        "hand : suspenders PBR",
+        "hand : Face",
+        "hand : hair PBR",
+        "sleeve : shirt_torso",
+        "sleeve : bow PBR",
+        "sleeve : suspenders PBR",
+        "skirt PBR : stockings__outline",
+        "skirt PBR : Body__exposed__outline",
+        "skirt PBR : shirt_sleeve_ink",
+        "skirt__outline : stockings__outline",
+        "skirt__outline : stockings PBR",
+        "skirt__outline : White modesty liner / opaque cotton",
+        "skirt__outline : hand",
+        "skirt__outline : sleeve",
+        "skirt__outline : Body__exposed__outline",
+        "skirt__outline : shirt_sleeve_ink",
+        "hand : hair__outline",
+        "hand : Face__outline",
+        "sleeve : hair__outline",
+        "sleeve : Face__outline",
+        "hand_ink : hair__outline",
+        "hand_ink : Face__outline",
+        "shirt_sleeve_ink : hair__outline",
+        "shirt_sleeve_ink : Face__outline",
+        "hand_ink : hair PBR",
+        "hand_ink : Face",
+        "shirt_sleeve_ink : hair PBR",
+        "shirt_sleeve_ink : Face",
+        "sleeve : Face",
+        "sleeve : hair PBR",
+        "sleeve : stockings PBR",
+        "hand : torso",
+        "hand : White modesty liner / opaque cotton",
+        "sleeve : White modesty liner / opaque cotton"
+      ],
+      "nonzero_registered_pairs": {},
+      "max_foot_or_toe_bbox_mm": 0.0,
+      "pose_displacement_bbox_mm": {
+        "J_Bip_C_UpperChest": 6.6116,
+        "J_Bip_C_Head": 9.0058,
+        "J_Bip_L_Hand": 7.6746,
+        "J_Bip_R_Hand": 7.3826
+      },
+      "max_step_at_60fps_deg": 0.038985185752830005,
+      "loop_seam_max_abs": 0.0,
+      "start_end_match_neutral_channels_bitwise": true,
+      "collar_hair_existing": {
+        "shirt PBR / hair PBR": {
+          "start_contact_faces": 47,
+          "sample_count": 13,
+          "max_new_contact_faces": 0
+        },
+        "shirt PBR / hair__outline": {
+          "start_contact_faces": 42,
+          "sample_count": 13,
+          "max_new_contact_faces": 0
+        },
+        "shirt__outline / hair PBR": {
+          "start_contact_faces": 43,
+          "sample_count": 13,
+          "max_new_contact_faces": 0
+        },
+        "shirt__outline / hair__outline": {
+          "start_contact_faces": 46,
+          "sample_count": 13,
+          "max_new_contact_faces": 0
+        }
+      },
+      "three": {
+        "revision": "187",
+        "matched_track_count": 54,
+        "hold_pose_all_channels_exact": true,
+        "scenario": "Regular stand neutral -> loop x2 -> neutral. 0.35 s blends; no seat, no secondary physics; bitmap decoding stubbed.",
+        "samples": 312,
+        "fps": 60,
+        "foot_drift_mm": 2.9545245201357394e-06,
+        "head_delta_mm": 9.005789182362836,
+        "head_max_step_mm": 0.2327524544533096,
+        "end_head_delta_mm": 0
+      },
+      "anchor_comparison": [
+        {
+          "name": "Idle_Loop",
+          "samples": 151,
+          "ankle_toe_max_displacement_bbox_mm": 7.058154293432702,
+          "ankle_first_delta_mm": [
+            52.30021302618628,
+            177.79252317254316
+          ],
+          "sole_height_range_mm": [
+            -27.76808932364066,
+            -21.727433397889932
+          ]
+        },
+        {
+          "name": "GemV4_StandBreathe_Loop",
+          "samples": 145,
+          "ankle_toe_max_displacement_bbox_mm": 0.0,
+          "ankle_first_delta_mm": [
+            1.6711069443220838e-13,
+            1.0103182026100663e-13
+          ],
+          "sole_height_range_mm": [
+            8.41886516011502e-06,
+            8.643237766606878e-05
+          ]
+        }
+      ]
+    },
+    "pbr": {
+      "target_sha256": "69c046da508347ef8ad036854709039f8cc043c49301feddd3d7579386118b82",
+      "channels": 54,
+      "animated_nonconstant_channels": 9,
+      "key_count": 73,
+      "tested_key_and_midpoints": 145,
+      "sole_min_max_mm": [
+        8.41886516011502e-06,
+        8.643237766606878e-05
+      ],
+      "registered_pairs": [
+        "skirt PBR : stockings PBR",
+        "skirt PBR : White modesty liner / opaque cotton",
+        "skirt PBR : hand",
+        "skirt PBR : sleeve",
+        "hand : stockings PBR",
+        "hand : shirt_torso",
+        "hand : bow PBR",
+        "hand : suspenders PBR",
+        "hand : Face",
+        "hand : hair PBR",
+        "sleeve : shirt_torso",
+        "sleeve : bow PBR",
+        "sleeve : suspenders PBR",
+        "sleeve : Face",
+        "sleeve : hair PBR",
+        "sleeve : stockings PBR",
+        "hand : torso",
+        "hand : White modesty liner / opaque cotton",
+        "sleeve : White modesty liner / opaque cotton"
+      ],
+      "nonzero_registered_pairs": {},
+      "max_foot_or_toe_bbox_mm": 0.0,
+      "pose_displacement_bbox_mm": {
+        "J_Bip_C_UpperChest": 6.6116,
+        "J_Bip_C_Head": 9.0058,
+        "J_Bip_L_Hand": 7.6746,
+        "J_Bip_R_Hand": 7.3826
+      },
+      "max_step_at_60fps_deg": 0.038985185752830005,
+      "loop_seam_max_abs": 0.0,
+      "start_end_match_neutral_channels_bitwise": true,
+      "collar_hair_existing": {
+        "shirt PBR / hair PBR": {
+          "start_contact_faces": 47,
+          "sample_count": 13,
+          "max_new_contact_faces": 0
+        }
+      },
+      "three": {
+        "revision": "187",
+        "matched_track_count": 54,
+        "hold_pose_all_channels_exact": true,
+        "scenario": "Regular stand neutral -> loop x2 -> neutral. 0.35 s blends; no seat, no secondary physics; bitmap decoding stubbed.",
+        "samples": 312,
+        "fps": 60,
+        "foot_drift_mm": 2.9545245201357394e-06,
+        "head_delta_mm": 9.005789182362836,
+        "head_max_step_mm": 0.2327524544533096,
+        "end_head_delta_mm": 0
+      },
+      "anchor_comparison": [
+        {
+          "name": "Idle_Loop",
+          "samples": 151,
+          "ankle_toe_max_displacement_bbox_mm": 7.058154293432702,
+          "ankle_first_delta_mm": [
+            52.30021302618628,
+            177.79252317254316
+          ],
+          "sole_height_range_mm": [
+            -27.76808932364066,
+            -21.727433397889932
+          ]
+        },
+        {
+          "name": "GemV4_StandBreathe_Loop",
+          "samples": 145,
+          "ankle_toe_max_displacement_bbox_mm": 0.0,
+          "ankle_first_delta_mm": [
+            1.6711069443220838e-13,
+            1.0103182026100663e-13
+          ],
+          "sole_height_range_mm": [
+            8.41886516011502e-06,
+            8.643237766606878e-05
+          ]
+        }
+      ]
+    }
+  },
+  "limits": "The registered sleeve area is limited to lateral arm vertices, bind |x| > 150 mm; existing collar and hair overlaps tracked separately on 13 sample frames. No engine physics, face tracks, prop or arbitrary transition QA. No lower-body reset from seated postures.",
+  "comparison_scope": "Model-local, both clips played from first key. Idle_Loop from ../../gemhwang/original/gemhwang-motions.glb is a different stand pose, not a failure of that clip. Ankle order L,R.",
+  "comparison_pack_sha256": "09601a01b46610099d7fc41ae785d14a4bf8667cbefa0f13cfa85a2e8fcea28f"
+}
