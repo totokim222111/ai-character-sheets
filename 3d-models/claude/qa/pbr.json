@@ -1,0 +1,488 @@
+{
+  "file": "claude-pbr_dots_polished.glb",
+  "sha256": "29627e89ab99d32a020d1d9e1f56a6115f357e61b0654619afd88875825be5ba",
+  "details": {
+    "triangles": 249996,
+    "vertices": 167450,
+    "invalidWeights": 0,
+    "degenerate": 0,
+    "primitives": 39,
+    "bounds": [
+      [
+        -0.4117824529932837,
+        8.316613875526484e-09,
+        -0.2794690628297246
+      ],
+      [
+        0.4060984924980526,
+        1.787834360696405,
+        0.18122592194177065
+      ]
+    ],
+    "heightM": 1.787834352379791,
+    "joints": 253,
+    "images": 18,
+    "morphs": [
+      "angry",
+      "fun",
+      "joy",
+      "sorrow",
+      "surprise",
+      "blink",
+      "blink_l",
+      "blink_r",
+      "aa",
+      "ih",
+      "ou",
+      "ee",
+      "oh",
+      "browUpLeft",
+      "browUpRight",
+      "browDownLeft",
+      "browDownRight",
+      "browWorry",
+      "eyeWide",
+      "eyeSquint",
+      "eyeHappy",
+      "mouthSmileLeft",
+      "mouthSmileRight",
+      "mouthFrown",
+      "mouthLaugh",
+      "mouthTense",
+      "mouthSmall"
+    ]
+  },
+  "clips": {
+    "folio": {
+      "samples": 301,
+      "testedFrames": 301,
+      "jointDelta": 1.0251127362248535e-07,
+      "shapeDelta": 2.952299649194856e-08,
+      "loopMaxDelta": 0.0,
+      "iris": {
+        "samples": 301,
+        "open": 276,
+        "fullyClosed": 6,
+        "minIrisAreaPx": [
+          435,
+          474
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 1.6998847263302836,
+      "highestSoleMm": 1.700029193161397,
+      "crossings": {}
+    },
+    "idle": {
+      "samples": 301,
+      "testedFrames": 301,
+      "jointDelta": 1.0899558112315022e-07,
+      "shapeDelta": 8.67934468740117e-09,
+      "loopMaxDelta": 0.0,
+      "iris": {
+        "samples": 301,
+        "open": 279,
+        "fullyClosed": 2,
+        "minIrisAreaPx": [
+          487,
+          505
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 1.6998847263302836,
+      "highestSoleMm": 1.700029193161397,
+      "crossings": {}
+    },
+    "walk": {
+      "samples": 81,
+      "testedFrames": 81,
+      "jointDelta": 8.71955101455768e-08,
+      "shapeDelta": 0.0,
+      "loopMaxDelta": 0.0,
+      "iris": {
+        "samples": 81,
+        "open": 81,
+        "fullyClosed": 0,
+        "minIrisAreaPx": [
+          546,
+          521
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 0.8934070696055909,
+      "highestSoleMm": 6.737751502297586,
+      "crossings": {}
+    },
+    "run": {
+      "samples": 79,
+      "testedFrames": 79,
+      "jointDelta": 1.47770033653849e-07,
+      "shapeDelta": 2.622604367008563e-08,
+      "loopMaxDelta": 0.0,
+      "iris": {
+        "samples": 79,
+        "open": 79,
+        "fullyClosed": 0,
+        "minIrisAreaPx": [
+          491,
+          498
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 1.0002873693214527,
+      "highestSoleMm": 97.56367256981474,
+      "crossings": {}
+    },
+    "sprint": {
+      "samples": 241,
+      "testedFrames": 241,
+      "jointDelta": 1.4859090943786235e-07,
+      "shapeDelta": 2.6226043781107933e-08,
+      "loopMaxDelta": 0.0,
+      "iris": {
+        "samples": 241,
+        "open": 241,
+        "fullyClosed": 0,
+        "minIrisAreaPx": [
+          506,
+          480
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 0.7359858814939186,
+      "highestSoleMm": 142.4164666586424,
+      "crossings": {}
+    },
+    "leap": {
+      "samples": 243,
+      "testedFrames": 243,
+      "jointDelta": 1.4364159378610353e-07,
+      "shapeDelta": 2.622604367008563e-08,
+      "iris": {
+        "samples": 243,
+        "open": 223,
+        "fullyClosed": 3,
+        "minIrisAreaPx": [
+          451,
+          475
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 0.26864466422002464,
+      "highestSoleMm": 538.1886920492798,
+      "crossings": {}
+    },
+    "crouch": {
+      "samples": 177,
+      "testedFrames": 177,
+      "jointDelta": 1.262197349138905e-07,
+      "shapeDelta": 1.4305114759416426e-08,
+      "loopMaxDelta": 0.0,
+      "iris": {
+        "samples": 177,
+        "open": 166,
+        "fullyClosed": 1,
+        "minIrisAreaPx": [
+          475,
+          470
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 1.6999151936890748,
+      "highestSoleMm": 1.700054753435494,
+      "crossings": {}
+    },
+    "low": {
+      "samples": 121,
+      "testedFrames": 121,
+      "jointDelta": 1.0542672701507882e-07,
+      "shapeDelta": 1.4305114759416426e-08,
+      "loopMaxDelta": 0.0,
+      "iris": {
+        "samples": 121,
+        "open": 121,
+        "fullyClosed": 0,
+        "minIrisAreaPx": [
+          476,
+          472
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 0.5532039781012635,
+      "highestSoleMm": 3.017143548542636,
+      "crossings": {}
+    },
+    "sit": {
+      "samples": 101,
+      "testedFrames": 101,
+      "jointDelta": 1.4601328465757568e-07,
+      "shapeDelta": 8.679342244910515e-09,
+      "loopMaxDelta": 0.0,
+      "iris": {
+        "samples": 101,
+        "open": 90,
+        "fullyClosed": 1,
+        "minIrisAreaPx": [
+          539,
+          505
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 1.6999691857532435,
+      "highestSoleMm": 1.6999691857532435,
+      "crossings": {}
+    },
+    "sitdown": {
+      "samples": 79,
+      "testedFrames": 79,
+      "jointDelta": 1.746257737647583e-07,
+      "shapeDelta": 1.4097841449789428e-08,
+      "iris": {
+        "samples": 79,
+        "open": 68,
+        "fullyClosed": 1,
+        "minIrisAreaPx": [
+          536,
+          467
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 1.4150596739309074,
+      "highestSoleMm": 1.7000322554032408,
+      "crossings": {}
+    },
+    "standup": {
+      "samples": 63,
+      "testedFrames": 63,
+      "jointDelta": 1.368009167335149e-07,
+      "shapeDelta": 1.3733833570395149e-08,
+      "iris": {
+        "samples": 63,
+        "open": 52,
+        "fullyClosed": 1,
+        "minIrisAreaPx": [
+          537,
+          467
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 1.1217808175946362,
+      "highestSoleMm": 1.7000273066224043,
+      "crossings": {}
+    },
+    "seattalk": {
+      "samples": 177,
+      "testedFrames": 177,
+      "jointDelta": 1.8815332682164954e-07,
+      "shapeDelta": 2.8610229518832853e-08,
+      "loopMaxDelta": 0.0,
+      "iris": {
+        "samples": 177,
+        "open": 166,
+        "fullyClosed": 1,
+        "minIrisAreaPx": [
+          532,
+          512
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 1.6999463556580818,
+      "highestSoleMm": 1.7000382609733238,
+      "crossings": {}
+    },
+    "talk": {
+      "samples": 177,
+      "testedFrames": 177,
+      "jointDelta": 1.2249475178638392e-07,
+      "shapeDelta": 2.8610229518832853e-08,
+      "loopMaxDelta": 0.0,
+      "iris": {
+        "samples": 177,
+        "open": 166,
+        "fullyClosed": 1,
+        "minIrisAreaPx": [
+          533,
+          508
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 1.6986410199362096,
+      "highestSoleMm": 1.700027557822996,
+      "crossings": {}
+    },
+    "dance": {
+      "samples": 61,
+      "testedFrames": 61,
+      "jointDelta": 1.9239597559561616e-07,
+      "shapeDelta": 2.908706675519568e-08,
+      "loopMaxDelta": 0.0,
+      "iris": {
+        "samples": 61,
+        "open": 30,
+        "fullyClosed": 9,
+        "minIrisAreaPx": [
+          492,
+          471
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 0.7588545526881901,
+      "highestSoleMm": 1.7049543462669645,
+      "crossings": {}
+    },
+    "interact": {
+      "samples": 121,
+      "testedFrames": 121,
+      "jointDelta": 1.8533975398860036e-07,
+      "shapeDelta": 1.4305114759416426e-08,
+      "iris": {
+        "samples": 121,
+        "open": 110,
+        "fullyClosed": 1,
+        "minIrisAreaPx": [
+          522,
+          537
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 1.6948010431343894,
+      "highestSoleMm": 1.7000287344443623,
+      "crossings": {}
+    },
+    "cast": {
+      "samples": 127,
+      "testedFrames": 127,
+      "jointDelta": 2.389107410932789e-07,
+      "shapeDelta": 2.9668516643432952e-08,
+      "loopMaxDelta": 0.0,
+      "iris": {
+        "samples": 127,
+        "open": 127,
+        "fullyClosed": 0,
+        "minIrisAreaPx": [
+          548,
+          543
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 1.6997365915533187,
+      "highestSoleMm": 1.7000270744951165,
+      "crossings": {}
+    },
+    "nod": {
+      "samples": 151,
+      "testedFrames": 151,
+      "jointDelta": 1.4880739995781767e-07,
+      "shapeDelta": 2.8610229518832853e-08,
+      "iris": {
+        "samples": 151,
+        "open": 123,
+        "fullyClosed": 10,
+        "minIrisAreaPx": [
+          473,
+          474
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 1.5813271200195433,
+      "highestSoleMm": 1.7000300567170736,
+      "crossings": {}
+    },
+    "distance": {
+      "samples": 1801,
+      "testedFrames": 1801,
+      "jointDelta": 1.7761001441796154e-07,
+      "shapeDelta": 2.7190837692536718e-08,
+      "iris": {
+        "samples": 1801,
+        "open": 1681,
+        "fullyClosed": 18,
+        "minIrisAreaPx": [
+          440,
+          392
+        ],
+        "maxLeakPx": [
+          0,
+          0
+        ],
+        "blankOpen": []
+      },
+      "floorMinMm": 0.2289934820312034,
+      "highestSoleMm": 538.532069912459,
+      "crossings": {}
+    }
+  },
+  "totals": {
+    "frames": 4402,
+    "sampled": 4402,
+    "hits": 0
+  }
+}

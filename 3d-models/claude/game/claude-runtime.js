@@ -1,0 +1,150 @@
+/**
+ * Claude / Three.js — additive controls on the shipped, baked animation.
+ * const extras = createClaudeRig(THREE, gltf.scene)
+ * Each tick: extras.restore(); mixer.update(dt); extras.apply(dt,{wind:0.45})
+ * Close the layer with restore() before changing clips, blending or changing scale.
+ * Dimensions in metres. The spring overlay does not replace the offline cloth solver.
+ */
+export function createClaudeRig(T,root) {
+ const lookup=n=>root.getObjectByName(n)
+ const layers=[],face=[],parts=[],eyes=[],spectacles=[]
+ const V=()=>new T.Vector3(),Q=()=>new T.Quaternion()
+ const local=(obj)=>{const a={obj,base:Q(),position:V()};layers.push(a);return a}
+ const chains=[],petals=[],drops=[],locks=[],head=lookup('J_Bip_C_Head'),hips=lookup('J_Bip_C_Hips')
+ if(!head||!hips)throw Error('Claude skeleton not found')
+ root.updateMatrixWorld(true)
+ const pOf=o=>o.getWorldPosition(V())
+ for(const s of ['L','R']){
+   eyes.push(local(lookup('J_Adj_'+s+'_FaceEye')))
+   drops.push(local(lookup('Drop_'+s+'_1')))
+ }
+ for(const id of ['B180','L152','R152','L124','R124','L96','R96']){
+   const rows=[2,3,4].map(k=>local(lookup('Sway_Hair_'+id+'_'+k)))
+   const tip=lookup('Sway_Hair_'+id+'_end')
+   chains.push({rows,tip,phase:id[0]==='B'?0:Number(id.slice(1))*.011*(id[0]==='L'?1:-1)})
+ }
+ for(const s of ['L','R'])locks.push(local(lookup('Sway_Hair_'+s+'42_4')))
+ for(let i=0;i<24;i++){
+    const stem=lookup('J_Sec_Skirt_'+String(i).padStart(2,'0')+'_4')
+    const rel=pOf(stem).sub(pOf(hips))
+    petals.push({...local(stem),angle:Math.atan2(rel.x,rel.z)})
+ }
+ root.traverse(o=>{
+  if(!o.isMesh)return
+  const m=o.morphTargetDictionary
+  if(m&&m.blink!==undefined)face.push(o)
+  if(m&&['waistIn','waistOut','hipWidth','legWidth','armWidth','torsoShape'].some(k=>k in m))parts.push(o)
+  if(['Glasses gold','Tortoiseshell','Optical glass'].includes(o.material.name))spectacles.push(o)
+ })
+ const capsules=[]
+ for(const s of ['L','R']){
+  const b=n=>lookup('J_Bip_'+s+'_'+n)
+  capsules.push([b('Hand'),b('Middle3'),.086],[b('Hand'),b('Index3'),.074],[b('UpperLeg'),b('LowerLeg'),.103],[b('UpperArm'),b('LowerArm'),.087],[b('LowerArm'),b('Hand'),.076])
+ }
+ capsules.push([hips,lookup('J_Bip_C_UpperChest'),.154])
+ const clamp=T.MathUtils.clamp
+ let time=0,amp=0,speed=0,changed=false
+ const beforeFace=face.map(o=>new Float32Array(o.morphTargetInfluences.length))
+ function restore(){
+   if(!changed)return
+   for(const a of layers){a.obj.quaternion.copy(a.base);a.obj.position.copy(a.position)}
+   face.forEach((o,i)=>{for(let j=0;j<beforeFace[i].length;j++)o.morphTargetInfluences[j]=beforeFace[i][j]})
+   changed=false
+ }
+ function reset(){restore();time=amp=speed=0}
+ function setFit(values={}){
+  for(const o of parts)for(const [k,i]of Object.entries(o.morphTargetDictionary)){
+    o.morphTargetInfluences[i]=clamp(Number(values[k])||0,0,1)
+  }
+ }
+ const a0=V(),a1=V(),a2=V(),a3=V(),inv=Q(),rot=Q()
+ function outside(p,abrs,margin) {
+    let depth=1
+    for(const [a,b,r]of abrs){
+       const l=a0.subVectors(b,a),d=a1.subVectors(p,a)
+       const proj=clamp(d.dot(l)/Math.max(l.lengthSq(),1e-8),0,1)
+       depth=Math.min(depth,d.addScaledVector(l,-proj).length()-r-margin)
+    }
+    return depth
+ }
+ // Limit the extra motion only. Preserve the original skin solution in close-fitting poses.
+ function safeOffset(sample,delta,abrs,margin) {
+   const limit=Math.min(0,outside(sample,abrs,margin))
+   for(let it=0;it<6;it++){
+      const next=outside(a3.copy(sample).add(delta),abrs,margin)
+      if(next>=limit-.00002)return delta
+      delta.multiplyScalar(.5)
+   }
+   return delta.setScalar(0)
+ }
+ function displace(a,world) {
+   a.obj.parent.getWorldQuaternion(inv).invert()
+   a.obj.position.add(world.applyQuaternion(inv))
+ }
+ function apply(dt=0,opts={}){
+   if(changed)restore()
+   for(const a of layers){a.base.copy(a.obj.quaternion);a.position.copy(a.obj.position)}
+   face.forEach((o,i)=>beforeFace[i].set(o.morphTargetInfluences))
+   changed=true
+   const strength=clamp(Number(opts.wind)||0,-1,1)
+   dt=clamp(dt,0,.1)
+   time+=dt
+   for(let t=dt;t>1e-9;t-=1/150){
+     const h=Math.min(t,1/150)
+     speed+=h*(91*(strength-amp)-16*speed)
+     amp+=h*speed
+   }
+   if(opts.expression&&opts.expression!=='auto'){
+     for(const o of face){
+       const i=o.morphTargetDictionary[opts.expression]
+       o.morphTargetInfluences.fill(0)
+       if(i!==undefined)o.morphTargetInfluences[i]=clamp(opts.amount??1,0,1)
+     }
+   }
+   if(opts.gazeX||opts.gazeY){
+     const x=clamp(opts.gazeX||0,-1,1)*.094,y=clamp(opts.gazeY||0,-1,1)*.047
+     for(const e of eyes){
+       e.obj.quaternion.copy(e.base).multiply(rot.setFromEuler(new T.Euler(-y,x,0,'YXZ')))
+     }
+   }
+   if(opts.glasses!==undefined)for(const o of spectacles)o.visible=opts.glasses
+   if(Math.abs(amp)>.00008){
+      root.updateMatrixWorld(true)
+      const space=root.getWorldQuaternion(Q())
+      const abrs=capsules.map(([a,b,r])=>[pOf(a),pOf(b),r])
+      // Yield to the authored collision solution as the torso folds into a landing.
+      const torso=pOf(head).sub(pOf(hips)).normalize()
+      const liftAxis=V().set(0,1,0).applyQuaternion(space)
+      const upright=T.MathUtils.smoothstep(torso.dot(liftAxis),.909,.984)
+      const muted=clamp(opts.attenuation??1,0,1)*upright
+      const gust=muted*amp*(.71+.18*Math.sin(time*2.69)+.093*Math.sin(time*5.03+.68))
+      for(const chain of chains){
+        const f=gust*(.89+.1*Math.sin(3.71*time+chain.phase))
+        const desired=a2.set(.076*f,.012*Math.abs(f),-.049*Math.abs(f)).applyQuaternion(space)
+        const tip=pOf(chain.tip)
+        safeOffset(tip,desired,abrs,.039)
+        const ratios=[.122,.304,.574]
+        for(let j=0;j<3;j++)displace(chain.rows[j],a3.copy(desired).multiplyScalar(ratios[j]))
+      }
+      for(const petal of petals) {
+        const th=petal.angle
+        const here=pOf(petal.obj)
+        const clearance=Math.min(...abrs.filter(z=>z[2]===.086).map(([w,v])=>here.distanceTo(v)))
+        const free=clamp((clearance-.116)/.112,0,1)
+        const lift=free*.0084*Math.abs(gust)*(.55+.45*Math.sin(3.2*time+th*2.))
+        const spread=lift*(.9+.64*Math.sin(th)*Math.sign(gust))
+        const delta=a2.set(Math.sin(th)*spread,lift*.77,Math.cos(th)*spread).applyQuaternion(space)
+        safeOffset(here,delta,abrs,.022)
+        displace(petal,delta)
+      }
+      for(const e of drops)e.obj.rotateZ(.058*gust)
+      for(const e of locks){
+        const target=a2.set(gust*.007,.003*Math.abs(gust),.008*Math.abs(gust)).applyQuaternion(space)
+        safeOffset(pOf(e.obj),target,abrs,.021)
+        displace(e,target)
+      }
+   }
+   root.updateMatrixWorld(true)
+ }
+ return {apply,restore,reset,setFit,head,hips,parts,face,eyes,spectacles}
+}
