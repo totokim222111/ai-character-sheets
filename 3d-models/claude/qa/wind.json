@@ -2,109 +2,109 @@
   "folio": {
     "samples": 302,
     "hipsAndBodyDelta": 6.151137665888484e-08,
-    "maxTipM": 0.08849462974624461,
+    "maxTipM": 0.08849463495140913,
     "crossings": {}
   },
   "idle": {
     "samples": 302,
     "hipsAndBodyDelta": 6.58301259059968e-08,
-    "maxTipM": 0.08849463006633441,
+    "maxTipM": 0.08849463501619133,
     "crossings": {}
   },
   "walk": {
     "samples": 82,
     "hipsAndBodyDelta": 3.913263691215918e-07,
-    "maxTipM": 0.0655634794296889,
+    "maxTipM": 0.0655634772489182,
     "crossings": {}
   },
   "run": {
     "samples": 80,
     "hipsAndBodyDelta": 1.1199091008440298e-06,
-    "maxTipM": 0.05363837844607878,
+    "maxTipM": 0.0536383727730724,
     "crossings": {}
   },
   "sprint": {
     "samples": 242,
     "hipsAndBodyDelta": 5.880332719365722e-07,
-    "maxTipM": 0.021483550142091978,
+    "maxTipM": 0.02148353523931463,
     "crossings": {}
   },
   "leap": {
     "samples": 244,
-    "hipsAndBodyDelta": 1.2635170907673854e-06,
-    "maxTipM": 0.07103275956540912,
+    "hipsAndBodyDelta": 1.2701482488171323e-06,
+    "maxTipM": 0.07103275259702777,
     "crossings": {}
   },
   "crouch": {
     "samples": 178,
     "hipsAndBodyDelta": 9.17430694191701e-08,
-    "maxTipM": 0.055204575977101086,
+    "maxTipM": 0.0552045827673618,
     "crossings": {}
   },
   "low": {
     "samples": 122,
     "hipsAndBodyDelta": 2.4462013681336714e-07,
-    "maxTipM": 0.05753608827581777,
+    "maxTipM": 0.05753608848195755,
     "crossings": {}
   },
   "sit": {
     "samples": 102,
     "hipsAndBodyDelta": 5.978569639353282e-08,
-    "maxTipM": 0.08492504897142424,
+    "maxTipM": 0.08492504487752353,
     "crossings": {}
   },
   "sitdown": {
     "samples": 80,
     "hipsAndBodyDelta": 3.766719753857742e-07,
-    "maxTipM": 0.06543206024024527,
+    "maxTipM": 0.06543206823775372,
     "crossings": {}
   },
   "standup": {
     "samples": 64,
     "hipsAndBodyDelta": 4.591922149466132e-07,
-    "maxTipM": 0.06543206505458433,
+    "maxTipM": 0.06543205484220806,
     "crossings": {}
   },
   "seattalk": {
     "samples": 178,
     "hipsAndBodyDelta": 2.085615976865629e-07,
-    "maxTipM": 0.08492506140344329,
+    "maxTipM": 0.08492504428626621,
     "crossings": {}
   },
   "talk": {
     "samples": 178,
     "hipsAndBodyDelta": 1.949059735273373e-07,
-    "maxTipM": 0.0849250595862074,
+    "maxTipM": 0.08492505883974531,
     "crossings": {}
   },
   "dance": {
     "samples": 62,
     "hipsAndBodyDelta": 2.513974838580513e-07,
-    "maxTipM": 0.06543206074136915,
+    "maxTipM": 0.06543205218350612,
     "crossings": {}
   },
   "interact": {
     "samples": 122,
     "hipsAndBodyDelta": 2.445614623453052e-07,
-    "maxTipM": 0.08492505167666788,
+    "maxTipM": 0.08492505475851102,
     "crossings": {}
   },
   "cast": {
     "samples": 128,
     "hipsAndBodyDelta": 7.058664830417172e-08,
-    "maxTipM": 0.08492504746824518,
+    "maxTipM": 0.08492505825656763,
     "crossings": {}
   },
   "nod": {
     "samples": 152,
     "hipsAndBodyDelta": 2.898566320297391e-07,
-    "maxTipM": 0.08492504912501056,
+    "maxTipM": 0.08492505637770043,
     "crossings": {}
   },
   "distance": {
     "samples": 1802,
-    "hipsAndBodyDelta": 1.1304491709662745e-05,
-    "maxTipM": 0.08189868942556858,
+    "hipsAndBodyDelta": 1.1249472781971193e-05,
+    "maxTipM": 0.08189866477654098,
     "crossings": {}
   }
 }
