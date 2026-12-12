@@ -1,9 +1,9 @@
 {
   "file": "claude-pbr_dots_polished.glb",
-  "sha256": "3d1a3400f4dd8f56ca26574c077eea889eaffa96dba4381ede5529cadb904582",
+  "sha256": "ccd699d0c8d369c512abe35ff5ff25c97e6e6c9ef524349feded283f1a372057",
   "details": {
-    "triangles": 251522,
-    "vertices": 170289,
+    "triangles": 274622,
+    "vertices": 169431,
     "invalidWeights": 0,
     "degenerate": 0,
     "primitives": 40,
@@ -11,7 +11,7 @@
       [
         -0.4117824529932837,
         8.316613875526484e-09,
-        -0.2709130357715656
+        -0.3828078949997294
       ],
       [
         0.4060984924980526,
@@ -21,7 +21,7 @@
     ],
     "heightM": 1.787834352379791,
     "joints": 253,
-    "images": 22,
+    "images": 23,
     "morphs": [
       "angry",
       "fun",
@@ -365,7 +365,7 @@
     "dance": {
       "samples": 61,
       "testedFrames": 61,
-      "jointDelta": 2.083866566075787e-07,
+      "jointDelta": 1.932938075155377e-07,
       "shapeDelta": 2.908706675519568e-08,
       "loopMaxDelta": 0.0,
       "iris": {
