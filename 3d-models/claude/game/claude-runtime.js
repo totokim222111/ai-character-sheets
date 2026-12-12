@@ -112,6 +112,7 @@ export function createClaudeRig(T,root) {
       root.updateMatrixWorld(true)
       const space=root.getWorldQuaternion(Q())
       const abrs=capsules.map(([a,b,r])=>[pOf(a),pOf(b),r])
+      const arms=abrs.filter(z=>z[2]===.087||z[2]===.076)
       // Yield to the authored collision solution as the torso folds into a landing.
       const torso=pOf(head).sub(pOf(hips)).normalize()
       const liftAxis=V().set(0,1,0).applyQuaternion(space)
@@ -123,7 +124,11 @@ export function createClaudeRig(T,root) {
         const desired=a2.set(.076*f,.012*Math.abs(f),-.049*Math.abs(f)).applyQuaternion(space)
         const tip=pOf(chain.tip)
         safeOffset(tip,desired,abrs,.039)
-        const ratios=[.122,.304,.574]
+        // When the elbow sweeps behind the coat, keep the mid-lengths close
+        // to their baked path. Give the remaining impulse to the free ends.
+        const room=Math.min(...chain.rows.slice(0,2).map(a=>outside(pOf(a.obj),arms,0)))
+        const free=.14+.86*T.MathUtils.smoothstep(room,.012,.102)
+        const ratios=[.122*free,.304*free,1-.426*free]
         for(let j=0;j<3;j++)displace(chain.rows[j],a3.copy(desired).multiplyScalar(ratios[j]))
       }
       for(const petal of petals) {

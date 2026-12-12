@@ -1,17 +1,17 @@
 {
   "file": "claude-game_dots_polished.glb",
-  "sha256": "98155b07111e0401577a9656af540435c21bb96cf92154045ca58802f48f1df7",
+  "sha256": "8b6c3801cc22148c3cbbe8d441736f5077b82c84031c49d662f49f6fb24f49ea",
   "details": {
-    "triangles": 111616,
-    "vertices": 85415,
+    "triangles": 111824,
+    "vertices": 85584,
     "invalidWeights": 0,
     "degenerate": 0,
-    "primitives": 39,
+    "primitives": 40,
     "bounds": [
       [
         -0.4117824529932837,
         8.316613875526484e-09,
-        -0.2794690628297246
+        -0.27091303534700684
       ],
       [
         0.4060984924980526,
@@ -21,7 +21,7 @@
     ],
     "heightM": 1.787787383919296,
     "joints": 253,
-    "images": 18,
+    "images": 21,
     "morphs": [
       "angry",
       "fun",
@@ -56,7 +56,7 @@
     "folio": {
       "samples": 301,
       "testedFrames": 301,
-      "jointDelta": 1.0257662495100073e-07,
+      "jointDelta": 9.939483323895271e-08,
       "shapeDelta": 2.952299649194856e-08,
       "loopMaxDelta": 0.0,
       "iris": {
@@ -152,7 +152,7 @@
     "sprint": {
       "samples": 241,
       "testedFrames": 241,
-      "jointDelta": 1.6110476752650982e-07,
+      "jointDelta": 1.5168525102637886e-07,
       "shapeDelta": 2.6226043781107933e-08,
       "loopMaxDelta": 0.0,
       "iris": {
@@ -176,7 +176,7 @@
     "leap": {
       "samples": 243,
       "testedFrames": 243,
-      "jointDelta": 1.669895531020149e-07,
+      "jointDelta": 1.4245725279971033e-07,
       "shapeDelta": 2.622604367008563e-08,
       "iris": {
         "samples": 243,
@@ -436,7 +436,7 @@
     "nod": {
       "samples": 151,
       "testedFrames": 151,
-      "jointDelta": 1.685923335242867e-07,
+      "jointDelta": 1.5601414558863436e-07,
       "shapeDelta": 2.8610229518832853e-08,
       "iris": {
         "samples": 151,
@@ -459,7 +459,7 @@
     "distance": {
       "samples": 1801,
       "testedFrames": 1801,
-      "jointDelta": 1.4379897646243922e-07,
+      "jointDelta": 1.5487636186722886e-07,
       "shapeDelta": 2.7190837692536718e-08,
       "iris": {
         "samples": 1801,
