@@ -1,0 +1,368 @@
+{
+  "schema": "dots.gemhwang-motion-library.v1",
+  "asset": {
+    "file": "gemhwang-v4-gestures.glb",
+    "bytes": 262540,
+    "sha256": "f122b056ff13fe61a96d34eaecdae4441390eb703ef8d23946905e0f41888661",
+    "git_blob": "a471029ba525966e582af489c827786dd18528c1",
+    "framerate": 30,
+    "animation_only": true,
+    "root_motion": false,
+    "loop": true,
+    "binding": "Unique node name (TRS tracks); use on one rig at a time",
+    "mesh_count": 0
+  },
+  "tested_models": {
+    "toon": {
+      "path": "3d-models/gemhwang/original/gemhwang-toon_dots_polished.glb",
+      "sha256": "8889059cf220c64b7e34e63caf9560c9c00aa7238c03499d1fa4066649d1ef7a",
+      "git_blob": "80570461aa46ed463722a0a82aa63d626ed006d9",
+      "matched_rest_nodes": 184,
+      "joints": 183,
+      "native_preserve": [
+        "Sitting_Idle_Loop",
+        "UAL1_Sitting_Enter",
+        "UAL1_Sitting_Idle_Loop",
+        "UAL1_Sitting_Exit"
+      ]
+    },
+    "pbr": {
+      "path": "3d-models/gemhwang/original/gemhwang-pbr_dots_polished.glb",
+      "sha256": "ba9ed5608db5568586cd102df728416a7dd5594b32b17147fc4a4d97af7e4f83",
+      "git_blob": "8b23bf4e49ff1bd14aec69b1d7027030dd3ce023",
+      "matched_rest_nodes": 184,
+      "joints": 183,
+      "native_preserve": [
+        "Sitting_Idle_Loop",
+        "UAL1_Sitting_Enter",
+        "UAL1_Sitting_Idle_Loop",
+        "UAL1_Sitting_Exit"
+      ]
+    }
+  },
+  "source_packs": {
+    "UAL1": {
+      "author": "Quaternius",
+      "source": "https://quaternius.itch.io/universal-animation-library",
+      "license": "CC0-1.0",
+      "archive": "Quaternius-Universal-Animation-Library-Standard.zip",
+      "archive_sha256": "cc73fc4e495b82958207316596317a3f40b9fa38065bde1027937452da537724",
+      "member": "Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb",
+      "member_sha256": "69591853d817488edaa8fd9bf8fc1d821eaeaf789f8627b3cd23b41c4ed67997",
+      "license_member": "Universal Animation Library[Standard]/License.txt",
+      "license_sha256": "6d01f55c6e4c49a2c9963e147e561945ae2c83958c8ca667d90a6bffdbfac061"
+    },
+    "UAL2": {
+      "author": "Quaternius",
+      "source": "https://quaternius.itch.io/universal-animation-library-2",
+      "license": "CC0-1.0",
+      "archive": "Quaternius-Universal-Animation-Library-2-Standard.zip",
+      "archive_sha256": "4008ea208a604773a2b2177d965f0f5d3195498b5bf838c3f5785d68e95f2a68",
+      "member": "Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb",
+      "member_sha256": "8cee20ab1bc55130092447e810e26df22dd2803eccc54f52137a7d54d7ab88a8",
+      "license_member": "Universal Animation Library 2[Standard]/License.txt",
+      "license_sha256": "6d01f55c6e4c49a2c9963e147e561945ae2c83958c8ca667d90a6bffdbfac061"
+    }
+  },
+  "changes": "Rebased CC0 upper-body poses and finger channels to v4. Locked ankles with a two-link leg solve, damped pelvis shift, adjusted arm clearance and right ponytail for two clips, corrected loop endpoints. No external prop or face, skirt-bone, skirt-morph or material channels.",
+  "verification": {
+    "validator": "Khronos glTF Validator 2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "blender": "4.3.2 Cycles; name-remapped clips temporarily joined to each model. Three poses per clip at fractions 0.12 / 0.40 / 0.73, azimuths 0 / -46 / +67 degrees, elevation 4 degrees.",
+    "sample_total": 910,
+    "method": "Linear blend skinning in glTF space. Every key plus temporal midpoint (quaternion slerp, translation lerp); raw baseline: 10 equally distributed key indices per clip, rounded down. BVH segment/triangle intersections between listed regions. Floor measurement: lowest skinned shoe vertices in 31 mm band at bind. Ankle/toe metric: maximum per-joint bounding-box diagonal over clip.",
+    "areas": "Arm/hand: exposed skin faces with any vertex >45% influenced by joints 34–70. Sleeve: same threshold on shirt faces, limited to bind |x| >150 mm at all corners; shirt_torso/torso: all vertices <4% influence from arm joints. Ink aliases use matching outline meshes.",
+    "tested_pairs": {
+      "toon": [
+        "skirt PBR : stockings PBR",
+        "skirt PBR : White modesty liner / opaque cotton",
+        "skirt PBR : hand",
+        "skirt PBR : sleeve",
+        "hand : stockings PBR",
+        "hand : shirt_torso",
+        "hand : bow PBR",
+        "hand : suspenders PBR",
+        "hand : Face",
+        "hand : hair PBR",
+        "sleeve : shirt_torso",
+        "sleeve : bow PBR",
+        "sleeve : suspenders PBR",
+        "skirt PBR : stockings__outline",
+        "skirt PBR : Body__exposed__outline",
+        "skirt PBR : shirt_sleeve_ink",
+        "skirt__outline : stockings__outline",
+        "skirt__outline : stockings PBR",
+        "skirt__outline : White modesty liner / opaque cotton",
+        "skirt__outline : hand",
+        "skirt__outline : sleeve",
+        "skirt__outline : Body__exposed__outline",
+        "skirt__outline : shirt_sleeve_ink",
+        "hand : hair__outline",
+        "hand : Face__outline",
+        "sleeve : hair__outline",
+        "sleeve : Face__outline",
+        "hand_ink : hair__outline",
+        "hand_ink : Face__outline",
+        "shirt_sleeve_ink : hair__outline",
+        "shirt_sleeve_ink : Face__outline",
+        "hand_ink : hair PBR",
+        "hand_ink : Face",
+        "shirt_sleeve_ink : hair PBR",
+        "shirt_sleeve_ink : Face",
+        "sleeve : Face",
+        "sleeve : hair PBR",
+        "sleeve : stockings PBR",
+        "hand : torso",
+        "hand : White modesty liner / opaque cotton",
+        "sleeve : White modesty liner / opaque cotton"
+      ],
+      "pbr": [
+        "skirt PBR : stockings PBR",
+        "skirt PBR : White modesty liner / opaque cotton",
+        "skirt PBR : hand",
+        "skirt PBR : sleeve",
+        "hand : stockings PBR",
+        "hand : shirt_torso",
+        "hand : bow PBR",
+        "hand : suspenders PBR",
+        "hand : Face",
+        "hand : hair PBR",
+        "sleeve : shirt_torso",
+        "sleeve : bow PBR",
+        "sleeve : suspenders PBR",
+        "sleeve : Face",
+        "sleeve : hair PBR",
+        "sleeve : stockings PBR",
+        "hand : torso",
+        "hand : White modesty liner / opaque cotton",
+        "sleeve : White modesty liner / opaque cotton"
+      ]
+    },
+    "limits": "No transition, engine physics, props, self-intersections, exact tangencies or collar seam test. A short dark shirt crease is visible near the armpit in the extended-arm pose.",
+    "duplicate_check": "Clip name, source name after stripping UAL prefixes, and full channel key signature vs references below. Signature is SHA-256 of compact JSON of sorted [node name,path,interpolation,input float32 SHA-256,output float32 SHA-256] lists. No visual similarity threshold.",
+    "references": [
+      {
+        "reference": "b59846bb778849f1c2dd77ebd01e691ca9372f28:3d-models/gemhwang/original/gemhwang-motions.glb",
+        "sha256": "09601a01b46610099d7fc41ae785d14a4bf8667cbefa0f13cfa85a2e8fcea28f",
+        "clips": 7,
+        "name_matches": 0,
+        "source_name_matches": 0,
+        "track_signature_matches": 0
+      },
+      {
+        "reference": "b59846bb778849f1c2dd77ebd01e691ca9372f28:3d-models/gemhwang/v2/gemhwang-v2-seated-native.glb",
+        "sha256": "ab69a79d54da04b748aceef5f1285bd39aa76dc26b9bc5b65ae6a63c7fc75a15",
+        "clips": 7,
+        "name_matches": 0,
+        "source_name_matches": 0,
+        "track_signature_matches": 0
+      },
+      {
+        "reference": "b59846bb778849f1c2dd77ebd01e691ca9372f28:3d-models/gemhwang/v2/gemhwang-v2-seated-ual.glb",
+        "sha256": "ab2b4a8d979d5ef7302201b055c8426fe00b1ba218e601b7d30846d21ed9845c",
+        "clips": 28,
+        "name_matches": 0,
+        "source_name_matches": 0,
+        "track_signature_matches": 0
+      },
+      {
+        "reference": "Common-3D-Motion-Library.zip/retargeted/gemhwang-v4-ual-motion.glb",
+        "sha256": "611f108d4dfce062aa32a70d3d992c26d0140bc655caedfcf4ef0b7991f4d8e7",
+        "clips": 28,
+        "name_matches": 0,
+        "source_name_matches": 0,
+        "track_signature_matches": 0
+      },
+      {
+        "reference": "Common-3D-Motion-Library.zip/retargeted/gemhwang-v4-optional/gemhwang-motions-skirt.glb",
+        "sha256": "592ac612453145a9dcf4dd41f46bbb0e4aa6b9ad9bb2e27a2c5a294e00176c8c",
+        "clips": 7,
+        "name_matches": 0,
+        "source_name_matches": 0,
+        "track_signature_matches": 0
+      },
+      {
+        "reference": "embedded: 3d-models/gemhwang/original/gemhwang-toon_dots_polished.glb",
+        "sha256": "8889059cf220c64b7e34e63caf9560c9c00aa7238c03499d1fa4066649d1ef7a",
+        "clips": 4,
+        "name_matches": 0,
+        "source_name_matches": 0,
+        "track_signature_matches": 0
+      },
+      {
+        "reference": "embedded: 3d-models/gemhwang/original/gemhwang-pbr_dots_polished.glb",
+        "sha256": "ba9ed5608db5568586cd102df728416a7dd5594b32b17147fc4a4d97af7e4f83",
+        "clips": 4,
+        "name_matches": 0,
+        "source_name_matches": 0,
+        "track_signature_matches": 0
+      }
+    ]
+  },
+  "clips": [
+    {
+      "name": "GemV4_Disagree_Loop",
+      "source_pack": "UAL2",
+      "source_clip": "Idle_No_Loop",
+      "seconds": 2.5,
+      "keys_per_track": 76,
+      "target_nodes": 53,
+      "channels": 54,
+      "nonconstant_nodes_eps_1e_4": 19,
+      "extra_hair_track": true,
+      "loop_first_last_bytes_identical": true,
+      "signature_sha256": "bedecc921dd5ed7ee11020c7a23882e11400497d8b46a2ba040c7a87bad42ebe",
+      "qa": {
+        "toon": {
+          "frames": 151,
+          "raw_intersection_frames_10": {
+            "skirt PBR : stockings PBR": 2,
+            "skirt PBR : hand": 10,
+            "hand : stockings PBR": 10,
+            "skirt PBR : stockings__outline": 3,
+            "skirt PBR : Body__exposed__outline": 10,
+            "skirt__outline : stockings__outline": 5,
+            "skirt__outline : stockings PBR": 3,
+            "skirt__outline : hand": 10,
+            "skirt__outline : Body__exposed__outline": 10,
+            "hand : White modesty liner / opaque cotton": 10
+          },
+          "max_rotation_step_deg": 4.180887,
+          "sole_min_max_mm": [
+            -0.011105,
+            0.000551
+          ],
+          "ankles_toes_bbox_diagonal_mm": 0.0114542,
+          "seam_max_abs": 0.0,
+          "post_intersection_frames_any_tested_pair": 0
+        },
+        "pbr": {
+          "frames": 151,
+          "raw_intersection_frames_10": {
+            "skirt PBR : stockings PBR": 2,
+            "skirt PBR : hand": 10,
+            "hand : stockings PBR": 10,
+            "hand : White modesty liner / opaque cotton": 10
+          },
+          "max_rotation_step_deg": 4.180887,
+          "sole_min_max_mm": [
+            -0.011105,
+            0.000551
+          ],
+          "ankles_toes_bbox_diagonal_mm": 0.0114542,
+          "seam_max_abs": 0.0,
+          "post_intersection_frames_any_tested_pair": 0
+        }
+      }
+    },
+    {
+      "name": "GemV4_PhoneTalk_Loop",
+      "source_pack": "UAL2",
+      "source_clip": "Idle_TalkingPhone_Loop",
+      "seconds": 2.933333,
+      "keys_per_track": 89,
+      "target_nodes": 53,
+      "channels": 54,
+      "nonconstant_nodes_eps_1e_4": 28,
+      "extra_hair_track": true,
+      "loop_first_last_bytes_identical": true,
+      "signature_sha256": "0da114c1e69b6223d4174a99a931d8beef36b4d4926ae359c580f258b4445c86",
+      "qa": {
+        "toon": {
+          "frames": 177,
+          "raw_intersection_frames_10": {
+            "hand : hair PBR": 7,
+            "skirt PBR : stockings__outline": 3,
+            "skirt__outline : stockings__outline": 4,
+            "skirt__outline : stockings PBR": 1,
+            "hand : hair__outline": 7,
+            "hand : Face__outline": 1,
+            "sleeve : hair__outline": 10,
+            "hand_ink : hair__outline": 7,
+            "hand_ink : Face__outline": 1,
+            "shirt_sleeve_ink : hair__outline": 10,
+            "hand_ink : hair PBR": 7,
+            "hand_ink : Face": 1,
+            "shirt_sleeve_ink : hair PBR": 10,
+            "sleeve : hair PBR": 10
+          },
+          "max_rotation_step_deg": 5.706985,
+          "sole_min_max_mm": [
+            -0.000413,
+            0.000118
+          ],
+          "ankles_toes_bbox_diagonal_mm": 0.0005388,
+          "seam_max_abs": 0.0,
+          "post_intersection_frames_any_tested_pair": 0
+        },
+        "pbr": {
+          "frames": 177,
+          "raw_intersection_frames_10": {
+            "hand : hair PBR": 7,
+            "sleeve : hair PBR": 10
+          },
+          "max_rotation_step_deg": 5.706985,
+          "sole_min_max_mm": [
+            -0.000413,
+            0.000118
+          ],
+          "ankles_toes_bbox_diagonal_mm": 0.0005388,
+          "seam_max_abs": 0.0,
+          "post_intersection_frames_any_tested_pair": 0
+        }
+      }
+    },
+    {
+      "name": "GemV4_SpellFocus_Loop",
+      "source_pack": "UAL1",
+      "source_clip": "Spell_Simple_Idle_Loop",
+      "seconds": 2.1,
+      "keys_per_track": 64,
+      "target_nodes": 52,
+      "channels": 53,
+      "nonconstant_nodes_eps_1e_4": 19,
+      "extra_hair_track": false,
+      "loop_first_last_bytes_identical": true,
+      "signature_sha256": "1f00c67a34a9d7513d9db41a68b73975ad6f13a6963c210df9e9e0d7cb3c8ce0",
+      "qa": {
+        "toon": {
+          "frames": 127,
+          "raw_intersection_frames_10": {
+            "skirt PBR : stockings PBR": 1,
+            "skirt PBR : hand": 2,
+            "skirt PBR : stockings__outline": 4,
+            "skirt PBR : Body__exposed__outline": 3,
+            "skirt__outline : stockings__outline": 6,
+            "skirt__outline : stockings PBR": 4,
+            "skirt__outline : hand": 3,
+            "skirt__outline : Body__exposed__outline": 3
+          },
+          "max_rotation_step_deg": 0.510549,
+          "sole_min_max_mm": [
+            -0.000117,
+            0.000119
+          ],
+          "ankles_toes_bbox_diagonal_mm": 0.0001682,
+          "seam_max_abs": 0.0,
+          "post_intersection_frames_any_tested_pair": 0
+        },
+        "pbr": {
+          "frames": 127,
+          "raw_intersection_frames_10": {
+            "skirt PBR : stockings PBR": 1,
+            "skirt PBR : hand": 2
+          },
+          "max_rotation_step_deg": 0.510549,
+          "sole_min_max_mm": [
+            -0.000117,
+            0.000119
+          ],
+          "ankles_toes_bbox_diagonal_mm": 0.0001682,
+          "seam_max_abs": 0.0,
+          "post_intersection_frames_any_tested_pair": 0
+        }
+      }
+    }
+  ]
+}
