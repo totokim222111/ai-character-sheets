@@ -128,8 +128,9 @@ export function gemV4ChairWalk(THREE, mixer, avatarClips, gaitClips, hold = 0) {
   settle(THREE, enter, seated, true);
   settle(THREE, exit, seated, false);
   for (const action of [enter, seated, exit]) chairClearance(THREE, action);
-  const bridge = clip(gaitClips,'GemV4_ExitToWalk');
+  const bridge = clip(gaitClips,'GemV4_ExitToWalk').clone();
   const walk = clip(gaitClips,'GemV4_Walk_Loop');
+  chairHandClearance(THREE, [enter, seated, exit, bridge], walk);
   const startBridge = hold + exit.duration;
   const startWalk = startBridge + bridge.duration;
   let active;
@@ -192,6 +193,47 @@ function chairClearance(THREE, clip) {
     for (let i=0;i<track.times.length;i++) {
       const [,out,up] = weights(track.times[i]/clip.duration);
       for (let k=0;k<3;k++) track.values[3*i+k] += out*vec[k] + up*vec[k+3];
+    }
+  }
+}
+
+// Gem v4's native UAL1 finger fan puts the ring and little finger into
+// each other. Temper only the affected joints on the cloned chair clips
+// and the cloned bridge, using this pack's first walking hand as target.
+// The same local operation at both sides of a join keeps it continuous.
+function chairHandClearance(THREE, chairSequence, walk) {
+  // When the left hand settles on the skirt the fingertips must open,
+  // rather than press through the front pleats. Degrees in local YZX.
+  const seatAngles = {
+    Little1:[12.15,11,1.8], Little2:[-2.65,12,0], Little3:[-2,5,0],
+    Ring1:[4,12,3.2], Ring2:[-.5,9,0], Ring3:[0,3,0]
+  };
+  const hand = new THREE.Quaternion(), ease = x => {
+    x=Math.max(0,Math.min(1,x)); return x*x*(3-2*x);
+  };
+  const target = new Map(walk.tracks.map(t => [t.name, t.values]));
+  const q = new THREE.Quaternion(), b = new THREE.Quaternion();
+  for (const clip of chairSequence) {
+    for (const t of clip.tracks) {
+      const m = /^J_Bip_[LR]_(Little[123]|Ring[123]|Thumb1)\.quaternion$/.exec(t.name);
+      if (!m) continue;
+      const ref = target.get(t.name);
+      if (!ref) throw new Error('Missing reference joint: '+t.name);
+      const weight = m[1] === 'Thumb1' ? 0.6 : (m[1].endsWith('1') ? 1.0 : 0.94);
+      b.fromArray(ref).normalize();
+      const seat = t.name.startsWith('J_Bip_L_') && seatAngles[m[1]];
+      if (seat) hand.setFromEuler(new THREE.Euler(...[seat[2],seat[0],seat[1]].map(a=>a*Math.PI/180), 'YZX'));
+      for (let i=0; i<t.values.length; i+=4) {
+        q.fromArray(t.values,i).normalize().slerp(b,weight);
+        if (seat) {
+          const u = t.times[i/4]/clip.duration;
+          const k = clip.name.endsWith('Enter') ? ease((u-.12)/.35)
+            : clip.name.endsWith('Exit') ? 1-ease((u-.20)/.44)
+            : clip.name.endsWith('Idle_Loop') ? 1 : 0;
+          q.slerp(hand,k);
+        }
+        q.normalize().toArray(t.values,i);
+      }
     }
   }
 }

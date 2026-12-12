@@ -3,8 +3,8 @@
   "asset": {
     "file": "gemhwang-v4-gestures.glb",
     "bytes": 262540,
-    "sha256": "f122b056ff13fe61a96d34eaecdae4441390eb703ef8d23946905e0f41888661",
-    "git_blob": "a471029ba525966e582af489c827786dd18528c1",
+    "sha256": "641dc11e3512de31aecc30d97de1aa8a3ca9e11e1dc3d7f6b88e660dd4753e5f",
+    "git_blob": "af21212c833a1d5b8c4296f6d2b65f076eaa4f8c",
     "framerate": 30,
     "animation_only": true,
     "root_motion": false,
@@ -212,7 +212,7 @@
       "nonconstant_nodes_eps_1e_4": 19,
       "extra_hair_track": true,
       "loop_first_last_bytes_identical": true,
-      "signature_sha256": "bedecc921dd5ed7ee11020c7a23882e11400497d8b46a2ba040c7a87bad42ebe",
+      "signature_sha256": "52dabc12b8221319130aa5fe161bf24034270d2ceedc3bc725bd009674dc088f",
       "qa": {
         "toon": {
           "frames": 151,
@@ -267,7 +267,7 @@
       "nonconstant_nodes_eps_1e_4": 28,
       "extra_hair_track": true,
       "loop_first_last_bytes_identical": true,
-      "signature_sha256": "0da114c1e69b6223d4174a99a931d8beef36b4d4926ae359c580f258b4445c86",
+      "signature_sha256": "0415c80fb9644876220c8c9bd931f7052356f30a40ced17b40d4888c3a6ad8db",
       "qa": {
         "toon": {
           "frames": 177,
@@ -287,7 +287,7 @@
             "shirt_sleeve_ink : hair PBR": 10,
             "sleeve : hair PBR": 10
           },
-          "max_rotation_step_deg": 5.706985,
+          "max_rotation_step_deg": 2.448876,
           "sole_min_max_mm": [
             -0.000413,
             0.000118
@@ -302,7 +302,7 @@
             "hand : hair PBR": 7,
             "sleeve : hair PBR": 10
           },
-          "max_rotation_step_deg": 5.706985,
+          "max_rotation_step_deg": 2.448876,
           "sole_min_max_mm": [
             -0.000413,
             0.000118
@@ -324,7 +324,7 @@
       "nonconstant_nodes_eps_1e_4": 19,
       "extra_hair_track": false,
       "loop_first_last_bytes_identical": true,
-      "signature_sha256": "1f00c67a34a9d7513d9db41a68b73975ad6f13a6963c210df9e9e0d7cb3c8ce0",
+      "signature_sha256": "8573e04a2ef48ab7fc8acb8e9fae800c9c3f6c15ac7bf4211f37b7f1801dc7db",
       "qa": {
         "toon": {
           "frames": 127,
@@ -364,5 +364,11 @@
         }
       }
     }
-  ]
+  ],
+  "hand_revision": {
+    "notes": "Only finger joint rotations changed. File hashes and clip signatures refer to this revision. Earlier base QA/source comparisons retain their original model hashes; current checks on Toon and PBR including hand self-contact are in gemhwang-v4-hands.json.",
+    "source_motion_sha256": "f122b056ff13fe61a96d34eaecdae4441390eb703ef8d23946905e0f41888661",
+    "current_results": "gemhwang-v4-hands.json",
+    "guide": "gemhwang-v4-hands.md"
+  }
 }
