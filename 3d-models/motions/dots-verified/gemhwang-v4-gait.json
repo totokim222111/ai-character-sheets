@@ -1,0 +1,863 @@
+{
+  "schema": "gem-v4-gait-audit/1",
+  "motion_sha256": "f6974bd5bb45621eacfc065c6c5fadb2b76eb345ad751e42998a595c4aef50f1",
+  "three_module_sha256": "79720eb97803f29fb17d6f66ea69080af54f75798b4e1bf8af887dacd777d4e8",
+  "model_reference": "9c5a8958b021b19885985aa3115f17f3c111f6e1",
+  "sources": {
+    "initial_base": "3d-models/gemhwang/original/gemhwang-motions.glb",
+    "initial_sha256": "09601a01b46610099d7fc41ae785d14a4bf8667cbefa0f13cfa85a2e8fcea28f",
+    "skirt_seed": "Offline development intermediate: same root/body tracks and steered skirt roots. Not needed for runtime.",
+    "intermediate_sha256": "592ac612453145a9dcf4dd41f46bbb0e4aa6b9ad9bb2e27a2c5a294e00176c8c",
+    "chair_anchor": "UAL1_Sitting_Exit",
+    "walk_phase_offset_source_cycles": 0.93125,
+    "license": "Quaternius UAL CC0-1.0 for the motion source; avatar separate",
+    "ual1_license_sha256": "6d01f55c6e4c49a2c9963e147e561945ae2c83958c8ca667d90a6bffdbfac061"
+  },
+  "sampling": {
+    "baseline_and_gait_hz": 240,
+    "sole_hz": 960,
+    "corrected_chair_clips_hz": 120,
+    "dynamic_springs": false,
+    "camera_visual": "Blender 4.3.2 Cycles, same lighting and phase per style",
+    "external_contacts": "strict face intersections for the listed layer pairs after skinning. Hand/arm mask: at least one vertex of the triangle with >45% arm weight (34..70); shirt sleeve additionally requires all three bind vertices beyond |X|=0.15m. Face material only. Under-shirt cutout, cloth self-folds, accessories, chair, physics and arbitrary blends are outside this external-contact gate.",
+    "floor": "minimum boot Y in model space; includes outline for toon. Airborne flight is expected on jog/sprint.",
+    "sample_count_includes_endpoints": true,
+    "runtime": "Three.js r187 node; GLTFLoader scene, material image decode stubbed. Capture generated enter, idle, exit independently at 120 Hz including morph targets and outline. Separate seekable sequence samples on same mixer, no spring physics.",
+    "gait": "Walk, jog and sprint are in place. Only the authored exit -> bridge -> walk join was checked; changing clip arbitrarily may shift the feet."
+  },
+  "validator": {
+    "version": "2.0.0-dev.3.10",
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 55,
+    "numHints": 0
+  },
+  "toon": {
+    "model_sha256": "15d91a8e3d8b42820fc5c6622da8dce4789d067ca4f5df39c33aceb27e043c06",
+    "pairs": [
+      [
+        "hand",
+        "hair"
+      ],
+      [
+        "hand",
+        "skirt"
+      ],
+      [
+        "hand",
+        "stocking"
+      ],
+      [
+        "hand",
+        "face"
+      ],
+      [
+        "hand",
+        "shirtTorso"
+      ],
+      [
+        "hand",
+        "liner"
+      ],
+      [
+        "hand",
+        "bow"
+      ],
+      [
+        "hand",
+        "braces"
+      ],
+      [
+        "sleeve",
+        "hair"
+      ],
+      [
+        "sleeve",
+        "skirt"
+      ],
+      [
+        "sleeve",
+        "stocking"
+      ],
+      [
+        "sleeve",
+        "face"
+      ],
+      [
+        "sleeve",
+        "shirtTorso"
+      ],
+      [
+        "sleeve",
+        "liner"
+      ],
+      [
+        "sleeve",
+        "bow"
+      ],
+      [
+        "sleeve",
+        "braces"
+      ],
+      [
+        "skirt",
+        "stocking"
+      ],
+      [
+        "skirt",
+        "liner"
+      ],
+      [
+        "hand",
+        "hairInk"
+      ],
+      [
+        "hand",
+        "skirtInk"
+      ],
+      [
+        "hand",
+        "faceInk"
+      ],
+      [
+        "sleeve",
+        "hairInk"
+      ],
+      [
+        "sleeve",
+        "skirtInk"
+      ],
+      [
+        "sleeve",
+        "faceInk"
+      ],
+      [
+        "handInk",
+        "hairInk"
+      ],
+      [
+        "handInk",
+        "skirtInk"
+      ],
+      [
+        "handInk",
+        "faceInk"
+      ],
+      [
+        "sleeveInk",
+        "hairInk"
+      ],
+      [
+        "sleeveInk",
+        "skirtInk"
+      ],
+      [
+        "sleeveInk",
+        "faceInk"
+      ],
+      [
+        "handInk",
+        "hair"
+      ],
+      [
+        "handInk",
+        "skirt"
+      ],
+      [
+        "handInk",
+        "face"
+      ],
+      [
+        "sleeveInk",
+        "hair"
+      ],
+      [
+        "sleeveInk",
+        "skirt"
+      ],
+      [
+        "sleeveInk",
+        "face"
+      ],
+      [
+        "skirtInk",
+        "stocking"
+      ],
+      [
+        "skirtInk",
+        "stockingInk"
+      ],
+      [
+        "skirt",
+        "stockingInk"
+      ],
+      [
+        "skirtInk",
+        "liner"
+      ]
+    ],
+    "new": {
+      "GemV4_ExitToWalk": {
+        "samples": 201,
+        "seconds": 0.8333333134651184,
+        "tracks": 169,
+        "min_floor_mm": 0.537943738510295,
+        "min_main_sole_floor_mm": 1.928360018764688,
+        "max_grounded_or_flight_mm": 0.54008488065916,
+        "floor_subsamples": 801,
+        "worst_global_leg_step_mm": 3.232401861323401,
+        "max_joint_degrees_per_sample": 0.9840536255010435,
+        "contact_frame_count": {},
+        "contact_peaks": {},
+        "peak_pelvis_accel_step_60hz_mm": 0.345587730537944,
+        "internal_pleat_peak_crossing_face_count": 28
+      },
+      "GemV4_Walk_Loop": {
+        "samples": 321,
+        "seconds": 1.3333333730697632,
+        "tracks": 176,
+        "min_floor_mm": 0.46354347785809713,
+        "min_main_sole_floor_mm": 1.60875741724352,
+        "max_grounded_or_flight_mm": 0.7282362506529777,
+        "floor_subsamples": 1281,
+        "worst_global_leg_step_mm": 9.769895967223347,
+        "max_joint_degrees_per_sample": 2.766819662844484,
+        "contact_frame_count": {},
+        "contact_peaks": {},
+        "bone_loop_max_abs": 0.0,
+        "peak_pelvis_accel_step_60hz_mm": 1.3216137886017387,
+        "internal_pleat_peak_crossing_face_count": 30
+      },
+      "GemV4_Jog_Loop": {
+        "samples": 225,
+        "seconds": 0.9333333373069763,
+        "tracks": 177,
+        "min_floor_mm": 0.17997297306593385,
+        "min_main_sole_floor_mm": 1.2754035162890234,
+        "max_grounded_or_flight_mm": 151.05422009001578,
+        "floor_subsamples": 897,
+        "worst_global_leg_step_mm": 25.646041462066886,
+        "max_joint_degrees_per_sample": 3.868205616157777,
+        "contact_frame_count": {},
+        "contact_peaks": {},
+        "bone_loop_max_abs": 0.0,
+        "peak_pelvis_accel_step_60hz_mm": 5.318343639369116,
+        "internal_pleat_peak_crossing_face_count": 101
+      },
+      "GemV4_Sprint_Loop": {
+        "samples": 161,
+        "seconds": 0.6666666865348816,
+        "tracks": 178,
+        "min_floor_mm": 0.17998821898777784,
+        "min_main_sole_floor_mm": 1.3220510686991724,
+        "max_grounded_or_flight_mm": 105.2577889044215,
+        "floor_subsamples": 641,
+        "worst_global_leg_step_mm": 31.599350191075715,
+        "max_joint_degrees_per_sample": 4.455412638855876,
+        "contact_frame_count": {},
+        "contact_peaks": {},
+        "bone_loop_max_abs": 0.0,
+        "peak_pelvis_accel_step_60hz_mm": 10.377824306618045,
+        "internal_pleat_peak_crossing_face_count": 64
+      }
+    },
+    "baseline": {
+      "Walk_Loop": {
+        "samples": 321,
+        "seconds": 1.3333333730697632,
+        "tracks": 60,
+        "min_floor_mm": -43.720176133906875,
+        "min_main_sole_floor_mm": -42.464364526577526,
+        "max_grounded_or_flight_mm": -7.460294604315886,
+        "floor_subsamples": 1281,
+        "worst_global_leg_step_mm": 11.797058782404676,
+        "max_joint_degrees_per_sample": 2.503710317992771,
+        "contact_frame_count": {
+          "sleeve-hair": 321,
+          "skirt-stocking": 253,
+          "sleeve-hairInk": 321,
+          "sleeveInk-hairInk": 321,
+          "sleeveInk-hair": 321,
+          "skirtInk-stocking": 256,
+          "skirtInk-stockingInk": 260,
+          "skirt-stockingInk": 257
+        },
+        "contact_peaks": {
+          "sleeve-hair": 187,
+          "skirt-stocking": 97,
+          "sleeve-hairInk": 202,
+          "sleeveInk-hairInk": 194,
+          "sleeveInk-hair": 184,
+          "skirtInk-stocking": 98,
+          "skirtInk-stockingInk": 99,
+          "skirt-stockingInk": 100
+        },
+        "bone_loop_max_abs": 5.639726285977531e-08,
+        "peak_pelvis_accel_step_60hz_mm": 2.1702349185942493
+      },
+      "Jog_Fwd_Loop": {
+        "samples": 225,
+        "seconds": 0.9333333373069763,
+        "tracks": 61,
+        "min_floor_mm": -38.42423274688251,
+        "min_main_sole_floor_mm": -36.94899196651548,
+        "max_grounded_or_flight_mm": 159.57091002241322,
+        "floor_subsamples": 897,
+        "worst_global_leg_step_mm": 32.29685653209762,
+        "max_joint_degrees_per_sample": 5.841464331561116,
+        "contact_frame_count": {
+          "skirt-stocking": 225,
+          "skirtInk-stocking": 225,
+          "skirtInk-stockingInk": 225,
+          "skirt-stockingInk": 225,
+          "sleeve-hair": 143,
+          "sleeve-hairInk": 149,
+          "sleeveInk-hairInk": 148,
+          "sleeveInk-hair": 142
+        },
+        "contact_peaks": {
+          "skirt-stocking": 231,
+          "skirtInk-stocking": 234,
+          "skirtInk-stockingInk": 241,
+          "skirt-stockingInk": 240,
+          "sleeve-hair": 285,
+          "sleeve-hairInk": 315,
+          "sleeveInk-hairInk": 319,
+          "sleeveInk-hair": 277
+        },
+        "bone_loop_max_abs": 0.011111281089742686,
+        "peak_pelvis_accel_step_60hz_mm": 21.585226058996156
+      },
+      "Sprint_Loop": {
+        "samples": 161,
+        "seconds": 0.6666666865348816,
+        "tracks": 61,
+        "min_floor_mm": -44.459813688564815,
+        "min_main_sole_floor_mm": -43.12247411455907,
+        "max_grounded_or_flight_mm": 123.67636085418577,
+        "floor_subsamples": 641,
+        "worst_global_leg_step_mm": 38.97706244986034,
+        "max_joint_degrees_per_sample": 6.268783170902818,
+        "contact_frame_count": {
+          "sleeve-hair": 161,
+          "skirt-stocking": 161,
+          "sleeve-hairInk": 161,
+          "sleeveInk-hairInk": 161,
+          "sleeveInk-hair": 161,
+          "skirtInk-stocking": 161,
+          "skirtInk-stockingInk": 161,
+          "skirt-stockingInk": 161
+        },
+        "contact_peaks": {
+          "sleeve-hair": 281,
+          "skirt-stocking": 395,
+          "sleeve-hairInk": 311,
+          "sleeveInk-hairInk": 300,
+          "sleeveInk-hair": 272,
+          "skirtInk-stocking": 399,
+          "skirtInk-stockingInk": 410,
+          "skirt-stockingInk": 403
+        },
+        "bone_loop_max_abs": 0.011111064007966798,
+        "peak_pelvis_accel_step_60hz_mm": 15.60854911833809
+      }
+    },
+    "source_keys": {
+      "Walk_Loop": {
+        "total": 41,
+        "skirt_vs_stockings": 34
+      },
+      "Jog_Fwd_Loop": {
+        "total": 29,
+        "skirt_vs_stockings": 29
+      },
+      "Sprint_Loop": {
+        "total": 21,
+        "skirt_vs_stockings": 21
+      }
+    },
+    "planted_ankle_drift_mm": [
+      0.004768688955749189,
+      0.007381777596482002
+    ],
+    "chair_before": {
+      "UAL1_Sitting_Enter": {
+        "samples": 157,
+        "lowYmm": -35.42481162538096,
+        "maxLowerYmm": 7.972352548763422,
+        "contacts": {
+          "skirtInk-stockingInk": 44,
+          "skirt-stockingInk": 38
+        }
+      },
+      "UAL1_Sitting_Idle_Loop": {
+        "samples": 201,
+        "lowYmm": -34.70551874249008,
+        "maxLowerYmm": -34.70551874249008,
+        "contacts": {
+          "sleeve-hair": 201,
+          "sleeve-hairInk": 201,
+          "sleeveInk-hairInk": 201,
+          "sleeveInk-hair": 201,
+          "skirtInk-stockingInk": 201,
+          "skirt-stockingInk": 201
+        }
+      },
+      "UAL1_Sitting_Exit": {
+        "samples": 125,
+        "lowYmm": -34.705533846425496,
+        "maxLowerYmm": 7.952587342777987,
+        "contacts": {
+          "sleeveInk-hairInk": 56,
+          "skirtInk-stockingInk": 5,
+          "sleeve-hairInk": 31,
+          "sleeveInk-hair": 32,
+          "sleeve-hair": 27
+        }
+      }
+    },
+    "chair_with_module": {
+      "UAL1_Sitting_Enter": {
+        "samples": 157,
+        "lowYmm": 0.5396914641526829,
+        "maxLowerYmm": 0.5403510304212377,
+        "contacts": {}
+      },
+      "UAL1_Sitting_Idle_Loop": {
+        "samples": 201,
+        "lowYmm": 0.5400199467060262,
+        "maxLowerYmm": 0.5400199467060262,
+        "contacts": {}
+      },
+      "UAL1_Sitting_Exit": {
+        "samples": 125,
+        "lowYmm": 0.5395255976789914,
+        "maxLowerYmm": 0.5404711614243121,
+        "contacts": {}
+      }
+    },
+    "three": {
+      "revision": "187",
+      "scenario": "1s seated -> exit -> bridge -> walk x2",
+      "fps": 120,
+      "bitmapStub": true,
+      "targetsResolved": [
+        "GemV4_Walk_Loop",
+        "GemV4_Jog_Loop",
+        "GemV4_Sprint_Loop",
+        "GemV4_ExitToWalk"
+      ],
+      "bones": 183,
+      "bootMeshes": [
+        "loafer_l",
+        "loafer_l__outline",
+        "loafer_r",
+        "loafer_r__outline"
+      ],
+      "counts": {
+        "UAL1_Sitting_Idle_Loop": 120,
+        "UAL1_Sitting_Exit": 124,
+        "GemV4_ExitToWalk": 100,
+        "GemV4_Walk_Loop": 322
+      },
+      "seams": [
+        {
+          "from": "UAL1_Sitting_Idle_Loop",
+          "to": "UAL1_Sitting_Exit",
+          "mm": 2.3937223571766672e-05,
+          "deg": 3.4150945850063755e-06,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "UAL1_Sitting_Exit",
+          "to": "GemV4_ExitToWalk",
+          "mm": 0.00012806792041909372,
+          "deg": 1.3976876963794275e-05,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "GemV4_ExitToWalk",
+          "to": "GemV4_Walk_Loop",
+          "mm": 0.00010633876243736603,
+          "deg": 5.762814003798663e-05,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "GemV4_Walk_Loop",
+          "to": "GemV4_Walk_Loop",
+          "mm": 1.3632219128050761e-05,
+          "deg": 2.9575586669421963e-06,
+          "maxWeightDelta": 0
+        }
+      ],
+      "observedChanges": [
+        {
+          "from": "UAL1_Sitting_Idle_Loop",
+          "to": "UAL1_Sitting_Exit",
+          "mm": 0.03366547916281388,
+          "deg": 0.007189601262322926,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "UAL1_Sitting_Exit",
+          "to": "GemV4_ExitToWalk",
+          "mm": 5.520884967261076,
+          "deg": 0.8429476916994547,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "GemV4_ExitToWalk",
+          "to": "GemV4_Walk_Loop",
+          "mm": 0.4422065552346219,
+          "deg": 0.07669383789947287,
+          "maxWeightDelta": 0
+        }
+      ],
+      "minBootYmm": 0.539524535023185,
+      "maxLowerBootYmm": 0.5404707039714431
+    }
+  },
+  "pbr": {
+    "model_sha256": "69c046da508347ef8ad036854709039f8cc043c49301feddd3d7579386118b82",
+    "pairs": [
+      [
+        "hand",
+        "hair"
+      ],
+      [
+        "hand",
+        "skirt"
+      ],
+      [
+        "hand",
+        "stocking"
+      ],
+      [
+        "hand",
+        "face"
+      ],
+      [
+        "hand",
+        "shirtTorso"
+      ],
+      [
+        "hand",
+        "liner"
+      ],
+      [
+        "hand",
+        "bow"
+      ],
+      [
+        "hand",
+        "braces"
+      ],
+      [
+        "sleeve",
+        "hair"
+      ],
+      [
+        "sleeve",
+        "skirt"
+      ],
+      [
+        "sleeve",
+        "stocking"
+      ],
+      [
+        "sleeve",
+        "face"
+      ],
+      [
+        "sleeve",
+        "shirtTorso"
+      ],
+      [
+        "sleeve",
+        "liner"
+      ],
+      [
+        "sleeve",
+        "bow"
+      ],
+      [
+        "sleeve",
+        "braces"
+      ],
+      [
+        "skirt",
+        "stocking"
+      ],
+      [
+        "skirt",
+        "liner"
+      ]
+    ],
+    "new": {
+      "GemV4_ExitToWalk": {
+        "samples": 201,
+        "seconds": 0.8333333134651184,
+        "tracks": 169,
+        "min_floor_mm": 1.928360018764688,
+        "min_main_sole_floor_mm": 1.928360018764688,
+        "max_grounded_or_flight_mm": 2.092675632856168,
+        "floor_subsamples": 801,
+        "worst_global_leg_step_mm": 3.232401861323401,
+        "max_joint_degrees_per_sample": 0.9840536255010435,
+        "contact_frame_count": {},
+        "contact_peaks": {},
+        "peak_pelvis_accel_step_60hz_mm": 0.345587730537944
+      },
+      "GemV4_Walk_Loop": {
+        "samples": 321,
+        "seconds": 1.3333333730697632,
+        "tracks": 176,
+        "min_floor_mm": 1.60875741724352,
+        "min_main_sole_floor_mm": 1.60875741724352,
+        "max_grounded_or_flight_mm": 2.233127663928702,
+        "floor_subsamples": 1281,
+        "worst_global_leg_step_mm": 9.769895967223347,
+        "max_joint_degrees_per_sample": 2.766819662844484,
+        "contact_frame_count": {},
+        "contact_peaks": {},
+        "bone_loop_max_abs": 0.0,
+        "peak_pelvis_accel_step_60hz_mm": 1.3216137886017387
+      },
+      "GemV4_Jog_Loop": {
+        "samples": 225,
+        "seconds": 0.9333333373069763,
+        "tracks": 177,
+        "min_floor_mm": 1.2754035162890234,
+        "min_main_sole_floor_mm": 1.2754035162890234,
+        "max_grounded_or_flight_mm": 152.48092437152405,
+        "floor_subsamples": 897,
+        "worst_global_leg_step_mm": 25.646041462066886,
+        "max_joint_degrees_per_sample": 3.868205616157777,
+        "contact_frame_count": {},
+        "contact_peaks": {},
+        "bone_loop_max_abs": 0.0,
+        "peak_pelvis_accel_step_60hz_mm": 5.318343639369116
+      },
+      "GemV4_Sprint_Loop": {
+        "samples": 161,
+        "seconds": 0.6666666865348816,
+        "tracks": 178,
+        "min_floor_mm": 1.3220510686991724,
+        "min_main_sole_floor_mm": 1.3220510686991724,
+        "max_grounded_or_flight_mm": 106.3649192683692,
+        "floor_subsamples": 641,
+        "worst_global_leg_step_mm": 31.599350191075715,
+        "max_joint_degrees_per_sample": 4.455412638855876,
+        "contact_frame_count": {},
+        "contact_peaks": {},
+        "bone_loop_max_abs": 0.0,
+        "peak_pelvis_accel_step_60hz_mm": 10.377824306618045
+      }
+    },
+    "baseline": {
+      "Walk_Loop": {
+        "samples": 321,
+        "seconds": 1.3333333730697632,
+        "tracks": 60,
+        "min_floor_mm": -42.464364526577526,
+        "min_main_sole_floor_mm": -42.464364526577526,
+        "max_grounded_or_flight_mm": -5.892415136178902,
+        "floor_subsamples": 1281,
+        "worst_global_leg_step_mm": 11.797058782404676,
+        "max_joint_degrees_per_sample": 2.503710317992771,
+        "contact_frame_count": {
+          "sleeve-hair": 321,
+          "skirt-stocking": 253
+        },
+        "contact_peaks": {
+          "sleeve-hair": 187,
+          "skirt-stocking": 97
+        },
+        "bone_loop_max_abs": 5.639726285977531e-08,
+        "peak_pelvis_accel_step_60hz_mm": 2.1702349185942493
+      },
+      "Jog_Fwd_Loop": {
+        "samples": 225,
+        "seconds": 0.9333333373069763,
+        "tracks": 61,
+        "min_floor_mm": -36.94899196651548,
+        "min_main_sole_floor_mm": -36.94899196651548,
+        "max_grounded_or_flight_mm": 161.0128838886864,
+        "floor_subsamples": 897,
+        "worst_global_leg_step_mm": 32.29685653209762,
+        "max_joint_degrees_per_sample": 5.841464331561116,
+        "contact_frame_count": {
+          "skirt-stocking": 225,
+          "sleeve-hair": 143
+        },
+        "contact_peaks": {
+          "skirt-stocking": 231,
+          "sleeve-hair": 285
+        },
+        "bone_loop_max_abs": 0.011111281089742686,
+        "peak_pelvis_accel_step_60hz_mm": 21.585226058996156
+      },
+      "Sprint_Loop": {
+        "samples": 161,
+        "seconds": 0.6666666865348816,
+        "tracks": 61,
+        "min_floor_mm": -43.12247411455907,
+        "min_main_sole_floor_mm": -43.12247411455907,
+        "max_grounded_or_flight_mm": 124.7699900438709,
+        "floor_subsamples": 641,
+        "worst_global_leg_step_mm": 38.97706244986034,
+        "max_joint_degrees_per_sample": 6.268783170902818,
+        "contact_frame_count": {
+          "sleeve-hair": 161,
+          "skirt-stocking": 161
+        },
+        "contact_peaks": {
+          "sleeve-hair": 281,
+          "skirt-stocking": 395
+        },
+        "bone_loop_max_abs": 0.011111064007966798,
+        "peak_pelvis_accel_step_60hz_mm": 15.60854911833809
+      }
+    },
+    "source_keys": {
+      "Walk_Loop": {
+        "total": 41,
+        "skirt_vs_stockings": 34
+      },
+      "Jog_Fwd_Loop": {
+        "total": 29,
+        "skirt_vs_stockings": 29
+      },
+      "Sprint_Loop": {
+        "total": 21,
+        "skirt_vs_stockings": 21
+      }
+    },
+    "planted_ankle_drift_mm": [
+      0.004768688955749189,
+      0.007381777596482002
+    ],
+    "chair_before": {
+      "UAL1_Sitting_Enter": {
+        "samples": 157,
+        "lowYmm": -33.8721755553591,
+        "maxLowerYmm": 9.524972415242308,
+        "contacts": {}
+      },
+      "UAL1_Sitting_Idle_Loop": {
+        "samples": 201,
+        "lowYmm": -33.15288253953032,
+        "maxLowerYmm": -33.15288253953032,
+        "contacts": {
+          "sleeve-hair": 201
+        }
+      },
+      "UAL1_Sitting_Exit": {
+        "samples": 125,
+        "lowYmm": -33.152897863591306,
+        "maxLowerYmm": 9.505241587058372,
+        "contacts": {
+          "sleeve-hair": 27
+        }
+      }
+    },
+    "chair_with_module": {
+      "UAL1_Sitting_Enter": {
+        "samples": 157,
+        "lowYmm": 2.0918869265351847,
+        "maxLowerYmm": 2.0945193666362467,
+        "contacts": {}
+      },
+      "UAL1_Sitting_Idle_Loop": {
+        "samples": 201,
+        "lowYmm": 2.092655734160883,
+        "maxLowerYmm": 2.092655734160883,
+        "contacts": {}
+      },
+      "UAL1_Sitting_Exit": {
+        "samples": 125,
+        "lowYmm": 2.091623328672676,
+        "maxLowerYmm": 2.095387261809432,
+        "contacts": {}
+      }
+    },
+    "three": {
+      "revision": "187",
+      "scenario": "1s seated -> exit -> bridge -> walk x2",
+      "fps": 120,
+      "bitmapStub": true,
+      "targetsResolved": [
+        "GemV4_Walk_Loop",
+        "GemV4_Jog_Loop",
+        "GemV4_Sprint_Loop",
+        "GemV4_ExitToWalk"
+      ],
+      "bones": 183,
+      "bootMeshes": [
+        "loafer_l",
+        "loafer_r"
+      ],
+      "counts": {
+        "UAL1_Sitting_Idle_Loop": 120,
+        "UAL1_Sitting_Exit": 124,
+        "GemV4_ExitToWalk": 100,
+        "GemV4_Walk_Loop": 322
+      },
+      "seams": [
+        {
+          "from": "UAL1_Sitting_Idle_Loop",
+          "to": "UAL1_Sitting_Exit",
+          "mm": 2.3937223571766672e-05,
+          "deg": 3.4150945850063755e-06,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "UAL1_Sitting_Exit",
+          "to": "GemV4_ExitToWalk",
+          "mm": 0.00012806792041909372,
+          "deg": 1.3976876963794275e-05,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "GemV4_ExitToWalk",
+          "to": "GemV4_Walk_Loop",
+          "mm": 0.00010633876243736603,
+          "deg": 5.762814003798663e-05,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "GemV4_Walk_Loop",
+          "to": "GemV4_Walk_Loop",
+          "mm": 1.3632219128050761e-05,
+          "deg": 2.9575586669421963e-06,
+          "maxWeightDelta": 0
+        }
+      ],
+      "observedChanges": [
+        {
+          "from": "UAL1_Sitting_Idle_Loop",
+          "to": "UAL1_Sitting_Exit",
+          "mm": 0.03366547916281388,
+          "deg": 0.007189601262322926,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "UAL1_Sitting_Exit",
+          "to": "GemV4_ExitToWalk",
+          "mm": 5.520884967261076,
+          "deg": 0.8429476916994547,
+          "maxWeightDelta": 0
+        },
+        {
+          "from": "GemV4_ExitToWalk",
+          "to": "GemV4_Walk_Loop",
+          "mm": 0.4422065552346219,
+          "deg": 0.07669383789947287,
+          "maxWeightDelta": 0
+        }
+      ],
+      "minBootYmm": 1.6247848544544141,
+      "maxLowerBootYmm": 2.1397282317418087
+    }
+  }
+}
