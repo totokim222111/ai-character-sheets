@@ -1,0 +1,521 @@
+{
+  "schema": "chatjip-motion-catalog/v1",
+  "checked_commit": "8fd25ebb4a74ef3d2037cd88e7b22c05a9e97cc6",
+  "license": {
+    "source": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "original_text": "Quaternius-CC0.txt",
+    "retargeted_rig": "Unlicense",
+    "rig_notice": "../../chatjip/README.md",
+    "author": "Quaternius"
+  },
+  "source_packs": {
+    "UAL1": {
+      "title": "Universal Animation Library[Standard].zip",
+      "source": "https://quaternius.itch.io/universal-animation-library",
+      "archive_sha256": "cc73fc4e495b82958207316596317a3f40b9fa38065bde1027937452da537724",
+      "original_glb": "Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb",
+      "glb_sha256": "69591853d817488edaa8fd9bf8fc1d821eaeaf789f8627b3cd23b41c4ed67997",
+      "archive_crc_ok": true,
+      "archive_byte_source": "Archived Standard edition, digest checked against saved distribution manifest. No Pro or Source data."
+    },
+    "UAL2": {
+      "title": "Universal Animation Library 2[Standard].zip",
+      "source": "https://quaternius.itch.io/universal-animation-library-2",
+      "archive_sha256": "4008ea208a604773a2b2177d965f0f5d3195498b5bf838c3f5785d68e95f2a68",
+      "original_glb": "Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb",
+      "glb_sha256": "8cee20ab1bc55130092447e810e26df22dd2803eccc54f52137a7d54d7ab88a8",
+      "archive_crc_ok": true,
+      "archive_byte_source": "Archived Standard edition, digest checked against saved distribution manifest. No Pro or Source data."
+    }
+  },
+  "motion_files": [
+    {
+      "file": "chatjip-v1-foldarms.glb",
+      "rig": "v1",
+      "file_sha256": "805efe69d891756f4e55a815f9e87db023644c796088e751e62093abd7b21430",
+      "bytes": 90168,
+      "targets": [
+        {
+          "repo_path": "3d-models/chatjip/original/chatjip-jacket_dots_polished.glb",
+          "git_blob": "3c642926d8755555e25c6da46fcbfe444c7215d7",
+          "model_sha256": "eee29a27f05f28a5be9a50eaca7b889408d491874ef912fe31c955b0348ee421",
+          "skin_joints": 84
+        },
+        {
+          "repo_path": "3d-models/chatjip/original/chatjip-no-jacket_dots_polished.glb",
+          "git_blob": "2a11c4f2b582908e7377a0aa16ca44be914824f3",
+          "model_sha256": "97b95f351b89795b6d8e5589f8271cae22409b847358fe8deee81005a82773bb",
+          "skin_joints": 84
+        }
+      ],
+      "unedited_retarget_sha256": "99e91c001b2c8d4ab210261fa4c3e413429a0ff6ec403f26f88c2d74b32a0832",
+      "verified_input_sha256": "9ff431ab3635f20d0b89e3ca23b34c8d57c2044e3cf59e5589485e9249255395",
+      "retarget_regeneration": "identical bytes from stored UAL Standard and target jacket rig",
+      "packaging": "single clip; renumbered buffers and accessors, identical sampler payloads",
+      "clips": [
+        {
+          "id": "UAL2_Idle_FoldArms_Loop",
+          "pack": "UAL2",
+          "source_clip": "Idle_FoldArms_Loop",
+          "input_keys": 76,
+          "fps": 30,
+          "duration_s": 2.5,
+          "unique_driven_bones": 52,
+          "channels": 53,
+          "edited_rotation_channels": 34,
+          "edited_joints": "fingers, wrists and lower arms",
+          "max_first_last_local_rotation_degrees": 0.526256,
+          "max_first_last_translation_mm": 0.168526,
+          "sampler_sha256_input_then_output_in_channel_order": "137c30091038c1898f0f451d356696350ba20f0c3113bcf656bfe34628a0152d"
+        }
+      ],
+      "status": "reference_only"
+    },
+    {
+      "file": "chatjip-v2-run.glb",
+      "rig": "v2",
+      "file_sha256": "7c797c6053674a1f8904e6192ec5f7e68a5eec3df8c7dc935c9f880bf2f313f1",
+      "bytes": 85232,
+      "targets": [
+        {
+          "repo_path": "3d-models/chatjip/v2/chatjip-v2-jacket_dots_polished.glb",
+          "git_blob": "2904b8933cebf43c031d94a30c9e324a6b469774",
+          "model_sha256": "7e2e1e3ec3e8d61f384d2e7b32a1a8ca72f4f1784a167584848a86d8a4d1a126",
+          "skin_joints": 112
+        },
+        {
+          "repo_path": "3d-models/chatjip/v2/chatjip-v2-no-jacket_dots_polished.glb",
+          "git_blob": "06c1b7c0da5da3a9ff09aaf2289cfe284c3f8285",
+          "model_sha256": "ec24c4584527a937de6659ea91f4b6985ff8560721f671f668910ba063f967ca",
+          "skin_joints": 112
+        }
+      ],
+      "unedited_retarget_sha256": "7cc32750ee1d662b49fb8efe1faec164b5425edcba77727474d0d39f3c6c7a82",
+      "verified_input_sha256": "7c797c6053674a1f8904e6192ec5f7e68a5eec3df8c7dc935c9f880bf2f313f1",
+      "retarget_regeneration": "identical bytes from stored UAL Standard and target jacket rig",
+      "packaging": "identical GLB from verified hand-motion QA archive",
+      "clips": [
+        {
+          "id": "UAL1_Jog_Fwd_Loop",
+          "pack": "UAL1",
+          "source_clip": "Jog_Fwd_Loop",
+          "input_keys": 29,
+          "fps": 30,
+          "duration_s": 0.9333333,
+          "unique_driven_bones": 52,
+          "channels": 53,
+          "edited_rotation_channels": 30,
+          "edited_joints": "fingers only; constant curl per clip",
+          "max_first_last_local_rotation_degrees": 0.650499,
+          "max_first_last_translation_mm": 3.487408,
+          "sampler_sha256_input_then_output_in_channel_order": "5634b6f36fead9f9051b9046ba0b079053c4e0cd023a30ddc1550e8f9b99de1e"
+        },
+        {
+          "id": "UAL1_Sprint_Loop",
+          "pack": "UAL1",
+          "source_clip": "Sprint_Loop",
+          "input_keys": 21,
+          "fps": 30,
+          "duration_s": 0.6666667,
+          "unique_driven_bones": 52,
+          "channels": 53,
+          "edited_rotation_channels": 30,
+          "edited_joints": "fingers only; constant curl per clip",
+          "max_first_last_local_rotation_degrees": 0.650489,
+          "max_first_last_translation_mm": 3.062546,
+          "sampler_sha256_input_then_output_in_channel_order": "3a95ae9c947dd18b91b524edbf4b0b9bd98e8c785e080c5dc45a0e34c0424b99"
+        }
+      ],
+      "status": "hand_contacts_pass_sampled"
+    },
+    {
+      "file": "chatjip-v2r-run.glb",
+      "rig": "v2r",
+      "file_sha256": "be491c687157ba633165f00487c6607635af7a9b8550e416162866a0e5a801ba",
+      "bytes": 76816,
+      "targets": [
+        {
+          "repo_path": "3d-models/chatjip/v2r/chatjip-v2r-jacket_dots_polished.glb",
+          "git_blob": "c19f18bb0e5e65b8bcda132159a075e990c48ae6",
+          "model_sha256": "ee224ae8ead42c4cc36d9714b8a5bd95d18fda41f1eaf29ee397a841e6ad6c9a",
+          "skin_joints": 67
+        },
+        {
+          "repo_path": "3d-models/chatjip/v2r/chatjip-v2r-no-jacket_dots_polished.glb",
+          "git_blob": "36334c4b5a2e44541528b7f4875c2c9d7664498b",
+          "model_sha256": "6273f8ba973859b807ba0235ffe89770ad8c04b7c34cebea5738f86b9a4d848d",
+          "skin_joints": 67
+        }
+      ],
+      "unedited_retarget_sha256": "f17d67f58bf5c0b809cf89aadc87be828f463447f6678b0554195055863f5024",
+      "verified_input_sha256": "be491c687157ba633165f00487c6607635af7a9b8550e416162866a0e5a801ba",
+      "retarget_regeneration": "identical bytes from stored UAL Standard and target jacket rig",
+      "packaging": "identical GLB from verified hand-motion QA archive",
+      "clips": [
+        {
+          "id": "UAL1_Jog_Fwd_Loop",
+          "pack": "UAL1",
+          "source_clip": "Jog_Fwd_Loop",
+          "input_keys": 29,
+          "fps": 30,
+          "duration_s": 0.9333333,
+          "unique_driven_bones": 52,
+          "channels": 53,
+          "edited_rotation_channels": 30,
+          "edited_joints": "fingers only; constant curl per clip",
+          "max_first_last_local_rotation_degrees": 0.650499,
+          "max_first_last_translation_mm": 3.487408,
+          "sampler_sha256_input_then_output_in_channel_order": "5634b6f36fead9f9051b9046ba0b079053c4e0cd023a30ddc1550e8f9b99de1e"
+        },
+        {
+          "id": "UAL1_Sprint_Loop",
+          "pack": "UAL1",
+          "source_clip": "Sprint_Loop",
+          "input_keys": 21,
+          "fps": 30,
+          "duration_s": 0.6666667,
+          "unique_driven_bones": 52,
+          "channels": 53,
+          "edited_rotation_channels": 30,
+          "edited_joints": "fingers only; constant curl per clip",
+          "max_first_last_local_rotation_degrees": 0.650489,
+          "max_first_last_translation_mm": 3.062546,
+          "sampler_sha256_input_then_output_in_channel_order": "3a95ae9c947dd18b91b524edbf4b0b9bd98e8c785e080c5dc45a0e34c0424b99"
+        }
+      ],
+      "status": "hand_contacts_pass_sampled"
+    }
+  ],
+  "qa": {
+    "binding": {
+      "method": "Khronos glTF Validator 2.0.0-dev.3.10; Three.js r187 GLTFLoader with bitmap stubs, AnimationMixer, 53 named tracks per clip mapped to 52 bones; every source key sampled with finite world matrices. No shader or texture validation.",
+      "results": {
+        "v1": {
+          "errors": 0,
+          "warnings": 0,
+          "info": 31,
+          "three": "187",
+          "clips": 2,
+          "steps": 152
+        },
+        "v2": {
+          "errors": 0,
+          "warnings": 0,
+          "info": 39,
+          "three": "187",
+          "clips": 4,
+          "steps": 100
+        },
+        "v2r": {
+          "errors": 0,
+          "warnings": 0,
+          "info": 24,
+          "three": "187",
+          "clips": 4,
+          "steps": 100
+        }
+      }
+    },
+    "v1": {
+      "method": "Linear skinning at 76 keys plus 75 midpoints per outfit, neutral body. Noncoplanar triangle intersection line lengths grouped by approximate dominant weights and bind-position masks. Length is not depth. Inner lining, seams, adjacent surfaces included. Counts are per sampled time with nonzero length rounded to 0.01 mm.",
+      "status": "reference_only",
+      "remaining": "Opposite sleeve and lining intersect throughout. Small increase in no-jacket arm-torso intersection lengths. No dynamics simulation.",
+      "measurements": {
+        "v1-jacket": {
+          "digit/digit": {
+            "before": 151,
+            "after": 0,
+            "sum_before_mm": 34160.73,
+            "sum_after_mm": 0,
+            "longer": 0
+          },
+          "opposite hands": {
+            "before": 151,
+            "after": 0,
+            "sum_before_mm": 1276.23,
+            "sum_after_mm": 0,
+            "longer": 0
+          },
+          "hand to torso": {
+            "before": 151,
+            "after": 0,
+            "sum_before_mm": 299941.48,
+            "sum_after_mm": 0,
+            "longer": 0
+          },
+          "hand to opposite skin": {
+            "before": 0,
+            "after": 0,
+            "sum_before_mm": 0,
+            "sum_after_mm": 0,
+            "longer": 0
+          },
+          "hand to opposite sleeve + liner": {
+            "before": 151,
+            "after": 151,
+            "sum_before_mm": 379981.8,
+            "sum_after_mm": 122680.88,
+            "longer": 0
+          },
+          "arm to torso": {
+            "before": 151,
+            "after": 151,
+            "sum_before_mm": 62163.49,
+            "sum_after_mm": 38887.17,
+            "longer": 0
+          },
+          "sleeve to sleeve": {
+            "before": 151,
+            "after": 151,
+            "sum_before_mm": 556695.3,
+            "sum_after_mm": 345531.98,
+            "longer": 0
+          },
+          "sleeve to torso": {
+            "before": 151,
+            "after": 151,
+            "sum_before_mm": 1451718.51,
+            "sum_after_mm": 1176814.98,
+            "longer": 0
+          },
+          "local": {
+            "before": 151,
+            "after": 151,
+            "sum_before_mm": 272676.44,
+            "sum_after_mm": 20998.7,
+            "longer": 0
+          }
+        },
+        "v1-no-jacket": {
+          "digit/digit": {
+            "before": 151,
+            "after": 0,
+            "sum_before_mm": 34160.73,
+            "sum_after_mm": 0,
+            "longer": 0
+          },
+          "opposite hands": {
+            "before": 151,
+            "after": 0,
+            "sum_before_mm": 1276.23,
+            "sum_after_mm": 0,
+            "longer": 0
+          },
+          "hand to torso": {
+            "before": 151,
+            "after": 0,
+            "sum_before_mm": 74449.58,
+            "sum_after_mm": 0,
+            "longer": 0
+          },
+          "hand to opposite skin": {
+            "before": 151,
+            "after": 0,
+            "sum_before_mm": 236477.53,
+            "sum_after_mm": 0,
+            "longer": 0
+          },
+          "hand to opposite sleeve + liner": {
+            "before": 0,
+            "after": 0,
+            "sum_before_mm": 0,
+            "sum_after_mm": 0,
+            "longer": 0
+          },
+          "arm to torso": {
+            "before": 151,
+            "after": 151,
+            "sum_before_mm": 154696.88,
+            "sum_after_mm": 154852.75,
+            "longer": 151
+          },
+          "sleeve to sleeve": {
+            "before": 0,
+            "after": 0,
+            "sum_before_mm": 0,
+            "sum_after_mm": 0,
+            "longer": 0
+          },
+          "sleeve to torso": {
+            "before": 0,
+            "after": 0,
+            "sum_before_mm": 0,
+            "sum_after_mm": 0,
+            "longer": 0
+          },
+          "local": {
+            "before": 151,
+            "after": 151,
+            "sum_before_mm": 249143.96,
+            "sum_after_mm": 20850.08,
+            "longer": 0
+          }
+        }
+      }
+    },
+    "v2_v2r": {
+      "method": "4 substeps per interval including endpoints, linear translations and quaternion slerp. Triangle tests for hands against their own skin, opposite hand, garments, and body. Coplanar/tangent contacts excluded; transverse tests at 0.002 mm per side, length above 0.01 mm. Repeated measurements matched original QA arrays for both pre- and post-correction.",
+      "status": "hand_contacts_pass_sampled",
+      "remaining": "No runtime blend, fabric physics, foot contact or full-body certification. Finger curl is constant in each clip.",
+      "measurements": {
+        "chatjip-v2-jacket_dots_polished.glb": {
+          "raw": {
+            "UAL1_Jog_Fwd_Loop": {
+              "frames": 113,
+              "hand_samples": 226,
+              "dorsal_samples": 226,
+              "skin_self_hits": 226,
+              "other_mesh_hits": {},
+              "opposite_hand_hits": 0
+            },
+            "UAL1_Sprint_Loop": {
+              "frames": 81,
+              "hand_samples": 162,
+              "dorsal_samples": 162,
+              "skin_self_hits": 162,
+              "other_mesh_hits": {
+                "jacket": 15
+              },
+              "opposite_hand_hits": 0
+            }
+          },
+          "revised": {
+            "UAL1_Jog_Fwd_Loop": {
+              "frames": 113,
+              "hand_samples": 226,
+              "dorsal_samples": 0,
+              "skin_self_hits": 0,
+              "other_mesh_hits": {},
+              "opposite_hand_hits": 0
+            },
+            "UAL1_Sprint_Loop": {
+              "frames": 81,
+              "hand_samples": 162,
+              "dorsal_samples": 0,
+              "skin_self_hits": 0,
+              "other_mesh_hits": {},
+              "opposite_hand_hits": 0
+            }
+          }
+        },
+        "chatjip-v2-no-jacket_dots_polished.glb": {
+          "raw": {
+            "UAL1_Jog_Fwd_Loop": {
+              "frames": 113,
+              "hand_samples": 226,
+              "dorsal_samples": 226,
+              "skin_self_hits": 226,
+              "other_mesh_hits": {},
+              "opposite_hand_hits": 0
+            },
+            "UAL1_Sprint_Loop": {
+              "frames": 81,
+              "hand_samples": 162,
+              "dorsal_samples": 162,
+              "skin_self_hits": 162,
+              "other_mesh_hits": {},
+              "opposite_hand_hits": 0
+            }
+          },
+          "revised": {
+            "UAL1_Jog_Fwd_Loop": {
+              "frames": 113,
+              "hand_samples": 226,
+              "dorsal_samples": 0,
+              "skin_self_hits": 0,
+              "other_mesh_hits": {},
+              "opposite_hand_hits": 0
+            },
+            "UAL1_Sprint_Loop": {
+              "frames": 81,
+              "hand_samples": 162,
+              "dorsal_samples": 0,
+              "skin_self_hits": 0,
+              "other_mesh_hits": {},
+              "opposite_hand_hits": 0
+            }
+          }
+        },
+        "chatjip-v2r-jacket_dots_polished.glb": {
+          "raw": {
+            "UAL1_Jog_Fwd_Loop": {
+              "frames": 113,
+              "hand_samples": 226,
+              "dorsal_samples": 226,
+              "skin_self_hits": 226,
+              "other_mesh_hits": {},
+              "opposite_hand_hits": 0
+            },
+            "UAL1_Sprint_Loop": {
+              "frames": 81,
+              "hand_samples": 162,
+              "dorsal_samples": 162,
+              "skin_self_hits": 162,
+              "other_mesh_hits": {
+                "jacket": 7
+              },
+              "opposite_hand_hits": 0
+            }
+          },
+          "revised": {
+            "UAL1_Jog_Fwd_Loop": {
+              "frames": 113,
+              "hand_samples": 226,
+              "dorsal_samples": 0,
+              "skin_self_hits": 0,
+              "other_mesh_hits": {},
+              "opposite_hand_hits": 0
+            },
+            "UAL1_Sprint_Loop": {
+              "frames": 81,
+              "hand_samples": 162,
+              "dorsal_samples": 0,
+              "skin_self_hits": 0,
+              "other_mesh_hits": {},
+              "opposite_hand_hits": 0
+            }
+          }
+        },
+        "chatjip-v2r-no-jacket_dots_polished.glb": {
+          "raw": {
+            "UAL1_Jog_Fwd_Loop": {
+              "frames": 113,
+              "hand_samples": 226,
+              "dorsal_samples": 226,
+              "skin_self_hits": 226,
+              "other_mesh_hits": {},
+              "opposite_hand_hits": 0
+            },
+            "UAL1_Sprint_Loop": {
+              "frames": 81,
+              "hand_samples": 162,
+              "dorsal_samples": 162,
+              "skin_self_hits": 162,
+              "other_mesh_hits": {},
+              "opposite_hand_hits": 0
+            }
+          },
+          "revised": {
+            "UAL1_Jog_Fwd_Loop": {
+              "frames": 113,
+              "hand_samples": 226,
+              "dorsal_samples": 0,
+              "skin_self_hits": 0,
+              "other_mesh_hits": {},
+              "opposite_hand_hits": 0
+            },
+            "UAL1_Sprint_Loop": {
+              "frames": 81,
+              "hand_samples": 162,
+              "dorsal_samples": 0,
+              "skin_self_hits": 0,
+              "other_mesh_hits": {},
+              "opposite_hand_hits": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}
