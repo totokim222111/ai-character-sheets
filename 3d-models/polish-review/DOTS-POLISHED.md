@@ -27,6 +27,18 @@ Original filenames contain the original GitHub assets. Files ending in _dots_pol
 | [gemhwang-v3-pbr.glb](../gemhwang/v3/gemhwang-v3-pbr.glb) | [gemhwang-v3-pbr_dots_polished.glb](../gemhwang/v3/gemhwang-v3-pbr_dots_polished.glb) | 48.1 MiB |
 | [gemhwang-v3-toon.glb](../gemhwang/v3/gemhwang-v3-toon.glb) | [gemhwang-v3-toon_dots_polished.glb](../gemhwang/v3/gemhwang-v3-toon_dots_polished.glb) | 39.8 MiB |
 
+### Claude
+
+[Claude](../claude/README.md) was first published here in polished form. Each edition includes 18 motion clips.
+
+| Edition | Download | Size |
+| --- | --- | ---: |
+| PBR | [claude-pbr_dots_polished.glb](../claude/original/claude-pbr_dots_polished.glb) | 65.4 MiB |
+| Toon | [claude-toon_dots_polished.glb](../claude/original/claude-toon_dots_polished.glb) | 48.4 MiB |
+| Desktop game | [claude-game_dots_polished.glb](../claude/game/claude-game_dots_polished.glb) | 28.1 MiB |
+
+### Motion files
+
 Gemhwang v2 seated motion sidecars: [Native](../gemhwang/v2/gemhwang-v2-seated-native.glb) / [UAL](../gemhwang/v2/gemhwang-v2-seated-ual.glb).
 
 ### Verified reusable motions
