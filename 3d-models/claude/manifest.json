@@ -7,15 +7,15 @@
   "models": {
     "pbr": {
       "joints": 253,
-      "triangles": 251522,
+      "triangles": 274622,
       "primitives": 40,
-      "vertices": 170289,
-      "images": 22,
+      "vertices": 169431,
+      "images": 23,
       "degenerate": 0,
       "invalidWeights": 0,
       "file": "original/claude-pbr_dots_polished.glb",
-      "sha256": "3d1a3400f4dd8f56ca26574c077eea889eaffa96dba4381ede5529cadb904582",
-      "bytes": 71365768,
+      "sha256": "ccd699d0c8d369c512abe35ff5ff25c97e6e6c9ef524349feded283f1a372057",
+      "bytes": 69824928,
       "heightInclInkM": 1.7878344,
       "weightedJoints": 243,
       "validator": {
@@ -31,15 +31,15 @@
     },
     "game": {
       "joints": 253,
-      "triangles": 112447,
+      "triangles": 131302,
       "primitives": 40,
-      "vertices": 86900,
-      "images": 22,
+      "vertices": 89899,
+      "images": 23,
       "degenerate": 0,
       "invalidWeights": 0,
       "file": "game/claude-game_dots_polished.glb",
-      "sha256": "4cff5c3d4941349ec3d79c3969b2852aae26a8eb8b469b4763f78674b24d30fe",
-      "bytes": 31213796,
+      "sha256": "dbc8a7205c09219de8d61d5ee7614fcc727fafddd27b74f4d65193fdc532dfac",
+      "bytes": 31180816,
       "heightInclInkM": 1.7877874,
       "weightedJoints": 243,
       "validator": {
@@ -55,15 +55,15 @@
     },
     "toon": {
       "joints": 253,
-      "triangles": 450852,
-      "primitives": 51,
-      "vertices": 311176,
+      "triangles": 504084,
+      "primitives": 52,
+      "vertices": 313781,
       "images": 11,
       "degenerate": 0,
       "invalidWeights": 0,
       "file": "original/claude-toon_dots_polished.glb",
-      "sha256": "b879234200ab456c3205993cecf6f0ee46e62d1a44d9e9ecdecd36a53584f49e",
-      "bytes": 51949160,
+      "sha256": "6e3af022809a966a213e811923fa53d5c9e05d46740e597e2255abc6e7665cbd",
+      "bytes": 50697900,
       "heightInclInkM": 1.7902197,
       "weightedJoints": 243,
       "validator": {
@@ -110,7 +110,8 @@
       "under": [
         "shirt",
         "skirt",
-        "coat"
+        "coat",
+        "hand"
       ],
       "lock": [
         "coat",

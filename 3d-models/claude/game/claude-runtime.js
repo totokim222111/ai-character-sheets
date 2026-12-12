@@ -27,7 +27,10 @@ export function createClaudeRig(T,root) {
      B180:[1.76,.51,.2],L152:[2.67,.335,2.28],L124:[3.86,.285,.74],L96:[2.36,.32,3.36]
    }[id]
    rows.push(local(tip))
-   chains.push({rows,tip,phase,omega:hz*2*Math.PI,damp,air:0,rate:0})
+   const curls=[1.54,1.18,.91].map((scale,k)=>({
+       omega:hz*2*Math.PI*scale,damp:damp+.04*k,phase:phase+2.27*k,air:0,rate:0
+   }))
+   chains.push({rows,tip,phase,curls})
  }
  for(const s of ['L','R'])locks.push(local(lookup('Sway_Hair_'+s+'42_4')))
  for(let i=0;i<24;i++){
@@ -59,7 +62,7 @@ export function createClaudeRig(T,root) {
  }
  function reset(){
    restore();time=amp=speed=0
-   for(const c of chains)c.air=c.rate=0
+   for(const chain of chains)for(const c of chain.curls)c.air=c.rate=0
  }
  function setFit(values={}){
   for(const o of parts)for(const [k,i]of Object.entries(o.morphTargetDictionary)){
@@ -102,7 +105,7 @@ export function createClaudeRig(T,root) {
      const h=Math.min(t,1/150)
      speed+=h*(91*(strength-amp)-16*speed)
      amp+=h*speed
-     for(const c of chains){
+     for(const chain of chains)for(const c of chain.curls){
        const t0=time-t, x=strength*(.78+.142*Math.sin(3.66*t0+c.phase)+.105*Math.sin(7.43*t0-1.9*c.phase))
        c.rate+=h*(c.omega*c.omega*(x-c.air)-2*c.damp*c.omega*c.rate)
        c.air+=h*c.rate
@@ -134,7 +137,7 @@ export function createClaudeRig(T,root) {
       const muted=clamp(opts.attenuation??1,0,1)*upright
       const gust=muted*amp*(.71+.18*Math.sin(time*2.69)+.093*Math.sin(time*5.03+.68))
       for(const chain of chains){
-        const f=.28*gust+.72*muted*clamp(chain.air,-1,1)
+        const f=.28*gust+.72*muted*clamp(chain.curls[2].air,-1,1)
         const lift=.014+.012*Math.sin(7.92*time+chain.phase*1.62)
         const drag=.048+.012*Math.cos(6.48*time-chain.phase)
         const desired=a2.set(.078*f,lift*Math.abs(f),-drag*Math.abs(f)).applyQuaternion(space)
@@ -145,7 +148,19 @@ export function createClaudeRig(T,root) {
         const room=Math.min(...chain.rows.slice(0,2).map(a=>outside(pOf(a.obj),arms,0)))
         const free=.14+.86*T.MathUtils.smoothstep(room,.012,.102)
         const ratios=[.079*free,.217*free,.385,.615-.296*free]
-        for(let j=0;j<4;j++)displace(chain.rows[j],a3.copy(desired).multiplyScalar(ratios[j]))
+        let prev=0,depth=0
+        for(let j=0;j<4;j++){
+           const offset=a3.copy(desired).multiplyScalar(ratios[j])
+           if(j>0){
+              const q=chain.curls[j-1],response=muted*clamp(q.air,-1,1)*free
+              const dx=.023*(response-f*free)
+              const dz=-.008*Math.abs(response)*(1+Math.cos(6.37*time+q.phase))
+              // Parent translation is inherited. Add only the relative lag.
+              offset.add(a1.set(dx-prev,0,dz-depth).applyQuaternion(space))
+              prev=dx;depth=dz
+           }
+           displace(chain.rows[j],offset)
+        }
       }
       for(const petal of petals) {
         const th=petal.angle
