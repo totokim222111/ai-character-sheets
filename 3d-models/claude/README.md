@@ -1,33 +1,37 @@
 # 클로드짱 · Claude
 
-[3D 뷰어 다운로드](review.html)　 [15초 동작 비교 영상](previews/claude-15s.mp4)　 [뒷머리 동작 비교](previews/claude-hair-motion.mp4)　 [제작 스킬](../skills_astra/README.md)
+**v3가 최신본입니다.** 이전 판(Dots Polished)은 비교용으로 [`v2/`](v2/README.md)에 그대로 두었습니다.
 
-GitHub에서는 `review.html`을 열고 **Download raw file**로 저장한 뒤 Chrome 또는 Edge에서 엽니다. 모델, 재질과 코드가 파일 하나에 들어 있어 로컬 서버나 인터넷 연결이 필요 없습니다. WebGL 2를 사용합니다.
+[3D 뷰어 다운로드](review.html)　 [게임용 GLB](game/claude-game_v3.glb)　 [고해상도 PBR](original/claude-pbr_v3.glb)　 [카툰 GLB](original/claude-toon_v3.glb)　 [동작과 본 목록](manifest.json)
 
-- 드래그로 위아래와 좌우를 돌리고, 휠이나 두 손가락으로 확대합니다. 좌하단에서 정면 복귀, 자동 회전, PNG 저장을 할 수 있습니다.
-- **동작**에서 클립을 바꾸고 재생 막대를 움직입니다. **표정**에서는 연기와 수동 표정 중 하나를 고를 수 있습니다. **체형**에서는 옷과 함께 변형합니다.
-- 같은 자세에서 PBR과 카툰을 전환할 수 있습니다. 뷰어와 비교 영상은 게임용 메시를 사용합니다. 카툰 선은 근접 촬영을 위해 헤어 부분을 얇게 조정했습니다. 고해상도 GLB는 아래에 따로 있습니다.
-- 데스크톱 환경을 기준으로 제작했습니다. 좁은 화면에서는 하단 조작 영역을 위아래로 스크롤할 수 있습니다.
+![앞, 사선, 옆, 뒤](previews/pbr-turnaround.jpg)
 
-[게임용 GLB](game/claude-game_dots_polished.glb)　 [고해상도 PBR](original/claude-pbr_dots_polished.glb)　 [카툰 GLB](original/claude-toon_dots_polished.glb)　 [동작과 본 목록](manifest.json)
-
-![클로드짱 정면과 옆모습](previews/claude-portrait.png)
-
-v1 원화의 얼굴과 가느다란 금테 안경, v2의 긴 분홍빛 머리와 의상을 조합했습니다. 가벼운 장식 일부는 단순화했습니다. 얼굴 단독과 얼굴·머리 통합 모델은 각각 원화에서 만든 네 방향 이미지를 Tripo에 넣어 얻었습니다. 통합본의 얼굴 윤곽과 색을 움직이는 얼굴에 옮겼고, 홍채와 각막, 속눈썹, 눈썹과 입 안은 분리했습니다.
+GitHub에서는 `review.html`을 열고 **Download raw file**로 저장한 뒤 Chrome 또는 Edge에서 엽니다. 게임용 모델이 파일 안에 들어 있어 서버나 인터넷 연결이 필요 없습니다. 동작을 고르고 재생 막대를 움직이거나, 표정·체형 키를 하나씩 볼 수 있습니다. 바람 조절과 PBR·카툰 전환은 [v2 뷰어](v2/review.html)에만 있습니다.
 
 | 파일 | 용도 | 삼각형 | 용량 |
 |---|---|---:|---:|
-| [Game](game/claude-game_dots_polished.glb) | PC 게임과 WebGL. 얼굴과 치마, 다리의 변형 표면 유지 | 131,302 | 29.7 MiB |
-| [PBR](original/claude-pbr_dots_polished.glb) | 근접 촬영과 편집. 4K 헤어·의상 텍스처 | 274,622 | 66.6 MiB |
-| [Toon](original/claude-toon_dots_polished.glb) | 정점 색상 명암과 스킨에 붙는 외곽선. KHR_materials_unlit 지원 뷰어 권장 | 504,084 | 48.3 MiB |
+| [Game](game/claude-game_v3.glb) | PC 게임과 WebGL | 132,521 | 31.2 MiB |
+| [PBR](original/claude-pbr_v3.glb) | 근접 촬영과 편집. 머리와 블라우스 텍스처 4K | 285,652 | 71.3 MiB |
+| [Toon](original/claude-toon_v3.glb) | 명암을 구워 넣은 카툰판과 외곽선. `KHR_materials_unlit` 지원 뷰어 권장 | 525,926 | 59.8 MiB |
 
-정면은 +Z, 위는 +Y, 1단위는 1m입니다. 기준 자세의 신발 밑창에서 머리카락까지 178.78cm입니다. 지피짱 v1 자켓 마감본보다 5.00cm 큽니다. 카툰판의 선 두께는 측정에서 제외했습니다. 세 파일 모두 착의 모델이며 옷 속 전신 소체는 들어 있지 않습니다.
+정면은 +Z, 위는 +Y, 1단위는 1m입니다. 신발 밑창에서 머리끝까지 178.8cm입니다. 세 파일 모두 옷을 입은 모델이며, 옷에 가려지는 몸은 들어 있지 않습니다.
 
-![앞, 사선, 옆, 뒤](previews/pbr-turnaround.png)
+## v2에서 달라진 점
+
+![v2와 v3 비교](previews/v2-vs-v3.jpg)
+
+- **머리**: 정수리, 앞머리, 땋은 머리와 리본을 새로 만들었습니다. 여러 방향 그림을 Tripo에 넣어 얻은 형상입니다. 등으로 내려오는 컬과 얼굴 옆 긴 가닥은 v2의 형태와 움직임을 그대로 쓰고 색과 뿌리만 새 머리에 맞췄습니다. 색은 설정화의 은은한 분홍빛 은백입니다.
+- **눈과 얼굴**: 눈알과 눈꺼풀 사이의 틈을 메우고 속눈썹, 눈썹, 안경 위치를 다시 맞췄습니다. 위나 아래를 볼 때 눈꺼풀이 함께 움직이는 `lookUp`, `lookDown` 키를 더했습니다.
+- **옷**: 부풀어 있던 소매와 허리를 줄였습니다. 조끼 원단, 접힌 깃, 소매 끝단에 결을 넣었습니다.
+- **그대로인 것**: 관절 253개, 동작 18개의 이름과 길이, 체형 키, 이동 궤적은 v2와 같습니다.
+
+![얼굴 네 방향](previews/portrait.jpg)
+
+![표정](previews/expressions.jpg)
 
 ## 동작 재생
 
-세 파일에 같은 스켈레톤과 동작 18개, 얼굴 키 27개가 들어 있습니다. 별도 모션 파일이나 네트워크 연결 없이 재생합니다. 먼저 `folio`로 책을 든 모습을, `distance`로 15초간의 달리기와 도약, 착지, 감속을 볼 수 있습니다.
+세 파일에 같은 뼈대와 동작 18개, 얼굴 키 29개가 들어 있습니다.
 
 | 분류 | 클립 이름 |
 |---|---|
@@ -37,30 +41,24 @@ v1 원화의 얼굴과 가느다란 금테 안경, v2의 긴 분홍빛 머리와
 | 의자 | `sitdown` 앉기 · `sit` 앉은 대기 · `seattalk` 앉은 대화 · `standup` 일어서기 |
 | 기타 | `dance` 춤 · `cast` 마법 대기 |
 
-- 재생기는 `animations[].extras.loop`와 길이 정보를 사용할 수 있습니다. 의자 좌면은 높이 약 0.51m, 중심 Z는 약 −0.28m입니다. 의자 메시가 필요한 경우 장면에 배치합니다.
-- 기본은 제자리 모션입니다. 이동이 필요하면 [paths.json](game/paths.json)의 `run`, `leap`, `distance`에 대해 재생 시간 × fps로 인접 xyz를 선형 보간하고 캐릭터 부모의 로컬 이동에 한 번만 더합니다. `distance`의 전진 거리는 35.013m입니다. 점프 높이는 본에 이미 반영돼 있습니다.
-- `Folio`는 허리 본에 붙는 책입니다. `folio`에서만 scale이 1로 열립니다. 엔진이 0 스케일 트랙을 제거하면 동작 이름에 맞춰 직접 표시합니다. 안경은 `glasses` 그룹에서 끌 수 있습니다.
-- `Face`의 감정 5종, 눈 감기 3종, 발음 5종, 눈썹·눈매 8종, 입 6종을 편집할 수 있습니다. 시선은 `J_Adj_L_FaceEye`와 `J_Adj_R_FaceEye`입니다. 애니메이션의 표정 곡선과 직접 조작이 겹칠 때는 믹서 평가 뒤에 적용합니다.
-- 체형은 [manifest.json](manifest.json)의 `bodyKeys`를 따라 같은 이름의 키를 모든 해당 메시에서 동시에 조절합니다. 반대 방향인 `waistIn`과 `waistOut`은 한 번에 하나만 사용합니다.
-- 카툰은 베이크한 명암을 유지합니다. `Ink`로 시작하는 재질은 뒤집은 외곽선 전용이므로 물리용 표면과 그림자 캐스터에서 제외합니다.
+![동작](previews/motions.jpg)
 
-![카툰판](previews/toon-turnaround.png)
+- 반복 여부와 길이는 `animations[].extras`에 있습니다. 의자 좌면은 높이 약 0.51m, 중심 Z는 약 −0.28m입니다. 의자 메시는 들어 있지 않습니다.
+- 기본은 제자리 동작입니다. 이동이 필요하면 [paths.json](game/paths.json)의 `run`, `leap`, `distance` 좌표를 재생 시간 × fps로 보간해 캐릭터 부모에 한 번만 더합니다. 점프 높이는 본에 이미 들어 있습니다.
+- `Folio`는 `folio` 동작에서만 크기가 1이 되는 책입니다. 엔진이 크기 0 트랙을 지우면 동작 이름에 맞춰 직접 켜고 끕니다.
+- 체형은 [manifest.json](manifest.json)의 `bodyKeys`에 있는 같은 이름의 키를 모든 메시에서 함께 조절합니다. `waistIn`과 `waistOut`은 한 번에 하나만 씁니다.
+- 얼굴을 크게 잡을 때는 안경과 속눈썹의 그림자를 끕니다(`castShadow = false`). 얇은 테의 그림자가 볼에 얼룩처럼 번집니다.
+- 카툰판에서 `Ink`로 시작하는 재질은 외곽선 전용입니다. 물리 표면과 그림자에서 제외합니다.
 
-## 동작과 물리의 범위
+![카툰판](previews/toon-turnaround.jpg)
 
-뒷머리는 뒤통수에서 옷깃과 등으로 이어지도록 곡선과 본 가중치를 조정했습니다. 팔꿈치가 뒤로 올라올 때 소매 근처의 가닥은 움직임을 줄이고, 끝부분은 바람에 따라 더 움직입니다. 아래는 목 뒤를 보정하기 전과 후의 같은 자세입니다.
+![카툰 얼굴](previews/toon-portrait.jpg)
 
-![왼쪽은 이전판, 오른쪽은 현재판](previews/nape.png)
+## 메시 구성
 
-[뒷머리 비교 영상](previews/claude-hair-motion.mp4)의 왼쪽은 일곱 묶음으로 나눈 이전판, 오른쪽은 이번 판입니다. 원래 보이던 웨이브의 골과 굽이를 따라 21개의 큰 컬과 20개의 안쪽 컬·잔가닥을 만들었습니다. 뿌리와 위쪽 움직임은 공유하고, 아래로 갈수록 각 묶음의 움직임이 달라집니다. 주변 잔가닥은 해당 컬의 움직임을 따릅니다. 각 컬 사이의 겹침은 허용합니다.
+머리는 `hair` 메시 하나에 재질 세 개로 나뉩니다. 정수리·앞머리·땋은 머리·리본 고리는 `hair PBR`, 뒷머리 컬과 긴 옆가닥은 `Hair strands`, 리본 끈은 `Ribbon silk`입니다. v2의 `Hair lining` 메시와 `extras.rearCurls` 정보는 없어졌습니다. 머리 본 이름(`Sway_Hair_*`)은 같으니 엔진에서 끝 본까지 유지하세요.
 
-게임용 파일의 `Hair lining` 노드에 있는 `extras.rearCurls`에는 각 가닥의 이름, 정점 범위와 끝을 구동하는 관절 이름이 있습니다. `Sway_Hair_*_3`, `Sway_Hair_*_4`, `Sway_Hair_*_end`는 각각 웨이브의 끝부분을 구동합니다. 엔진 임포트 때 끝 본을 유지하세요.
-
-`Lining`은 옆폭이 좁고 다리 둘레가 사선으로 올라가는 살구색 실크 팬티입니다. 스타킹을 통해 보이는 부분은 기존 갈색 스타킹의 색과 실크의 색을 선형 공간에서 합성했습니다. 봉제선의 대비와 광택도 낮췄습니다. PBR·게임용은 실크와 겉감의 거칠기를 따로 저장합니다. [같은 조명의 원단 비교](previews/silk.png)는 왼쪽부터 실크 단독, 이전 합성, 수정 합성 순서입니다. 의상을 교체할 때는 `Lining`과 함께 `stockings`의 두 번째 재질도 교체합니다. 안쪽 메시만 숨기면 겉면의 무늬는 남습니다.
-
-253개 관절에 팔·손가락, 안구, 치마 24열 × 4단, 조끼 밑단, 머리 가닥과 리본·귀걸이가 포함됩니다. 기본 18개 동작에는 미리 계산한 관성과 충돌 보정이 본 키로 들어 있습니다. 기본 체형에서 검수한 동작입니다. 다른 캐릭터의 하체 키만 덮어쓰거나 큰 체형 변경을 적용하면 옷과 머리의 접촉을 다시 계산해야 합니다.
-
-[Three.js 보조 모듈](game/claude-runtime.js)은 게임용 GLB를 불러온 뒤 돌풍과 시선·표정 조작을 더합니다. 바람은 −1에서 1까지이며 0이면 기본 애니메이션을 유지합니다. 팔과 손, 다리와 몸통 주변의 움직임을 제한하고 크게 숙일 때는 바람을 줄입니다. 임의의 새 모션에 전신 천 시뮬레이션을 자동으로 붙이지는 않습니다.
+[Three.js 보조 모듈](game/claude-runtime.js)은 바람, 시선, 표정 조작을 더합니다. 쓰는 법은 v2와 같고, v3에서는 시선에 맞춰 눈꺼풀도 움직입니다. v3 GLB에는 이 폴더의 모듈을 쓰세요.
 
 ```js
 import { createClaudeRig } from './game/claude-runtime.js'
@@ -78,16 +76,27 @@ function update(dt) {
 
 ## 검수 기록
 
-- 각 GLB의 Khronos glTF Validator 오류 0개, 경고 0개. [형식·정점·본·채널 요약](manifest.json)에 해시와 수치를 기록했습니다.
-- [PBR](qa/pbr.json)과 [게임용](qa/game.json) 각각 18클립의 2,210개 키 시점 및 그 사이를 포함해 4,402개 자세를 검사했습니다. 속옷과 스타킹을 포함한 지정된 분리 표면 쌍에서 삼각형 교차 검출 0건입니다. 눈을 완전히 감았을 때 정면 투영에서 남은 홍채 픽셀은 0입니다.
-- 턴어라운드와 동작 예시는 게임용 모델을 리뷰어에서 촬영했습니다. 편집용 고해상도판과 토폴로지 및 외곽선 두께가 다릅니다.
-- 카툰은 선을 그리는 겉껍질을 제외한 40개 표면의 정점 위치, 인덱스, 웨이트와 변형 키, 본 및 애니메이션 샘플이 PBR과 동일함을 확인했습니다.
-- [게임용 바람 검사](qa/wind.json)는 실제 Three.js 믹서 뒤에 보조 모듈을 적용해 좌우 강풍 각 2,210개 시점을 검사했습니다. 선택한 표면 쌍의 교차 검출 0건입니다. 검사는 이음새, 모든 자기 교차, 임의의 보간·체형·혼합 동작 전체를 포함하지 않습니다.
-- [책을 든 모습](previews/folio.png) · [표정 근접](previews/portrait.png) · [동작 예시](previews/pbr-motion.png) · [카툰 얼굴](previews/toon-portrait.png)
+세 GLB 모두 Khronos glTF Validator 오류 0개, 경고 0개입니다.
+
+동작 18개에서 서로 파고드는 깊이를 v2와 v3에 같은 방법으로 쟀습니다. 칸의 값은 **3mm 넘게 들어간 점의 수 / 가장 깊은 값**입니다. 점의 수는 동작마다 가장 나쁜 순간을 더한 것입니다.
+
+| 부위 | PBR v2 | PBR v3 | 게임용 v2 | 게임용 v3 | 변화 |
+|---|---:|---:|---:|---:|---|
+| 조끼 → 몸통 | 426 / 26.0mm | 125 / 14.0mm | 207 / 26.6mm | 123 / 13.1mm | 줄었음 |
+| 소매 → 조끼 | 49 / 34.3mm | 22 / 28.1mm | 18 / 23.4mm | 7 / 27.1mm | 점은 줄었고, 게임용의 최대 깊이는 늘었음 |
+| 뒷머리 → 조끼 | 0 | 5 / 13.0mm | 0 | 3 / 7.5mm | 늘었음 |
+| 앞머리 → 얼굴 | 0 | 4 / 4.6mm | 0 | 3 / 3.4mm | 늘었음 |
+
+나머지 12쌍(손, 치마, 다리, 옆가닥 등)은 네 파일 모두 0입니다. 동작별 값은 [qa/motion.json](qa/motion.json)에 있습니다. 동작마다 14개 시점(`distance`는 42개)에서 정점을 셋에 하나씩 뽑아 잰 값이라 모든 프레임을 보장하지 않습니다. v2 폴더의 삼각형 교차 검사와는 방법이 달라 숫자를 서로 비교할 수 없습니다. 바람을 더한 상태와 체형을 바꾼 상태는 v3에서 따로 재지 않았습니다.
+
+알려진 흠:
+
+- 리본 높이에서 윗머리와 뒷머리 컬이 만나는 경계가 아주 가까이에서는 보입니다.
+- 팔을 앞으로 뻗으면 소매 밑에 작은 톱니가 보입니다.
 
 ## Sources
 
-The dressed character uses the Claude v1 facial reference and v2 wardrobe. All three GLBs share the same 18 embedded animations. Start with the desktop game build, or use the full PBR and cel editions for close-ups.
+v3 is the current edition; v2 (Dots Polished) is kept in [`v2/`](v2/README.md) for comparison. The dressed character uses the Claude v1 facial reference and v2 wardrobe. v3 replaces the crown, fringe, braids and ribbons, reseats the eyes, lashes and glasses, adds `lookUp` / `lookDown` lid shapes, and slims the sleeves and waist. The skeleton, 18 embedded animations and body shape keys are carried over from v2.
 
 Motion sources include original acting, [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html), [Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html) and [Carnegie Mellon Graphics Lab Motion Capture Database](https://mocap.cs.cmu.edu/). Individual clip sources are listed in the manifest. Only retargeted character animation is included.
 

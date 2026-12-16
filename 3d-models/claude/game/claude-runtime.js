@@ -118,12 +118,23 @@ export function createClaudeRig(T,root) {
        if(i!==undefined)o.morphTargetInfluences[i]=clamp(opts.amount??1,0,1)
      }
    }
+   const gy=clamp(opts.gazeY||0,-1,1)*.047
    if(opts.gazeX||opts.gazeY){
-     const x=clamp(opts.gazeX||0,-1,1)*.094,y=clamp(opts.gazeY||0,-1,1)*.047
+     const x=clamp(opts.gazeX||0,-1,1)*.094
      for(const e of eyes){
-       e.obj.quaternion.copy(e.base).multiply(rot.setFromEuler(new T.Euler(-y,x,0,'YXZ')))
+       e.obj.quaternion.copy(e.base).multiply(rot.setFromEuler(new T.Euler(-gy,x,0,'YXZ')))
      }
    }
+   // v3: the lids follow the eyeballs. lookUp reaches 1 at 4 deg up, lookDown at 5 deg down.
+   // An explicit expression clears the face, so the baked lid pose is put back here as well.
+   face.forEach((o,i)=>{
+     const u=o.morphTargetDictionary.lookUp,d=o.morphTargetDictionary.lookDown
+     if(u===undefined||d===undefined)return
+     const v=o.morphTargetInfluences,deg=beforeFace[i][u]*4-beforeFace[i][d]*5+gy*T.MathUtils.RAD2DEG
+     const open=1-clamp(v[o.morphTargetDictionary.blink]||0,0,1)
+     v[u]=clamp(deg/4,0,1)*open
+     v[d]=clamp(-deg/5,0,1)*open
+   })
    if(opts.glasses!==undefined)for(const o of spectacles)o.visible=opts.glasses
    if(Math.abs(amp)>.00008){
       root.updateMatrixWorld(true)

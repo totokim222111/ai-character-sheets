@@ -1,0 +1,685 @@
+{
+ "method": "18 clips, 14 evenly spaced times per clip (42 for distance). Every third vertex of the first part is tested against the closed side of the second part. Penetration over 3 mm counts; overlap already present in the rest pose does not. points = sum over clips of the worst frame, maxMm = deepest value. Not a triangle intersection test and not comparable with v2/qa.",
+ "pairs": {
+  "lock>vest": {
+   "pbr": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   },
+   "game": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   }
+  },
+  "lock>torso": {
+   "pbr": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   },
+   "game": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   }
+  },
+  "lock>sleeve": {
+   "pbr": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   },
+   "game": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   }
+  },
+  "back>vest": {
+   "pbr": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 5,
+     "maxMm": 13.0
+    }
+   },
+   "game": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 3,
+     "maxMm": 7.5
+    }
+   }
+  },
+  "back>torso": {
+   "pbr": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   },
+   "game": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   }
+  },
+  "back>sleeve": {
+   "pbr": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   },
+   "game": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   }
+  },
+  "back>skirt": {
+   "pbr": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   },
+   "game": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   }
+  },
+  "skirt>leg": {
+   "pbr": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   },
+   "game": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   }
+  },
+  "sleeve>vest": {
+   "pbr": {
+    "v2": {
+     "points": 49,
+     "maxMm": 34.3
+    },
+    "v3": {
+     "points": 22,
+     "maxMm": 28.1
+    }
+   },
+   "game": {
+    "v2": {
+     "points": 18,
+     "maxMm": 23.4
+    },
+    "v3": {
+     "points": 7,
+     "maxMm": 27.1
+    }
+   }
+  },
+  "cuff>skirt": {
+   "pbr": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   },
+   "game": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   }
+  },
+  "hand>skirt": {
+   "pbr": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   },
+   "game": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   }
+  },
+  "hand>vest": {
+   "pbr": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   },
+   "game": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   }
+  },
+  "vest>torso": {
+   "pbr": {
+    "v2": {
+     "points": 426,
+     "maxMm": 26.0
+    },
+    "v3": {
+     "points": 125,
+     "maxMm": 14.0
+    }
+   },
+   "game": {
+    "v2": {
+     "points": 207,
+     "maxMm": 26.6
+    },
+    "v3": {
+     "points": 123,
+     "maxMm": 13.1
+    }
+   }
+  },
+  "fringe>face": {
+   "pbr": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 4,
+     "maxMm": 4.6
+    }
+   },
+   "game": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 3,
+     "maxMm": 3.4
+    }
+   }
+  },
+  "hand>back": {
+   "pbr": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   },
+   "game": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   }
+  },
+  "hand>lock": {
+   "pbr": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   },
+   "game": {
+    "v2": {
+     "points": 0,
+     "maxMm": 0.0
+    },
+    "v3": {
+     "points": 0,
+     "maxMm": 0.0
+    }
+   }
+  }
+ },
+ "clips": {
+  "pbr": {
+   "folio": {
+    "sleeve>vest": {
+     "points": 2,
+     "maxMm": 6.3,
+     "atSecond": 0.0
+    },
+    "vest>torso": {
+     "points": 7,
+     "maxMm": 8.3,
+     "atSecond": 0.0
+    }
+   },
+   "idle": {
+    "vest>torso": {
+     "points": 6,
+     "maxMm": 8.3,
+     "atSecond": 2.692
+    }
+   },
+   "walk": {
+    "vest>torso": {
+     "points": 7,
+     "maxMm": 13.1,
+     "atSecond": 1.231
+    }
+   },
+   "run": {
+    "vest>torso": {
+     "points": 9,
+     "maxMm": 13.1,
+     "atSecond": 0.0
+    }
+   },
+   "sprint": {
+    "vest>torso": {
+     "points": 13,
+     "maxMm": 13.0,
+     "atSecond": 0.0
+    }
+   },
+   "leap": {
+    "back>vest": {
+     "points": 5,
+     "maxMm": 13.0,
+     "atSecond": 0.31
+    },
+    "vest>torso": {
+     "points": 10,
+     "maxMm": 13.1,
+     "atSecond": 0.621
+    },
+    "fringe>face": {
+     "points": 2,
+     "maxMm": 3.7,
+     "atSecond": 0.31
+    }
+   },
+   "crouch": {
+    "vest>torso": {
+     "points": 6,
+     "maxMm": 12.3,
+     "atSecond": 2.482
+    }
+   },
+   "low": {
+    "vest>torso": {
+     "points": 6,
+     "maxMm": 12.7,
+     "atSecond": 0.0
+    }
+   },
+   "sit": {
+    "vest>torso": {
+     "points": 3,
+     "maxMm": 4.7,
+     "atSecond": 0.256
+    }
+   },
+   "sitdown": {
+    "vest>torso": {
+     "points": 6,
+     "maxMm": 8.4,
+     "atSecond": 0.8
+    }
+   },
+   "standup": {
+    "vest>torso": {
+     "points": 9,
+     "maxMm": 13.4,
+     "atSecond": 0.397
+    }
+   },
+   "seattalk": {
+    "sleeve>vest": {
+     "points": 9,
+     "maxMm": 28.1,
+     "atSecond": 2.708
+    },
+    "vest>torso": {
+     "points": 9,
+     "maxMm": 13.0,
+     "atSecond": 0.226
+    }
+   },
+   "talk": {
+    "vest>torso": {
+     "points": 4,
+     "maxMm": 8.3,
+     "atSecond": 0.0
+    }
+   },
+   "dance": {
+    "vest>torso": {
+     "points": 5,
+     "maxMm": 14.0,
+     "atSecond": 0.692
+    }
+   },
+   "interact": {
+    "sleeve>vest": {
+     "points": 6,
+     "maxMm": 21.4,
+     "atSecond": 0.769
+    },
+    "vest>torso": {
+     "points": 6,
+     "maxMm": 13.8,
+     "atSecond": 0.0
+    }
+   },
+   "cast": {
+    "vest>torso": {
+     "points": 4,
+     "maxMm": 12.7,
+     "atSecond": 0.969
+    }
+   },
+   "nod": {
+    "sleeve>vest": {
+     "points": 5,
+     "maxMm": 16.5,
+     "atSecond": 1.731
+    },
+    "vest>torso": {
+     "points": 6,
+     "maxMm": 12.7,
+     "atSecond": 0.0
+    }
+   },
+   "distance": {
+    "vest>torso": {
+     "points": 9,
+     "maxMm": 13.1,
+     "atSecond": 2.927
+    },
+    "fringe>face": {
+     "points": 2,
+     "maxMm": 4.6,
+     "atSecond": 2.927
+    }
+   }
+  },
+  "game": {
+   "folio": {
+    "vest>torso": {
+     "points": 3,
+     "maxMm": 8.0,
+     "atSecond": 0.0
+    }
+   },
+   "idle": {
+    "vest>torso": {
+     "points": 8,
+     "maxMm": 11.8,
+     "atSecond": 0.385
+    }
+   },
+   "walk": {
+    "vest>torso": {
+     "points": 8,
+     "maxMm": 10.1,
+     "atSecond": 0.308
+    }
+   },
+   "run": {
+    "vest>torso": {
+     "points": 8,
+     "maxMm": 10.0,
+     "atSecond": 0.2
+    }
+   },
+   "sprint": {
+    "vest>torso": {
+     "points": 7,
+     "maxMm": 12.8,
+     "atSecond": 0.0
+    },
+    "fringe>face": {
+     "points": 1,
+     "maxMm": 3.1,
+     "atSecond": 0.41
+    }
+   },
+   "leap": {
+    "back>vest": {
+     "points": 3,
+     "maxMm": 7.5,
+     "atSecond": 0.31
+    },
+    "vest>torso": {
+     "points": 7,
+     "maxMm": 13.1,
+     "atSecond": 1.241
+    }
+   },
+   "crouch": {
+    "vest>torso": {
+     "points": 7,
+     "maxMm": 12.3,
+     "atSecond": 1.128
+    }
+   },
+   "low": {
+    "vest>torso": {
+     "points": 7,
+     "maxMm": 12.7,
+     "atSecond": 0.0
+    }
+   },
+   "sit": {
+    "vest>torso": {
+     "points": 3,
+     "maxMm": 8.0,
+     "atSecond": 0.0
+    }
+   },
+   "sitdown": {
+    "vest>torso": {
+     "points": 5,
+     "maxMm": 11.7,
+     "atSecond": 0.1
+    }
+   },
+   "standup": {
+    "vest>torso": {
+     "points": 6,
+     "maxMm": 11.8,
+     "atSecond": 0.556
+    },
+    "fringe>face": {
+     "points": 1,
+     "maxMm": 3.2,
+     "atSecond": 0.238
+    }
+   },
+   "seattalk": {
+    "sleeve>vest": {
+     "points": 4,
+     "maxMm": 27.1,
+     "atSecond": 0.0
+    },
+    "vest>torso": {
+     "points": 7,
+     "maxMm": 13.1,
+     "atSecond": 1.354
+    }
+   },
+   "talk": {
+    "vest>torso": {
+     "points": 4,
+     "maxMm": 11.9,
+     "atSecond": 0.0
+    }
+   },
+   "dance": {
+    "vest>torso": {
+     "points": 7,
+     "maxMm": 11.4,
+     "atSecond": 0.077
+    }
+   },
+   "interact": {
+    "sleeve>vest": {
+     "points": 2,
+     "maxMm": 11.6,
+     "atSecond": 1.077
+    },
+    "vest>torso": {
+     "points": 9,
+     "maxMm": 12.8,
+     "atSecond": 0.769
+    }
+   },
+   "cast": {
+    "vest>torso": {
+     "points": 8,
+     "maxMm": 8.5,
+     "atSecond": 0.969
+    }
+   },
+   "nod": {
+    "sleeve>vest": {
+     "points": 1,
+     "maxMm": 5.1,
+     "atSecond": 1.731
+    },
+    "vest>torso": {
+     "points": 8,
+     "maxMm": 12.8,
+     "atSecond": 1.538
+    }
+   },
+   "distance": {
+    "vest>torso": {
+     "points": 11,
+     "maxMm": 12.2,
+     "atSecond": 3.293
+    },
+    "fringe>face": {
+     "points": 1,
+     "maxMm": 3.4,
+     "atSecond": 11.341
+    }
+   }
+  }
+ }
+}

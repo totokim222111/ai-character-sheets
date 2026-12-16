@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>클로드짱 · 3D 리뷰</title>
+<style>body{margin:10vh auto;padding:0 24px;max-width:40rem;font:16px/1.7 system-ui,sans-serif;color:#312632;background:#faf9f6}a{color:#792945}</style>
+</head>
+<body>
+<main>
+<h1>클로드짱</h1>
+<p><a id="open" href="review.html">3D 리뷰어 열기</a></p>
+<p>자동으로 열리지 않으면 위 링크를 Chrome 또는 Edge에서 열어 주세요.</p>
+<p><a href="previews/claude-15s.mp4">15초 동작 비교 영상</a></p>
+</main>
+<script>
+const target = new URL(document.getElementById('open').href)
+target.search = location.search
+target.hash = location.hash
+location.replace(target.href)
+</script>
+</body>
+</html>

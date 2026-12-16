@@ -29,13 +29,13 @@ Original filenames contain the original GitHub assets. Files ending in _dots_pol
 
 ### Claude
 
-[Claude](../claude/README.md) was first published here in polished form. Each edition includes 18 motion clips.
+[Claude v2](../claude/v2/README.md) was first published here in polished form. Each edition includes 18 motion clips. The current edition is [Claude v3](../claude/README.md).
 
 | Edition | Download | Size |
 | --- | --- | ---: |
-| PBR | [claude-pbr_dots_polished.glb](../claude/original/claude-pbr_dots_polished.glb) | 66.6 MiB |
-| Toon | [claude-toon_dots_polished.glb](../claude/original/claude-toon_dots_polished.glb) | 48.3 MiB |
-| Desktop game | [claude-game_dots_polished.glb](../claude/game/claude-game_dots_polished.glb) | 29.7 MiB |
+| PBR | [claude-pbr_dots_polished.glb](../claude/v2/original/claude-pbr_dots_polished.glb) | 66.6 MiB |
+| Toon | [claude-toon_dots_polished.glb](../claude/v2/original/claude-toon_dots_polished.glb) | 48.3 MiB |
+| Desktop game | [claude-game_dots_polished.glb](../claude/v2/game/claude-game_dots_polished.glb) | 29.7 MiB |
 
 ### Motion files
 

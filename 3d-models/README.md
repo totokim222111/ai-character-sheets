@@ -8,12 +8,12 @@
 |---|---|---|---|
 | **지피짱** (`chatjip`) | [`chatjip/`](chatjip/README.md) | 원본·게임용 완성(**v1 최종 권장**) | 원본 PBR 2종(자켓 입음/벗음), 휴대폰 웹게임용 2종(동작 32개 포함). 비교용 실험판 v2·v2r 각 2종(권장하지 않음) |
 | **지피짱 치비** (`chatjip-chibi`) | [`chatjip-chibi/`](chatjip-chibi/README.md) | **v3.1 정본** (2.5등신 SD) | 원본 PBR 2종(자켓 입음/벗음), 카툰+외곽선, 공용 베이스 소체, 리타겟팅 모션 7종 |
-| **클로드짱** (`claude`) | [`claude/`](claude/README.md) | **Dots Polished** · v1 얼굴과 v2 의상 | PBR, 카툰+외곽선, PC 게임용. 각 파일에 동작 18개와 표정 키 27개 포함 |
+| **클로드짱** (`claude`) | [`claude/`](claude/README.md) | **v3가 최신본**, v2는 비교용 | PBR, 카툰+외곽선, PC 게임용. 각 파일에 동작 18개와 표정 키 29개 포함 |
 | **젬짱** (`gemhwang`) | [`gemhwang/`](gemhwang/README.md) | **v4가 정본**, v1·v2·v3는 비교용 | 판마다 원본 PBR, 카툰+외곽선, 공용 베이스 소체 · 리타겟팅 모션 7종(공용) |
 
-| 지피짱 (`chatjip`) | 지피짱 치비 (`chatjip-chibi`) | 젬짱 (`gemhwang`) |
-|---|---|---|
-| [![지피짱 3D](chatjip/previews/original-turnaround.png)](chatjip/README.md) | [![지피짱 치비 3D](chatjip-chibi/previews/original-turnaround.png)](chatjip-chibi/README.md) | [![젬짱 3D](gemhwang/previews/pbr-turnaround.png)](gemhwang/README.md) |
+| 지피짱 (`chatjip`) | 지피짱 치비 (`chatjip-chibi`) | 젬짱 (`gemhwang`) | 클로드짱 (`claude`) |
+|---|---|---|---|
+| [![지피짱 3D](chatjip/previews/original-turnaround.png)](chatjip/README.md) | [![지피짱 치비 3D](chatjip-chibi/previews/original-turnaround.png)](chatjip-chibi/README.md) | [![젬짱 3D](gemhwang/previews/pbr-turnaround.png)](gemhwang/README.md) | [![클로드짱 3D](claude/previews/pbr-turnaround.jpg)](claude/README.md) |
 
 ## 3D 제작 스킬
 
@@ -37,9 +37,10 @@
     original/               고품질 원본 GLB (자켓 입음/벗음 PBR · 카툰 · 베이스 · 모션 7종)
     previews/               자켓 입음/벗음 턴어라운드 미리보기
   claude/                   클로드짱 3D 모델
-    original/               고해상도 PBR · 카툰+외곽선
-    game/                   PC 게임용 GLB · 이동 궤적 · 바람과 표정 제어
-    previews/ · qa/         전신·얼굴·동작 렌더와 접촉 검사 결과
+    original/               최신본 v3: 고해상도 PBR · 카툰+외곽선
+    game/                   최신본 v3: PC 게임용 GLB · 이동 궤적 · 바람과 표정 제어
+    previews/ · qa/         전신·얼굴·동작 렌더와 관통 검사 결과
+    v2/                     비교용 v2: Dots Polished (PBR · 카툰 · 게임용 · 전용 뷰어)
   gemhwang/                 젬짱 3D 모델
     original/               정본 v4: 고품질 원본 GLB (PBR · 카툰 · 공용 베이스 · 모션 7종)
     v1/                     비교용 v1: Neon이 만든 원본 (PBR · 카툰 · 공용 베이스)
@@ -59,7 +60,7 @@ Character 3D models and the AI agent 3D production skills used to build and poli
 
 - [`chatjip/`](chatjip/README.md) — Chatjip high-quality original GLBs (jacket on/off) and mobile-optimized game GLBs (meshopt + KTX2, 32 animations). v1 is the final recommended version; experimental `v2/` and `v2r/` builds are included for comparison only.
 - [`chatjip-chibi/`](chatjip-chibi/README.md) — Chatjip 2.5-head chibi (SD) v3.1 canonical GLBs: PBR (jacket on/off), Toon (+ inverted-hull outline), base body, and 7 retargeted CC0 motions (65 bones incl. 6 secondary hair bones, 15 blendshapes).
-- [`claude/`](claude/README.md) — Claude with the v1 facial design and v2 outfit, 18 animations, 27 facial shape keys, and matching PBR, cel and desktop game builds. [Motion credits and QA](claude/README.md#sources).
+- [`claude/`](claude/README.md) — Claude **v3** (current): new crown, braids and ribbons, reseated eyes and slimmer sleeves, with 18 animations, 29 facial shape keys, and matching PBR, cel and desktop game builds. The previous Dots Polished edition is kept in `v2/`. [Motion credits and QA](claude/README.md#sources).
 - [`gemhwang/`](gemhwang/README.md) — Gemhwang in four versions: **v4 is canonical** (`original/`: v3 with legs slimmed to the design sheet's proportions), with v1 (Neon's original), v2 (detail pass) and v3 (v1 with v2's eye shape) kept for comparison. Each has standalone PBR, Toon (+ inverted-hull outline) and a shared base body, plus 7 retargeted CC0 motions and turnaround/expression/comparison previews.
 - [`skills_astra/`](skills_astra/README.md) — Claude's dual-head workflow with multiview preflight, masked face fitting, motion guides, collision checks and an offline GLB review builder.
 - [`skills_fable/`](skills_fable/README.md) — Fable's deterministic `S0`–`S7` `sheet-to-3d-character` pipeline skill, S1 turnaround prompt specs, constants, and real-time skirt cloth physics design log.
