@@ -1,0 +1,9 @@
+{
+  "walk": {"start":1,"action":"walk","targets":["Rig:Foot.L","Rig:Foot.R"],"contacts":{"Rig:Foot.L":[1,12],"Rig:Foot.R":[13,24]},"loop":true},
+  "landing": {"start":25,"action":"landing","targets":["Rig:Foot.L","Rig:Foot.R"],"contacts":{"Rig:Foot.L":[35,48],"Rig:Foot.R":[35,48]}},
+  "squat": {"start":49,"action":"squat","azimuth":90,"targets":["KneeProxy","Rig:KneeProxy"],"volumes":["KneeProxy"]},
+  "arm_raise": {"start":73,"action":"arm_raise","targets":["Rig:Hand.R"]},
+  "wrist": {"start":97,"action":"wrist","targets":["Rig:Hand.R"],"angle_threshold":20},
+  "turn_stop": {"start":121,"action":"turn_stop","targets":["Rig:Root"],"angle_threshold":20},
+  "hair_cloth": {"start":145,"action":"hair_cloth","targets":["Rig:Hair","Rig:Skirt"],"pairs":[["Skirt","Body"],["Hair","Body"]]}
+}

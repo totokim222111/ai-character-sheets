@@ -1,0 +1,83 @@
+{
+  "character": "chatjip-chibi",
+  "edition": "v3.1 Astra Orbit",
+  "status": "final",
+  "variant": "PBR jacket",
+  "units": "m",
+  "up": "+Y",
+  "forward": "+Z",
+  "model": {
+    "path": "final/chatjip-chibi-jacket_v3.1-astra.glb",
+    "bytes": 49512396,
+    "sha256": "8176beded4976e66449fcf0b8fc7a52f57e2e3152303e3f525f16ff9dd1769e8"
+  },
+  "review": {
+    "path": "final/chatjip-chibi-review_v3.1-astra.glb",
+    "bytes": 50878880,
+    "sha256": "a23e4194d6dc9592904934e477091aabaf6c66743dc6d83df35976f05cf118a9"
+  },
+  "triangles": 371451,
+  "bones": 65,
+  "blendshapes": [
+    "neutral",
+    "blink",
+    "joy",
+    "angry",
+    "sorrow",
+    "fun",
+    "aa",
+    "ih",
+    "ou",
+    "ee",
+    "oh",
+    "lookLeft",
+    "lookRight",
+    "lookUp",
+    "lookDown"
+  ],
+  "reviewClips": [
+    "Chatjip_Face_Review",
+    "Crouch_Idle_Loop",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Jog_Fwd_Loop",
+    "Sitting_Idle_Loop",
+    "Sprint_Loop",
+    "Walk_Loop"
+  ],
+  "source": {
+    "path": "original/chatjip-chibi-jacket_dots_polished.glb",
+    "sha256": "5479e09e7f067f1e17f169437c349d5053edfe91da1c73fbdd2aaceae47ccb14"
+  },
+  "previousReviewSha256": "87913e3234bb256b029d496cfe3575a3bdcf107d93dbd40cdb69049481b4f15d",
+  "comparisonLayout": [
+    "final",
+    "previous eye retouch"
+  ],
+  "evidence": {
+    "eyes": {
+      "video": {
+        "path": "qa/orbit-eyes.mp4",
+        "bytes": 5347955,
+        "sha256": "96984d29cc8552cdeb5ae4595fc0e41d0d42e196f3a6f9521e0b72b3c49db033"
+      },
+      "track": {
+        "path": "qa/orbit-eyes.mp4.audit.json",
+        "bytes": 2439,
+        "sha256": "8ad9277fd7018148cdc03c719103d99f454da0940b4bc653f12587a0fbb9cf91"
+      }
+    },
+    "body": {
+      "video": {
+        "path": "qa/orbit-body.mp4",
+        "bytes": 2359150,
+        "sha256": "8d332e5d2af59f695f98d3d02aa18dbf56c0365e0de4d2ecf2dd473f7a6c4133"
+      },
+      "track": {
+        "path": "qa/orbit-body.mp4.audit.json",
+        "bytes": 688,
+        "sha256": "a994ccf5870852c81e46a1f6a52cba4af176922ca4ff07daf4627d8afae93c63"
+      }
+    }
+  }
+}

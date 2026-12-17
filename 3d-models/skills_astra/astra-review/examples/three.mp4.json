@@ -1,0 +1,6 @@
+{
+  "start": 1, "camera": "front", "matrix": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,1,4,1],
+  "units": "m", "axes": "Y up", "pose": "standing", "rig": "v3",
+  "action": "walk-cycle", "seed": 301, "lighting": "studio-v1",
+  "version": "mesh-v1", "projection": "perspective-45", "preset": "motion"
+}

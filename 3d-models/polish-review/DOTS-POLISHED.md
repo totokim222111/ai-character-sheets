@@ -1,6 +1,6 @@
 # Dots polished 3D models
 
-Original filenames contain the original GitHub assets. Files ending in _dots_polished.glb contain the latest reviewed version and will be updated in place. GitHub does not render GLB in its commit diff; use the file link to download and open it in Blender or a GLB viewer.
+Original filenames contain the original GitHub assets. Files ending in `_dots_polished.glb` record the Dots polishing pass. For the current Chatjip Chibi jacket, use the [Astra Orbit final GLB](../chatjip-chibi/final/chatjip-chibi-jacket_v3.1-astra.glb) and its [review](../chatjip-chibi/qa/README.md). GitHub does not render GLB in its commit diff; use the file link to download and open it in Blender or a GLB viewer.
 
 | Original | Latest polished version | Size |
 | --- | --- | ---: |

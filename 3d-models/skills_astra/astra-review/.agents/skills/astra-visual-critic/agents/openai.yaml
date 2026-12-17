@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Visual Critic"
+  short_description: "제공된 3D 증거에서 결함과 재검사 조건을 판정합니다"
+  default_prompt: "Use $astra-visual-critic to review only the supplied 3D evidence."

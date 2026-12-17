@@ -7,7 +7,7 @@
 | 캐릭터 | 폴더 | 상태 | 포함 파일 |
 |---|---|---|---|
 | **지피짱** (`chatjip`) | [`chatjip/`](chatjip/README.md) | 원본·게임용 완성(**v1 최종 권장**) | 원본 PBR 2종(자켓 입음/벗음), 휴대폰 웹게임용 2종(동작 32개 포함). 비교용 실험판 v2·v2r 각 2종(권장하지 않음) |
-| **지피짱 치비** (`chatjip-chibi`) | [`chatjip-chibi/`](chatjip-chibi/README.md) | **v3.1 정본** (2.5등신 SD) | 원본 PBR 2종(자켓 입음/벗음), 카툰+외곽선, 공용 베이스 소체, 리타겟팅 모션 7종 |
+| **지피짱 치비** (`chatjip-chibi`) | [`chatjip-chibi/`](chatjip-chibi/README.md) | **v3.1 Astra Orbit 최종본** | [자켓 PBR](chatjip-chibi/final/chatjip-chibi-jacket_v3.1-astra.glb), [모션 8개 포함](chatjip-chibi/final/chatjip-chibi-review_v3.1-astra.glb), [비교 영상](chatjip-chibi/qa/README.md), 원본과 다른 착장 |
 | **클로드짱** (`claude`) | [`claude/`](claude/README.md) | **v3가 최신본**, v2는 비교용 | PBR, 카툰+외곽선, PC 게임용. 각 파일에 동작 18개와 표정 키 29개 포함 |
 | **젬짱** (`gemhwang`) | [`gemhwang/`](gemhwang/README.md) | **v4가 정본**, v1·v2·v3는 비교용 | 판마다 원본 PBR, 카툰+외곽선, 공용 베이스 소체 · 리타겟팅 모션 7종(공용) |
 
@@ -19,6 +19,7 @@
 
 | 구분 | 폴더 | 핵심 내용 |
 |---|---|---|
+| **6.3 Astra 검수** | [astra-review](skills_astra/astra-review/README.md) | 동영상·메시 검수 MCP, 얼굴·관절 검수표, Codex·Claude·Antigravity 연결과 실습 |
 | **Astra 스킬** | [`skills_astra/`](skills_astra/README.md) | 클로드짱 제작 방식. 얼굴 단독·헤어 통합 Tripo 입력, 표정 보존, 옷과 머리의 관성·충돌 검사, 오프라인 리뷰어 (`tripo-game-character`) |
 | **Fable 스킬** | [`skills_fable/`](skills_fable/README.md) | ImageGen 4뷰 도면 → Tripo 멀티뷰 → VRoid 템플릿 감싸기(`S0~S7`) → T-포즈 겉옷 피팅·해석적 가슴 조형·체형 슬라이더·부채 본·실시간 치마 천 물리 규격 파이프라인 (`sheet-to-3d-character`) |
 | **Neon 스킬** | [`skills_neon/`](skills_neon/README.md) | VRChat Booth급 실제 3D 속눈썹·쌍꺼풀·눈썹·2층 보석 눈·구강 클램프·바스트/헤어/치마 실시간 물리·비율·여성화 포즈·라이브 매크로 QA (`booth-3d-character-polish`) + Gen 1 모듈러 팩토리(`anime-sheet-to-3d`) 및 리서치 문서 |
@@ -47,7 +48,7 @@
     v2/                     비교용 v2: v1에 디테일 패스를 건 판 (PBR · 카툰 · 공용 베이스)
     v3/                     비교용 v3: v1에 v2의 눈 모양만 옮긴 판 (PBR · 카툰 · 공용 베이스)
     previews/               턴어라운드 · 표정 클로즈업 · 판 비교 · 달리기 10초 WebP
-  skills_astra/             클로드짱 방식의 제작 스킬과 재사용 도구
+  skills_astra/             클로드짱 제작 스킬, 인체 영상 검수 스킬과 MCP
   skills_fable/             Fable 2D→3D 규격 파이프라인 스킬 (S0~S7 · 도면 프롬프트 · 천 물리 설계)
   skills_neon/              Neon 3D 폴리싱 & 모듈러 팩토리 스킬 (Booth 3D 얼굴/속눈썹 · 물리 · QA · 벤치마크)
 ```
@@ -59,10 +60,10 @@
 Character 3D models and the AI agent 3D production skills used to build and polish them under `3d-models/`:
 
 - [`chatjip/`](chatjip/README.md) — Chatjip high-quality original GLBs (jacket on/off) and mobile-optimized game GLBs (meshopt + KTX2, 32 animations). v1 is the final recommended version; experimental `v2/` and `v2r/` builds are included for comparison only.
-- [`chatjip-chibi/`](chatjip-chibi/README.md) — Chatjip 2.5-head chibi (SD) v3.1 canonical GLBs: PBR (jacket on/off), Toon (+ inverted-hull outline), base body, and 7 retargeted CC0 motions (65 bones incl. 6 secondary hair bones, 15 blendshapes).
+- [`chatjip-chibi/`](chatjip-chibi/README.md) — [Final v3.1 Astra Orbit jacket](chatjip-chibi/final/chatjip-chibi-jacket_v3.1-astra.glb), [animated copy](chatjip-chibi/final/chatjip-chibi-review_v3.1-astra.glb), and legacy variants including PBR (jacket on/off), Toon (+ inverted-hull outline), base body, and 7 retargeted CC0 motions (65 bones incl. 6 secondary hair bones, 15 blendshapes).
 - [`claude/`](claude/README.md) — Claude **v3** (current): new crown, braids and ribbons, reseated eyes and slimmer sleeves, with 18 animations, 29 facial shape keys, and matching PBR, cel and desktop game builds. The previous Dots Polished edition is kept in `v2/`. [Motion credits and QA](claude/README.md#sources).
 - [`gemhwang/`](gemhwang/README.md) — Gemhwang in four versions: **v4 is canonical** (`original/`: v3 with legs slimmed to the design sheet's proportions), with v1 (Neon's original), v2 (detail pass) and v3 (v1 with v2's eye shape) kept for comparison. Each has standalone PBR, Toon (+ inverted-hull outline) and a shared base body, plus 7 retargeted CC0 motions and turnaround/expression/comparison previews.
-- [`skills_astra/`](skills_astra/README.md) — Claude's dual-head workflow with multiview preflight, masked face fitting, motion guides, collision checks and an offline GLB review builder.
+- [`skills_astra/`](skills_astra/README.md) — [Astra 6.3 video review and MCP](skills_astra/astra-review/README.md), plus Claude's dual-head workflow with multiview preflight, masked face fitting, motion guides, collision checks and an offline GLB review builder.
 - [`skills_fable/`](skills_fable/README.md) — Fable's deterministic `S0`–`S7` `sheet-to-3d-character` pipeline skill, S1 turnaround prompt specs, constants, and real-time skirt cloth physics design log.
 - [`skills_neon/`](skills_neon/README.md) — Neon's `booth-3d-character-polish` skill (true 3D curled eyelashes, double-eyelid crease, raycast-snapped 3D eyebrows, concave jewel iris & 3D parallax catchlights, lockstep bust/skirt/hair spring physics, proportion scaling, feminine pose retargeting, live WebGL macro QA), plus Gen 1 `anime-sheet-to-3d` skill and benchmark research docs.
 

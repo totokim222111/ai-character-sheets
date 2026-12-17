@@ -1,10 +1,26 @@
 # 지피짱 치비(SD) 3D 모델
 
+**v3.1 Astra Orbit을 자켓 착용 PBR의 최종본으로 확정했습니다.** 눈을 뜬 옆얼굴과 위쪽 시점에서 흰자가 각지던 부분, 깜박일 때의 눈꺼풀과 속눈썹 간격을 다듬었습니다.
+
+| 용도 | 받을 파일 | 내용 |
+|---|---|---|
+| 편집·게임 적용 | [최종 자켓 GLB](final/chatjip-chibi-jacket_v3.1-astra.glb) | 371,451 삼각형, 본 65개, 표정 키 15개, 애니메이션 없음 |
+| 바로 재생 | [모션 포함 GLB](final/chatjip-chibi-review_v3.1-astra.glb) | 같은 메시와 리그, 기본 동작 7개와 `Chatjip_Face_Review` |
+| 검수 | [눈가 영상](qa/orbit-eyes.mp4) · [전신 영상](qa/orbit-body.mp4) | 왼쪽 A가 최종본, 오른쪽 B가 직전 눈가 수정본 |
+
+[수정 범위와 남은 결함](qa/README.md) · [파일 해시와 클립 목록](manifest.json) · [6.3 Astra 검수 스킬과 MCP](../skills_astra/astra-review/README.md)
+
+![지피짱 치비 최종본과 직전 수정본을 위에서 비교](previews/astra-top.png)
+
+## 기존 v3.1 자료
+
+`original/`의 원본과 Dots Polished 사본은 보존했습니다. 자켓을 벗은 버전, 카툰, 의상 교체용 베이스에는 이번 눈가 수정을 적용하지 않았습니다.
+
 [`characters/chatjip`](../../characters/chatjip)의 SD(치비) 디자인 시트(`sheet-chibi.png`)를 2.5등신 3D로 만든 지피짱 치비(v3.1)입니다. PBR 원본(자켓 입음·벗음), 카툰+외곽선 원본, 의상 교체용 베이스 소체, 그리고 치비 뼈대에 맞춰 리타겟한 기본 동작 7종이 들어 있습니다.
 
 ![지피짱 치비 앞·옆·뒤](previews/original-turnaround.png)
 
-## 파일
+## 원본 파일
 
 | 파일 | 구성 | 삼각형 | 크기 | 내용 |
 |---|---|---:|---:|---|
@@ -38,6 +54,8 @@ AI 도구들과 함께 만들었습니다.
 ---
 
 # Chatjip Chibi (SD) 3D model (English)
+
+**The final jacket PBR is v3.1 Astra Orbit.** Download the [editable GLB](final/chatjip-chibi-jacket_v3.1-astra.glb) or the [same mesh with eight clips](final/chatjip-chibi-review_v3.1-astra.glb). The [eye comparison](qa/orbit-eyes.mp4) shows the final model on the left and the previous eye retouch on the right. The other outfits, toon and base variants remain unchanged.
 
 A 2.5-head chibi 3D model of the SD sheet in [`characters/chatjip`](../../characters/chatjip) (`sheet-chibi.png`, v3.1), including PBR builds with and without the jacket, a Toon + inverted-hull outline build, a base body for outfit swapping, and 7 retargeted base motions (`idle`, `walk`, `jog`, `sprint`, `crouch`, `sit`, `talk`). All GLBs open directly in standard glTF 2.0 tools, share a 65-bone rig (including 6 secondary hair bones) with 15 blendshapes (expressions, lip-sync, and 4-way eye gaze), and exclude body pieces hidden under worn clothing.
 

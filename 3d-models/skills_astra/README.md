@@ -1,4 +1,10 @@
-# 클로드짱 방식으로 게임용 캐릭터 만들기
+# Astra 3D 제작과 동영상 검수
+
+[**astra-review · 6.3 인체 검수 스킬과 MCP**](astra-review/README.md) · [제작 모델용 인계 지침](astra-review/references/handoff.md) · [지피짱 치비 전후 비교](../chatjip-chibi/qa/README.md)
+
+이미 만든 모델은 검수 스킬에서 바로 시작할 수 있습니다. 눈·얼굴·전신·손의 동작을 촬영하고 같은 각도에서 수정 전후를 확인합니다. 제작 도구나 에이전트가 달라도 같은 판정 항목을 사용할 수 있습니다.
+
+## 클로드짱 방식으로 게임용 캐릭터 만들기
 
 [**tripo-game-character**](tripo-game-character/SKILL.md)　 [클로드 실작업 기록](tripo-game-character/references/claude.md)　 [모델·리뷰어](../claude/README.md)
 

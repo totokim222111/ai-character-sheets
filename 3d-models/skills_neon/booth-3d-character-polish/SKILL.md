@@ -90,3 +90,7 @@ Blender 워크벤치 렌더는 알파·실시간 물리·노멀맵·카툰 아�
    - 6종 표정 그리드 (`blink=1.0` 정면/반측면, `blink_l=1.0` 윙크, `joy=1.0`, `angry=1.0`, `sorrow=1.0`) — 하이라이트 관통 0, 눈썹 파묻힘 0, 치아/턱 관통 0
 3. **결함 격리 3종 진단법**: 원인이 불분명한 아티팩트가 나오면 즉시 ① `T-pose(물리 끔)` vs `idle(물리 켬)` 비교, ② `base_pbr(헤어·의상 끔)` vs `pbr` 비교, ③ 해당 박스 정투영 삼각형 맵 렌더로 **추측 없이 100% 원인 메시와 폴리곤 번호를 특정**한다.
 4. **무결성 게이트**: `console_errors = 0`, `page_errors = 0`, `tbind max_reskin_error_mm < 1e-6`, `fit_cloth_manifest max_head_error_m < 1e-5`.
+
+## 다른 제작 모델과 함께 검수하기
+
+[6.3 Astra 인체 검수 스킬과 MCP](../../skills_astra/astra-review/README.md)를 연동할 수 있다. 원본과 같은 카메라·동작으로 최종 GLB를 다시 촬영하고, 눈을 뜬 옆면·상하 대각선과 관절의 최대 굽힘·복귀를 [인체 검수표](../../skills_astra/astra-review/references/humanoid.md)로 확인한다. 영상 전송은 허용된 파일과 경로에 한정하고, 누락된 자세와 실제 판독한 시각을 구분한다.

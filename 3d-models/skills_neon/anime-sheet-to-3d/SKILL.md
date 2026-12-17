@@ -84,3 +84,7 @@ python pipeline/convert_character.py --character <id> --stage sync-viewer
 6. **A-Pose 복셀 아우터 LBS 역변환 한계**: 몸과 팔이 붙은 A-Pose 복셀 재킷을 T-Pose로 역변환하면 팔 들기 시 겨드랑이 박쥐날개가 생긴다. 소매가 있는 아우터는 반드시 **T-Pose 기준 비원형 재단 쿼드 쉘 + Torso/Arm 본-존 분리 스키닝**으로 제작한다.
 7. **Blender UV 레이어 삭제 시 RNA 캐시 순회 금지**: `for uvl in list(me.uv_layers): me.uv_layers.remove(uvl)`는 내부 포인터 시프트로 엉뚱한 UV를 지운다. 항상 `while` 루프와 이름 재조회로 삭제한다.
 8. **3D 상단 속눈썹 앵커 & 반사 제어**: `FaceEyeline` 전체에서 추출하면 쌍꺼풀 라인에 부유 삼각형이 생긴다. 상단 검은 아이라인 중앙 높이(`cz + 0.0025..0.0080`)만 필터링하고 벨벳 매트(`Roughness=0.86, Specular=0.06`)를 적용한다.
+
+## 다른 제작 모델과 함께 검수하기
+
+[6.3 Astra 인체 검수 스킬과 MCP](../../skills_astra/astra-review/README.md)를 연동할 수 있다. 원본과 같은 카메라·동작으로 최종 GLB를 다시 촬영하고, 눈을 뜬 옆면·상하 대각선과 관절의 최대 굽힘·복귀를 [인체 검수표](../../skills_astra/astra-review/references/humanoid.md)로 확인한다. 영상 전송은 허용된 파일과 경로에 한정하고, 누락된 자세와 실제 판독한 시각을 구분한다.

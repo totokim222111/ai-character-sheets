@@ -1,0 +1,1 @@
+{"source":"동작 예시.blend","config":{"preset":"motion","collection":"Indicator","start":1,"frames":9,"size":256,"targets":["Fin","Base"],"contacts":{"Base":[1,9]},"volumes":["Fin"],"pairs":[["Fin","Base"]],"loop":true,"action":"Tilt","style":"material"}}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Review"
+  short_description: "Blender와 Three.js의 3D 결함 검수 및 재촬영"
+  default_prompt: "Use $astra-review to prepare a local 3D review and verify revisions."

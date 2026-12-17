@@ -512,3 +512,7 @@ v1을 만드는 데 쓰지 않았다. v2·v2r·젬짱 다듬기에서 만든 것
 | `tools/finish/hair_strands.py` | 머리카락 흐름을 따라 가는 결을 노멀·색·거칠기에 넣기 |
 | `tools/detail/gem_detail.py`, `*_pass.py` | 빌드된 GLB의 디테일 패스(얼굴·머리카락·셔츠·치마·스타킹·로퍼·장식) |
 | `tools/detail/glbkit.py`, `texspace.py`, `raster.py` | GLB 제자리 편집(희소 접근자 포함), 텍셀 → 3D 위치·접선 틀, 삼각형 래스터라이저 |
+
+## 다른 제작 모델과 함께 검수하기
+
+[6.3 Astra 인체 검수 스킬과 MCP](../../skills_astra/astra-review/README.md)를 연동할 수 있다. 원본과 같은 카메라·동작으로 최종 GLB를 다시 촬영하고, 눈을 뜬 옆면·상하 대각선과 관절의 최대 굽힘·복귀를 [인체 검수표](../../skills_astra/astra-review/references/humanoid.md)로 확인한다. 영상 전송은 허용된 파일과 경로에 한정하고, 누락된 자세와 실제 판독한 시각을 구분한다.

@@ -1,0 +1,10 @@
+{
+ "source":"face-probe.blend",
+ "config":{
+   "collection":"Head","preset":"face_sweep","start":1,"frames":48,"size":384,
+   "framing":[0,0,0.12,0.267],"style":"material","action":"blink-and-open","rig":"probe-1",
+   "targets":["Shell","Ear.L","Eye.L","Lip"],
+   "seams":[{"region":"ear.L root","source":"Ear.L","group":"Root","surface":"Shell","limit_mm":1}],
+   "expressions":[["Eye.L","blink"],["Lip","jawOpen"]]
+ }
+}
