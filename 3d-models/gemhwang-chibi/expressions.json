@@ -1,0 +1,198 @@
+{
+ "expressions": {
+  "01_smile": {
+   "name": "미소",
+   "w": {
+    "m_cat": 1
+   }
+  },
+  "02_joy": {
+   "name": "신남",
+   "w": {
+    "blink_L": 1,
+    "blink_R": 1,
+    "fx_burst": 1
+   }
+  },
+  "03_smug": {
+   "name": "시큰둥",
+   "w": {
+    "lid_half": 1,
+    "m_flat": 1,
+    "look_R": 0.35,
+    "look_R_half": 0.35
+   }
+  },
+  "04_pout": {
+   "name": "뾰로통",
+   "w": {
+    "m_pout": 1,
+    "cheek_puff": 1,
+    "brow_down": 0.8,
+    "lid_half": 0.35,
+    "fx_steam": 1
+   }
+  },
+  "05_angry": {
+   "name": "버럭",
+   "w": {
+    "eye_squeeze": 1,
+    "m_wail": 1,
+    "brow_down": 1,
+    "fx_anger": 1
+   }
+  },
+  "06_surprise": {
+   "name": "깜짝",
+   "w": {
+    "eye_wide": 1,
+    "m_O": 1,
+    "brow_up": 1,
+    "fx_alert": 1
+   }
+  },
+  "07_cry": {
+   "name": "엉엉",
+   "w": {
+    "m_wail": 1,
+    "brow_sad": 1,
+    "lid_half": 0.2,
+    "fx_tears": 1
+   }
+  },
+  "08_sleepy": {
+   "name": "하품",
+   "w": {
+    "lid_sleepy": 1,
+    "m_yawn": 1,
+    "brow_sad": 0.7,
+    "fx_sweat": 1
+   }
+  },
+  "09_glare": {
+   "name": "째려봄",
+   "w": {
+    "lid_half": 1,
+    "m_frown": 1,
+    "brow_down": 0.9,
+    "look_L": 0.5,
+    "look_L_half": 0.5
+   }
+  },
+  "10_idea": {
+   "name": "번뜩",
+   "w": {
+    "brow_up": 1,
+    "fx_bulb": 1
+   }
+  },
+  "11_dizzy": {
+   "name": "어질어질",
+   "w": {
+    "eye_dizzy": 1,
+    "m_wavy": 1,
+    "brow_sad": 0.6,
+    "fx_dizzy": 1,
+    "fx_blush": 1
+   }
+  },
+  "12_content": {
+   "name": "흐뭇",
+   "w": {
+    "blink_L": 1,
+    "blink_R": 1,
+    "m_cat": 1,
+    "fx_sparkle": 1
+   }
+  }
+ },
+ "clips": [
+  {
+   "id": "01_smile",
+   "seconds": 3.0
+  },
+  {
+   "id": "02_joy",
+   "seconds": 1.6
+  },
+  {
+   "id": "03_smug",
+   "seconds": 3.0
+  },
+  {
+   "id": "04_pout",
+   "seconds": 2.4
+  },
+  {
+   "id": "05_angry",
+   "seconds": 1.6
+  },
+  {
+   "id": "06_surprise",
+   "seconds": 2.0
+  },
+  {
+   "id": "07_cry",
+   "seconds": 2.0
+  },
+  {
+   "id": "08_sleepy",
+   "seconds": 3.667
+  },
+  {
+   "id": "09_glare",
+   "seconds": 3.0
+  },
+  {
+   "id": "10_idea",
+   "seconds": 2.4
+  },
+  {
+   "id": "11_dizzy",
+   "seconds": 2.4
+  },
+  {
+   "id": "12_content",
+   "seconds": 2.667
+  },
+  {
+   "id": "idle",
+   "seconds": 3.0
+  },
+  {
+   "id": "look",
+   "seconds": 4.0
+  },
+  {
+   "id": "talk",
+   "seconds": 2.333
+  },
+  {
+   "id": "walk",
+   "seconds": 0.8
+  },
+  {
+   "id": "wave",
+   "seconds": 2.2
+  },
+  {
+   "id": "wink",
+   "seconds": 2.0
+  }
+ ],
+ "visemes": {
+  "아": "m_A",
+  "이": "m_I",
+  "우": "m_U",
+  "에": "m_E",
+  "오": "m_O",
+  "닫음": "mouth_close"
+ },
+ "rules": [
+  "대각선 시선은 보정 키를 함께 켠다: look_LU = look_L×look_U, look_LD·look_RU·look_RD도 같다",
+  "반쯤 뜬 눈으로 옆을 볼 때: look_L_half = look_L×lid_half, look_R_half도 같다",
+  "look_U·look_D는 눈을 감는 만큼(1-blink), 반쯤 뜬 만큼(1-0.9·lid_half) 줄인다",
+  "입 모양 키의 합은 1을 넘기지 않는다",
+  "eye_squeeze·eye_dizzy는 1~2프레임 안에 바꾼다"
+ ]
+}
