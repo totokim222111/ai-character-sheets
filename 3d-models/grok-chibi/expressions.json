@@ -1,0 +1,263 @@
+{
+ "expressions": {
+  "01_smile": {
+   "name": "미소",
+   "w": {}
+  },
+  "02_joy": {
+   "name": "신남",
+   "w": {
+    "happy_L": 1.0,
+    "happy_R": 1.0,
+    "m_open": 1.0,
+    "brow_up": 0.5,
+    "fx_burst": 1.0
+   }
+  },
+  "03_smug": {
+   "name": "의기양양",
+   "w": {
+    "lid_half": 0.72,
+    "m_grin": 1.0,
+    "look_L": 0.32,
+    "brow_down": 0.15,
+    "fx_sparkle": 1.0
+   }
+  },
+  "04_pout": {
+   "name": "뾰로통",
+   "w": {
+    "m_pout": 1.0,
+    "cheek_puff": 0.85,
+    "brow_down": 0.8,
+    "eye_angry": 0.45,
+    "fx_steam": 1.0
+   }
+  },
+  "05_angry": {
+   "name": "버럭",
+   "w": {
+    "eye_angry": 1.0,
+    "brow_down": 1.0,
+    "m_shout": 0.86,
+    "fx_anger": 1.0
+   }
+  },
+  "06_surprise": {
+   "name": "깜짝",
+   "w": {
+    "eye_wide": 1.0,
+    "iris_small": 0.55,
+    "m_O": 1.0,
+    "brow_up": 1.0,
+    "fx_alert": 1.0
+   }
+  },
+  "07_cry": {
+   "name": "엉엉",
+   "w": {
+    "m_wail": 0.86,
+    "eye_sad": 1.0,
+    "brow_sad": 1.0,
+    "lid_half": 0.15,
+    "fx_tears": 1.0
+   }
+  },
+  "08_sleepy": {
+   "name": "졸림",
+   "w": {
+    "lid_half": 1.0,
+    "m_A": 0.312,
+    "brow_sad": 0.6,
+    "fx_bubble": 1.0
+   }
+  },
+  "09_glare": {
+   "name": "시큰둥",
+   "w": {
+    "lid_half": 1.0,
+    "m_frown": 1.0,
+    "look_L": 0.45,
+    "brow_down": 0.3
+   }
+  },
+  "10_idea": {
+   "name": "번뜩",
+   "w": {
+    "brow_up": 1.0,
+    "m_open": 0.85,
+    "eye_wide": 0.3,
+    "fx_bulb": 1.0
+   }
+  },
+  "11_flustered": {
+   "name": "부끄부끄",
+   "w": {
+    "fx_blush": 1.0,
+    "fx_flutter": 1.0,
+    "m_wail": 0.65,
+    "eye_wide": 0.25,
+    "brow_sad": 0.7,
+    "look_D": 0.2
+   }
+  },
+  "12_content": {
+   "name": "엄지척",
+   "w": {
+    "lid_half": 0.55,
+    "look_L": 0.22,
+    "brow_up": 0.2
+   }
+  }
+ },
+ "clips": [
+  {
+   "id": "idle",
+   "seconds": 4.0,
+   "loop": true
+  },
+  {
+   "id": "walk",
+   "seconds": 1.0,
+   "loop": true
+  },
+  {
+   "id": "wave",
+   "seconds": 2.5,
+   "loop": false
+  },
+  {
+   "id": "cheer",
+   "seconds": 2.4,
+   "loop": false
+  },
+  {
+   "id": "01_smile",
+   "seconds": 3.0,
+   "loop": true
+  },
+  {
+   "id": "02_joy",
+   "seconds": 1.6,
+   "loop": true
+  },
+  {
+   "id": "03_smug",
+   "seconds": 3.0,
+   "loop": true
+  },
+  {
+   "id": "04_pout",
+   "seconds": 2.4,
+   "loop": true
+  },
+  {
+   "id": "05_angry",
+   "seconds": 1.6,
+   "loop": true
+  },
+  {
+   "id": "06_surprise",
+   "seconds": 2.0,
+   "loop": true
+  },
+  {
+   "id": "07_cry",
+   "seconds": 2.0,
+   "loop": true
+  },
+  {
+   "id": "08_sleepy",
+   "seconds": 3.667,
+   "loop": true
+  },
+  {
+   "id": "09_glare",
+   "seconds": 3.0,
+   "loop": true
+  },
+  {
+   "id": "10_idea",
+   "seconds": 2.4,
+   "loop": true
+  },
+  {
+   "id": "11_flustered",
+   "seconds": 2.4,
+   "loop": true
+  },
+  {
+   "id": "12_content",
+   "seconds": 2.667,
+   "loop": true
+  },
+  {
+   "id": "wink",
+   "seconds": 2.0,
+   "loop": false
+  },
+  {
+   "id": "look",
+   "seconds": 4.0,
+   "loop": true
+  },
+  {
+   "id": "talk",
+   "seconds": 2.333,
+   "loop": true
+  },
+  {
+   "id": "hand_relax",
+   "seconds": 0.033,
+   "loop": false
+  },
+  {
+   "id": "hand_fist",
+   "seconds": 0.033,
+   "loop": false
+  },
+  {
+   "id": "hand_paw",
+   "seconds": 0.033,
+   "loop": false
+  },
+  {
+   "id": "hand_point",
+   "seconds": 0.033,
+   "loop": false
+  },
+  {
+   "id": "hand_vsign",
+   "seconds": 0.033,
+   "loop": false
+  },
+  {
+   "id": "hand_thumbsup",
+   "seconds": 0.033,
+   "loop": false
+  },
+  {
+   "id": "hand_open",
+   "seconds": 0.033,
+   "loop": false
+  }
+ ],
+ "hands": [
+  "relax",
+  "fist",
+  "paw",
+  "point",
+  "vsign",
+  "thumbsup",
+  "open"
+ ],
+ "rules": [
+  "시선 대각선 보정: look_LU = look_L × look_U (LD·RU·RD도 같다)",
+  "look_U·look_D에는 (1 − 감은 정도) × (1 − 0.9 × lid_half)를 곱한다. 감은 정도 = max(blink_L, blink_R, happy_L, happy_R)",
+  "lid_half·eye_wide·iris_small에는 (1 − 감은 정도)를 곱한다",
+  "입 키(mouth_close, m_*)의 합은 1을 넘지 않게 한다",
+  "fx_* 키는 1이면 켜짐. 0이면 한 점으로 접혀 보이지 않는다",
+  "cheek_puff는 Body 메시의 키, 나머지 표정 키는 FaceParts 메시의 키다",
+  "손 모양: hand_* 동작에서 손가락 뼈(thumb·index·middle·ring·pinky 1·2) 채널만 가져다 쓴다"
+ ]
+}

@@ -49,6 +49,7 @@ AI 서비스를 미소녀로 의인화한 캐릭터 25명의 디자인 시트 �
 - **지피짱 치비 v4** ([`3d-models/chatjip-chibi-v4`](3d-models/chatjip-chibi-v4/README.md)): 애니메이션용 SD 모델(위 v3.1과 다른 모델). 시선·눈·입·표정 효과 셰이프 키 47개, 시트 표정 12종을 포함한 동작 18개, 서버 없이 열리는 [조작 화면](3d-models/chatjip-chibi-v4/viewer.html).
 - **젬짱** ([`3d-models/gemhwang`](3d-models/gemhwang/README.md)): 원본 PBR, 카툰+외곽선, 의상 교체용 공용 베이스 소체, 리타겟팅 모션 7종. **v4가 정본**(Neon 원본 v1에서 눈 모양을 바꾸고 다리를 디자인 시트 비율로 가늘게 한 판)이고, 비교용 v1·v2·v3도 함께 있습니다.
 - **젬짱 치비** ([`3d-models/gemhwang-chibi`](3d-models/gemhwang-chibi/README.md)): 애니메이션용 SD 모델. 시선·눈·입·표정 효과 셰이프 키 45개, 시트 표정 12종을 포함한 동작 18개, 서버 없이 열리는 [조작 화면](3d-models/gemhwang-chibi/viewer.html).
+- **그록짱 치비** ([`3d-models/grok-chibi`](3d-models/grok-chibi/README.md)): 애니메이션용 SD 모델. 손가락 뼈 20개와 손 모양 7가지(브이·엄지척·가리키기 등), 시선·눈·입·표정 효과 셰이프 키 43개, 시트 표정 12종을 포함한 동작 26개, 게임용 경량판, 서버 없이 열리는 [조작 화면](3d-models/grok-chibi/viewer.html).
 - **[6.3 Astra 인체 검수 스킬과 MCP](3d-models/skills_astra/astra-review/README.md)** — 여러 제작 모델에서 사용 가능한 영상 검수 지침, 눈 윤곽과 관절 자세 검사, 지피짱 실행 예제
 - **Fable 3D 스킬** ([`3d-models/skills_fable`](3d-models/skills_fable/README.md)): 4뷰 도면 → Tripo 멀티뷰 → 템플릿 감싸기(`S0~S7`) · T-포즈 겉옷 · 체형 슬라이더 · 실시간 천 물리 설계 스킬.
 - **Neon 3D 스킬** ([`3d-models/skills_neon`](3d-models/skills_neon/README.md)): Booth/VRChat급 실제 3D 속눈썹·눈썹·2층 보석 눈 · 바스트/헤어/치마 물리 · 비율·여성화 포즈 · 매크로 QA 폴리싱 스킬 및 모듈러 3D 리서치.
@@ -76,6 +77,7 @@ characters/<id>/
   chatjip-chibi/                지피짱 치비(SD) v3.1 Astra Orbit 최종본·원본·모션·검수 자료
   chatjip-chibi-v4/             지피짱 치비(SD) v4 애니메이션용 (GLB · 조작 화면 · 표정 조합 · 미리보기)
   gemhwang/                     젬짱 3D 모델 (원본 PBR·카툰·공용 베이스·모션 7종)
+  grok-chibi/                   그록짱 치비(SD) 애니메이션용 3D 모델 (원본·게임용 GLB · 조작 화면 · 표정 조합)
   skills_astra/                 Astra 제작 및 6.3 동영상 검수 스킬·MCP
   skills_fable/                 Fable 2D→3D 규격 파이프라인 스킬 (sheet-to-3d-character)
   skills_neon/                  Neon 3D 폴리싱 & 모듈러 팩토리 스킬 (booth-3d-character-polish · anime-sheet-to-3d)
