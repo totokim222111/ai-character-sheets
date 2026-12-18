@@ -1,0 +1,208 @@
+{
+ "expressions": {
+  "01_deadpan": {
+   "name": "무표정",
+   "w": {
+    "lid_half": 0.45
+   }
+  },
+  "02_delight": {
+   "name": "신남",
+   "w": {
+    "eye_happy": 1,
+    "m_D": 1,
+    "brow_up": 1,
+    "fx_burst": 1
+   }
+  },
+  "03_smug": {
+   "name": "의기양양",
+   "w": {
+    "lid_half": 0.7,
+    "m_cat": 1,
+    "brow_up": 0.3,
+    "look_R": 0.3,
+    "look_R_half": 0.3,
+    "fx_sparkle": 1
+   }
+  },
+  "04_pout": {
+   "name": "뾰로통",
+   "w": {
+    "m_pout": 1,
+    "cheek_puff": 1,
+    "brow_down": 0.7,
+    "fx_steam": 1
+   }
+  },
+  "05_angry": {
+   "name": "버럭",
+   "w": {
+    "lid_angry": 1,
+    "m_wail": 1,
+    "brow_down": 1,
+    "fx_anger": 1
+   }
+  },
+  "06_shock": {
+   "name": "깜짝",
+   "w": {
+    "eye_wide": 1,
+    "iris_small": 1,
+    "m_O": 1,
+    "brow_up": 1,
+    "fx_alert": 1
+   }
+  },
+  "07_tears": {
+   "name": "엉엉",
+   "w": {
+    "lid_sad": 0.7,
+    "m_wavy": 1,
+    "brow_sad": 1,
+    "fx_tears": 1
+   }
+  },
+  "08_sleepy": {
+   "name": "졸림",
+   "w": {
+    "blink_L": 1,
+    "blink_R": 1,
+    "m_U": 0.7,
+    "brow_sad": 0.4,
+    "fx_bubble": 1
+   }
+  },
+  "09_suspicious": {
+   "name": "의심",
+   "w": {
+    "lid_half": 1,
+    "look_L": 0.6,
+    "look_L_half": 0.6,
+    "m_flat": 1,
+    "brow_down": 0.5,
+    "fx_question": 1
+   }
+  },
+  "10_idea": {
+   "name": "번뜩",
+   "w": {
+    "eye_wide": 0.4,
+    "m_D": 0.8,
+    "brow_up": 1,
+    "look_U": 0.3,
+    "fx_bulb": 1
+   }
+  },
+  "11_embarrassed": {
+   "name": "부끄러움",
+   "w": {
+    "lid_sad": 0.4,
+    "look_R": 0.7,
+    "look_D": 0.3,
+    "look_RD": 0.21,
+    "m_wobble": 1,
+    "brow_sad": 0.6,
+    "fx_blush": 1
+   }
+  },
+  "12_apology": {
+   "name": "꾸벅 사과",
+   "w": {
+    "lid_half": 0.8,
+    "m_frown": 1,
+    "brow_sad": 0.8,
+    "fx_sweat": 1
+   }
+  }
+ },
+ "clips": [
+  {
+   "id": "01_deadpan",
+   "seconds": 3.0
+  },
+  {
+   "id": "02_delight",
+   "seconds": 1.6
+  },
+  {
+   "id": "03_smug",
+   "seconds": 3.0
+  },
+  {
+   "id": "04_pout",
+   "seconds": 2.4
+  },
+  {
+   "id": "05_angry",
+   "seconds": 1.6
+  },
+  {
+   "id": "06_shock",
+   "seconds": 2.0
+  },
+  {
+   "id": "07_tears",
+   "seconds": 2.0
+  },
+  {
+   "id": "08_sleepy",
+   "seconds": 3.667
+  },
+  {
+   "id": "09_suspicious",
+   "seconds": 3.0
+  },
+  {
+   "id": "10_idea",
+   "seconds": 2.4
+  },
+  {
+   "id": "11_embarrassed",
+   "seconds": 2.4
+  },
+  {
+   "id": "12_apology",
+   "seconds": 3.0
+  },
+  {
+   "id": "idle",
+   "seconds": 3.0
+  },
+  {
+   "id": "look",
+   "seconds": 4.0
+  },
+  {
+   "id": "talk",
+   "seconds": 2.333
+  },
+  {
+   "id": "walk",
+   "seconds": 0.8
+  },
+  {
+   "id": "wave",
+   "seconds": 2.2
+  },
+  {
+   "id": "wink",
+   "seconds": 2.0
+  }
+ ],
+ "visemes": {
+  "아": "m_A",
+  "이": "m_I",
+  "우": "m_U",
+  "에": "m_E",
+  "오": "m_O",
+  "닫음": "mouth_close"
+ },
+ "rules": [
+  "대각선 시선은 보정 키를 함께 켠다: look_LU = look_L×look_U, look_LD·look_RU·look_RD도 같다",
+  "반쯤 뜬 눈으로 옆을 볼 때: look_L_half = look_L×lid_half, look_R_half도 같다",
+  "look_U·look_D는 눈을 감는 만큼(1-blink), 반쯤 뜬 만큼(1-0.9·lid_half) 줄인다",
+  "입 모양 키의 합은 1을 넘기지 않는다",
+  "eye_happy·blink는 같은 눈에 함께 켜지 않는다"
+ ]
+}
