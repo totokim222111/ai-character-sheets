@@ -1,6 +1,6 @@
 # 3D 모델 & 제작 스킬 모음
 
-캐릭터별 3D 모델(`chatjip`, `chatjip-chibi`, `chatjip-chibi-v4`, `gemhwang`, `gemhwang-chibi`, `deepseek-chibi`, `grok-chibi`, `claude`)과 제작에 사용한 AI 에이전트 3D 스킬(`skills_astra`, `skills_fable`, `skills_neon`)을 함께 정리했습니다. 이 폴더 아래의 모델과 스킬 문서는 [Unlicense](https://unlicense.org)로 공개합니다.
+캐릭터별 3D 모델(`chatjip`, `chatjip-chibi`, `chatjip-chibi-v4`, `gemhwang`, `gemhwang-chibi`, `deepseek-chibi`, `grok-chibi`, `claude`, `claude-chibi`)과 제작에 사용한 AI 에이전트 3D 스킬(`skills_astra`, `skills_fable`, `skills_neon`)을 함께 정리했습니다. 이 폴더 아래의 모델과 스킬 문서는 [Unlicense](https://unlicense.org)로 공개합니다.
 
 ## 캐릭터별 3D 모델
 
@@ -14,6 +14,7 @@
 | **젬짱 치비** (`gemhwang-chibi`) | [`gemhwang-chibi/`](gemhwang-chibi/README.md) | **애니메이션용 완성본** | [PBR GLB](gemhwang-chibi/gemhwang-chibi.glb)(시선·눈·입·효과 셰이프 키 45개, 시트 표정 12종 포함 동작 18개), [조작 화면](gemhwang-chibi/viewer.html) |
 | **딥시크짱 치비** (`deepseek-chibi`) | [`deepseek-chibi/`](deepseek-chibi/README.md) | **완성본** | [PBR GLB](deepseek-chibi/deepseek-chibi.glb)(뼈 42개, 동작 3개, 눈 깜박임·입 다물기 키), 치마 구멍으로 빼낸 고래 꼬리 |
 | **그록짱 치비** (`grok-chibi`) | [`grok-chibi/`](grok-chibi/README.md) | **애니메이션용 완성본** | [PBR GLB](grok-chibi/grok-chibi.glb)(손가락 뼈 20개, 셰이프 키 43개, 시트 표정 12종·손 모양 7종 포함 동작 26개), [게임용 GLB](grok-chibi/grok-chibi-game.glb), [조작 화면](grok-chibi/viewer.html) |
+| **클로드짱 치비** (`claude-chibi`) | [`claude-chibi/`](claude-chibi/README.md) | **애니메이션용 완성본** | [PBR GLB](claude-chibi/claude-chibi.glb)(손가락 뼈 20개, 셰이프 키 45개, 시트 표정 12종·손 모양 8종 포함 동작 28개, 벗길 수 있는 안경), [게임용 GLB](claude-chibi/claude-chibi-game.glb), [조작 화면](claude-chibi/viewer.html) |
 
 | 지피짱 (`chatjip`) | 지피짱 치비 (`chatjip-chibi`) | 젬짱 (`gemhwang`) | 클로드짱 (`claude`) |
 |---|---|---|---|
@@ -56,6 +57,7 @@
   gemhwang-chibi/           젬짱 치비(SD) 애니메이션용 3D 모델 (GLB · 조작 화면 · 표정 조합 · 미리보기)
   deepseek-chibi/           딥시크짱 치비(SD) 3D 모델 (GLB · 미리보기)
   grok-chibi/               그록짱 치비(SD) 애니메이션용 3D 모델 (원본·게임용 GLB · 조작 화면 · 표정 조합 · 미리보기)
+  claude-chibi/             클로드짱 치비(SD) 애니메이션용 3D 모델 (원본·게임용 GLB · 조작 화면 · 표정 조합 · 미리보기)
   skills_astra/             클로드짱 제작 스킬, 인체 영상 검수 스킬과 MCP
   skills_fable/             Fable 2D→3D 규격 파이프라인 스킬 (S0~S7 · 도면 프롬프트 · 천 물리 설계)
   skills_neon/              Neon 3D 폴리싱 & 모듈러 팩토리 스킬 (Booth 3D 얼굴/속눈썹 · 물리 · QA · 벤치마크)
@@ -75,6 +77,7 @@ Character 3D models and the AI agent 3D production skills used to build and poli
 - [`gemhwang-chibi/`](gemhwang-chibi/README.md) — Gemhwang chibi built for animation: one PBR GLB with 45 shape keys (gaze with correctives, blinks, brows, visemes, expressive mouths, effect parts) and 18 looping clips including the sheet's 12 expressions, plus a self-contained viewer with cursor gaze and Korean lip sync.
 - [`deepseek-chibi/`](deepseek-chibi/README.md) — DeepSeek chibi: one PBR GLB (42 bones, 3 looping clips — idle, walk, wave — and blink / mouth-close shape keys) with a short whale tail that comes out through a tail hole in the back of the skirt.
 - [`grok-chibi/`](grok-chibi/README.md) — Grok chibi built for animation: 20 finger bones with seven hand poses (V sign, thumbs-up, pointing …), 43 shape keys (gaze with correctives, ^^ eyes, brows, visemes, expressive mouths, effect parts) and 26 clips including the sheet's 12 expressions, a lighter game build, and a self-contained viewer.
+- [`claude-chibi/`](claude-chibi/README.md) — Claude chibi built for animation: 20 finger bones with eight hand poses, 45 shape keys (gaze with correctives, ^^ eyes, brows, visemes, expressive mouths, effect parts, removable glasses, pop-in tablet) and 28 clips including the sheet's 12 expressions, a lighter game build, and a self-contained viewer.
 - [`skills_astra/`](skills_astra/README.md) — [Astra 6.3 video review and MCP](skills_astra/astra-review/README.md), plus Claude's dual-head workflow with multiview preflight, masked face fitting, motion guides, collision checks and an offline GLB review builder.
 - [`skills_fable/`](skills_fable/README.md) — Fable's deterministic `S0`–`S7` `sheet-to-3d-character` pipeline skill, S1 turnaround prompt specs, constants, and real-time skirt cloth physics design log.
 - [`skills_neon/`](skills_neon/README.md) — Neon's `booth-3d-character-polish` skill (true 3D curled eyelashes, double-eyelid crease, raycast-snapped 3D eyebrows, concave jewel iris & 3D parallax catchlights, lockstep bust/skirt/hair spring physics, proportion scaling, feminine pose retargeting, live WebGL macro QA), plus Gen 1 `anime-sheet-to-3d` skill and benchmark research docs.
