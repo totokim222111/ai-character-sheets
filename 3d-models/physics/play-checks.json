@@ -3,11 +3,12 @@
   "simulationHz": 60,
   "radiusM": 34,
   "hashes": {
-    "play.html": "bc1efeb76efebfdc202248125a8bcda2ac9bba4b846213d0b15536ee95e4e779",
-    "play.js": "266abf6b53dc74806df7c3542946255b037b934b437c2b46ac2b75a57bc7d292",
-    "locomotion.mjs": "657b2875ac676a6abe9a10de47e8ed2928acdf28f4acc1f08208dbb86e008f3b",
+    "play.html": "631def737e9ae4e306eea1f30da5e443f854bc216329c855c9569ac0c1212c86",
+    "play.js": "270f769900801916eeb2c6f2fc49fdc119e02fd974799ba7f1c2434b3cc00640",
+    "locomotion.mjs": "ee41d7648ead4d72fd24affed4dbb09d58ee28986ecf37f5c06cd57f9965f790",
     "terrace.mjs": "f83b0ed3b3b599dee091c3112ea750ef24df0ef5641f9257082747e98656b184",
-    "character-physics.mjs": "b3996b66648f8bf67f1a328a856d999eb953d39a32bf876f6ec1033313ed8d1e"
+    "character-physics.mjs": "b3996b66648f8bf67f1a328a856d999eb953d39a32bf876f6ec1033313ed8d1e",
+    "body-motion.mjs": "f2bc8ec6dff1a36b2e336ed20c1469a5e568d817348b52d2141f60d308f085ea"
   },
   "browser": {
     "mode": "Isolated headless Chromium, WebGL 2. Browser keyboard events and timed controller steps.",
@@ -21,7 +22,7 @@
   "models": {
     "j": {
       "file": "chatjip/game/chatjip-game-jacket-final.glb",
-      "sha256": "14598757ac176d7a37f2efb22bbefbe42057fbb629cbb742e6ab2e9973959760",
+      "sha256": "387ef84149003800007e38efa2a853ac3c27cf6d3b7d2ebca3202795ad228d59",
       "liveRigCounts": {
         "hair": 3,
         "skirt": 0,
@@ -31,11 +32,11 @@
       "walkMps": 1.23,
       "runMps": 4.65,
       "jumpSampleM": 0.6555,
-      "leftBustOffsetMmAtPausedJump": 5.539
+      "leftBustOffsetMmAtPausedJump": 5.3965
     },
     "n": {
       "file": "chatjip/game/chatjip-game-no-jacket-final.glb",
-      "sha256": "89cb508bd026d3bf080297bc1dc3f84cf54d60df2ead2cb4c6f8a269036c9479",
+      "sha256": "55287ee778408a5e18fa14a6055ae68de741ef06647739d3f6dcf1384155d8e4",
       "liveRigCounts": {
         "hair": 3,
         "skirt": 0,
@@ -45,7 +46,7 @@
       "walkMps": 1.23,
       "runMps": 4.65,
       "jumpSampleM": 0.6555,
-      "leftBustOffsetMmAtPausedJump": 7.1317
+      "leftBustOffsetMmAtPausedJump": 6.9484
     },
     "g": {
       "file": "gemhwang/game/gemhwang-game-final.glb",

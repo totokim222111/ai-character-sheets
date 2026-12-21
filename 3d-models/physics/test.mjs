@@ -6,6 +6,7 @@ import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.j
 import { createCharacterPhysics } from './character-physics.mjs'
 import { createRunner, radius } from './locomotion.mjs'
 import { brakingClip } from './braking.mjs'
+import { showEquipment } from './jipi-motion.mjs'
 import { bodyMotion } from './body-motion.mjs'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
@@ -207,10 +208,49 @@ for (const [id, meta] of Object.entries(manifest.files)) {
 
 // Interactive controller regression. Use the actual shipped game skins, not
 // proxy geometry. The same input must produce the same motion after a reset.
-const common = await open('motions/dots-verified/chatjip-v1-locomotion.glb')
+// Importers may open the raw scene or autoplay the first action. Neither
+// path should leave Jipi with an active weapon or a two-handed grip.
+function checkUnarmed(gltf) {
+  const { scene, animations } = gltf
+  const mixer = new T.AnimationMixer(scene)
+  const prop = scene.getObjectByName('Double-ended_spear')
+  const flask = scene.getObjectByName('Flask')
+  const joint = (id) => at(scene.getObjectByName('J_Bip_' + id))
+  const expectProps = (armed, drink) => {
+    assert.equal(prop.scale.x > 0, armed, 'weapon state in native GLB')
+    assert.equal(flask.scale.x > 0, drink, 'flask state in native GLB')
+  }
+  expectProps(false, false)
+  assert.deepEqual(animations.slice(0, 3).map((c) => c.name), ['idle', 'walk', 'run'])
+  assert.equal(new Set(animations.map((c) => c.name)).size, 35)
+  for (const clip of [...animations, animations[0]]) {
+    const armed = !['idle', 'walk', 'run'].includes(clip.name)
+    assert.equal(clip.tracks.some((t) => t.name === 'spear.position'), armed)
+    const action = mixer.clipAction(clip).reset().play()
+    for (const u of [0, 0.25, 0.5, 0.75, 0.999]) {
+      action.time = u * clip.duration
+      mixer.update(0)
+      scene.updateMatrixWorld(true)
+      expectProps(armed, clip.name === 'drink')
+      if (clip.name === 'idle') {
+        const hips = joint('C_Hips')
+        assert(joint('L_Hand').x > hips.x + 0.19 && joint('R_Hand').x < hips.x - 0.19)
+        assert(joint('L_Hand').y < hips.y + 0.03 && joint('R_Hand').y < hips.y + 0.03)
+        assert(joint('L_Foot').distanceTo(joint('R_Foot')) < 0.32)
+      }
+    }
+    showEquipment(scene, clip)
+    assert.equal(scene.getObjectByName('spear').visible, armed)
+    assert.equal(flask.visible, clip.name === 'drink')
+    action.stop()
+    expectProps(false, false)
+  }
+  mixer.uncacheRoot(scene)
+}
 for (const id of 'jngc') {
   const gltf = await open(manifest.files[id].file)
-  const actor = createRunner(T, id, gltf, 'jn'.includes(id) ? common : gltf)
+  if ('jn'.includes(id)) checkUnarmed(gltf)
+  const actor = createRunner(T, id, gltf)
   const s = actor.state
   const bone = (name) => actor.root.getObjectByName(name)
   const chest = bone('J_Sec_L_Bust1'),

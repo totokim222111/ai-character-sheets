@@ -1,3 +1,4 @@
+import { motionOptions, showEquipment } from './jipi-motion.mjs'
 import * as T from 'three'
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
 import { KTX2Loader } from 'three/examples/jsm/loaders/KTX2Loader.js'
@@ -293,10 +294,6 @@ function selectClip(name, run = false) {
   S.seconds = S.len = 0
   for (const p of players) {
     p.mixer.stopAllAction()
-    // A bare motion has no weapon transform. Avoid leaving the unattached
-    // spear in the origin. Native game clips keep their actual weapon tracks.
-    const spear = p.root.getObjectByName('spear')
-    if (spear) spear.visible = !!name && !S.direct && !name.startsWith('ext-')
     for (const [o, x, q, s] of p.rest) {
       o.position.copy(x)
       o.quaternion.copy(q)
@@ -307,6 +304,7 @@ function selectClip(name, run = false) {
       o.morphTargetInfluences.fill(0)
     }
     const clip = p.clips.find((a) => a.name === name)
+    showEquipment(p.root, clip)
     p.action = null
     if (clip) {
       S.len = clip.duration
@@ -390,8 +388,7 @@ async function load(actor = S.actor) {
     $('clip').disabled = false
     $('clip').replaceChildren(
       new Option('직접 조작', 'direct'),
-      new Option('기본 자세', ''),
-      ...shared.map((a) => new Option(names[a.name] || a.name, a.name)),
+      ...motionOptions(id, shared, names),
     )
     $('face').replaceChildren(
       ...Object.keys(faces)
@@ -402,7 +399,7 @@ async function load(actor = S.actor) {
     $('intensity').textContent = '0%'
     setClay(S.clay)
     reset()
-    const goal = shared[0]
+    const goal = 'JN'.includes(actor) ? base.animations[0] : shared[0]
     selectClip(goal.name, !matchMedia('(prefers-reduced-motion:reduce)').matches)
     S.yaw = -42
     S.seconds = S.len * 0.24

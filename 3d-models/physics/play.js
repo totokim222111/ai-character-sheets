@@ -58,8 +58,7 @@ let last = 0,
   elapsed = 0,
   serial = 0,
   manual = false,
-  dirty = true,
-  source
+  dirty = true
 let stickX = 0,
   stickY = 0,
   touchRun = false
@@ -77,8 +76,7 @@ function take(id) {
     .catch(() => {})
     .then(async () => {
       const model = await read(manifest.files[id].file)
-      if ('jn'.includes(id) && !source) source = await read('motions/dots-verified/chatjip-v1-locomotion.glb')
-      const actor = createRunner(T, id, model, 'jn'.includes(id) ? source : model)
+      const actor = createRunner(T, id, model)
       actor.root.traverse((o) => {
         if (o.isMesh) o.castShadow = !o.material?.transparent || o.material.alphaTest > 0
       })

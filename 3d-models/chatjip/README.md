@@ -2,10 +2,29 @@
 
 ## 현재 권장 파일
 
-| 착장 | 고해상도 원본 · 3동작 | 모바일 게임용 · 32동작 |
+| 착장 | 고해상도 원본 · 3동작 | 모바일 게임용 · 35동작 |
 |---|---|---|
 | 자켓 ON | [PBR](original/chatjip-jacket-final.glb) | [게임용](game/chatjip-game-jacket-final.glb) |
 | 자켓 OFF | [PBR](original/chatjip-no-jacket-final.glb) | [게임용](game/chatjip-game-no-jacket-final.glb) |
+
+## 맨손 대기와 이동
+
+![맨손 대기. 자켓 OFF 정면과 후면, 자켓 ON 사선](stance.png)
+
+자켓 ON과 OFF 모두 양팔을 내리고 한쪽 다리에 체중을 실어 섭니다. 2.5초 동안 가볍게 호흡하고 발은 제자리에 둡니다. 자켓을 입으면 오른팔을 조금 앞으로 옮겨 소매가 옷자락에 걸리지 않게 했습니다.
+
+| 동작 | 게임용 클립 | 고해상도 원본 클립 |
+|---|---|---|
+| 맨손 대기 | `idle` | `ChatjipV1_Idle_Loop` |
+| 맨손 걷기 | `walk` | `ChatjipV1_Walk_Loop` |
+| 맨손 달리기 | `run` | `ChatjipV1_Run_Loop` |
+| 창 대기와 걷기 | `spear_idle`, `spear_walk` | 없음 |
+
+게임용의 첫 세 동작은 맨손입니다. **기존에 창을 든 `idle`과 `walk`를 사용한 게임은 `spear_idle`과 `spear_walk`로 호출 이름을 바꾸세요.** 나머지 창 동작 30개의 이름과 기존 32개 동작의 관절·창 궤적은 유지했습니다. 번호로 동작을 찾는 코드는 앞에 세 동작이 추가됐으므로 이름으로 선택하는 편이 안전합니다. 소품은 로드 시 숨겨져 있고, 창 동작을 재생하면 창이 나타납니다. 물약병은 `drink`에서만 보입니다.
+
+[비교 뷰어](../compare/README.md)에서 **대기 · 맨손**과 **창 · 대기**를 바꿔 볼 수 있습니다. [WASD 플레이](../physics/README.md#직접-움직이기)는 맨손으로 이동합니다.
+
+[검사 기록](stance-checks.json)에서 네 파일의 기본 대기를 60 Hz로 각각 150프레임 검사했습니다. 손·소매 끝과 허리·허벅지 주변의 지정된 삼각형 사이에서 교차가 검출되지 않았습니다. 검사는 해당 대기 동작과 지정 부위에 한정됩니다.
 
 ## 지피 상의 수정 전후
 
@@ -95,7 +114,7 @@ AI 도구들과 함께 만들었습니다. 캐릭터는 성인으로 설정했�
 
 # Chatjip 3D model (English)
 
-A 3D model based on the v1 Chatjip design, with and without the jacket, as a high-quality **original** and a mobile-optimised **game** build (the asset format used by [gp-sample-game](https://github.com/totokim222111/gp-sample-game); the deployed build is unchanged). The turnaround illustrations use the v2 character design. Original files open directly in glTF tools; game files use meshopt + KTX2 compression and include 32 animations, a spear and a flask. Body pieces hidden under worn clothing are not included in any file.
+A 3D model based on the v1 Chatjip design, with and without the jacket, as a high-quality **original** and a mobile-optimised **game** build (the asset format used by [gp-sample-game](https://github.com/totokim222111/gp-sample-game); the deployed build is unchanged). The turnaround illustrations use the v2 character design. Original files open directly in glTF tools; the current game files use meshopt + KTX2 compression and start with unarmed idle, walk and run. The 32 spear actions remain available. Use `spear_idle` and `spear_walk` for the old armed poses. Body pieces hidden under worn clothing are not included in any file.
 
 **Versions.** Use the [final builds](../compare/README.md) based on v1. The older files are retained for comparison. `v2/` and `v2r/` are experimental builds kept for comparison and are not recommended. v2 was rebuilt from the v2 design sheet: the drawing is prettier, but in 3D the eyes came out too large, the shoulders too wide and the outfit less detailed. v2r keeps v2's body and face and regenerates only the hair and the outfit. Both follow the same rule as v1: body pieces hidden under worn clothing are not included (the sheer mesh and stockings are alpha-blended, so the body under them is).
 

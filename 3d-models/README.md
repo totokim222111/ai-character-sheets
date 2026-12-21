@@ -16,7 +16,7 @@
 
 | 캐릭터 | 폴더 | 상태 | 포함 파일 |
 |---|---|---|---|
-| **지피짱** (`chatjip`) | [파일](chatjip/README.md) | **v1 기반 최종본** | 자켓 ON·OFF 각각 고해상도 PBR 3동작, 모바일 게임용 32동작 |
+| **지피짱** (`chatjip`) | [파일](chatjip/README.md) | **v1 기반 최종본** | 자켓 ON·OFF 각각 고해상도 PBR 3동작, 모바일 게임용 맨손 3동작과 창 32동작 |
 | **지피짱 치비** (`chatjip-chibi`) | [`chatjip-chibi/`](chatjip-chibi/README.md) | **v3.1 Astra Orbit 최종본** | [자켓 PBR](chatjip-chibi/final/chatjip-chibi-jacket_v3.1-astra.glb), [모션 8개 포함](chatjip-chibi/final/chatjip-chibi-review_v3.1-astra.glb), [비교 영상](chatjip-chibi/qa/README.md), 원본과 다른 착장 |
 | **지피짱 치비 v4** (`chatjip-chibi-v4`) | [`chatjip-chibi-v4/`](chatjip-chibi-v4/README.md) | **애니메이션용 완성본** (v3.1과 다른 SD 모델) | [PBR GLB](chatjip-chibi-v4/chatjip-chibi-v4.glb)(시선·눈·입·효과 셰이프 키 47개, 시트 표정 12종 포함 동작 18개), [조작 화면](chatjip-chibi-v4/viewer.html) |
 | **클로드짱** (`claude`) | [파일](claude/README.md) | **v3 기반 최종본** | PBR, 카툰과 외곽선, PC 게임용. 각각 18동작 |
@@ -83,7 +83,7 @@
 
 Character 3D models and the AI agent 3D production skills used to build and polish them under `3d-models/`:
 
-- [`chatjip/`](chatjip/README.md) — Chatjip high-quality original GLBs (jacket on/off) and mobile-optimized game GLBs (meshopt + KTX2, 32 animations). The final files use the v1 design. Experimental `v2/` and `v2r/` builds are included for comparison only.
+- [`chatjip/`](chatjip/README.md) — Chatjip high-quality original GLBs (jacket on/off) and mobile-optimized game GLBs (meshopt + KTX2, 3 unarmed and 32 spear actions). The final files use the v1 design. Experimental `v2/` and `v2r/` builds are included for comparison only.
 - [`chatjip-chibi/`](chatjip-chibi/README.md) — [Final v3.1 Astra Orbit jacket](chatjip-chibi/final/chatjip-chibi-jacket_v3.1-astra.glb), [animated copy](chatjip-chibi/final/chatjip-chibi-review_v3.1-astra.glb), and legacy variants including PBR (jacket on/off), Toon (+ inverted-hull outline), base body, and 7 retargeted CC0 motions (65 bones incl. 6 secondary hair bones, 15 blendshapes).
 - [`chatjip-chibi-v4/`](chatjip-chibi-v4/README.md) — Chatjip chibi v4, a separate SD model built for animation: one PBR GLB with 47 shape keys (gaze with correctives, blinks, lid shapes, brows, visemes, expressive mouths, effect parts) and 18 looping clips including the sheet's 12 expressions, plus a self-contained viewer with gaze and Korean lip sync.
 - [`claude/`](claude/README.md) — Claude **v3** and its final revision with new crown, braids and ribbons, reseated eyes and slimmer sleeves, with 18 animations, 29 facial shape keys, and matching PBR, cel and desktop game builds. The previous Dots Polished edition is kept in `v2/`. [Motion credits and QA](claude/README.md#sources).

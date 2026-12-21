@@ -5,7 +5,7 @@
       "baseline": "chatjip/original/chatjip-jacket_dots_polished.glb",
       "file": "chatjip/original/chatjip-jacket-final.glb",
       "bytes": 42345896,
-      "sha256": "1ed3131d017f3beac76b651bfa8090f8eb00cffdf995a0fc4bf46695c7e5daf0",
+      "sha256": "0ed87dfb3d1dbd7d6a247845de5f4fc4d587ab84e1fbafcd85e49fcb03451a24",
       "beforeSha256": "e9972d0b220246c9391ec59b26de84037d3e5dabb38da50d5cf213cadf5c2433",
       "triangles": 111723,
       "primitives": 19,
@@ -20,7 +20,7 @@
       "baseline": "chatjip/original/chatjip-no-jacket_dots_polished.glb",
       "file": "chatjip/original/chatjip-no-jacket-final.glb",
       "bytes": 31936128,
-      "sha256": "e7982fb39cc9fd12421cad6f80522eccd866d7a7f2c09c66d129474f2e8e73b9",
+      "sha256": "b6faf9e6b198f284165ff13276c175121717c4a6a8e34db440d7faba01196bd8",
       "beforeSha256": "b29c8087e1193936dcd839147dd6b0a16dbbd40dbac6f35eeff5a6a2d3180a25",
       "triangles": 92785,
       "primitives": 18,
@@ -34,13 +34,16 @@
     "j": {
       "baseline": "chatjip/game/chatjip-game-jacket.glb",
       "file": "chatjip/game/chatjip-game-jacket-final.glb",
-      "bytes": 3010836,
-      "sha256": "14598757ac176d7a37f2efb22bbefbe42057fbb629cbb742e6ab2e9973959760",
+      "bytes": 3388524,
+      "sha256": "387ef84149003800007e38efa2a853ac3c27cf6d3b7d2ebca3202795ad228d59",
       "beforeSha256": "818e81c6d395a16c6a2d75f4c5f03604889078f837278e7b5f1d59dbc3bb4b4b",
       "triangles": 25933,
       "primitives": 3,
       "joints": 92,
       "clips": [
+        "idle",
+        "walk",
+        "run",
         "airborne",
         "awaken",
         "blood",
@@ -61,7 +64,7 @@
         "heavy2_3",
         "heavy3",
         "heavy4",
-        "idle",
+        "spear_idle",
         "lift",
         "light1",
         "light2",
@@ -72,19 +75,22 @@
         "slam",
         "spinFinish",
         "toss",
-        "walk"
+        "spear_walk"
       ]
     },
     "n": {
       "baseline": "chatjip/game/chatjip-game-no-jacket.glb",
       "file": "chatjip/game/chatjip-game-no-jacket-final.glb",
-      "bytes": 2845932,
-      "sha256": "89cb508bd026d3bf080297bc1dc3f84cf54d60df2ead2cb4c6f8a269036c9479",
+      "bytes": 3200484,
+      "sha256": "55287ee778408a5e18fa14a6055ae68de741ef06647739d3f6dcf1384155d8e4",
       "beforeSha256": "fe9674f9b6c773547e4e5163e0e89b9ce7d8604278f1666d9cb5764d15092eb7",
       "triangles": 31445,
       "primitives": 4,
       "joints": 92,
       "clips": [
+        "idle",
+        "walk",
+        "run",
         "airborne",
         "awaken",
         "blood",
@@ -105,7 +111,7 @@
         "heavy2_3",
         "heavy3",
         "heavy4",
-        "idle",
+        "spear_idle",
         "lift",
         "light1",
         "light2",
@@ -116,7 +122,7 @@
         "slam",
         "spinFinish",
         "toss",
-        "walk"
+        "spear_walk"
       ]
     },
     "G": {

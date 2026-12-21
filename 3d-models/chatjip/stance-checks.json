@@ -1,0 +1,95 @@
+{
+  "baseline": "70d7c03f224209240d6464440dad88dca6960af1",
+  "method": "Sample the 2.5 s unarmed idle at 60 Hz without the repeated endpoint. Test posed hand and cuff triangles (mean hand and finger weight over 0.35) against waist and thigh triangles including the pouch, cable and jacket hem (arm weights below 0.02, bind centroid height 0.40 to 1.11 m, posed triangle spans inside or overlapping the 0.57 to 1.09 m band). BVH triangle overlaps; both sides combined. This test covers idle only.",
+  "distance": "Minimum sampled hand or cuff vertex to selected lower triangles, left and right in mm, every fifth frame. This is not a continuous clearance bound.",
+  "variants": {
+    "j": {
+      "file": "chatjip/game/chatjip-game-jacket-final.glb",
+      "before": "14598757ac176d7a37f2efb22bbefbe42057fbb629cbb742e6ab2e9973959760",
+      "sha256": "387ef84149003800007e38efa2a853ac3c27cf6d3b7d2ebca3202795ad228d59",
+      "clips": 35,
+      "first": "idle",
+      "preservedWeaponActions": 32,
+      "glTFValidation": {
+        "errors": 0,
+        "warnings": 16
+      },
+      "idle": {
+        "frames": 150,
+        "intersectingFrames": 0,
+        "handTriangles": 1054,
+        "lowerTriangles": 5298,
+        "nearestHandVertexMmEveryFifthFrame": [
+          6.81,
+          6.25
+        ]
+      }
+    },
+    "n": {
+      "file": "chatjip/game/chatjip-game-no-jacket-final.glb",
+      "before": "89cb508bd026d3bf080297bc1dc3f84cf54d60df2ead2cb4c6f8a269036c9479",
+      "sha256": "55287ee778408a5e18fa14a6055ae68de741ef06647739d3f6dcf1384155d8e4",
+      "clips": 35,
+      "first": "idle",
+      "preservedWeaponActions": 32,
+      "glTFValidation": {
+        "errors": 0,
+        "warnings": 18
+      },
+      "idle": {
+        "frames": 150,
+        "intersectingFrames": 0,
+        "handTriangles": 2616,
+        "lowerTriangles": 5535,
+        "nearestHandVertexMmEveryFifthFrame": [
+          6.73,
+          2.53
+        ]
+      }
+    },
+    "J": {
+      "file": "chatjip/original/chatjip-jacket-final.glb",
+      "before": "1ed3131d017f3beac76b651bfa8090f8eb00cffdf995a0fc4bf46695c7e5daf0",
+      "sha256": "0ed87dfb3d1dbd7d6a247845de5f4fc4d587ab84e1fbafcd85e49fcb03451a24",
+      "clips": 3,
+      "first": "ChatjipV1_Idle_Loop",
+      "preservedWeaponActions": 0,
+      "glTFValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "idle": {
+        "frames": 150,
+        "intersectingFrames": 0,
+        "handTriangles": 2885,
+        "lowerTriangles": 26448,
+        "nearestHandVertexMmEveryFifthFrame": [
+          4.95,
+          11.33
+        ]
+      }
+    },
+    "N": {
+      "file": "chatjip/original/chatjip-no-jacket-final.glb",
+      "before": "e7982fb39cc9fd12421cad6f80522eccd866d7a7f2c09c66d129474f2e8e73b9",
+      "sha256": "b6faf9e6b198f284165ff13276c175121717c4a6a8e34db440d7faba01196bd8",
+      "clips": 3,
+      "first": "ChatjipV1_Idle_Loop",
+      "preservedWeaponActions": 0,
+      "glTFValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "idle": {
+        "frames": 150,
+        "intersectingFrames": 0,
+        "handTriangles": 2616,
+        "lowerTriangles": 20276,
+        "nearestHandVertexMmEveryFifthFrame": [
+          4.95,
+          2.41
+        ]
+      }
+    }
+  }
+}

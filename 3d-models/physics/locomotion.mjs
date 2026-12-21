@@ -174,8 +174,8 @@ function sampleSoles(T, root) {
   })
 }
 
-// Construct once, in bind pose. For the two Jipi models pass the common
-// unarmed chatjip-v1-locomotion GLB as "source".
+// Construct in bind pose. New Jipi game files include their own unarmed
+// locomotion. Older versions can still take a separate unarmed source.
 export function createRunner(T, id, gltf, source = gltf) {
   const root = gltf.scene,
     group = new T.Group()
@@ -184,11 +184,15 @@ export function createRunner(T, id, gltf, source = gltf) {
     bone = (n) => node('J_Bip_' + n)
   const spear = node('spear')
   if (spear) spear.visible = false
+  const flask = node('Flask')
+  if (flask) flask.visible = false
   group.add(root)
   const soles = sampleSoles(T, root)
   const physics = createCharacterPhysics(T, root)
   const mixer = new T.AnimationMixer(root)
-  const actions = preset.clips.map((name) => {
+  const nativeIdle = preset === presets.j && source.animations.some((c) => c.name === 'spear_idle')
+  const motions = nativeIdle ? ['idle', 'walk', 'run'] : preset.clips
+  const actions = motions.map((name) => {
     const input = source.animations.find((c) => c.name === name)
     if (!input) throw Error('동작을 찾지 못했습니다. ' + name)
     const clip = bodyMotion(T, input, source.scene, root)
@@ -404,10 +408,11 @@ export function createRunner(T, id, gltf, source = gltf) {
     s.damp = bend
     const lift = clamp((s.jump - anticipation) / flight)
     const idle = 1 - Math.max(s.walk, inAir, bend)
-    const relax = preset === presets.j ? idle : 0
+    // Only the older external stance needs its wide guard pose relaxed.
+    const relax = preset === presets.j && !nativeIdle ? idle : 0
     spine.rotateZ(0.026 * relax)
     head.rotateY(0.13 * relax)
-    head.rotateX((id === 'c' ? 0.085 : 0.057) * idle)
+    if (!nativeIdle) head.rotateX((id === 'c' ? 0.085 : 0.057) * idle)
     spine.rotateX(-0.095 * s.lean - 0.18 * bend - 0.08 * inAir)
     spine.rotateZ(0.31 * s.bank)
     chest.rotateY(s.turn * 0.21)

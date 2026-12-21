@@ -1,3 +1,4 @@
+import { matchJipiPair, motionOptions, showEquipment } from '../../physics/jipi-motion.mjs'
 import * as T from 'three'
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
 import { KTX2Loader } from 'three/examples/jsm/loaders/KTX2Loader.js'
@@ -90,6 +91,7 @@ function selectClip(name,run=false){
   for(const [o,x,q,s] of p.rest){o.position.copy(x);o.quaternion.copy(q);o.scale.copy(s)}
   for(const o of p.face){delete o.userData.savedWeights;o.morphTargetInfluences.fill(0)}
   const clip=p.clips.find(a=>a.name===name);p.action=null
+  showEquipment(p.root,clip)
   if(clip){
    S.len=clip.duration;p.action=p.mixer.clipAction(clip).reset().setLoop(T.LoopOnce,1)
    p.action.clampWhenFinished=true;p.action.play();p.action.paused=true
@@ -132,13 +134,14 @@ async function load(actor=S.actor){
    if(serial!==token){temp.forEach(dispose);return}
    $('bar').value++
   }
+  if('jn'.includes(id))matchJipiPair(T,temp)
   const shared=temp[1].clips.filter(c=>temp[0].clips.some(x=>x.name===c.name))
   if(shared.length!==meta.clips.length)throw Error('동작 이름이 일치하지 않습니다.')
   players.push(...temp);$('play').disabled=false;$('clip').disabled=false
-  $('clip').replaceChildren(new Option('기본 자세',''),...shared.map(a=>new Option(names[a.name]||a.name,a.name)))
+  $('clip').replaceChildren(...motionOptions(id,shared,names))
   $('face').replaceChildren(...Object.keys(faces).filter(k=>players.every(p=>p.face.some(o=>o.morphTargetDictionary[k]!==undefined))).map(k=>new Option(faces[k],k)))
   $('weight').value=0;$('intensity').textContent='0%';setClay(S.clay);reset()
-  selectClip('');$('spec').textContent='수정본　'+meta.triangles.toLocaleString('ko-KR')+' tris　·　'+meta.clips.length+'개 동작　·　'+(meta.bytes/1048576).toFixed(1)+' MiB'
+  selectClip('JN'.includes(actor)?('jn'.includes(id)?'idle':'ChatjipV1_Idle_Loop'):'');$('spec').textContent='수정본　'+meta.triangles.toLocaleString('ko-KR')+' tris　·　'+meta.clips.length+'개 동작　·　'+(meta.bytes/1048576).toFixed(1)+' MiB'
   $('shade').hidden=true
   draw();window.ready=true
  }catch(err){

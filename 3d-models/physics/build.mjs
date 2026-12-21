@@ -18,7 +18,7 @@ const offline = process.argv.includes('--offline')
 if (offline) fs.mkdirSync(play ? folder : folder + '/data', { recursive: true })
 const embedded = []
 const items = play
-  ? [...Array.from('jngc', (k) => info.files[k].file), 'motions/dots-verified/chatjip-v1-locomotion.glb']
+  ? Array.from('jngc', (k) => info.files[k].file)
   : [
       ...Object.values(info.files).map((m) => m.file),
       'motions/dots-verified/chatjip-v2r-run.glb',

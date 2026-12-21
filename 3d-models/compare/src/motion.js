@@ -1,9 +1,9 @@
+import { matchJipiPair, motionOptions, showEquipment } from '../../physics/jipi-motion.mjs'
 import * as T from 'three'
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
 import { KTX2Loader } from 'three/examples/jsm/loaders/KTX2Loader.js'
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js'
 import manifest from '../manifest.json'
-import { bodyMotion } from '../../physics/body-motion.mjs'
 // Only the rebound comparison bundles both versions of the solver.
 import { brakingClip } from '../../physics/braking.mjs'
 import { createCharacterPhysics as previous } from 'previous-physics'
@@ -31,8 +31,6 @@ function showReadings(){
   el.textContent=title+(compact?'　하 '+values[2]:'　상 '+values[0]+'　중 '+values[1]+'　하 '+values[2])+' mm'
  }
 }
-const moveFile='motions/dots-verified/chatjip-v1-locomotion.glb'
-let sourceMotion
 const $=s=>document.getElementById(s), V=(...a)=>new T.Vector3(...a)
 const params=new URLSearchParams(location.search), canvas=$('canvas'), stage=$('stage')
 const renderer=new T.WebGLRenderer({canvas,alpha:false,antialias:true,preserveDrawingBuffer:true,powerPreference:'high-performance'})
@@ -128,11 +126,8 @@ function selectClip(name,run=false){
   p.mixer.stopAllAction()
   for(const [o,x,q,s] of p.rest){o.position.copy(x);o.quaternion.copy(q);o.scale.copy(s)}
   for(const o of p.face){delete o.userData.savedWeights;o.morphTargetInfluences.fill(0)}
-  if(FIT||REBOUND){
-   const weapon=p.root.getObjectByName('spear')
-   if(weapon)weapon.visible=!!name&&name!=='braking'&&!name.startsWith('ChatjipV1_')
-  }
   const clip=p.clips.find(a=>a.name===name);p.action=null
+  showEquipment(p.root,clip)
   if(clip){
    S.len=clip.duration;p.action=p.mixer.clipAction(clip).reset().setLoop(T.LoopOnce,1)
    p.action.clampWhenFinished=true;p.action.play();p.action.paused=true
@@ -185,21 +180,12 @@ async function load(actor=S.actor){
    if(serial!==token){temp.forEach(dispose);return}
    $('bar').value++
   }
-  // Start game comparisons in the same unarmed posture as the play stage.
-  // Keep every embedded weapon clip and use its original animation when selected.
-  const unarmed=(FIT||CONTOUR) && 'jn'.includes(id)
-  if(unarmed){
-   sourceMotion??=read(moveFile).catch(err=>{sourceMotion=null;throw err})
-   const source=await sourceMotion
-   if(serial!==token){temp.forEach(dispose);return}
-   const locomotion=source.animations.filter(c=>/^ChatjipV1_(Idle|Walk|Run)_Loop$/.test(c.name))
-   for(const p of temp)p.clips=[...locomotion.map(c=>bodyMotion(T,c,source.scene,p.root)),...p.clips]
-  }
+  if('jn'.includes(id))matchJipiPair(T,temp)
   if(REBOUND)attachStop(temp,id)
   const shared=temp[1].clips.filter(c=>temp[0].clips.some(x=>x.name===c.name))
-  if(shared.length!==meta.clips.length+(unarmed?3:0)+(REBOUND?1:0))throw Error('동작 이름이 일치하지 않습니다.')
+  if(shared.length!==meta.clips.length+(REBOUND?1:0))throw Error('동작 이름이 일치하지 않습니다.')
   players.push(...temp);$('play').disabled=false;$('clip').disabled=false
-  $('clip').replaceChildren(new Option('기본 자세',''),...shared.map(a=>new Option((REBOUND&&a.name==='braking'?'수직 급정지 · 0.6 m/s':names[a.name]||a.name)+(unarmed&&a.name.startsWith('ChatjipV1_')?' · 맨손':''),a.name)))
+  $('clip').replaceChildren(...motionOptions(id,shared,names))
   $('face').replaceChildren(...Object.keys(faces).filter(k=>players.every(p=>p.face.some(o=>o.morphTargetDictionary[k]!==undefined))).map(k=>new Option(faces[k],k)))
   $('weight').value=0;$('intensity').textContent='0%';setClay(S.clay);reset()
   if(REBOUND){
@@ -211,10 +197,10 @@ async function load(actor=S.actor){
    selectClip((idle||shared[0]).name,false)
    S.yaw=CONTOUR?-73:-54;S.tilt=1;S.seconds=Math.min(.34,S.len*.3)
   }else if(FIT){
-   selectClip('ChatjipV1_Idle_Loop',false)
+   selectClip('jn'.includes(id)?'idle':'ChatjipV1_Idle_Loop',false)
    S.yaw=-41;S.tilt=1;S.seconds=Math.min(.34,S.len*.3)
   }else{
-   const goal=shared.find(a=>/^(run|ChatjipV1_Run_Loop|GemV4_Jog_Loop|dash)$/.test(a.name))||shared[0]
+   const goal=shared.find(a=>/^(run|ChatjipV1_Run_Loop|GemV4_Jog_Loop)$/.test(a.name))||shared[0]
    selectClip(goal.name,!matchMedia('(prefers-reduced-motion:reduce)').matches);S.yaw=-90;S.seconds=S.len*.44
   }
   $('spec').textContent=((FIT||BALANCE||CONTOUR||REBOUND)?'수정 후　':'재조정본　')+meta.triangles.toLocaleString('ko-KR')+' tris　·　'+meta.clips.length+'개 동작　·　'+(meta.bytes/1048576).toFixed(1)+' MiB'
