@@ -1,4 +1,6 @@
 {
+  "referenceCommit": "6c1dfa28e2a16fabac75a98dee96f16e6e98c632",
+  "currentMotionChecks": "motion-checks.json",
   "checks": {
     "J": {
       "validatorErrors": 0,

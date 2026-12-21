@@ -1,6 +1,6 @@
 # 3D 모델 & 제작 스킬 모음
 
-[**지피·젬·클로드 최종본 받기**](compare/README.md)　·　[HTML 비교 뷰어](compare/index.html)　·　[파일·동작 목록](compare/manifest.json)
+[**지피·젬·클로드 최종본 받기**](compare/README.md)　·　[동작 비교](compare/motion.html)　·　[마감 비교](compare/index.html)　·　[파일·동작 목록](compare/manifest.json)
 
 현재 권장 파일은 이름이 `-final.glb`로 끝납니다. 자켓을 입은 지피와 벗은 지피를 따로 제공하며, 기존 파일은 비교와 하위 호환을 위해 유지합니다.
 

@@ -1,0 +1,586 @@
+{
+  "baseline": "6c1dfa28e2a16fabac75a98dee96f16e6e98c632",
+  "originalBaseline": "febeb19483348a3f64fced1895178ce7cf343bbd",
+  "files": {
+    "J": {
+      "oldSHA256": "3fb62b7b4062ee72db56e67b0bed61303a526326588c1e4772fb7658b7afcd59",
+      "sha256": "ef614844e93423f6e8b92da83336dcaeb1611464ad719371d345a66f2f79a82e",
+      "clips": 3,
+      "samples": 15,
+      "nonFiniteBones": 0,
+      "validatorWarnings": 0,
+      "validatorErrors": 0
+    },
+    "N": {
+      "oldSHA256": "66da0810d285e2483a021ed4c50aae7b8f61086c53cf796b4001a0b4ab58fe74",
+      "sha256": "8c0f0fa963b92233fdb268a8e937509530de48f69931d8a42c42f3411937a946",
+      "clips": 3,
+      "samples": 15,
+      "nonFiniteBones": 0,
+      "validatorWarnings": 0,
+      "validatorErrors": 0
+    },
+    "j": {
+      "oldSHA256": "4aaa1f4b426c29587acc1db31e5630e147c811669f61f6414e9d3655bec7e5de",
+      "sha256": "72ba58670ba3117b507edef899f366ccc779b30977cee5c7461be4d7445dcc49",
+      "clips": 32,
+      "samples": 160,
+      "nonFiniteBones": 0,
+      "validatorWarnings": 16,
+      "validatorErrors": 0
+    },
+    "n": {
+      "oldSHA256": "160b58a37a93fae3e7ea5278a15c3b50f93db943d2b99b45ee58bf6d80d996c7",
+      "sha256": "abb8f854d10be5ec566348a91f8ef6b0b1646911b176c954d8095fed652c7450",
+      "clips": 32,
+      "samples": 160,
+      "nonFiniteBones": 0,
+      "validatorWarnings": 18,
+      "validatorErrors": 0
+    },
+    "G": {
+      "oldSHA256": "f1731b2f9a34107910f477275b8bfb14b250e21967dfe539e4635a4b859f6fcd",
+      "sha256": "571b95de3501453ff0d54adde6b79ba45ee2c318e52407de2692ddeba184aefa",
+      "clips": 12,
+      "samples": 60,
+      "nonFiniteBones": 0,
+      "validatorWarnings": 0,
+      "validatorErrors": 0
+    },
+    "T": {
+      "oldSHA256": "5112ca95ccaba46a0c3660533d4e079b7ca4f9d3d348ef887311b2906e00ebea",
+      "sha256": "1f50cb2c25751e832dd4039d5257a273d149bfceda18a22b0d4a9b5d7cc50160",
+      "clips": 12,
+      "samples": 60,
+      "nonFiniteBones": 0,
+      "validatorWarnings": 0,
+      "validatorErrors": 0
+    },
+    "g": {
+      "oldSHA256": "f1a97164a2debb2402ce860ea66e87f28c11145cc9328d3e60ff3dc722821c7f",
+      "sha256": "d3b09f8a5aa68ed73fece310c68be004d7c55da7e05ddb615d8978db091780d4",
+      "clips": 12,
+      "samples": 60,
+      "nonFiniteBones": 0,
+      "validatorWarnings": 0,
+      "validatorErrors": 0
+    },
+    "C": {
+      "oldSHA256": "d4eda03c9efd5a62289f3fd85be8259c20384462636fd908fe2e4fc555ce1d8a",
+      "sha256": "5148b909950673815f30fb45bf9042c9a480493fd2dab7df07e4d9c71f8ebb84",
+      "clips": 18,
+      "samples": 90,
+      "nonFiniteBones": 0,
+      "validatorWarnings": 0,
+      "validatorErrors": 0
+    },
+    "U": {
+      "oldSHA256": "19990da60ed9a40ac0fb0d6a61c26e3018d340a6c132d49244798638f8f43e91",
+      "sha256": "f2397b2c63759d4075169cee069644dacfd2212bbef1e7b51fc156a4c0b424ea",
+      "clips": 18,
+      "samples": 90,
+      "nonFiniteBones": 0,
+      "validatorWarnings": 0,
+      "validatorErrors": 0
+    },
+    "c": {
+      "oldSHA256": "f022f5f5fb27ae9bab3f8be8aa6636817e9e182ff77d09f30fc88a394f6a581d",
+      "sha256": "ba0a6dec839063b218da98bb27c03cb754566e507a0959bc594a10089ad1acbb",
+      "clips": 18,
+      "samples": 90,
+      "nonFiniteBones": 0,
+      "validatorWarnings": 0,
+      "validatorErrors": 0
+    }
+  },
+  "estimatedSideViewPixels": {
+    "C": {
+      "clip": "run",
+      "data": {
+        "hem": {
+          "previousVsOriginal": {
+            "rms": 0.736,
+            "p95": 1.158,
+            "peak": 1.451
+          },
+          "currentVsOriginal": {
+            "rms": 4.508,
+            "p95": 9.959,
+            "peak": 14.521
+          },
+          "currentVsPrevious": {
+            "rms": 4.643,
+            "p95": 10.335,
+            "peak": 15.06
+          }
+        },
+        "upper": {
+          "previousVsOriginal": {
+            "rms": 0.391,
+            "p95": 0.69,
+            "peak": 0.878
+          },
+          "currentVsOriginal": {
+            "rms": 1.709,
+            "p95": 3.122,
+            "peak": 3.872
+          },
+          "currentVsPrevious": {
+            "rms": 1.376,
+            "p95": 2.545,
+            "peak": 3.094
+          }
+        }
+      }
+    },
+    "G": {
+      "clip": "GemV4_Jog_Loop",
+      "data": {
+        "upper": {
+          "previousVsOriginal": {
+            "rms": 0.499,
+            "p95": 0.992,
+            "peak": 1.336
+          },
+          "currentVsOriginal": {
+            "rms": 1.562,
+            "p95": 3.203,
+            "peak": 4.482
+          },
+          "currentVsPrevious": {
+            "rms": 1.148,
+            "p95": 2.367,
+            "peak": 3.431
+          }
+        },
+        "hem": {
+          "previousVsOriginal": {
+            "rms": 0.924,
+            "p95": 1.182,
+            "peak": 1.238
+          },
+          "currentVsOriginal": {
+            "rms": 4.512,
+            "p95": 10.03,
+            "peak": 15.369
+          },
+          "currentVsPrevious": {
+            "rms": 4.472,
+            "p95": 10.102,
+            "peak": 16.132
+          }
+        }
+      }
+    },
+    "J": {
+      "clip": "ChatjipV1_Run_Loop",
+      "data": {
+        "upper": {
+          "previousVsOriginal": {
+            "rms": 0.818,
+            "p95": 1.393,
+            "peak": 1.663
+          },
+          "currentVsOriginal": {
+            "rms": 2.402,
+            "p95": 4.654,
+            "peak": 6.108
+          },
+          "currentVsPrevious": {
+            "rms": 1.755,
+            "p95": 3.493,
+            "peak": 4.621
+          }
+        }
+      }
+    },
+    "N": {
+      "clip": "ChatjipV1_Run_Loop",
+      "data": {
+        "upper": {
+          "previousVsOriginal": {
+            "rms": 1.075,
+            "p95": 1.718,
+            "peak": 1.804
+          },
+          "currentVsOriginal": {
+            "rms": 2.864,
+            "p95": 5.201,
+            "peak": 5.7
+          },
+          "currentVsPrevious": {
+            "rms": 2.027,
+            "p95": 3.809,
+            "peak": 4.193
+          }
+        }
+      }
+    },
+    "j": {
+      "clip": "dash",
+      "data": {
+        "upper": {
+          "previousVsOriginal": {
+            "rms": 0.748,
+            "p95": 1.034,
+            "peak": 11.68
+          },
+          "currentVsOriginal": {
+            "rms": 1.73,
+            "p95": 2.911,
+            "peak": 11.436
+          },
+          "currentVsPrevious": {
+            "rms": 1.333,
+            "p95": 2.24,
+            "peak": 2.839
+          }
+        }
+      }
+    },
+    "n": {
+      "clip": "dash",
+      "data": {
+        "upper": {
+          "previousVsOriginal": {
+            "rms": 0.9,
+            "p95": 1.218,
+            "peak": 12.277
+          },
+          "currentVsOriginal": {
+            "rms": 1.87,
+            "p95": 3.048,
+            "peak": 12.04
+          },
+          "currentVsPrevious": {
+            "rms": 1.412,
+            "p95": 2.33,
+            "peak": 2.769
+          }
+        }
+      }
+    }
+  },
+  "selfIntersection": {
+    "C": {
+      "walk": {
+        "before": {
+          "samples": 81,
+          "medianMM": 298.32,
+          "totalMM": 25773.42,
+          "peakMM": 485.16
+        },
+        "after": {
+          "samples": 81,
+          "medianMM": 45.83,
+          "totalMM": 6874.8,
+          "peakMM": 298.6
+        }
+      },
+      "run": {
+        "before": {
+          "samples": 40,
+          "medianMM": 795.52,
+          "totalMM": 31707.3,
+          "peakMM": 1198.97
+        },
+        "after": {
+          "samples": 40,
+          "medianMM": 177.17,
+          "totalMM": 6328.52,
+          "peakMM": 253.98
+        }
+      },
+      "sprint": {
+        "before": {
+          "samples": 41,
+          "medianMM": 1334.24,
+          "totalMM": 58556.32,
+          "peakMM": 2192.29
+        },
+        "after": {
+          "samples": 41,
+          "medianMM": 213.83,
+          "totalMM": 10559.48,
+          "peakMM": 565.82
+        }
+      }
+    },
+    "G": {
+      "GemV4_Walk_Loop": {
+        "before": {
+          "samples": 81,
+          "medianMM": 18.05,
+          "totalMM": 1456.65,
+          "peakMM": 19.0
+        },
+        "after": {
+          "samples": 81,
+          "medianMM": 0.0,
+          "totalMM": 0,
+          "peakMM": 0
+        }
+      },
+      "GemV4_Jog_Loop": {
+        "before": {
+          "samples": 57,
+          "medianMM": 52.32,
+          "totalMM": 3024.78,
+          "peakMM": 86.35
+        },
+        "after": {
+          "samples": 57,
+          "medianMM": 0.0,
+          "totalMM": 16.78,
+          "peakMM": 10.04
+        }
+      },
+      "GemV4_Sprint_Loop": {
+        "before": {
+          "samples": 41,
+          "medianMM": 58.65,
+          "totalMM": 2325.84,
+          "peakMM": 96.74
+        },
+        "after": {
+          "samples": 41,
+          "medianMM": 0.0,
+          "totalMM": 29.5,
+          "peakMM": 17.87
+        }
+      }
+    }
+  },
+  "walkingChecks": {
+    "C": {
+      "walk": {
+        "samples": 81,
+        "sumIntersectionMM": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0,
+          "sleeve vest": 244.11,
+          "torso vest": 20049.55
+        }
+      },
+      "run": {
+        "samples": 40,
+        "sumIntersectionMM": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0,
+          "sleeve vest": 1204.62,
+          "torso vest": 10210.42
+        }
+      },
+      "sprint": {
+        "samples": 41,
+        "sumIntersectionMM": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0,
+          "sleeve vest": 242.26,
+          "torso vest": 11461.69
+        }
+      }
+    },
+    "G": {
+      "GemV4_Walk_Loop": {
+        "samples": 81,
+        "sumIntersectionMM": {
+          "skirt stockings": 0,
+          "skirt liner": 0,
+          "shirt straps": 0,
+          "shirt bow": 0
+        }
+      },
+      "GemV4_Jog_Loop": {
+        "samples": 57,
+        "sumIntersectionMM": {
+          "skirt stockings": 0,
+          "skirt liner": 0,
+          "shirt straps": 0,
+          "shirt bow": 0
+        }
+      },
+      "GemV4_Sprint_Loop": {
+        "samples": 41,
+        "sumIntersectionMM": {
+          "skirt stockings": 0,
+          "skirt liner": 0,
+          "shirt straps": 0,
+          "shirt bow": 0
+        }
+      }
+    },
+    "c": {
+      "walk": {
+        "samples": 81,
+        "sumIntersectionMM": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0,
+          "sleeve vest": 469.69,
+          "torso vest": 19847.4
+        }
+      },
+      "run": {
+        "samples": 40,
+        "sumIntersectionMM": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0,
+          "sleeve vest": 1493.8,
+          "torso vest": 9643.15
+        }
+      },
+      "sprint": {
+        "samples": 41,
+        "sumIntersectionMM": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0,
+          "sleeve vest": 297.59,
+          "torso vest": 11225.24
+        }
+      }
+    },
+    "g": {
+      "GemV4_Walk_Loop": {
+        "samples": 81,
+        "sumIntersectionMM": {
+          "skirt stockings": 0,
+          "skirt liner": 0
+        }
+      },
+      "GemV4_Jog_Loop": {
+        "samples": 57,
+        "sumIntersectionMM": {
+          "skirt stockings": 0,
+          "skirt liner": 0
+        }
+      },
+      "GemV4_Sprint_Loop": {
+        "samples": 41,
+        "sumIntersectionMM": {
+          "skirt stockings": 0,
+          "skirt liner": 0
+        }
+      }
+    },
+    "J": {
+      "ChatjipV1_Walk_Loop": {
+        "samples": 81,
+        "sumIntersectionMM": {
+          "top jacket": 0
+        }
+      },
+      "ChatjipV1_Run_Loop": {
+        "samples": 57,
+        "sumIntersectionMM": {
+          "top jacket": 0
+        }
+      }
+    },
+    "N": {
+      "ChatjipV1_Walk_Loop": {
+        "samples": 81,
+        "sumIntersectionMM": {
+          "top body": 0
+        }
+      },
+      "ChatjipV1_Run_Loop": {
+        "samples": 57,
+        "sumIntersectionMM": {
+          "top body": 0
+        }
+      }
+    }
+  },
+  "gemStrapsAndBow": {
+    "Sitting_Idle_Loop": {
+      "samples": 101,
+      "sumIntersectionMM": {
+        "shirt straps": 0,
+        "shirt bow": 0
+      }
+    },
+    "UAL1_Sitting_Enter": {
+      "samples": 79,
+      "sumIntersectionMM": {
+        "shirt straps": 0,
+        "shirt bow": 0
+      }
+    },
+    "UAL1_Sitting_Idle_Loop": {
+      "samples": 101,
+      "sumIntersectionMM": {
+        "shirt straps": 0,
+        "shirt bow": 0
+      }
+    },
+    "UAL1_Sitting_Exit": {
+      "samples": 63,
+      "sumIntersectionMM": {
+        "shirt straps": 0,
+        "shirt bow": 0
+      }
+    },
+    "GemV4_Walk_Loop": {
+      "samples": 81,
+      "sumIntersectionMM": {
+        "shirt straps": 0,
+        "shirt bow": 0
+      }
+    },
+    "GemV4_Jog_Loop": {
+      "samples": 57,
+      "sumIntersectionMM": {
+        "shirt straps": 0,
+        "shirt bow": 0
+      }
+    },
+    "GemV4_Sprint_Loop": {
+      "samples": 41,
+      "sumIntersectionMM": {
+        "shirt straps": 0,
+        "shirt bow": 0
+      }
+    },
+    "GemV4_ExitToWalk": {
+      "samples": 51,
+      "sumIntersectionMM": {
+        "shirt straps": 0,
+        "shirt bow": 0
+      }
+    },
+    "GemV4_StandBreathe_Loop": {
+      "samples": 145,
+      "sumIntersectionMM": {
+        "shirt straps": 0,
+        "shirt bow": 0
+      }
+    },
+    "GemV4_Disagree_Loop": {
+      "samples": 151,
+      "sumIntersectionMM": {
+        "shirt straps": 0,
+        "shirt bow": 0
+      }
+    },
+    "GemV4_PhoneTalk_Loop": {
+      "samples": 177,
+      "sumIntersectionMM": {
+        "shirt straps": 0,
+        "shirt bow": 0
+      }
+    },
+    "GemV4_SpellFocus_Loop": {
+      "samples": 127,
+      "sumIntersectionMM": {
+        "shirt straps": 0,
+        "shirt bow": 0
+      }
+    }
+  }
+}

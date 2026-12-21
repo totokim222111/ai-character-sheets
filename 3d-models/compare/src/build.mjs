@@ -23,9 +23,9 @@ const plugin={name:'inline-basis',setup(build){build.onLoad({filter:/KTX2Loader\
  let contents=fs.readFileSync(path,'utf8').replace(/const WASM_BIN_URL = .+;/,"const WASM_BIN_URL = 'data:application/wasm;base64,"+bin+"';").replace(/const WASM_JS_URL = .+;/,"const WASM_JS_URL = 'data:text/javascript;base64,"+js+"';")
  return {contents,loader:'js'}
 })}}
-{
- const res=await esbuild.build({entryPoints:['viewer.js'],write:false,plugins:[plugin],minify:true,bundle:true,platform:'browser',format:'iife',target:'es2022',define:{OFFLINE:String(offline),DATAFILES:JSON.stringify(mapping)}})
- const output=fs.readFileSync('viewer.html','utf8').replace('/*SCRIPT*/',()=>res.outputFiles[0].text.replaceAll('</script','<\\/script'))+'\n<!--\n'+licenses.replaceAll('-->','—>').replace(/[ \t]+$/gm,'')+'\n-->\n'
- fs.writeFileSync(offline?folder+'/캐릭터 비교.html':root+'compare/index.html',output.replaceAll("\t","  ").replace(/[ \t]+$/gm,''))
+for (const name of (offline?['viewer']:['viewer','motion'])){
+ const res=await esbuild.build({absWorkingDir:process.cwd(),entryPoints:[name+'.js'],write:false,plugins:[plugin],minify:true,bundle:true,platform:'browser',format:'iife',target:'es2022',define:{OFFLINE:String(offline),DATAFILES:JSON.stringify(mapping)}})
+ const output=fs.readFileSync(name+'.html','utf8').replace('/*SCRIPT*/',()=>res.outputFiles[0].text.replaceAll('</script','<\\/script'))+'\n<!--\n'+licenses.replaceAll('-->','—>').replace(/[ \t]+$/gm,'')+'\n-->\n'
+ fs.writeFileSync(offline?folder+'/캐릭터 비교.html':root+'compare/'+(name==='viewer'?'index':name)+'.html',output.replaceAll("\t","  ").replace(/[ \t]+$/gm,''))
 }
 console.log(offline?'Offline viewer':'Web viewer',items.length,'assets')

@@ -1,5 +1,27 @@
 # 지피 · 젬 · 클로드 최종본
 
+[**동작 비교 HTML 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/motion.html)　·　[달리기 비교 영상](motion.mp4)　·　[동작 검사 수치](motion-checks.json)
+
+## 플리츠와 상체 움직임
+
+동작 비교 화면의 왼쪽은 [직전본 6c1dfa2](https://github.com/totokim222111/ai-character-sheets/tree/6c1dfa28e2a16fabac75a98dee96f16e6e98c632/3d-models)이고 오른쪽은 이번 수정본입니다. HTML을 저장해 열면 두 모델을 GitHub에서 내려받습니다. 로컬 웹 서버로 열 경우에도 왼쪽 파일은 고정된 커밋에서 읽습니다. 아래 마감 비교 화면은 최초 수정 전 버전과 이번 수정본을 보여 줍니다.
+
+![젬의 무릎이 올라갈 때 양옆으로 떨어지는 플리츠](pleats.jpg)
+
+- **허리·치마**에서 젬의 달리기 0.23초 전후를 보세요. 한쪽 무릎이 올라갈 때 앞판 일부가 허벅지를 따라가고 반대쪽 주름은 아래로 처집니다. 클로드 달리기는 0.32초 전후가 좋습니다. 방향키로 1/60초씩 이동할 수 있습니다.
+- **상체**에서 지피의 자켓 ON과 OFF를 바꿔 보면 착지 후 복원 속도와 회전 차이를 확인할 수 있습니다. **차이 강조**는 같은 카메라에서 렌더링한 두 프레임의 밝기와 색 차이를 표시합니다. 조명과 가려짐도 포함됩니다.
+- 네 착장 모두 몸통 가속도에 반응하는 이동과 회전을 GLB에 기록했습니다. 젬과 클로드는 주름 네 영역의 모프와 보조 본을 함께 재생하세요. 앉기와 저자세에서는 기존 피복 동작을 유지합니다. 실시간 천 시뮬레이션과 외부 모션의 자동 충돌 처리는 포함되지 않습니다.
+
+### 이번 동작 검사
+
+10개 GLB에 포함된 160개 동작을 각각 다섯 시점에서 WebGL로 재생했습니다. 비정상 본 행렬과 glTF Validator 오류는 없었습니다. 지피 게임용의 기존 경고는 자켓 ON 16개, OFF 18개입니다.
+
+- 젬과 클로드의 걷기·달리기·전력질주에서 초당 60회와 끝 지점을 검사했습니다. PBR과 게임용의 치마 대 스타킹·속안감 교차선은 모두 0이었습니다. 두께가 있는 치마 자체의 겉면과 안쪽에 남은 겹침과는 별도입니다.
+- 같은 세 동작의 PBR에서 치마 내부의 비인접 삼각형 교차선 길이를 합산했습니다. 클로드는 약 80%, 젬은 약 99% 줄었습니다. 클로드 소매·블라우스와 조끼의 교차, 치마 자체의 일부 겹침은 남아 있습니다. 이 수치는 화면에서 보이는 관통 횟수나 깊이가 아닙니다.
+- 검사 JSON의 `estimatedSideViewPixels`는 정지 자세 차이를 제외한 옆모습의 정점 변위입니다. 2.04m를 608픽셀로 환산했고 `p95`는 전체 정점·시점의 95백분위입니다. 실제 화면 픽셀을 센 값과는 다릅니다. 게임 엔진과 실기기, 임의의 모션 혼합은 확인하지 않았습니다.
+
+## 최초 수정 전과 마감 비교
+
 [**HTML 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/index.html)　·　[파일과 동작 목록](manifest.json)　·　[검사 수치](checks.json)　·　[다각도 얼굴 사진](orbit.jpg)
 
 왼쪽부터 지피 자켓 ON, 지피 자켓 OFF, 젬, 클로드입니다. 이전 파일은 [수정 전 커밋](https://github.com/totokim222111/ai-character-sheets/tree/febeb19483348a3f64fced1895178ce7cf343bbd/3d-models)과 같은 경로에 그대로 있습니다.
@@ -8,10 +30,10 @@
 
 | 모델 | 편집·근접 촬영용 원본 | 게임용 | 게임용 삼각형 | 내장 동작 |
 |---|---|---|---:|---|
-| 지피 자켓 ON | [PBR](../chatjip/original/chatjip-jacket-final.glb) | [모바일 2.71 MiB](../chatjip/game/chatjip-game-jacket-final.glb) | 25,933 | 원본 3개, 게임 32개 |
-| 지피 자켓 OFF | [PBR](../chatjip/original/chatjip-no-jacket-final.glb) | [모바일 2.54 MiB](../chatjip/game/chatjip-game-no-jacket-final.glb) | 31,445 | 원본 3개, 게임 32개 |
-| 젬 | [PBR](../gemhwang/original/gemhwang-pbr-final.glb) · [카툰](../gemhwang/original/gemhwang-toon-final.glb) | [PC 29.17 MiB](../gemhwang/game/gemhwang-game-final.glb) | 93,663 | 각 12개 |
-| 클로드 | [PBR](../claude/original/claude-pbr-final.glb) · [카툰](../claude/original/claude-toon-final.glb) | [PC 31.38 MiB](../claude/game/claude-game-final.glb) | 132,521 | 각 18개 |
+| 지피 자켓 ON | [PBR](../chatjip/original/chatjip-jacket-final.glb) | [모바일 2.81 MiB](../chatjip/game/chatjip-game-jacket-final.glb) | 25,933 | 원본 3개, 게임 32개 |
+| 지피 자켓 OFF | [PBR](../chatjip/original/chatjip-no-jacket-final.glb) | [모바일 2.64 MiB](../chatjip/game/chatjip-game-no-jacket-final.glb) | 31,445 | 원본 3개, 게임 32개 |
+| 젬 | [PBR](../gemhwang/original/gemhwang-pbr-final.glb) · [카툰](../gemhwang/original/gemhwang-toon-final.glb) | [PC 30.05 MiB](../gemhwang/game/gemhwang-game-final.glb) | 93,663 | 각 12개 |
+| 클로드 | [PBR](../claude/original/claude-pbr-final.glb) · [카툰](../claude/original/claude-toon-final.glb) | [PC 32.84 MiB](../claude/game/claude-game-final.glb) | 132,521 | 각 18개 |
 
 ## 같은 시점으로 비교하기
 
@@ -41,7 +63,7 @@
 
 - 팔꿈치에 보조 관절 두 개를 추가해 위팔과 아래팔 사이의 굽힘과 비틀림을 나눴습니다. 기존 본 이름을 유지했습니다. 지피의 다리에는 동작에서 누락된 보정 본의 회전을 보완했습니다.
 - 몸통 가속도에 따라 상체와 의상이 함께 움직입니다. 가슴의 2차 움직임은 양쪽의 공통 이동을 크게 두고 옷에 따라 진폭을 제한했습니다. 단발, 양 갈래 머리, 장발의 끝부분은 반응 속도와 감쇠를 달리했습니다. 지피의 자켓 앞단은 허벅지가 올라올 때 함께 들립니다.
-- 젬과 클로드의 치맛단은 24개 구역에서 허리 움직임과 지연 시간을 달리했습니다. 앉기와 낮은 자세에는 기존 다리 회피 동작을 유지했습니다.
+- 젬과 클로드의 플리츠는 둘레 24구간에서 높이별로 따로 움직입니다. 보행 시 허벅지와의 간격을 반영하고 밑단에 지연과 감쇠를 적용했습니다. 앉기와 낮은 자세에는 기존 다리 회피 동작을 유지했습니다.
 - 이 보정은 **내장 클립의 키프레임**으로 재생됩니다. 외부 모션이나 다른 체형, 게임 내 IK와 모션 혼합에서는 각 엔진의 충돌 설정을 확인하세요. 같은 본에 별도 스프링을 중복 적용하면 진폭이 커집니다.
 - 지피의 두 모바일 파일은 Meshopt와 KTX2를 사용합니다. 뷰어에는 디코더가 들어 있습니다. 젬·클로드 게임용은 PC를 기준으로 했고 카툰 원본은 외곽선 메시가 추가됩니다.
 
@@ -58,7 +80,7 @@
 
 초당 60개 시점에 양 끝을 포함해 검사했습니다. 창의 중심에서 앞뒤 1.3m인 선분과 머리·목·몸통·골반에 둔 일곱 구체 사이의 최단 거리를 사용했습니다. 반지름은 순서대로 145, 95, 149, 160, 131, 120, 147mm입니다. 13개 공격에서 창에 대한 양 손목의 상대 위치 차이는 최대 0.001mm 미만입니다. 빠른 공격의 손목 회전, 창날의 실제 두께와 손가락, 프레임 사이의 접촉은 이 검사에 포함되지 않습니다.
 
-## 메시 검수 결과와 한계
+## 직전본 6c1dfa2의 메시 검수 기록과 한계
 
 [부위별 전체 값](checks.json)의 `contactSegments`는 접촉한 삼각형 쌍의 교차 선분 길이를 합한 값입니다. 동작별 시작부터 끝까지 등간격 7개 시점을 검사합니다. 의도한 봉제선과 의상 안쪽의 겹침도 집계됩니다. 감소율은 화면에서 보이는 관통 횟수나 깊이와 다릅니다.
 
