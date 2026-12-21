@@ -1,0 +1,2295 @@
+{
+  "comparedWith": "b8c2b18f4e01e9217ab9fc3a53d1dc1e3de556ae",
+  "scope": "Clothed torso response. Existing mesh indices, UVs, image bytes, materials, unrelated bone weights and non-bust keys are preserved. Two secondary leaves restored per Jipi game GLB. The jacket game lining has 11 vertices moved inward at one spot, up to 1.911 mm. Outer rest positions are preserved.",
+  "method": {
+    "section": "Mean vertical displacement in millimetres relative to a stationary root. Skinned front garment vertices at 32–81 mm from the centre plane, Z >= 12 mm, height bands +81 to +102, +36 to +55 and -18 to +5 mm relative to the profile height of each asset. Game Jipi uses the combined outfit atlas including garment layers. Negative means down. Lower the root 0.2 m over 1/3 second, then hold it for 1 second. Peak frame 1 is the first stationary sample. The displayed clip recalculates the two solvers independently on load at 60 Hz.",
+    "game": "Replay 202 steps at 60 Hz per outfit from the same start. Advance on steps 22–145, sprint from step 60, jump at 95, land at 145, release at 146. Replay subtracts the surface Y of that exact posed mesh with only the bust helpers returned to bind. Video values include movement of the garment layers in the sampled bands. Landing window covers steps 145–172 inclusive, with both braking and recovery.",
+    "lining": "On Jipi game jacket the affected inner triangle was checked separately against its outer panel. Other shared seams and overlaps between the jacket and its lining exist. The main contact counts compare the top to each listed neighbour individually.",
+    "probe": "Left upper bust helper position, distance from rest in mm. Hold a 30 degree root pitch for 90 frames at 60 Hz. Restore upright and settle, lower the root 10 mm per frame for 20 frames and sample the next 60 frames at rest. Lag measured from the last moving frame. This is a controlled probe of a joint, not a measurement of surface displacement.",
+    "live": "60 Hz Three.js. Per variant 305 steps walking, sprinting, reversing and braking, 240 steps of standing and moving jumps, and 255 steps steering with two jumps. Live secondary motion uses body tracks only.",
+    "clips": "All 160 embedded clips sampled at 60 Hz including endpoints, with native secondary tracks and no live solver. Counts include asset variants.",
+    "geometry": "Skinned triangle intersections via BVH. Pair the main top against the listed surfaces in the front torso. Rest triangle centres in |X| < 169 mm and Y from 1170 to 1394 mm (Claude 1237 to 1459 mm). Z > 12 mm except Jipi where Z > -1 mm and |X| > 24 mm. Count a frame when any pair has nonzero total intersection length at 0.01 mm resolution. Skips edge touches, unrelated body parts and ink shells.",
+    "maskedGameClips": "Jipi game clips only. For segments longer than 0.001 mm, sample both atlas alpha channels at 32 midpoints along the segment, using decoded RGBA8 mip 0 and bilinear interpolation. Require alpha >= 128 on both surfaces for opaque length. Round pair totals to 0.001 mm. Transparent atlas geometry can still intersect. The check does not establish visibility with other mip levels, poses or renderers.",
+    "viewer": "Isolated Chromium file mode and local HTTP replay of current and archived GLBs. Loaded both sides, selected every shared clip and checked clay, difference and paired views. Includes the same supplemental stop test on every pair."
+  },
+  "variants": {
+    "n": {
+      "file": "chatjip/game/chatjip-game-no-jacket-final.glb",
+      "before": "018bb117f4ba0f9522aa41555b9777631e50ca211baa07257bcf9cf10570e4a1",
+      "after": "89cb508bd026d3bf080297bc1dc3f84cf54d60df2ead2cb4c6f8a269036c9479",
+      "triangles": 31445,
+      "reweightedVertices": 2522,
+      "addedSecondaryJoints": 2,
+      "secondaryTracks": 192,
+      "loopTracksChecked": 18,
+      "animations": 32,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 18
+      },
+      "probe": {
+        "leanMm": 2.28,
+        "peakMm": 5.33,
+        "peakFrame": 4
+      },
+      "profileHeightMm": 1255,
+      "surface": {
+        "before": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -0.804,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.1312,
+              "returnFrame": 8,
+              "finalMm": -0.0,
+              "maxAbsMm": 0.80404
+            },
+            "middle": {
+              "minimumMm": -5.8998,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.8143,
+              "returnFrame": 9,
+              "finalMm": -0.0002,
+              "maxAbsMm": 5.89976
+            },
+            "lower": {
+              "minimumMm": -7.2409,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.9776,
+              "returnFrame": 9,
+              "finalMm": -0.0004,
+              "maxAbsMm": 7.24086
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -0.8131,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.1312,
+              "returnFrame": 16,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.81308
+            },
+            "middle": {
+              "minimumMm": -6.0121,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.8228,
+              "returnFrame": 17,
+              "finalMm": -0.0002,
+              "maxAbsMm": 6.0121
+            },
+            "lower": {
+              "minimumMm": -7.2474,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.9803,
+              "returnFrame": 18,
+              "finalMm": -0.0003,
+              "maxAbsMm": 7.24736
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -0.8199,
+              "peakFrame": 9,
+              "peakMs": 75.0,
+              "returnMm": 0.1311,
+              "returnFrame": 32,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.81989
+            },
+            "middle": {
+              "minimumMm": -6.0115,
+              "peakFrame": 10,
+              "peakMs": 83.33,
+              "returnMm": 0.8239,
+              "returnFrame": 34,
+              "finalMm": -0.0002,
+              "maxAbsMm": 6.01154
+            },
+            "lower": {
+              "minimumMm": -7.2734,
+              "peakFrame": 11,
+              "peakMs": 91.67,
+              "returnMm": 0.9803,
+              "returnFrame": 36,
+              "finalMm": -0.0003,
+              "maxAbsMm": 7.27344
+            }
+          }
+        },
+        "after": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -0.0011,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.0001,
+              "returnFrame": 6,
+              "finalMm": -0.0,
+              "maxAbsMm": 0.00109
+            },
+            "middle": {
+              "minimumMm": -2.2842,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.1751,
+              "returnFrame": 8,
+              "finalMm": 0.0001,
+              "maxAbsMm": 2.28417
+            },
+            "lower": {
+              "minimumMm": -8.6355,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 2.5552,
+              "returnFrame": 9,
+              "finalMm": 0.001,
+              "maxAbsMm": 8.63553
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -0.0011,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.0001,
+              "returnFrame": 12,
+              "finalMm": -0.0,
+              "maxAbsMm": 0.00108
+            },
+            "middle": {
+              "minimumMm": -2.288,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.1745,
+              "returnFrame": 16,
+              "finalMm": 0.0,
+              "maxAbsMm": 2.28802
+            },
+            "lower": {
+              "minimumMm": -8.9062,
+              "peakFrame": 7,
+              "peakMs": 116.67,
+              "returnMm": 2.6356,
+              "returnFrame": 17,
+              "finalMm": 0.0007,
+              "maxAbsMm": 8.90624
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -0.0011,
+              "peakFrame": 7,
+              "peakMs": 58.33,
+              "returnMm": 0.0001,
+              "returnFrame": 24,
+              "finalMm": -0.0,
+              "maxAbsMm": 0.0011
+            },
+            "middle": {
+              "minimumMm": -2.2873,
+              "peakFrame": 8,
+              "peakMs": 66.67,
+              "returnMm": 0.1755,
+              "returnFrame": 31,
+              "finalMm": 0.0,
+              "maxAbsMm": 2.28732
+            },
+            "lower": {
+              "minimumMm": -8.9019,
+              "peakFrame": 14,
+              "peakMs": 116.67,
+              "returnMm": 2.6371,
+              "returnFrame": 34,
+              "finalMm": 0.0006,
+              "maxAbsMm": 8.90189
+            }
+          }
+        }
+      },
+      "gameLanding": {
+        "before": {
+          "upperMm": [
+            -1.363,
+            1.143
+          ],
+          "middleMm": [
+            -9.148,
+            7.906
+          ],
+          "lowerMm": [
+            -10.313,
+            8.596
+          ]
+        },
+        "after": {
+          "upperMm": [
+            -0.002,
+            0.001
+          ],
+          "middleMm": [
+            -3.992,
+            2.96
+          ],
+          "lowerMm": [
+            -15.717,
+            13.145
+          ]
+        }
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "Skin_Body__exposed_Body__jacket-Chatjip outfit"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 32,
+        "samples": 1375,
+        "geometryContactSamples": 577,
+        "bothOpaqueContactSamples": 0
+      }
+    },
+    "j": {
+      "file": "chatjip/game/chatjip-game-jacket-final.glb",
+      "before": "3cd8c6d33d6925ccba701f15e673782b1a3169fa9bedf755a764fd8643e35441",
+      "after": "14598757ac176d7a37f2efb22bbefbe42057fbb629cbb742e6ab2e9973959760",
+      "triangles": 25933,
+      "reweightedVertices": 1752,
+      "addedSecondaryJoints": 2,
+      "secondaryTracks": 192,
+      "loopTracksChecked": 18,
+      "animations": 32,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 16
+      },
+      "probe": {
+        "leanMm": 1.8,
+        "peakMm": 4.21,
+        "peakFrame": 3
+      },
+      "profileHeightMm": 1258,
+      "surface": {
+        "before": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -0.7011,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.0624,
+              "returnFrame": 8,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.70114
+            },
+            "middle": {
+              "minimumMm": -4.9977,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.4224,
+              "returnFrame": 9,
+              "finalMm": 0.0,
+              "maxAbsMm": 4.99769
+            },
+            "lower": {
+              "minimumMm": -3.7339,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.3213,
+              "returnFrame": 9,
+              "finalMm": 0.0,
+              "maxAbsMm": 3.73391
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -0.7066,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.0625,
+              "returnFrame": 16,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.70658
+            },
+            "middle": {
+              "minimumMm": -5.0861,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.4328,
+              "returnFrame": 17,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.08611
+            },
+            "lower": {
+              "minimumMm": -3.7664,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.3222,
+              "returnFrame": 17,
+              "finalMm": 0.0,
+              "maxAbsMm": 3.76641
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -0.7108,
+              "peakFrame": 9,
+              "peakMs": 75.0,
+              "returnMm": 0.0625,
+              "returnFrame": 32,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.71084
+            },
+            "middle": {
+              "minimumMm": -5.0865,
+              "peakFrame": 10,
+              "peakMs": 83.33,
+              "returnMm": 0.4332,
+              "returnFrame": 34,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.08645
+            },
+            "lower": {
+              "minimumMm": -3.7684,
+              "peakFrame": 10,
+              "peakMs": 83.33,
+              "returnMm": 0.325,
+              "returnFrame": 35,
+              "finalMm": 0.0,
+              "maxAbsMm": 3.7684
+            }
+          }
+        },
+        "after": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -0.0005,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.0001,
+              "returnFrame": 6,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.00046
+            },
+            "middle": {
+              "minimumMm": -1.8548,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.1234,
+              "returnFrame": 8,
+              "finalMm": -0.0,
+              "maxAbsMm": 1.85482
+            },
+            "lower": {
+              "minimumMm": -4.7055,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 1.0434,
+              "returnFrame": 8,
+              "finalMm": -0.0002,
+              "maxAbsMm": 4.70551
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -0.0005,
+              "peakFrame": 3,
+              "peakMs": 50.0,
+              "returnMm": 0.0001,
+              "returnFrame": 11,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.00047
+            },
+            "middle": {
+              "minimumMm": -1.8551,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.1236,
+              "returnFrame": 16,
+              "finalMm": -0.0,
+              "maxAbsMm": 1.85512
+            },
+            "lower": {
+              "minimumMm": -4.7385,
+              "peakFrame": 6,
+              "peakMs": 100.0,
+              "returnMm": 1.0529,
+              "returnFrame": 16,
+              "finalMm": -0.0002,
+              "maxAbsMm": 4.73852
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -0.0005,
+              "peakFrame": 7,
+              "peakMs": 58.33,
+              "returnMm": 0.0001,
+              "returnFrame": 23,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.00047
+            },
+            "middle": {
+              "minimumMm": -1.8538,
+              "peakFrame": 8,
+              "peakMs": 66.67,
+              "returnMm": 0.1236,
+              "returnFrame": 32,
+              "finalMm": -0.0,
+              "maxAbsMm": 1.85383
+            },
+            "lower": {
+              "minimumMm": -4.7604,
+              "peakFrame": 13,
+              "peakMs": 108.33,
+              "returnMm": 1.0542,
+              "returnFrame": 32,
+              "finalMm": -0.0002,
+              "maxAbsMm": 4.76036
+            }
+          }
+        }
+      },
+      "gameLanding": {
+        "before": {
+          "upperMm": [
+            -1.262,
+            1.117
+          ],
+          "middleMm": [
+            -8.202,
+            7.687
+          ],
+          "lowerMm": [
+            -5.737,
+            4.964
+          ]
+        },
+        "after": {
+          "upperMm": [
+            -0.001,
+            0.001
+          ],
+          "middleMm": [
+            -3.436,
+            2.583
+          ],
+          "lowerMm": [
+            -8.782,
+            7.512
+          ]
+        }
+      },
+      "localJacketRepair": {
+        "innerTriangle": [
+          22668,
+          22670,
+          22672
+        ],
+        "outerEdgeVertex": 29752,
+        "remainingCrossingsInFilm": 0,
+        "remainingCrossingsInLive": 0,
+        "remainingCrossingsInNative": 0
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "outer",
+          "inner",
+          "shoulder",
+          "side"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 32,
+        "samples": 1375,
+        "geometryContactSamples": 551,
+        "bothOpaqueContactSamples": 0
+      }
+    },
+    "g": {
+      "file": "gemhwang/game/gemhwang-game-final.glb",
+      "before": "f53cc9588f101f857a9dac9282809697c7c190c00a7f35f204a278f288880158",
+      "after": "f9cad87b1056187a9ee46da35fad3209bb1314a2a3e797b715ca84ac2a0167f9",
+      "triangles": 93663,
+      "reweightedVertices": 4712,
+      "addedSecondaryJoints": 0,
+      "secondaryTracks": 72,
+      "loopTracksChecked": 54,
+      "animations": 12,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "probe": {
+        "leanMm": 2.04,
+        "peakMm": 4.74,
+        "peakFrame": 4
+      },
+      "profileHeightMm": 1245,
+      "surface": {
+        "before": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -1.476,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.1837,
+              "returnFrame": 8,
+              "finalMm": 0.0,
+              "maxAbsMm": 1.47604
+            },
+            "middle": {
+              "minimumMm": -5.0807,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.5801,
+              "returnFrame": 9,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.0807
+            },
+            "lower": {
+              "minimumMm": -5.9145,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.6882,
+              "returnFrame": 9,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.91454
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -1.5014,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.1842,
+              "returnFrame": 16,
+              "finalMm": 0.0,
+              "maxAbsMm": 1.50137
+            },
+            "middle": {
+              "minimumMm": -5.1128,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.5878,
+              "returnFrame": 17,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.11279
+            },
+            "lower": {
+              "minimumMm": -5.9023,
+              "peakFrame": 6,
+              "peakMs": 100.0,
+              "returnMm": 0.6864,
+              "returnFrame": 18,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.9023
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -1.51,
+              "peakFrame": 9,
+              "peakMs": 75.0,
+              "returnMm": 0.1842,
+              "returnFrame": 32,
+              "finalMm": 0.0,
+              "maxAbsMm": 1.51001
+            },
+            "middle": {
+              "minimumMm": -5.1159,
+              "peakFrame": 10,
+              "peakMs": 83.33,
+              "returnMm": 0.5887,
+              "returnFrame": 34,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.11591
+            },
+            "lower": {
+              "minimumMm": -5.9211,
+              "peakFrame": 11,
+              "peakMs": 91.67,
+              "returnMm": 0.6882,
+              "returnFrame": 35,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.92109
+            }
+          }
+        },
+        "after": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -0.0033,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.0003,
+              "returnFrame": 6,
+              "finalMm": -0.0,
+              "maxAbsMm": 0.00328
+            },
+            "middle": {
+              "minimumMm": -2.0378,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.1567,
+              "returnFrame": 8,
+              "finalMm": -0.0,
+              "maxAbsMm": 2.03783
+            },
+            "lower": {
+              "minimumMm": -7.5728,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 1.8876,
+              "returnFrame": 8,
+              "finalMm": -0.0004,
+              "maxAbsMm": 7.57281
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -0.0032,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.0003,
+              "returnFrame": 12,
+              "finalMm": -0.0,
+              "maxAbsMm": 0.00325
+            },
+            "middle": {
+              "minimumMm": -2.0427,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.158,
+              "returnFrame": 16,
+              "finalMm": -0.0,
+              "maxAbsMm": 2.04267
+            },
+            "lower": {
+              "minimumMm": -7.747,
+              "peakFrame": 7,
+              "peakMs": 116.67,
+              "returnMm": 1.9978,
+              "returnFrame": 17,
+              "finalMm": -0.0005,
+              "maxAbsMm": 7.74697
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -0.0033,
+              "peakFrame": 7,
+              "peakMs": 58.33,
+              "returnMm": 0.0003,
+              "returnFrame": 24,
+              "finalMm": -0.0,
+              "maxAbsMm": 0.0033
+            },
+            "middle": {
+              "minimumMm": -2.0425,
+              "peakFrame": 8,
+              "peakMs": 66.67,
+              "returnMm": 0.1582,
+              "returnFrame": 32,
+              "finalMm": -0.0,
+              "maxAbsMm": 2.04245
+            },
+            "lower": {
+              "minimumMm": -7.7676,
+              "peakFrame": 13,
+              "peakMs": 108.33,
+              "returnMm": 2.0045,
+              "returnFrame": 33,
+              "finalMm": -0.0005,
+              "maxAbsMm": 7.76762
+            }
+          }
+        }
+      },
+      "gameLanding": {
+        "before": {
+          "upperMm": [
+            -2.838,
+            2.324
+          ],
+          "middleMm": [
+            -10.064,
+            8.578
+          ],
+          "lowerMm": [
+            -11.378,
+            9.878
+          ]
+        },
+        "after": {
+          "upperMm": [
+            -0.006,
+            0.004
+          ],
+          "middleMm": [
+            -4.268,
+            3.176
+          ],
+          "lowerMm": [
+            -16.275,
+            13.863
+          ]
+        }
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "bow-bow PBR",
+          "suspenders-suspenders PBR"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 12,
+        "samples": 1174,
+        "geometryContactSamples": 0
+      }
+    },
+    "c": {
+      "file": "claude/game/claude-game-final.glb",
+      "before": "40b35aa1ff4907387e6f743b7301f61cc7cab496b166b4006e2d3473102bc3a1",
+      "after": "77834e38e7d2603026c19c0fb2ee24699157d8428db23d1e9c23ba1c0a60a187",
+      "triangles": 132521,
+      "reweightedVertices": 7599,
+      "addedSecondaryJoints": 0,
+      "secondaryTracks": 108,
+      "loopTracksChecked": 60,
+      "animations": 18,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "probe": {
+        "leanMm": 1.63,
+        "peakMm": 3.79,
+        "peakFrame": 3
+      },
+      "profileHeightMm": 1336,
+      "surface": {
+        "before": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -2.7756,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.209,
+              "returnFrame": 8,
+              "finalMm": 0.0,
+              "maxAbsMm": 2.77562
+            },
+            "middle": {
+              "minimumMm": -5.3982,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.3935,
+              "returnFrame": 8,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.3982
+            },
+            "lower": {
+              "minimumMm": -3.3842,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.2502,
+              "returnFrame": 9,
+              "finalMm": 0.0,
+              "maxAbsMm": 3.38418
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -2.799,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.2097,
+              "returnFrame": 16,
+              "finalMm": 0.0,
+              "maxAbsMm": 2.79897
+            },
+            "middle": {
+              "minimumMm": -5.5703,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.4123,
+              "returnFrame": 17,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.57025
+            },
+            "lower": {
+              "minimumMm": -3.4359,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.2608,
+              "returnFrame": 17,
+              "finalMm": 0.0,
+              "maxAbsMm": 3.43587
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -2.8215,
+              "peakFrame": 9,
+              "peakMs": 75.0,
+              "returnMm": 0.2097,
+              "returnFrame": 32,
+              "finalMm": 0.0,
+              "maxAbsMm": 2.82148
+            },
+            "middle": {
+              "minimumMm": -5.5672,
+              "peakFrame": 10,
+              "peakMs": 83.33,
+              "returnMm": 0.4156,
+              "returnFrame": 33,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.56717
+            },
+            "lower": {
+              "minimumMm": -3.4368,
+              "peakFrame": 10,
+              "peakMs": 83.33,
+              "returnMm": 0.2608,
+              "returnFrame": 34,
+              "finalMm": 0.0,
+              "maxAbsMm": 3.43683
+            }
+          }
+        },
+        "after": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -0.0012,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.0,
+              "returnFrame": 6,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.00117
+            },
+            "middle": {
+              "minimumMm": -1.5777,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.0784,
+              "returnFrame": 8,
+              "finalMm": -0.0,
+              "maxAbsMm": 1.57771
+            },
+            "lower": {
+              "minimumMm": -6.0743,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 1.2149,
+              "returnFrame": 8,
+              "finalMm": -0.0001,
+              "maxAbsMm": 6.0743
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -0.0012,
+              "peakFrame": 3,
+              "peakMs": 50.0,
+              "returnMm": 0.0001,
+              "returnFrame": 13,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.00116
+            },
+            "middle": {
+              "minimumMm": -1.5715,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.0809,
+              "returnFrame": 15,
+              "finalMm": -0.0,
+              "maxAbsMm": 1.57152
+            },
+            "lower": {
+              "minimumMm": -6.1063,
+              "peakFrame": 6,
+              "peakMs": 100.0,
+              "returnMm": 1.2156,
+              "returnFrame": 16,
+              "finalMm": -0.0001,
+              "maxAbsMm": 6.10633
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -0.0012,
+              "peakFrame": 7,
+              "peakMs": 58.33,
+              "returnMm": 0.0001,
+              "returnFrame": 25,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.00118
+            },
+            "middle": {
+              "minimumMm": -1.5754,
+              "peakFrame": 7,
+              "peakMs": 58.33,
+              "returnMm": 0.0809,
+              "returnFrame": 30,
+              "finalMm": -0.0,
+              "maxAbsMm": 1.57539
+            },
+            "lower": {
+              "minimumMm": -6.1109,
+              "peakFrame": 12,
+              "peakMs": 100.0,
+              "returnMm": 1.2145,
+              "returnFrame": 32,
+              "finalMm": -0.0001,
+              "maxAbsMm": 6.11091
+            }
+          }
+        }
+      },
+      "gameLanding": {
+        "before": {
+          "upperMm": [
+            -4.961,
+            4.694
+          ],
+          "middleMm": [
+            -9.785,
+            9.571
+          ],
+          "lowerMm": [
+            -5.914,
+            5.768
+          ]
+        },
+        "after": {
+          "upperMm": [
+            -0.002,
+            0.001
+          ],
+          "middleMm": [
+            -2.749,
+            1.413
+          ],
+          "lowerMm": [
+            -11.812,
+            11.242
+          ]
+        }
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "blouse-blouse PBR"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 18,
+        "samples": 3142,
+        "geometryContactSamples": 0
+      }
+    },
+    "N": {
+      "file": "chatjip/original/chatjip-no-jacket-final.glb",
+      "before": "e519236b3cc68190ab47b57226e9cc04125e0bc793ae547834609c8c4343614c",
+      "after": "e7982fb39cc9fd12421cad6f80522eccd866d7a7f2c09c66d129474f2e8e73b9",
+      "triangles": 92785,
+      "reweightedVertices": 6804,
+      "addedSecondaryJoints": 0,
+      "secondaryTracks": 18,
+      "loopTracksChecked": 18,
+      "animations": 3,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "probe": {
+        "leanMm": 2.28,
+        "peakMm": 5.33,
+        "peakFrame": 4
+      },
+      "profileHeightMm": 1255,
+      "surface": {
+        "before": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -0.4865,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.0791,
+              "returnFrame": 8,
+              "finalMm": -0.0,
+              "maxAbsMm": 0.4865
+            },
+            "middle": {
+              "minimumMm": -6.343,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.8805,
+              "returnFrame": 9,
+              "finalMm": -0.0002,
+              "maxAbsMm": 6.34298
+            },
+            "lower": {
+              "minimumMm": -7.2321,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.9839,
+              "returnFrame": 9,
+              "finalMm": -0.0004,
+              "maxAbsMm": 7.23214
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -0.4922,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.0792,
+              "returnFrame": 16,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.49221
+            },
+            "middle": {
+              "minimumMm": -6.4363,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.8852,
+              "returnFrame": 17,
+              "finalMm": -0.0002,
+              "maxAbsMm": 6.43625
+            },
+            "lower": {
+              "minimumMm": -7.2106,
+              "peakFrame": 6,
+              "peakMs": 100.0,
+              "returnMm": 0.9871,
+              "returnFrame": 18,
+              "finalMm": -0.0003,
+              "maxAbsMm": 7.21062
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -0.4962,
+              "peakFrame": 9,
+              "peakMs": 75.0,
+              "returnMm": 0.0791,
+              "returnFrame": 32,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.49622
+            },
+            "middle": {
+              "minimumMm": -6.437,
+              "peakFrame": 10,
+              "peakMs": 83.33,
+              "returnMm": 0.8894,
+              "returnFrame": 35,
+              "finalMm": -0.0002,
+              "maxAbsMm": 6.43698
+            },
+            "lower": {
+              "minimumMm": -7.2535,
+              "peakFrame": 11,
+              "peakMs": 91.67,
+              "returnMm": 0.9873,
+              "returnFrame": 36,
+              "finalMm": -0.0003,
+              "maxAbsMm": 7.25352
+            }
+          }
+        },
+        "after": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -0.0009,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.0001,
+              "returnFrame": 6,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.00086
+            },
+            "middle": {
+              "minimumMm": -2.3345,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.1839,
+              "returnFrame": 8,
+              "finalMm": 0.0001,
+              "maxAbsMm": 2.33448
+            },
+            "lower": {
+              "minimumMm": -8.4575,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 2.4858,
+              "returnFrame": 9,
+              "finalMm": 0.0009,
+              "maxAbsMm": 8.45746
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -0.0009,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.0001,
+              "returnFrame": 12,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.00085
+            },
+            "middle": {
+              "minimumMm": -2.3388,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.1831,
+              "returnFrame": 16,
+              "finalMm": 0.0,
+              "maxAbsMm": 2.33883
+            },
+            "lower": {
+              "minimumMm": -8.7026,
+              "peakFrame": 7,
+              "peakMs": 116.67,
+              "returnMm": 2.5673,
+              "returnFrame": 17,
+              "finalMm": 0.0006,
+              "maxAbsMm": 8.70265
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -0.0009,
+              "peakFrame": 7,
+              "peakMs": 58.33,
+              "returnMm": 0.0001,
+              "returnFrame": 24,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.00087
+            },
+            "middle": {
+              "minimumMm": -2.3382,
+              "peakFrame": 8,
+              "peakMs": 66.67,
+              "returnMm": 0.1844,
+              "returnFrame": 31,
+              "finalMm": 0.0,
+              "maxAbsMm": 2.33822
+            },
+            "lower": {
+              "minimumMm": -8.6982,
+              "peakFrame": 13,
+              "peakMs": 108.33,
+              "returnMm": 2.5686,
+              "returnFrame": 34,
+              "finalMm": 0.0005,
+              "maxAbsMm": 8.69824
+            }
+          }
+        }
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "Body__exposed-Body",
+          "Body__jacket-Body"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 3,
+        "samples": 289,
+        "geometryContactSamples": 0
+      }
+    },
+    "J": {
+      "file": "chatjip/original/chatjip-jacket-final.glb",
+      "before": "67d3adb0556182b5d87f6db60a9fa305e6453d11b6b51a2b929c1130ecb5ef18",
+      "after": "1ed3131d017f3beac76b651bfa8090f8eb00cffdf995a0fc4bf46695c7e5daf0",
+      "triangles": 111723,
+      "reweightedVertices": 14136,
+      "addedSecondaryJoints": 0,
+      "secondaryTracks": 18,
+      "loopTracksChecked": 18,
+      "animations": 3,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "probe": {
+        "leanMm": 1.8,
+        "peakMm": 4.21,
+        "peakFrame": 3
+      },
+      "profileHeightMm": 1258,
+      "surface": {
+        "before": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -0.2968,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.0285,
+              "returnFrame": 8,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.29676
+            },
+            "middle": {
+              "minimumMm": -4.7341,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.4052,
+              "returnFrame": 8,
+              "finalMm": 0.0,
+              "maxAbsMm": 4.73408
+            },
+            "lower": {
+              "minimumMm": -5.4391,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.4638,
+              "returnFrame": 9,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.43908
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -0.298,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.0301,
+              "returnFrame": 15,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.29797
+            },
+            "middle": {
+              "minimumMm": -4.8543,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.4128,
+              "returnFrame": 17,
+              "finalMm": 0.0,
+              "maxAbsMm": 4.85425
+            },
+            "lower": {
+              "minimumMm": -5.5162,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.4753,
+              "returnFrame": 17,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.51619
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -0.298,
+              "peakFrame": 8,
+              "peakMs": 66.67,
+              "returnMm": 0.03,
+              "returnFrame": 30,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.29804
+            },
+            "middle": {
+              "minimumMm": -4.8651,
+              "peakFrame": 9,
+              "peakMs": 75.0,
+              "returnMm": 0.4191,
+              "returnFrame": 33,
+              "finalMm": 0.0,
+              "maxAbsMm": 4.86513
+            },
+            "lower": {
+              "minimumMm": -5.5177,
+              "peakFrame": 10,
+              "peakMs": 83.33,
+              "returnMm": 0.4758,
+              "returnFrame": 34,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.51765
+            }
+          }
+        },
+        "after": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -0.0007,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.0001,
+              "returnFrame": 6,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.00067
+            },
+            "middle": {
+              "minimumMm": -1.9309,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.1169,
+              "returnFrame": 7,
+              "finalMm": -0.0,
+              "maxAbsMm": 1.93085
+            },
+            "lower": {
+              "minimumMm": -6.8485,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 1.5211,
+              "returnFrame": 8,
+              "finalMm": -0.0003,
+              "maxAbsMm": 6.84847
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -0.0007,
+              "peakFrame": 3,
+              "peakMs": 50.0,
+              "returnMm": 0.0001,
+              "returnFrame": 11,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.00068
+            },
+            "middle": {
+              "minimumMm": -1.9266,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.124,
+              "returnFrame": 15,
+              "finalMm": -0.0,
+              "maxAbsMm": 1.92665
+            },
+            "lower": {
+              "minimumMm": -6.8908,
+              "peakFrame": 6,
+              "peakMs": 100.0,
+              "returnMm": 1.532,
+              "returnFrame": 16,
+              "finalMm": -0.0003,
+              "maxAbsMm": 6.89077
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -0.0007,
+              "peakFrame": 7,
+              "peakMs": 58.33,
+              "returnMm": 0.0001,
+              "returnFrame": 23,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.00068
+            },
+            "middle": {
+              "minimumMm": -1.924,
+              "peakFrame": 8,
+              "peakMs": 66.67,
+              "returnMm": 0.1246,
+              "returnFrame": 29,
+              "finalMm": -0.0,
+              "maxAbsMm": 1.92404
+            },
+            "lower": {
+              "minimumMm": -6.9046,
+              "peakFrame": 13,
+              "peakMs": 108.33,
+              "returnMm": 1.5331,
+              "returnFrame": 32,
+              "finalMm": -0.0003,
+              "maxAbsMm": 6.90463
+            }
+          }
+        }
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "Body__exposed-Body",
+          "jacket-jacket PBR",
+          "jacket-Jacket lining"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 3,
+        "samples": 289,
+        "geometryContactSamples": 0
+      }
+    },
+    "G": {
+      "file": "gemhwang/original/gemhwang-pbr-final.glb",
+      "before": "4cc1d1ac0d2c580ed4af013a15465b8f7b2dfa2eb4bebaeb7a1ed212de6ea072",
+      "after": "25eac69442a0e4407b141f02b7d97e1072d8bdcafbc59291d1d5689d59f635d9",
+      "triangles": 93663,
+      "reweightedVertices": 4712,
+      "addedSecondaryJoints": 0,
+      "secondaryTracks": 72,
+      "loopTracksChecked": 54,
+      "animations": 12,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "probe": {
+        "leanMm": 2.04,
+        "peakMm": 4.74,
+        "peakFrame": 4
+      },
+      "profileHeightMm": 1245,
+      "surface": {
+        "before": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -1.476,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.1837,
+              "returnFrame": 8,
+              "finalMm": 0.0,
+              "maxAbsMm": 1.47604
+            },
+            "middle": {
+              "minimumMm": -5.0807,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.5801,
+              "returnFrame": 9,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.0807
+            },
+            "lower": {
+              "minimumMm": -5.9145,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.6882,
+              "returnFrame": 9,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.91454
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -1.5014,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.1842,
+              "returnFrame": 16,
+              "finalMm": 0.0,
+              "maxAbsMm": 1.50137
+            },
+            "middle": {
+              "minimumMm": -5.1128,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.5878,
+              "returnFrame": 17,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.11279
+            },
+            "lower": {
+              "minimumMm": -5.9023,
+              "peakFrame": 6,
+              "peakMs": 100.0,
+              "returnMm": 0.6864,
+              "returnFrame": 18,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.9023
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -1.51,
+              "peakFrame": 9,
+              "peakMs": 75.0,
+              "returnMm": 0.1842,
+              "returnFrame": 32,
+              "finalMm": 0.0,
+              "maxAbsMm": 1.51001
+            },
+            "middle": {
+              "minimumMm": -5.1159,
+              "peakFrame": 10,
+              "peakMs": 83.33,
+              "returnMm": 0.5887,
+              "returnFrame": 34,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.11591
+            },
+            "lower": {
+              "minimumMm": -5.9211,
+              "peakFrame": 11,
+              "peakMs": 91.67,
+              "returnMm": 0.6882,
+              "returnFrame": 35,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.92109
+            }
+          }
+        },
+        "after": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -0.0033,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.0003,
+              "returnFrame": 6,
+              "finalMm": -0.0,
+              "maxAbsMm": 0.00328
+            },
+            "middle": {
+              "minimumMm": -2.0378,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.1567,
+              "returnFrame": 8,
+              "finalMm": -0.0,
+              "maxAbsMm": 2.03783
+            },
+            "lower": {
+              "minimumMm": -7.5728,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 1.8876,
+              "returnFrame": 8,
+              "finalMm": -0.0004,
+              "maxAbsMm": 7.57281
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -0.0032,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.0003,
+              "returnFrame": 12,
+              "finalMm": -0.0,
+              "maxAbsMm": 0.00325
+            },
+            "middle": {
+              "minimumMm": -2.0427,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.158,
+              "returnFrame": 16,
+              "finalMm": -0.0,
+              "maxAbsMm": 2.04267
+            },
+            "lower": {
+              "minimumMm": -7.747,
+              "peakFrame": 7,
+              "peakMs": 116.67,
+              "returnMm": 1.9978,
+              "returnFrame": 17,
+              "finalMm": -0.0005,
+              "maxAbsMm": 7.74697
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -0.0033,
+              "peakFrame": 7,
+              "peakMs": 58.33,
+              "returnMm": 0.0003,
+              "returnFrame": 24,
+              "finalMm": -0.0,
+              "maxAbsMm": 0.0033
+            },
+            "middle": {
+              "minimumMm": -2.0425,
+              "peakFrame": 8,
+              "peakMs": 66.67,
+              "returnMm": 0.1582,
+              "returnFrame": 32,
+              "finalMm": -0.0,
+              "maxAbsMm": 2.04245
+            },
+            "lower": {
+              "minimumMm": -7.7676,
+              "peakFrame": 13,
+              "peakMs": 108.33,
+              "returnMm": 2.0045,
+              "returnFrame": 33,
+              "finalMm": -0.0005,
+              "maxAbsMm": 7.76762
+            }
+          }
+        }
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "bow-bow PBR",
+          "suspenders-suspenders PBR"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 12,
+        "samples": 1174,
+        "geometryContactSamples": 0
+      }
+    },
+    "T": {
+      "file": "gemhwang/original/gemhwang-toon-final.glb",
+      "before": "87eb48e011a3a4b044ba73e7945d2e7498d39eee7249d99ac89aa1596263e5f0",
+      "after": "3381d07b3cdb5cf4cf56954e4a0dac60d8fa66e59ee3786854438536748abc54",
+      "triangles": 184448,
+      "reweightedVertices": 9394,
+      "addedSecondaryJoints": 0,
+      "secondaryTracks": 72,
+      "loopTracksChecked": 54,
+      "animations": 12,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "probe": {
+        "leanMm": 2.04,
+        "peakMm": 4.74,
+        "peakFrame": 4
+      },
+      "profileHeightMm": 1245,
+      "surface": {
+        "before": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -1.476,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.1837,
+              "returnFrame": 8,
+              "finalMm": 0.0,
+              "maxAbsMm": 1.47604
+            },
+            "middle": {
+              "minimumMm": -5.0807,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.5801,
+              "returnFrame": 9,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.0807
+            },
+            "lower": {
+              "minimumMm": -5.9145,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.6882,
+              "returnFrame": 9,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.91454
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -1.5014,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.1842,
+              "returnFrame": 16,
+              "finalMm": 0.0,
+              "maxAbsMm": 1.50137
+            },
+            "middle": {
+              "minimumMm": -5.1128,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.5878,
+              "returnFrame": 17,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.11279
+            },
+            "lower": {
+              "minimumMm": -5.9023,
+              "peakFrame": 6,
+              "peakMs": 100.0,
+              "returnMm": 0.6864,
+              "returnFrame": 18,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.9023
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -1.51,
+              "peakFrame": 9,
+              "peakMs": 75.0,
+              "returnMm": 0.1842,
+              "returnFrame": 32,
+              "finalMm": 0.0,
+              "maxAbsMm": 1.51001
+            },
+            "middle": {
+              "minimumMm": -5.1159,
+              "peakFrame": 10,
+              "peakMs": 83.33,
+              "returnMm": 0.5887,
+              "returnFrame": 34,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.11591
+            },
+            "lower": {
+              "minimumMm": -5.9211,
+              "peakFrame": 11,
+              "peakMs": 91.67,
+              "returnMm": 0.6882,
+              "returnFrame": 35,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.92109
+            }
+          }
+        },
+        "after": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -0.0033,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.0003,
+              "returnFrame": 6,
+              "finalMm": -0.0,
+              "maxAbsMm": 0.00328
+            },
+            "middle": {
+              "minimumMm": -2.0378,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.1567,
+              "returnFrame": 8,
+              "finalMm": -0.0,
+              "maxAbsMm": 2.03783
+            },
+            "lower": {
+              "minimumMm": -7.5728,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 1.8876,
+              "returnFrame": 8,
+              "finalMm": -0.0004,
+              "maxAbsMm": 7.57281
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -0.0032,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.0003,
+              "returnFrame": 12,
+              "finalMm": -0.0,
+              "maxAbsMm": 0.00325
+            },
+            "middle": {
+              "minimumMm": -2.0427,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.158,
+              "returnFrame": 16,
+              "finalMm": -0.0,
+              "maxAbsMm": 2.04267
+            },
+            "lower": {
+              "minimumMm": -7.747,
+              "peakFrame": 7,
+              "peakMs": 116.67,
+              "returnMm": 1.9978,
+              "returnFrame": 17,
+              "finalMm": -0.0005,
+              "maxAbsMm": 7.74697
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -0.0033,
+              "peakFrame": 7,
+              "peakMs": 58.33,
+              "returnMm": 0.0003,
+              "returnFrame": 24,
+              "finalMm": -0.0,
+              "maxAbsMm": 0.0033
+            },
+            "middle": {
+              "minimumMm": -2.0425,
+              "peakFrame": 8,
+              "peakMs": 66.67,
+              "returnMm": 0.1582,
+              "returnFrame": 32,
+              "finalMm": -0.0,
+              "maxAbsMm": 2.04245
+            },
+            "lower": {
+              "minimumMm": -7.7676,
+              "peakFrame": 13,
+              "peakMs": 108.33,
+              "returnMm": 2.0045,
+              "returnFrame": 33,
+              "finalMm": -0.0005,
+              "maxAbsMm": 7.76762
+            }
+          }
+        }
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "bow-bow PBR",
+          "suspenders-suspenders PBR"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 12,
+        "samples": 1174,
+        "geometryContactSamples": 0
+      }
+    },
+    "C": {
+      "file": "claude/original/claude-pbr-final.glb",
+      "before": "eddd72ca130e16275c30113afb3bf512b24c762decd6cea2b86968e0f6740556",
+      "after": "ce4ca5da877cf68285e3ce027297794ff93bd8cac9e8a498f646ca1cf109c705",
+      "triangles": 285652,
+      "reweightedVertices": 11526,
+      "addedSecondaryJoints": 0,
+      "secondaryTracks": 108,
+      "loopTracksChecked": 60,
+      "animations": 18,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "probe": {
+        "leanMm": 1.63,
+        "peakMm": 3.79,
+        "peakFrame": 3
+      },
+      "profileHeightMm": 1336,
+      "surface": {
+        "before": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -2.6966,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.2032,
+              "returnFrame": 8,
+              "finalMm": 0.0,
+              "maxAbsMm": 2.69656
+            },
+            "middle": {
+              "minimumMm": -5.3655,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.3914,
+              "returnFrame": 8,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.36546
+            },
+            "lower": {
+              "minimumMm": -3.2454,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.2402,
+              "returnFrame": 9,
+              "finalMm": 0.0,
+              "maxAbsMm": 3.24544
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -2.7189,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.2038,
+              "returnFrame": 16,
+              "finalMm": 0.0,
+              "maxAbsMm": 2.71891
+            },
+            "middle": {
+              "minimumMm": -5.5379,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.4097,
+              "returnFrame": 17,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.53786
+            },
+            "lower": {
+              "minimumMm": -3.2938,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.2502,
+              "returnFrame": 17,
+              "finalMm": 0.0,
+              "maxAbsMm": 3.29381
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -2.7396,
+              "peakFrame": 9,
+              "peakMs": 75.0,
+              "returnMm": 0.2037,
+              "returnFrame": 32,
+              "finalMm": 0.0,
+              "maxAbsMm": 2.73959
+            },
+            "middle": {
+              "minimumMm": -5.5347,
+              "peakFrame": 10,
+              "peakMs": 83.33,
+              "returnMm": 0.4131,
+              "returnFrame": 33,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.53472
+            },
+            "lower": {
+              "minimumMm": -3.2948,
+              "peakFrame": 10,
+              "peakMs": 83.33,
+              "returnMm": 0.2502,
+              "returnFrame": 34,
+              "finalMm": 0.0,
+              "maxAbsMm": 3.29479
+            }
+          }
+        },
+        "after": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -0.0012,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.0001,
+              "returnFrame": 6,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.00119
+            },
+            "middle": {
+              "minimumMm": -1.5433,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.075,
+              "returnFrame": 8,
+              "finalMm": -0.0,
+              "maxAbsMm": 1.54334
+            },
+            "lower": {
+              "minimumMm": -6.0505,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 1.2112,
+              "returnFrame": 8,
+              "finalMm": -0.0001,
+              "maxAbsMm": 6.05048
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -0.0012,
+              "peakFrame": 3,
+              "peakMs": 50.0,
+              "returnMm": 0.0001,
+              "returnFrame": 13,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.00119
+            },
+            "middle": {
+              "minimumMm": -1.5369,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.0776,
+              "returnFrame": 15,
+              "finalMm": -0.0,
+              "maxAbsMm": 1.53693
+            },
+            "lower": {
+              "minimumMm": -6.0829,
+              "peakFrame": 6,
+              "peakMs": 100.0,
+              "returnMm": 1.2119,
+              "returnFrame": 16,
+              "finalMm": -0.0001,
+              "maxAbsMm": 6.08287
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -0.0012,
+              "peakFrame": 7,
+              "peakMs": 58.33,
+              "returnMm": 0.0001,
+              "returnFrame": 25,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.0012
+            },
+            "middle": {
+              "minimumMm": -1.5416,
+              "peakFrame": 7,
+              "peakMs": 58.33,
+              "returnMm": 0.0776,
+              "returnFrame": 30,
+              "finalMm": -0.0,
+              "maxAbsMm": 1.54165
+            },
+            "lower": {
+              "minimumMm": -6.0875,
+              "peakFrame": 12,
+              "peakMs": 100.0,
+              "returnMm": 1.2109,
+              "returnFrame": 32,
+              "finalMm": -0.0001,
+              "maxAbsMm": 6.08755
+            }
+          }
+        }
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "blouse-blouse PBR"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 18,
+        "samples": 3142,
+        "geometryContactSamples": 0
+      }
+    },
+    "U": {
+      "file": "claude/original/claude-toon-final.glb",
+      "before": "96f3aa2b4bb8dfc8dbb76de42d552515f544f1575dc281fe51e550eed905e74f",
+      "after": "0688475cd096a986d26f67f0185edb3724a7b4f8bddb2baad952162e29860b4e",
+      "triangles": 525926,
+      "reweightedVertices": 19672,
+      "addedSecondaryJoints": 0,
+      "secondaryTracks": 108,
+      "loopTracksChecked": 60,
+      "animations": 18,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "probe": {
+        "leanMm": 1.63,
+        "peakMm": 3.79,
+        "peakFrame": 3
+      },
+      "profileHeightMm": 1336,
+      "surface": {
+        "before": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -2.6966,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.2032,
+              "returnFrame": 8,
+              "finalMm": 0.0,
+              "maxAbsMm": 2.69656
+            },
+            "middle": {
+              "minimumMm": -5.3655,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.3914,
+              "returnFrame": 8,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.36546
+            },
+            "lower": {
+              "minimumMm": -3.2454,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 0.2402,
+              "returnFrame": 9,
+              "finalMm": 0.0,
+              "maxAbsMm": 3.24544
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -2.7189,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.2038,
+              "returnFrame": 16,
+              "finalMm": 0.0,
+              "maxAbsMm": 2.71891
+            },
+            "middle": {
+              "minimumMm": -5.5379,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.4097,
+              "returnFrame": 17,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.53786
+            },
+            "lower": {
+              "minimumMm": -3.2938,
+              "peakFrame": 5,
+              "peakMs": 83.33,
+              "returnMm": 0.2502,
+              "returnFrame": 17,
+              "finalMm": 0.0,
+              "maxAbsMm": 3.29381
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -2.7396,
+              "peakFrame": 9,
+              "peakMs": 75.0,
+              "returnMm": 0.2037,
+              "returnFrame": 32,
+              "finalMm": 0.0,
+              "maxAbsMm": 2.73959
+            },
+            "middle": {
+              "minimumMm": -5.5347,
+              "peakFrame": 10,
+              "peakMs": 83.33,
+              "returnMm": 0.4131,
+              "returnFrame": 33,
+              "finalMm": 0.0,
+              "maxAbsMm": 5.53472
+            },
+            "lower": {
+              "minimumMm": -3.2948,
+              "peakFrame": 10,
+              "peakMs": 83.33,
+              "returnMm": 0.2502,
+              "returnFrame": 34,
+              "finalMm": 0.0,
+              "maxAbsMm": 3.29479
+            }
+          }
+        },
+        "after": {
+          "30Hz": {
+            "upper": {
+              "minimumMm": -0.0012,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.0001,
+              "returnFrame": 6,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.00119
+            },
+            "middle": {
+              "minimumMm": -1.5433,
+              "peakFrame": 2,
+              "peakMs": 66.67,
+              "returnMm": 0.075,
+              "returnFrame": 8,
+              "finalMm": -0.0,
+              "maxAbsMm": 1.54334
+            },
+            "lower": {
+              "minimumMm": -6.0505,
+              "peakFrame": 3,
+              "peakMs": 100.0,
+              "returnMm": 1.2112,
+              "returnFrame": 8,
+              "finalMm": -0.0001,
+              "maxAbsMm": 6.05048
+            }
+          },
+          "60Hz": {
+            "upper": {
+              "minimumMm": -0.0012,
+              "peakFrame": 3,
+              "peakMs": 50.0,
+              "returnMm": 0.0001,
+              "returnFrame": 13,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.00119
+            },
+            "middle": {
+              "minimumMm": -1.5369,
+              "peakFrame": 4,
+              "peakMs": 66.67,
+              "returnMm": 0.0776,
+              "returnFrame": 15,
+              "finalMm": -0.0,
+              "maxAbsMm": 1.53693
+            },
+            "lower": {
+              "minimumMm": -6.0829,
+              "peakFrame": 6,
+              "peakMs": 100.0,
+              "returnMm": 1.2119,
+              "returnFrame": 16,
+              "finalMm": -0.0001,
+              "maxAbsMm": 6.08287
+            }
+          },
+          "120Hz": {
+            "upper": {
+              "minimumMm": -0.0012,
+              "peakFrame": 7,
+              "peakMs": 58.33,
+              "returnMm": 0.0001,
+              "returnFrame": 25,
+              "finalMm": 0.0,
+              "maxAbsMm": 0.0012
+            },
+            "middle": {
+              "minimumMm": -1.5416,
+              "peakFrame": 7,
+              "peakMs": 58.33,
+              "returnMm": 0.0776,
+              "returnFrame": 30,
+              "finalMm": -0.0,
+              "maxAbsMm": 1.54165
+            },
+            "lower": {
+              "minimumMm": -6.0875,
+              "peakFrame": 12,
+              "peakMs": 100.0,
+              "returnMm": 1.2109,
+              "returnFrame": 32,
+              "finalMm": -0.0001,
+              "maxAbsMm": 6.08755
+            }
+          }
+        }
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "blouse-blouse PBR"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 18,
+        "samples": 3142,
+        "geometryContactSamples": 0
+      }
+    }
+  },
+  "summary": {
+    "variants": 10,
+    "liveSamples": 8000,
+    "embeddedClips": 160,
+    "embeddedSamples": 16276
+  }
+}

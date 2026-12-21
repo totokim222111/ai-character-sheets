@@ -5,6 +5,7 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js'
 import { createCharacterPhysics } from './character-physics.mjs'
 import { createRunner, radius } from './locomotion.mjs'
+import { brakingClip } from './braking.mjs'
 import { bodyMotion } from './body-motion.mjs'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
@@ -37,6 +38,27 @@ for (const [id, meta] of Object.entries(manifest.files)) {
   const g = await open(meta.file),
     root = g.scene
   const get = (n) => root.getObjectByName(n)
+  for (const side of ['L', 'R']) {
+    const name = 'J_Sec_' + side + '_Bust'
+    assert.equal(get(name + '2')?.parent, get(name + '1'))
+  }
+  const depths = []
+  for (const hz of [30, 60, 120]) {
+    const { readings } = brakingClip(T, root, id, createCharacterPhysics, hz)
+    const stopped = readings.slice(hz / 3 + 1)
+    const [upper, middle, lower] = [0, 1, 2].map((j) => stopped.map((row) => row[j]))
+    const lowest = Math.min(...lower)
+    const lag = lower.indexOf(lowest)
+    const bounce = Math.max(...lower.slice(lag))
+    assert(Math.max(...upper.map(Math.abs)) < 0.05, id + ' clavicle drift')
+    assert(Math.min(...middle) < -0.8 && lowest < Math.min(...middle) * 2, id + ' weight gradient')
+    assert(lag > middle.indexOf(Math.min(...middle)), id + ' lower layer should follow later')
+    assert((lag + 1) / hz >= 0.08 && (lag + 1) / hz <= 0.14, id + ' delayed peak')
+    assert(lowest < -4 && lowest > -12 && bounce > 0.75 && bounce < -lowest * 0.38, id + ' rebound')
+    assert(Math.max(...lower.slice(-hz / 5).map(Math.abs)) < 0.04, id + ' persistent oscillation')
+    depths.push(-lowest)
+  }
+  assert(Math.max(...depths) / Math.min(...depths) < 1.08, id + ' surface frame-rate response')
   const mixer = new T.AnimationMixer(root)
   const material = external.animations.map((clip) => bodyMotion(T, clip, external.scene, root))
   for (const clip of material)

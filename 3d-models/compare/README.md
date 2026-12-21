@@ -1,8 +1,29 @@
 # 지피 · 젬 · 클로드 최종본
 
+[**반동 비교 HTML 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/rebound.html)　·　[WASD로 직접 움직이기](../physics/README.md#직접-움직이기)　·　[점프와 착지 영상 · 0.25배속](rebound.mp4)　·　[모델별 측정값](rebound-checks.json)
+
+**반동 비교**를 열면 [직전본 b8c2b18](https://github.com/totokim222111/ai-character-sheets/commit/b8c2b18f4e01e9217ab9fc3a53d1dc1e3de556ae)과 수정본이 같은 속도로 내려오다 멈춥니다. 카메라는 몸통을 따라갑니다. **스페이스**로 멈추고 **← →**로 한 프레임씩 움직여 보세요. 0.33초에 몸통이 멈추고 0.43~0.45초에 하단이 가장 낮아집니다. 0.60~0.62초에는 하단이 위로 되돌아옵니다.
+
+화면 위 숫자는 상의 앞면을 세 높이에서 잰 평균 수직 이동량입니다. 음수는 아래, 양수는 위입니다. 지피 게임용 자켓 ON은 겉감과 안감을 포함한 여러 겹의 평균입니다. 표는 60 Hz에서 몸통을 초속 0.6 m로 20프레임 내린 뒤 멈춘 결과입니다. 쇄골에 가까운 상단은 네 착장 모두 0.01 mm 미만으로 움직였습니다.
+
+| 게임용 | 중단 최저점 | 하단 최저점 | 정지 후 하단 최저점까지 | 하단 반동 |
+|---|---:|---:|---:|---:|
+| 지피 자켓 OFF | −2.29 mm | −8.91 mm | 7프레임 | +2.64 mm |
+| 지피 자켓 ON | −1.86 mm | −4.74 mm | 6프레임 | +1.05 mm |
+| 젬 | −2.04 mm | −7.75 mm | 7프레임 | +2.00 mm |
+| 클로드 | −1.57 mm | −6.11 mm | 6프레임 | +1.22 mm |
+
+뷰어는 각 버전의 물리를 불러와 수직 급정지 동작을 계산합니다. 다른 동작을 선택하면 각 GLB의 내장 키를 재생합니다. **영상**은 게임에서 네 착장이 같은 입력으로 걷고 달리고 착지하는 장면입니다. 하단의 수치는 매 프레임 같은 자세에서 상체 보조 본만 기본 위치로 돌렸을 때와의 차이입니다. 착지와 제동이 이어지므로 수직 급정지보다 진폭이 큽니다.
+
+실시간 이동 8,000프레임과 내장 동작 160개의 16,276개 시점에서 상의와 지정된 이웃 면을 검사했습니다. 검사한 쌍에서 두 면이 모두 불투명한 교차는 검출되지 않았습니다. 지피 게임용의 마스크로 가려지는 영역과 자켓의 안감·겉감 사이에는 겹치는 삼각형이 남습니다. 젬은 숙인 자세를 옆에서 보면 양쪽 멜빵이 겹쳐 두꺼워 보일 수 있습니다. 검사한 영역과 자세, 알파 표본 조건은 [검사 기록](rebound-checks.json)에 있습니다.
+
+오프라인 비교판은 `b8c2b18`의 최종 GLB 10개와 당시의 `physics/character-physics.mjs`를 원래 파일명으로 한 폴더에 모아 만듭니다. 의존성 설치 후 `compare/src`에서 `node build.mjs --offline --rebound-from ./previous --dest ./offline-rebound`를 실행하세요. 결과물인 `rebound.html`과 `data/`를 함께 보관하세요. 전체 웹 빌드는 Git에서 기준 버전의 물리 모듈을 읽습니다. 커밋 기록이 없으면 `node build.mjs --previous-physics ./previous/character-physics.mjs`를 사용하세요.
+
+## 기본 실루엣 비교
+
 [**실루엣 비교 HTML 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/contour.html)　·　[게임에서 본 차이 · 0.5배속](contour.mp4)　·　[측면과 단색 렌더](contour.jpg)　·　[모델별 검사 기록](contour-checks.json)
 
-[직전본 8c564f8](https://github.com/totokim222111/ai-character-sheets/commit/8c564f87b5151478c28639c8a194a723251e4b45)과 현재 모델을 같은 카메라와 시간으로 비교합니다. 지피 자켓 OFF의 맨손 대기 자세로 열립니다. **측면**에서 목 아래부터 허리까지 선을 따라가 보세요. **클레이**를 켜면 색과 원단 무늬가 빠지고 알파 마스크의 재단선은 남습니다. **차이 강조**는 화면에 나타난 색과 음영 차이도 함께 표시합니다.
+[실루엣 수정 전 8c564f8](https://github.com/totokim222111/ai-character-sheets/commit/8c564f87b5151478c28639c8a194a723251e4b45)과 현재 모델을 같은 카메라와 시간으로 비교합니다. 지피 자켓 OFF의 맨손 대기 자세로 열립니다. **측면**에서 목 아래부터 허리까지 선을 따라가 보세요. **클레이**를 켜면 색과 원단 무늬가 빠지고 알파 마스크의 재단선은 남습니다. **차이 강조**는 화면에 나타난 색과 음영 차이도 함께 표시합니다.
 
 | 게임용 모델 | 상의 단면 높이 | 위쪽 앞면의 변화 | 가장 돌출된 지점의 전후 변화 |
 |---|---:|---:|---:|
@@ -15,7 +36,7 @@
 
 실루엣을 검토할 때 [You + All의 긴소매 상의 착용 사진](https://youandallfashion.com/products/black-top-long-sleeve-side-ruched-supersoft-cjc2006-84jb-1)과 [Athletic Grace의 측면 렌더](https://www.turbosquid.com/3d-models/athletic-grace-3d-model-2183408)를 참고했습니다. 기존 캐릭터의 메시, 배색, 표정과 리그를 사용했습니다.
 
-내장 동작 160개는 원래 키프레임을 그대로 재생합니다. 지피 게임용에는 비교를 위한 맨손 대기·걷기·달리기를 더했습니다. 실시간 물리가 적용된 움직임은 영상과 [WASD 플레이](../physics/README.md#직접-움직이기)에서 확인하세요.
+이 절의 영상과 단면 측정은 실루엣을 수정하던 당시의 기록입니다. HTML에서는 각 버전의 GLB에 저장된 동작을 재생합니다. 지피 게임용에는 비교를 위한 맨손 대기·걷기·달리기를 더했습니다. 실시간 물리가 적용된 움직임은 영상과 [WASD 플레이](../physics/README.md#직접-움직이기)에서 확인하세요.
 
 오프라인 비교판을 만들려면 `8c564f8`의 최종 GLB 10개를 원래 파일명으로 한 폴더에 모으세요. 의존성 설치 후 `compare/src`에서 `node build.mjs --offline --contour-from ./previous --dest ./offline-contour`를 실행합니다. `previous`는 이전 GLB를 모은 폴더입니다. `contour.html`과 같은 빌드의 `data/`를 함께 옮기세요.
 

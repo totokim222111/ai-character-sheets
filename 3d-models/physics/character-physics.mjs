@@ -248,10 +248,13 @@ export function createCharacterPhysics(T, root, options = {}) {
   // in the direction of gravity acts here. Fabric support sets the return
   // period and dissipation, independent of elapsed time or animation phase.
   const load = V()
-  const freq = claude ? 3.78 : gem ? 3.42 : jacket ? 3.62 : 3.18
-  const damping = claude ? 0.69 : gem ? 0.62 : jacket ? 0.67 : 0.59
-  const amplitude = claude ? 0.0115 : gem ? 0.0135 : jacket ? 0.012 : 0.015
-  const compliance = claude ? 0.69 : gem ? 0.77 : jacket ? 0.73 : 0.80
+  // Upper support follows the rib cage quickly. The lower arc is coupled to
+  // that support, with its own inertia and a small, damped return stroke.
+  const supportHz = claude ? 5.45 : jacket ? 5.25 : gem ? 4.96 : 4.75
+  const settleHz = claude ? 4.15 : jacket ? 4.02 : gem ? 3.83 : 3.65
+  const damping = claude ? 0.53 : jacket ? 0.50 : gem ? 0.46 : 0.42
+  const amplitude = claude ? 0.014 : jacket ? 0.0155 : gem ? 0.017 : 0.019
+  const compliance = claude ? 0.72 : jacket ? 0.77 : gem ? 0.81 : 0.86
   for (const [side, sign] of [
     ['L', 1],
     ['R', -1],
@@ -269,6 +272,8 @@ export function createCharacterPhysics(T, root, options = {}) {
       z: restScalar(),
       bend: restScalar(),
       tip: restScalar(),
+      side: restScalar(),
+      depth: restScalar(),
     })
     const limb = (name) => bone('J_Bip_' + side + '_' + name)
     legs.push({ top: limb('UpperLeg'), knee: limb('LowerLeg'), u: V(), v: V(), dir: V(), sign })
@@ -298,37 +303,53 @@ export function createCharacterPhysics(T, root, options = {}) {
     for (const b of torso) {
       const a = b.s.local,
         c = sternum.local
-      if (snap) for (const s of [b.x, b.y, b.z, b.bend, b.tip]) s.x = s.v = 0
-      // Blend the sternum and local sensor to retain the differential
-      // acceleration during turns. No artificial offset between the sides.
+      if (snap) {
+        for (const s of [b.x, b.y, b.z, b.bend, b.tip, b.side, b.depth]) s.x = s.v = 0
+      }
+      // Both sides share trunk acceleration but see different torque in a turn.
       const ay = 0.54 * c.y + 0.46 * a.y - load.y
       const az = 0.54 * c.z + 0.46 * a.z - load.z
-      spring(b.x, 0, 0.39 * (load.x - a.x), freq + 0.93, 0.79, dt)
-      spring(b.y, 0, -compliance * (ay + 0.11 * az), freq, damping, dt)
-      // Allow the lower edge to swing a little forward as weight transfers
-      // down, with a shorter, more strongly damped response through depth.
-      spring(b.z, 0, -0.42 * az + 0.14 * ay, freq + 0.85, 0.77, dt)
-      spring(b.tip, b.y.x, 0, freq * 1.88, 0.77, dt)
-      spring(b.bend, b.tip.x * 4.4, 0, 8.6, 0.86, dt)
+      const ax = a.x - load.x
+      const drive = -compliance * (ay + 0.10 * az)
+      spring(b.x, 0, -0.36 * ax, supportHz + 0.7, 0.80, dt)
+      spring(b.y, 0, drive, supportHz, 0.72, dt)
+      spring(b.z, 0, -0.39 * az + 0.08 * ay, supportHz + 0.6, 0.77, dt)
+      // Absolute chest-space targets. No keyed delay, gravity offset at
+      // rest or frame-history buffer. Substeps are at most 1/120 second.
+      spring(b.tip, 1.46 * b.y.x, 0.34 * drive, settleHz, damping, dt)
+      spring(b.side, 1.24 * b.x.x, -0.105 * ax, settleHz + 0.72, 0.64, dt)
+      spring(b.depth, 1.23 * b.z.x - 0.13 * b.tip.x, -0.15 * az, settleHz + 0.65, 0.64, dt)
+      spring(b.bend, b.tip.x * 2.5, 0, 9.0, 0.86, dt)
     }
   }
   const euler = new T.Euler()
+  const lower = V(), upper = V()
   function writeTorso() {
     const gain = clamp(settings.bustGain, 0, 1.6)
     for (const b of torso) {
-      const a = b.main,
-        x = limit(b.x.x * gain, 0.0052),
-        y = limit(b.y.x * gain, b.y.x < 0 ? amplitude : 0.87 * amplitude),
-        z = limit(b.z.x * gain, 0.0058)
-      // Chest-space displacement and orientation of the clothed support layer.
-      a.b.position.copy(a.p).add(temp.set(x, y, z).applyQuaternion(C.bindInv))
-      euler.set(-limit(b.bend.x * gain, 0.065), x * 2.7, b.sign * y * 0.77)
+      const a = b.main
+      const y = b.tip.x * gain
+      lower.set(
+        limit(b.side.x * gain, 0.0065),
+        limit(y, y < 0 ? amplitude : 0.87 * amplitude),
+        limit(b.depth.x * gain, 0.0075),
+      )
+      upper.set(
+        limit(b.x.x * gain, 0.004),
+        limit(b.y.x * gain, amplitude * 0.52),
+        limit(b.z.x * gain, 0.0045),
+      )
+      // Old one-joint game assets still have a bounded response.
+      if (!b.follow) upper.lerp(lower, 0.72)
+      a.b.position.copy(a.p).add(temp.copy(upper).applyQuaternion(C.bindInv))
+      euler.set(-limit(b.bend.x * gain, 0.042), upper.x * 2.4, b.sign * upper.y * 0.68)
       rot.setFromEuler(euler)
       a.b.quaternion.copy(C.bindInv).multiply(rot).multiply(a.bind)
       a.b.updateWorldMatrix(false, false)
       if (b.follow) {
-        const dy = limit((b.tip.x - b.y.x) * gain * 0.37, 0.0038)
-        temp.set(0, dy, 0).applyQuaternion(C.q).applyQuaternion(readQ(a.b, inv).invert())
+        // The child already inherits its parent's displacement. Apply only
+        // the residual in its current parent frame, including turn and pitch.
+        temp.subVectors(lower, upper).applyQuaternion(C.q).applyQuaternion(readQ(a.b, inv).invert())
         b.follow.b.position.copy(b.follow.p).add(temp)
       }
     }
