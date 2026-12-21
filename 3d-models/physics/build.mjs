@@ -7,21 +7,37 @@ process.chdir(fileURLToPath(new URL('.', import.meta.url)))
 const THREE = path.resolve(path.dirname(createRequire(import.meta.url).resolve('three')), '..')
 const root = '../',
   info = JSON.parse(fs.readFileSync(root + 'compare/manifest.json'))
+const play = process.argv.includes('--play')
 const folder =
   process.argv.includes('--dest') && process.argv[process.argv.indexOf('--dest') + 1]
     ? path.resolve(process.argv[process.argv.indexOf('--dest') + 1])
-    : 'offline'
+    : play
+      ? 'offline/play'
+      : 'offline'
 const offline = process.argv.includes('--offline')
-if (offline) fs.mkdirSync(folder + '/data', { recursive: true })
-const items = [
-  ...Object.values(info.files).map((m) => m.file),
-  'motions/dots-verified/chatjip-v2r-run.glb',
-  'motions/dots-verified/chatjip-v1-foldarms.glb',
-]
+if (offline) fs.mkdirSync(play ? folder : folder + '/data', { recursive: true })
+const embedded = []
+const items = play
+  ? [...Array.from('jngc', (k) => info.files[k].file), 'motions/dots-verified/chatjip-v1-locomotion.glb']
+  : [
+      ...Object.values(info.files).map((m) => m.file),
+      'motions/dots-verified/chatjip-v2r-run.glb',
+      'motions/dots-verified/chatjip-v1-foldarms.glb',
+    ]
 const mapping = Object.fromEntries(items.map((v, i) => [v, 'm' + i]))
 if (offline)
   for (const [file, k] of Object.entries(mapping)) {
     const content = fs.readFileSync(root + file)
+    if (play) {
+      embedded.push(
+        '<script type="application/octet-stream" id="model-' +
+          k +
+          '">' +
+          content.toString('base64') +
+          '</script>',
+      )
+      continue
+    }
     fs.writeFileSync(
       folder + '/data/' + k + '.js',
       'window.load' + k + '("' + content.toString('base64') + '");',
@@ -54,7 +70,7 @@ const plugin = {
   },
 }
 {
-  const name = 'viewer'
+  const name = play ? 'play' : 'viewer'
   const res = await esbuild.build({
     absWorkingDir: process.cwd(),
     entryPoints: [name + '.js'],
@@ -69,13 +85,20 @@ const plugin = {
   })
   const output =
     fs
-      .readFileSync(name + '.html', 'utf8')
+      .readFileSync(play ? 'play-template.html' : name + '.html', 'utf8')
+      .replace('</main>', () => '</main>' + embedded.join('\n'))
       .replace('/*SCRIPT*/', () => res.outputFiles[0].text.replaceAll('</script', '<\\/script')) +
     '\n<!--\n' +
     licenses.replaceAll('-->', '—>').replace(/[ \t]+$/gm, '') +
     '\n-->\n'
   fs.writeFileSync(
-    offline ? folder + '/physics.html' : 'index.html',
+    play
+      ? offline
+        ? folder + '/play.html'
+        : 'play.html'
+      : offline
+        ? folder + '/physics.html'
+        : 'index.html',
     output.replaceAll('\t', '  ').replace(/[ \t]+$/gm, ''),
   )
 }

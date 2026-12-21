@@ -1,0 +1,141 @@
+{
+  "engine": "Three.js 0.187.0",
+  "simulationHz": 60,
+  "radiusM": 34,
+  "hashes": {
+    "play.html": "be446cb6df7dc60a9eb3ab02ae88079291014b3488157179df3a320808b5f767",
+    "play.js": "266abf6b53dc74806df7c3542946255b037b934b437c2b46ac2b75a57bc7d292",
+    "locomotion.mjs": "657b2875ac676a6abe9a10de47e8ed2928acdf28f4acc1f08208dbb86e008f3b",
+    "terrace.mjs": "f83b0ed3b3b599dee091c3112ea750ef24df0ef5641f9257082747e98656b184",
+    "character-physics.mjs": "c880178c8677303b0286e13582c4c40959e02c296604c0eee43f7ce20881fa73"
+  },
+  "browser": {
+    "mode": "Isolated headless Chromium, WebGL 2. Browser keyboard events and timed controller steps.",
+    "checks": [
+      "file: / all four actors, no HTTP(S) requests",
+      "HTTP / all four actors, walk, run, 180-degree reversal, brake, jump, landing",
+      "orbit while holding a direction, pause, camera rotation and zoom, advance a frame, A/B and reset",
+      "window blur releases held movement"
+    ]
+  },
+  "models": {
+    "j": {
+      "file": "chatjip/game/chatjip-game-jacket-final.glb",
+      "sha256": "72ba58670ba3117b507edef899f366ccc779b30977cee5c7461be4d7445dcc49",
+      "liveRigCounts": {
+        "hair": 3,
+        "skirt": 0,
+        "bust": 2,
+        "jacket": 8
+      },
+      "walkMps": 1.23,
+      "runMps": 4.65,
+      "jumpSampleM": 0.6555,
+      "leftBustOffsetMmAtPausedJump": 9.3342
+    },
+    "n": {
+      "file": "chatjip/game/chatjip-game-no-jacket-final.glb",
+      "sha256": "abb8f854d10be5ec566348a91f8ef6b0b1646911b176c954d8095fed652c7450",
+      "liveRigCounts": {
+        "hair": 3,
+        "skirt": 0,
+        "bust": 2,
+        "jacket": 0
+      },
+      "walkMps": 1.23,
+      "runMps": 4.65,
+      "jumpSampleM": 0.6555,
+      "leftBustOffsetMmAtPausedJump": 11.1826
+    },
+    "g": {
+      "file": "gemhwang/game/gemhwang-game-final.glb",
+      "sha256": "d3b09f8a5aa68ed73fece310c68be004d7c55da7e05ddb615d8978db091780d4",
+      "liveRigCounts": {
+        "hair": 7,
+        "skirt": 96,
+        "bust": 2,
+        "jacket": 0
+      },
+      "walkMps": 1.23,
+      "runMps": 4.65,
+      "jumpSampleM": 0.6555,
+      "leftBustOffsetMmAtPausedJump": 10.3369,
+      "contacts": {
+        "move": {
+          "samples": 305,
+          "peakIntersectionLengthMm": {
+            "skirt stockings": 0,
+            "skirt liner": 0,
+            "shirt straps": 0,
+            "shirt bow": 0
+          }
+        },
+        "jump": {
+          "samples": 240,
+          "peakIntersectionLengthMm": {
+            "skirt stockings": 0,
+            "skirt liner": 0,
+            "shirt straps": 0,
+            "shirt bow": 0
+          }
+        },
+        "retake": {
+          "samples": 255,
+          "peakIntersectionLengthMm": {
+            "skirt stockings": 0,
+            "skirt liner": 0,
+            "shirt straps": 0,
+            "shirt bow": 0
+          }
+        }
+      }
+    },
+    "c": {
+      "file": "claude/game/claude-game-final.glb",
+      "sha256": "ba0a6dec839063b218da98bb27c03cb754566e507a0959bc594a10089ad1acbb",
+      "liveRigCounts": {
+        "hair": 9,
+        "skirt": 96,
+        "bust": 2,
+        "jacket": 0
+      },
+      "walkMps": 1.23,
+      "runMps": 4.65,
+      "jumpSampleM": 0.6555,
+      "leftBustOffsetMmAtPausedJump": 9.5175,
+      "contacts": {
+        "move": {
+          "samples": 305,
+          "peakIntersectionLengthMm": {
+            "skirt stockings": 0,
+            "skirt Fine": 0,
+            "skirt liner": 0
+          }
+        },
+        "jump": {
+          "samples": 240,
+          "peakIntersectionLengthMm": {
+            "skirt stockings": 0,
+            "skirt Fine": 0,
+            "skirt liner": 0
+          }
+        },
+        "retake": {
+          "samples": 255,
+          "peakIntersectionLengthMm": {
+            "skirt stockings": 0,
+            "skirt Fine": 0,
+            "skirt liner": 0
+          }
+        }
+      }
+    }
+  },
+  "contactMethod": "Skinned triangles incl. skirt morphs. Blender BVH overlap followed by triangle intersection line length in mm, rounded to 0.01 mm per frame. Flat-ground scripted inputs, 60 samples/s. Checks selected surfaces only.",
+  "sequences": {
+    "move": "Walk, sprint, reverse, diagonal movement, speed change, stop",
+    "jump": "Stationary jump, running jump, braking, stationary jump",
+    "retake": "Two running jumps with steering and a reversal"
+  },
+  "hashMethod": "SHA-256 of Git blobs (LF)"
+}

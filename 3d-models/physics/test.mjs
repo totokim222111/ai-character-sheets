@@ -4,6 +4,7 @@ import * as T from 'three'
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js'
 import { createCharacterPhysics } from './character-physics.mjs'
+import { createRunner, radius } from './locomotion.mjs'
 import { bodyMotion } from './body-motion.mjs'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
@@ -138,4 +139,73 @@ for (const [id, meta] of Object.entries(manifest.files)) {
   for (const [o, values] of saved) assert.deepEqual(o.morphTargetInfluences, values)
   action.stop()
   console.log(id, sim.kind, '30/60/120 Hz · RMS mm', response.map((q) => q.toFixed(2)).join(' / '))
+}
+
+// Interactive controller regression. Use the actual shipped game skins, not
+// proxy geometry. The same input must produce the same motion after a reset.
+const common = await open('motions/dots-verified/chatjip-v1-locomotion.glb')
+for (const id of 'jngc') {
+  const gltf = await open(manifest.files[id].file)
+  const actor = createRunner(T, id, gltf, 'jn'.includes(id) ? common : gltf)
+  const s = actor.state
+  const bone = (name) => actor.root.getObjectByName(name)
+  const chest = bone('J_Sec_L_Bust1'),
+    hair = bone('Sway_Hair_L152_end') || bone('J_Sec_Hair_L_4') || bone('Finish_Bob_L'),
+    cloth = bone('J_Sec_Skirt_02_4') || (id === 'j' && bone('Sway_Jacket_front_left_1'))
+  const snap = () => [
+    ...s.position.toArray(),
+    s.yaw,
+    ...chest.position.toArray(),
+    ...hair.quaternion.toArray(),
+    ...(cloth ? cloth.position.toArray() : []),
+  ]
+  const run = (n, x = 0, z = 0, fast = false, jump = false) => {
+    for (let i = 0; i < n; i++) {
+      actor.step(x, z, fast, jump && i === 0)
+      assert(snap().every(Number.isFinite))
+      assert(
+        s.soleHeights.every((y) => y > -0.002),
+        'sole penetrated ground',
+      )
+      assert(Math.hypot(s.position.x, s.position.z) <= radius + 1e-6)
+    }
+  }
+  const start = snap()
+  run(60, 0, 1)
+  assert(Math.abs(s.speed - 1.23) < 1e-6 && s.position.z > 1)
+  run(60, 1, 1, true)
+  assert(Math.abs(s.speed - 4.65) < 1e-6 && Math.abs(s.velocity.x - s.velocity.z) < 1e-5)
+  const motion = snap()
+  actor.visibility(false)
+  assert(!chest.position.equals(vec(...motion.slice(4, 7))))
+  assert(!hair.quaternion.equals(new T.Quaternion(...motion.slice(7, 11))))
+  actor.visibility(true)
+  assert.deepEqual(snap(), motion)
+  run(9, -1, -1, true)
+  assert(Math.abs(s.turn) > 0.45)
+  run(40, -1, -1, true)
+  assert(s.velocity.z < -3 && s.velocity.x < -3)
+  run(11)
+  assert(s.speed < 1e-6 && s.brake > 0)
+  run(50)
+  run(30, 0, 0, false, true)
+  assert(s.height > 0.64 && s.soleHeights.every((y) => y > 0.5))
+  run(23)
+  assert(s.height === 0 && s.damp > 0.25 && Math.min(...s.soleHeights) < 0.006)
+  run(35)
+  assert(s.jump < 0)
+  run(59, 1, 0, true)
+  run(30, 1, 0, true, true)
+  assert(s.height > 0.64)
+  run(23, 1, 0, true)
+  assert(s.height === 0 && Math.min(...s.soleHeights) < 0.006)
+  run(470, 1, 0, true)
+  assert(s.edge)
+  actor.reset()
+  assert(start.every((v, i) => Math.abs(snap()[i] - v) < 1e-5))
+  run(60, 0, 1)
+  run(60, 1, 1, true)
+  assert(motion.every((v, i) => Math.abs(snap()[i] - v) < 1e-5))
+  actor.dispose()
+  console.log(id, 'walk, run, reverse, stop, jump, landing, boundary, reset, physics A/B')
 }

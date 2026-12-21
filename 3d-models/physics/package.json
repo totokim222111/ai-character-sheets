@@ -4,7 +4,9 @@
   "scripts": {
     "test": "node test.mjs",
     "build": "node build.mjs",
-    "offline": "node build.mjs --offline"
+    "offline": "node build.mjs --offline",
+    "play": "node build.mjs --play",
+    "play:offline": "node build.mjs --play --offline"
   },
   "devDependencies": {
     "three": "0.187.0",

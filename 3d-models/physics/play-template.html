@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>모션 플레이 · 지피 · 젬 · 클로드</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+:root{font:14px/1.45 "Malgun Gothic",system-ui,sans-serif;color:#20232d;background:#fbfaf8;word-break:keep-all;font-variant-numeric:tabular-nums;--ink:#303851;--indigo:#575ca4;--paper:#fbfaf8;--gap:clamp(14px,2vw,36px)}
+body{margin:0;height:100dvh;display:flex;flex-direction:column;user-select:none}
+button{border:0;font:inherit;font-weight:500;color:inherit;background:transparent;min-height:36px;margin:0;padding:0 12px;cursor:pointer;border-radius:0;touch-action:manipulation}
+button:disabled{opacity:.37;cursor:default}
+button:focus-visible{outline:3px solid #7775c5;outline-offset:2px}
+button:enabled:hover{color:#282e63;background:#e7e9f5}
+button[aria-pressed=true],button[aria-pressed=true]:hover{color:white;background:var(--ink)}
+header,nav,.time,.group,footer,footer span,.readout,.tools,.touch{display:flex;align-items:center}
+header{padding-inline:var(--gap);height:66px;gap:clamp(18px,3.4vw,60px);border-bottom:1px solid #c7c9cd}
+h1{font-size:19px;letter-spacing:-.06em;margin:0}
+h1 svg{width:25px;height:25px;vertical-align:middle;margin-right:10px}
+nav{height:100%;gap:clamp(8px,1.3vw,26px)}
+nav button{height:100%;color:#545c73;border-bottom:3px solid transparent;padding:3px 6px 0}
+nav small{font:13px Consolas,monospace;margin-right:8px;color:#696e87}
+nav button[aria-pressed=true],nav button[aria-pressed=true]:hover{background:transparent;border-color:#6465af;color:#20232d;font-weight:700}
+nav button[aria-pressed=true] small{color:var(--indigo)}
+.time{margin-left:auto;gap:8px}
+.time button{font:600 13px Arial,sans-serif}
+.group{background:var(--paper)}
+.time .group{border:1px solid #c1c4cb}
+.time .group button{min-height:33px;padding:0 11px}
+.icon{display:grid;place-content:center;padding:0;width:35px}
+.icon svg{width:19px;height:19px}
+#pause.paused svg:first-child,#pause:not(.paused) svg:last-child{display:none}
+main{position:relative;flex:1;overflow:hidden;isolation:isolate}
+canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+.readout{position:absolute;left:var(--gap);top:23px;pointer-events:none;align-items:baseline;color:#202d42;gap:8px}
+#speed{font:600 36px/1 Arial,sans-serif;letter-spacing:-.04em}
+.readout small{font:500 15px Arial,sans-serif}
+#move{font-weight:700;margin-left:9px}
+.track{height:3px;position:absolute;top:43px;width:147px;background:#30385130}
+#pace{width:100%;height:100%;transform-origin:left;transform:scaleX(0);background:var(--indigo)}
+#hold{position:absolute;top:60px;font-size:13px;font-weight:700}
+.tools{position:absolute;right:var(--gap);top:22px;gap:8px;align-items:end;flex-direction:column}
+.tools button{background:var(--paper);font-size:13px}
+.tools .group button{min-width:55px;padding:0 11px}
+.tools .group button[aria-pressed=true]{background:var(--ink);color:white}
+.tools .group button+button{border-left:1px solid #dadddf}
+.tools>button{font-weight:700;min-width:83px}
+.tools #physics[aria-pressed=true]{background:var(--indigo);color:white}
+.tools #physics[aria-pressed=false]{color:#913e28}
+footer{min-height:59px;padding-inline:var(--gap);gap:clamp(14px,2.35vw,54px);justify-content:center;color:#484f61;font-size:13px;border-top:1px solid #c7c9cd}
+footer span{gap:4px}
+kbd{background:white;padding:0 6px;min-width:25px;border:1px solid #bdc1cb;text-align:center;font:600 12px/23px Arial,sans-serif;color:var(--ink)}
+kbd:last-of-type{margin-right:4px}
+kbd.down{background:var(--ink);color:white}
+footer svg{width:17px;height:19px;margin-right:4px}
+footer button{padding:0 3px}
+footer button:hover kbd{background:transparent}
+.shade{position:absolute;inset:0;background:#e2e9ee;display:grid;place-content:center;text-align:center;gap:12px}
+.shade p{margin:0;max-width:78vw}
+progress{width:min(320px,76vw);height:5px;justify-self:center;accent-color:var(--indigo)}
+#retry{background:var(--ink);color:white;justify-self:center}
+[hidden],.hide .hud,.touch{display:none!important}
+@media(max-width:1030px){
+ header{gap:14px}
+ nav{gap:7px}
+ nav small,.optional{display:none}
+ header button{padding-inline:6px}
+ .time{gap:4px}
+ footer{gap:14px}
+}
+@media(max-width:815px){
+ header{height:auto;padding:7px 13px 0;flex-wrap:wrap;gap:0}
+ h1{font-size:16px}h1 svg{width:21px;height:21px;margin-right:6px}
+ .time .group button{min-height:28px;font-size:12px;padding:0 8px}
+ nav{order:3;width:100%;height:41px;justify-content:space-between;gap:0}
+ nav button{font-size:13px;padding-inline:4px}
+ .readout,.tools{top:12px}
+ .readout{gap:4px}
+ #speed{font-size:27px}
+ #move{font-size:12px;margin-left:4px}
+ .readout small{font-size:12px}
+ .track{width:109px;top:33px}
+ #hold{top:40px}
+ .tools .group button,.tools button{min-width:43px;min-height:32px;font-size:12px;padding-inline:6px}
+ .tools{gap:5px}
+ footer{flex-wrap:wrap;font-size:12px;gap:5px 12px;padding:7px 12px}
+ footer span{gap:2px}
+ kbd{min-width:20px;padding-inline:4px;line-height:20px}
+}
+@media(max-width:580px){
+ .tools{bottom:10px;left:10px;right:10px;top:auto;flex-direction:row;justify-content:space-between}
+ .tools #physics{position:fixed;right:14px;top:93px}
+ .time .icon{width:27px}
+ .time .group button{padding:0 6px}
+ .time{gap:2px}
+ #step svg{width:17px}
+ footer .help{font-size:11px}
+ footer .help svg{display:none}
+}
+@media(max-width:360px){
+ .time .group button{padding:0 4px}
+ h1 svg{display:none}
+ nav button{font-size:12px}
+}
+@media(max-height:495px) and (orientation:landscape){
+ header{flex-wrap:nowrap;height:43px;padding:0 10px}
+ h1,footer{display:none}
+ nav{width:auto;order:0}
+ nav button{font-size:12px}
+ .tools{top:7px}
+}
+@media(pointer:coarse){
+ .touch{display:flex!important;position:absolute;right:14px;left:14px;bottom:15px;justify-content:space-between;pointer-events:none}
+ .touch>*{pointer-events:auto}
+ #pad{display:grid;place-items:center;width:104px;height:104px;border:1px solid #52627d;background:#f8f9fc99;border-radius:50%;touch-action:none}
+ #knob{width:35px;height:35px;background:#394568;border-radius:50%}
+ .touch button{background:var(--paper);height:44px;touch-action:none}
+ .touch button[aria-pressed=true]{background:var(--ink)}
+ footer{display:none}
+ .tools{top:11px;right:12px;left:auto;bottom:auto;flex-direction:column}
+ .tools #physics{position:static}
+}
+@media(pointer:coarse) and (max-width:580px) and (orientation:portrait){
+ .tools{left:12px;top:54px;flex-direction:row;justify-content:space-between}
+ .tools #physics{position:absolute;top:-43px;right:0}
+}
+@media(pointer:coarse) and (max-height:490px){.tools .group{display:none}}
+</style></head><body>
+<header class="hud">
+<h1><svg aria-hidden="true" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 3 3 8v14l10 5zm4 0 10 5v14l-10 5z" fill="#6465af" stroke="#6465af"/><path d="m3 8 10 6m4 0 10-6" stroke="#fbfaf8"/></svg>모션 플레이</h1>
+<nav aria-label="캐릭터" id="actors"><button data-id="j"><small>1</small>지피 · 자켓 ON</button><button data-id="n"><small>2</small>지피 · 자켓 OFF</button><button data-id="g"><small>3</small>젬</button><button data-id="c"><small>4</small>클로드</button></nav>
+<div class="time">
+<div class="group" id="speeds" role="group" aria-label="시간 배율"><button data-id="0.25">0.25×</button><button data-id="0.5">0.5×</button><button data-id="1">1×</button></div>
+<button id="pause" class="icon" aria-label="일시정지"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 3h4v14H4zm8 0h4v14h-4z"/></svg><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 2l13 8-13 8z"/></svg></button>
+<button id="step" class="icon" aria-label="한 프레임 진행" title="한 프레임 진행 (.)" disabled><svg viewBox="0 0 20 20" fill="currentColor"><path d="M2 3l11 7L2 17zm12 0h2v14h-2z"/></svg></button>
+</div>
+</header>
+<main>
+<canvas id="canvas" aria-label="WASD로 이동, Shift 달리기, 스페이스 점프, 마우스 드래그 회전, 휠 확대, 오른쪽 드래그 높이 조절"></canvas>
+<div class="hud readout"><output id="speed">0.0</output><small>m/s</small><span id="move">대기</span><div class="track"><div id="pace"></div></div><span id="hold" hidden>일시정지</span></div>
+<div class="hud tools">
+<button id="physics" aria-pressed="true" title="헤어, 의상, 상체 탄성 비교 (F)">물리 ON</button>
+<div class="group" id="focus" role="group" aria-label="확대 부위"><button data-id="body">전신</button><button data-id="upper">상체</button><button data-id="hip">허리</button></div>
+<div class="group" id="views" role="group" aria-label="카메라 방향"><button data-id="0">정면</button><button data-id="-90">측면</button><button data-id="180">후면</button></div>
+</div>
+<div class="touch hud"><div id="pad" aria-label="이동"><div id="knob"></div></div><div><button id="run" aria-pressed="false">달리기</button> <button id="jump">점프</button></div></div>
+<div class="shade" role="status" id="shade"><p id="message">모델 불러오는 중</p><progress id="bar"></progress><button id="retry" hidden>다시 불러오기</button></div>
+</main>
+<footer class="hud">
+<span><kbd data-code="KeyW">W</kbd><kbd data-code="KeyA">A</kbd><kbd data-code="KeyS">S</kbd><kbd data-code="KeyD">D</kbd>이동</span>
+<span><kbd data-code="Shift">Shift</kbd>달리기</span>
+<span><kbd data-code="Space">Space</kbd>점프</span>
+<span class="help"><svg viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="1.5" width="14" height="21" rx="7"/><path d="M10 2v8M3 10h14"/></svg>드래그 회전 · 휠 확대</span>
+<span class="optional"><kbd data-code="KeyP">P</kbd>일시정지</span>
+<button id="reset"><kbd>R</kbd>처음 위치</button>
+<span class="optional"><kbd>H</kbd>UI 숨김</span>
+</footer>
+<script>/*SCRIPT*/</script>
+</body>
+</html>
