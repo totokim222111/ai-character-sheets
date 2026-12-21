@@ -1,0 +1,497 @@
+{
+  "sourceModels": "56b85526a1c59308e3d33c1ace25b613ccd33441",
+  "three": "0.187.0",
+  "viewer": {
+    "c": {
+      "name": "claude",
+      "counts": {
+        "hair": 9,
+        "skirt": 96,
+        "bust": 2,
+        "jacket": 0
+      },
+      "errors": 0,
+      "clips": 21,
+      "samples": 63,
+      "overflow": 0,
+      "frames": 56
+    },
+    "g": {
+      "name": "gemhwang",
+      "counts": {
+        "hair": 7,
+        "skirt": 96,
+        "bust": 2,
+        "jacket": 0
+      },
+      "errors": 0,
+      "clips": 15,
+      "samples": 45,
+      "overflow": 0,
+      "frames": 56
+    },
+    "j": {
+      "name": "chatjip-jacket",
+      "counts": {
+        "hair": 3,
+        "skirt": 0,
+        "bust": 2,
+        "jacket": 8
+      },
+      "errors": 0,
+      "clips": 35,
+      "samples": 105,
+      "overflow": 0,
+      "frames": 56
+    },
+    "n": {
+      "name": "chatjip-no-jacket",
+      "counts": {
+        "hair": 3,
+        "skirt": 0,
+        "bust": 2,
+        "jacket": 0
+      },
+      "errors": 0,
+      "clips": 35,
+      "samples": 105,
+      "overflow": 0,
+      "frames": 56
+    },
+    "C": {
+      "name": "claude",
+      "counts": {
+        "hair": 9,
+        "skirt": 96,
+        "bust": 2,
+        "jacket": 0
+      },
+      "errors": 0,
+      "clips": 21,
+      "samples": 63,
+      "overflow": 0
+    },
+    "G": {
+      "name": "gemhwang",
+      "counts": {
+        "hair": 7,
+        "skirt": 96,
+        "bust": 2,
+        "jacket": 0
+      },
+      "errors": 0,
+      "clips": 15,
+      "samples": 45,
+      "overflow": 0
+    },
+    "J": {
+      "name": "chatjip-jacket",
+      "counts": {
+        "hair": 3,
+        "skirt": 0,
+        "bust": 2,
+        "jacket": 8
+      },
+      "errors": 0,
+      "clips": 6,
+      "samples": 18,
+      "overflow": 0
+    },
+    "N": {
+      "name": "chatjip-no-jacket",
+      "counts": {
+        "hair": 3,
+        "skirt": 0,
+        "bust": 2,
+        "jacket": 0
+      },
+      "errors": 0,
+      "clips": 6,
+      "samples": 18,
+      "overflow": 0
+    },
+    "T": {
+      "name": "gemhwang",
+      "counts": {
+        "hair": 7,
+        "skirt": 96,
+        "bust": 2,
+        "jacket": 0
+      },
+      "errors": 0,
+      "clips": 15,
+      "samples": 45,
+      "overflow": 0
+    },
+    "U": {
+      "name": "claude",
+      "counts": {
+        "hair": 9,
+        "skirt": 96,
+        "bust": 2,
+        "jacket": 0
+      },
+      "errors": 0,
+      "clips": 21,
+      "samples": 63,
+      "overflow": 0
+    }
+  },
+  "bodyTests": {
+    "J": [
+      8.74,
+      8.69,
+      8.57
+    ],
+    "N": [
+      10.79,
+      10.74,
+      10.6
+    ],
+    "j": [
+      8.74,
+      8.69,
+      8.57
+    ],
+    "n": [
+      10.79,
+      10.74,
+      10.6
+    ],
+    "G": [
+      10.02,
+      9.97,
+      9.83
+    ],
+    "T": [
+      10.02,
+      9.97,
+      9.83
+    ],
+    "g": [
+      10.02,
+      9.97,
+      9.83
+    ],
+    "C": [
+      8.76,
+      8.72,
+      8.57
+    ],
+    "U": [
+      8.76,
+      8.72,
+      8.57
+    ],
+    "c": [
+      8.76,
+      8.72,
+      8.57
+    ]
+  },
+  "contacts": {
+    "c": {
+      "UAL1_Jog_Fwd_Loop": {
+        "samples": 56,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "UAL1_Sprint_Loop": {
+        "samples": 40,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "folio": {
+        "samples": 300,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "idle": {
+        "samples": 300,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "walk": {
+        "samples": 80,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "run": {
+        "samples": 39,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "sprint": {
+        "samples": 40,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "leap": {
+        "samples": 121,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "crouch": {
+        "samples": 176,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "low": {
+        "samples": 120,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "sit": {
+        "samples": 100,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "sitdown": {
+        "samples": 78,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "standup": {
+        "samples": 62,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "seattalk": {
+        "samples": 176,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "talk": {
+        "samples": 176,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "dance": {
+        "samples": 60,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "interact": {
+        "samples": 120,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "cast": {
+        "samples": 126,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "nod": {
+        "samples": 150,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      },
+      "distance": {
+        "samples": 900,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt Fine": 0,
+          "skirt liner": 0
+        }
+      }
+    },
+    "g": {
+      "UAL1_Jog_Fwd_Loop": {
+        "samples": 56,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt liner": 0,
+          "shirt straps": 0,
+          "shirt bow": 0
+        }
+      },
+      "UAL1_Sprint_Loop": {
+        "samples": 40,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt liner": 0,
+          "shirt straps": 0,
+          "shirt bow": 0
+        }
+      },
+      "Sitting_Idle_Loop": {
+        "samples": 100,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt liner": 0,
+          "shirt straps": 0,
+          "shirt bow": 0
+        }
+      },
+      "UAL1_Sitting_Enter": {
+        "samples": 78,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt liner": 0,
+          "shirt straps": 0,
+          "shirt bow": 0
+        }
+      },
+      "UAL1_Sitting_Idle_Loop": {
+        "samples": 100,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt liner": 0,
+          "shirt straps": 0,
+          "shirt bow": 0
+        }
+      },
+      "UAL1_Sitting_Exit": {
+        "samples": 62,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt liner": 0,
+          "shirt straps": 0,
+          "shirt bow": 0
+        }
+      },
+      "GemV4_Walk_Loop": {
+        "samples": 80,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt liner": 0,
+          "shirt straps": 0,
+          "shirt bow": 0
+        }
+      },
+      "GemV4_Jog_Loop": {
+        "samples": 56,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt liner": 0,
+          "shirt straps": 0,
+          "shirt bow": 0
+        }
+      },
+      "GemV4_Sprint_Loop": {
+        "samples": 40,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt liner": 0,
+          "shirt straps": 0,
+          "shirt bow": 0
+        }
+      },
+      "GemV4_ExitToWalk": {
+        "samples": 50,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt liner": 0,
+          "shirt straps": 0,
+          "shirt bow": 0
+        }
+      },
+      "GemV4_StandBreathe_Loop": {
+        "samples": 144,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt liner": 0,
+          "shirt straps": 0,
+          "shirt bow": 0
+        }
+      },
+      "GemV4_Disagree_Loop": {
+        "samples": 150,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt liner": 0,
+          "shirt straps": 0,
+          "shirt bow": 0
+        }
+      },
+      "GemV4_PhoneTalk_Loop": {
+        "samples": 176,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt liner": 0,
+          "shirt straps": 0,
+          "shirt bow": 0
+        }
+      },
+      "GemV4_SpellFocus_Loop": {
+        "samples": 126,
+        "withIntersection": {
+          "skirt stockings": 0,
+          "skirt liner": 0,
+          "shirt straps": 0,
+          "shirt bow": 0
+        }
+      }
+    }
+  },
+  "timing": {
+    "c": {
+      "samples": 3220,
+      "medianMilliseconds": 0.2439,
+      "p95Milliseconds": 0.3858
+    },
+    "g": {
+      "samples": 1258,
+      "medianMilliseconds": 0.1868,
+      "p95Milliseconds": 0.2963
+    }
+  },
+  "runtimeSHA256": "c880178c8677303b0286e13582c4c40959e02c296604c0eee43f7ce20881fa73"
+}

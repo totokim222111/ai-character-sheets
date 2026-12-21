@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>실시간 물리 · 지피 · 젬 · 클로드</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fbfaf8;color:#20232d;font:14px/1.45 "Malgun Gothic",system-ui,sans-serif;word-break:keep-all;font-variant-numeric:tabular-nums}button,select,input{font:inherit;color:inherit;margin:0;accent-color:#50548d;max-width:100%}button,select{border:1px solid #c1c4cb;padding:0 12px;background:transparent;min-height:36px;cursor:pointer;border-radius:0}select{background:#fff;padding-right:18px}button:hover,select:hover{background:#eff0f6;border-color:#6c7295}button:disabled,select:disabled{cursor:default;opacity:.6}button[aria-pressed=true],button#play{background:#303851;border-color:#303851;color:white}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #7775c5;outline-offset:2px}h1{font-size:20px;letter-spacing:-.06em;margin:0}header,nav,.row,.group,footer,.track{display:flex;align-items:center;gap:12px}.group{gap:0}.group button+button{margin-left:-1px}header{border-bottom:1px solid #c7c9cd;padding:0 max(2vw,16px);height:64px;gap:26px}header svg{width:26px;height:26px;vertical-align:middle;margin-right:10px}nav{height:100%;gap:20px}nav button{height:100%;border:0;border-bottom:3px solid transparent;padding:3px 5px 0;color:#5b6070}nav button[aria-pressed=true]{background:transparent;border-color:#6465af;color:#20232d;font-weight:700}.spacer{margin-left:auto}main{max-width:2200px;height:calc(100dvh - 64px);min-height:580px;margin:auto;padding:15px max(2vw,16px) 14px;display:flex;flex-direction:column;gap:12px}.row{justify-content:space-between;flex-wrap:wrap}.actions{display:flex;gap:9px;align-items:center}.stage{flex:1;min-height:290px;position:relative;isolation:isolate;background:#dfe1e8;touch-action:none;overflow:hidden}canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab}canvas:active{cursor:grabbing}.plate{position:absolute;top:14px;left:16px;pointer-events:none;padding:4px 9px;color:#303851;background:#fbfaf8;font-size:13px;font-weight:700}.plate.new{left:calc(50% + 16px);background:#373e62;color:white}.divide{position:absolute;top:0;left:50%;height:100%;border-left:1px solid #b1b7c5;pointer-events:none}.single .new{left:16px}.single .divide{display:none}.shade{position:absolute;inset:0;background:#dfe1e8;display:grid;place-content:center;text-align:center;gap:12px;color:#343955}.shade progress{width:min(300px,75vw);height:5px}.shade p{margin:0;max-width:min(520px,80vw)}.muted{font-size:12px;color:#555c70}.track{gap:12px}.track input{flex:1;min-width:50px;cursor:pointer}.track #clip{width:230px}.track #play{width:82px}.track output{min-width:94px;text-align:right;font:13px Consolas,monospace}footer{justify-content:space-between;font-size:12px;color:#51596b}.row button{min-height:34px}.views{gap:3px}.views button{padding:0 9px;border-color:transparent}.views button:hover{border-color:#9ea2b0}.express{display:flex;gap:9px;align-items:center}.express input{width:97px}label{display:flex;gap:8px;align-items:center}.scroll{display:flex;flex-wrap:wrap;gap:6px;align-items:center}#retry{justify-self:center}.shade[hidden],[hidden]{display:none!important}
+@media(max-width:1080px){header{gap:15px}nav{gap:9px}.muted.help{display:none}button,select{padding:0 8px}.views button{padding:0 5px}main{gap:8px}.track #clip{width:190px}}
+@media(max-width:810px){header{flex-wrap:wrap;height:auto;padding:7px 12px 0;gap:4px}h1{font-size:17px}header svg{width:22px;height:22px}nav{width:100%;order:3;justify-content:space-around;height:40px;gap:0}nav button{font-size:13px}main{height:calc(100dvh - 84px);min-height:700px;padding:8px 10px 12px;font-size:13px}header select{max-width:145px;font-size:13px;min-height:33px}.row{gap:6px}.actions{gap:6px}.row button,select,button{padding:0 7px;min-height:32px}.row.top{display:grid;grid-template-columns:1fr auto}.top .express{grid-column:1/-1;justify-content:space-between}.top .express input{flex:1}.top .express select{width:95px}.views{width:100%;justify-content:space-between;gap:0}.views button{padding:0 4px}.track{display:grid;grid-template-columns:65px 1fr auto;gap:4px 7px}.track #clip{width:100%;min-width:0}.track input{width:100%;grid-row:2;grid-column:1/3}.track output{grid-row:2;grid-column:3;min-width:0;font-size:11px}.track #play{width:auto}.plate{left:9px;top:8px;font-size:11px;padding:3px 6px}.plate.new{left:calc(50% + 9px)}.single .new{left:9px}footer{font-size:11px;gap:3px}.details{display:none}.label{display:none}.stage{min-height:327px}#mode button{padding-inline:8px}.muted{font-size:11px}#speed{padding:0 2px}}
+@media(max-width:620px) and (orientation:portrait){.stage:not(.single) .new{top:calc(50% + 8px);left:9px}.divide{top:50%;left:0;width:100%;height:0;border-top:1px solid #b1b7c5;border-left:0}}
+@media(max-width:365px){nav button{font-size:12px;padding:0 2px}#mode button,.row button{padding-inline:5px}.row{font-size:12px}.group.views button{padding:0 3px}.muted{font-size:10px}}
+@media(max-width:1260px){.top .express label,.top .express input,.top .express output{display:none}.row.top{display:flex}.top .express{flex:0}}
+@media(max-width:715px){.top #mode{order:3;width:100%}.top #mode button{flex:1}.top #focus{flex:1}.top #focus button{flex:1}}
+#loadNote{color:#962e27}#clip{max-width:245px}.live-options label{display:flex;align-items:center;gap:6px;margin-left:14px}.live-options input{width:90px}.live-options output{min-width:19px}.live-options button[aria-pressed=true]{background:#e4e7f5;color:#272f59;border-color:#8d94b4}
+@media(max-width:1150px){.live-options input{width:60px}.live-options label{margin-left:7px}.row button{padding-inline:7px}.row{gap:6px}}
+@media(max-width:950px){.live-options{width:100%}.live-options label{flex:1;justify-content:flex-end}.live-options input{width:120px}}
+@media(max-width:810px){.track{grid-template-columns:55px minmax(0,1fr) auto auto}.track #clip{max-width:none}.track input{grid-column:1/4}.track output{grid-column:4}.track #filePick{grid-row:1;grid-column:3}.track #speed{grid-row:1;grid-column:4}.live-options input{width:72px}#mode{order:2}.live-options{order:3}#focus{width:100%}#focus button{flex:1}main{min-height:735px}.live-options button{padding-inline:6px}.live-options label{gap:4px}.row.top{display:flex}#mode{width:100%}#mode button{flex:1}}
+#manual{display:flex;align-items:center;gap:14px;flex-wrap:wrap}#manual label{display:flex;align-items:center;gap:10px;flex:1}#manual input{flex:1;min-width:65px}
+@media(max-width:810px){#manual{gap:6px}#manual label:first-child{min-width:96%}#manual label{gap:4px;font-size:12px}#manual input{width:60px}#manual button{font-size:12px}}
+</style></head><body>
+<header>
+<h1><svg aria-hidden="true" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 3 3 8v14l10 5zm4 0 10 5v14l-10 5z" fill="#6465af" stroke="#6465af"/><path d="m3 8 10 6m4 0 10-6" stroke="#fbfaf8"/></svg>실시간 물리</h1>
+<nav aria-label="캐릭터" id="actors"><button data-v="J" aria-pressed="true">지피 · 자켓 ON</button><button data-v="N">지피 · 자켓 OFF</button><button data-v="G">젬</button><button data-v="C">클로드</button></nav>
+<label class="spacer"><span class="muted label">모델</span><select id="format" aria-label="모델 종류"><option value="full">고해상도 PBR</option><option value="game">게임용</option><option value="toon">카툰</option></select></label>
+</header>
+<main>
+<div class="row top">
+<div id="focus" class="group" aria-label="확대 부위"><button data-v="all">전신</button><button data-v="motion">동작</button><button data-v="torso">상체</button><button data-v="pleat">허리</button><button data-v="head">머리</button></div>
+<div class="group" id="mode"><button data-v="pair">나란히</button><button data-v="old">물리 OFF</button><button data-v="new">물리 ON</button><button data-v="diff" title="두 장면을 같은 위치에 겹쳐서 달라진 부분을 색으로 표시">차이 강조</button></div>
+<div class="express" hidden><label>표정<select id="face" aria-label="표정"></select></label><input type="range" min="0" max="100" step="1" value="0" id="weight" aria-label="표정 강도"><output id="intensity">0%</output><button id="clay" aria-pressed="false">클레이</button></div>
+<div class="group live-options"><button id="cloth" aria-pressed="true">플리츠</button><button id="hair" aria-pressed="true">헤어</button><button id="bust" aria-pressed="true">상체 탄성</button><label>바람<input aria-label="바람 세기" id="wind" type="range" value="0" min="-9" max="9" step="1"><output id="windOut">0</output></label></div>
+</div>
+<section class="stage" id="stage" aria-label="동기화된 비교 화면">
+<canvas id="canvas" aria-label="드래그 회전, 휠 또는 두 손가락으로 확대"></canvas>
+<div class="divide"></div><span class="plate" id="old">물리 OFF</span><span class="plate new" id="new">물리 ON</span><span class="plate" id="diff" hidden>차이 강조　<span style="color:#a12f24">물리 OFF</span>　<span style="color:#1c52a1">물리 ON</span></span>
+<div class="shade" role="status" id="shade"><p id="message">모델을 불러오는 중</p><progress id="bar"></progress><button id="retry" hidden>다시 불러오기</button></div>
+</section>
+<div class="row">
+<div id="views" class="group views"><button data-a="0,0">정면</button><button data-a="-40,6">왼쪽 사선</button><button data-a="40,6">오른쪽 사선</button><button data-a="-90,0">측면</button><button data-a="180,0">후면</button><button data-a="0,53">위</button><button data-a="0,-32">아래</button></div>
+<div class="actions"><span id="angle" class="muted"></span><button id="spin" aria-pressed="false">자동 회전</button><button id="reset">시점 초기화</button></div>
+</div>
+<div id="manual" hidden>
+<label>오른쪽 무릎<input id="knee" aria-label="무릎 올리기, 왼쪽으로 밀면 오른쪽 무릎" type="range" min="-88" max="88" step="1" value="0">왼쪽 무릎</label>
+<label>몸 돌리기<input id="turn" type="range" min="-72" max="72" step="1" value="0"></label>
+<button id="jump">점프</button><button id="manualReset">바로 서기</button>
+</div>
+<div class="track">
+<button id="play">재생</button><select id="clip" aria-label="동작"></select>
+<button id="filePick" title="같은 J_Bip 골격의 모션 GLB를 기기에서 열기">모션 열기</button><input id="file" type="file" accept=".glb" hidden>
+<input type="range" id="time" min="0" max="1" step="0.0001" value="0" aria-label="동작 재생 위치">
+<output id="clock">0.00 / 0.00</output>
+<select id="speed" aria-label="재생 속도"><option value=".25">0.25배</option><option selected value=".5">0.5배</option><option value="1">1배속</option><option value="1.5">1.5배</option></select>
+</div>
+<footer><span id="spec"></span><span id="loadNote" role="alert"></span><span class="muted help">드래그 회전　·　휠 확대　·　우클릭 이동　·　스페이스 재생　·　← → 1/60초</span></footer>
+</main>
+<script>/*SCRIPT*/</script>
+</body></html>

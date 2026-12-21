@@ -1,0 +1,82 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import { createRequire } from 'node:module'
+import { fileURLToPath } from 'node:url'
+import * as esbuild from 'esbuild'
+process.chdir(fileURLToPath(new URL('.', import.meta.url)))
+const THREE = path.resolve(path.dirname(createRequire(import.meta.url).resolve('three')), '..')
+const root = '../',
+  info = JSON.parse(fs.readFileSync(root + 'compare/manifest.json'))
+const folder =
+  process.argv.includes('--dest') && process.argv[process.argv.indexOf('--dest') + 1]
+    ? path.resolve(process.argv[process.argv.indexOf('--dest') + 1])
+    : 'offline'
+const offline = process.argv.includes('--offline')
+if (offline) fs.mkdirSync(folder + '/data', { recursive: true })
+const items = [
+  ...Object.values(info.files).map((m) => m.file),
+  'motions/dots-verified/chatjip-v2r-run.glb',
+  'motions/dots-verified/chatjip-v1-foldarms.glb',
+]
+const mapping = Object.fromEntries(items.map((v, i) => [v, 'm' + i]))
+if (offline)
+  for (const [file, k] of Object.entries(mapping)) {
+    const content = fs.readFileSync(root + file)
+    fs.writeFileSync(
+      folder + '/data/' + k + '.js',
+      'window.load' + k + '("' + content.toString('base64') + '");',
+    )
+  }
+const wasm = THREE + '/examples/jsm/libs/basis/basis_transcoder.'
+const js = fs.readFileSync(wasm + 'js').toString('base64'),
+  bin = fs.readFileSync(wasm + 'wasm').toString('base64')
+const licenses = [
+  '../compare/MIT.txt',
+  '../compare/KTX-LICENSES.txt',
+  THREE + '/examples/jsm/libs/basis/README.md',
+  '../compare/APACHE-2.0.txt',
+]
+  .map((f) => fs.readFileSync(f, 'utf8').trim())
+  .join('\n\n')
+const plugin = {
+  name: 'inline-basis',
+  setup(build) {
+    build.onLoad({ filter: /KTX2Loader\.js$/ }, async ({ path }) => {
+      let contents = fs
+        .readFileSync(path, 'utf8')
+        .replace(
+          /const WASM_BIN_URL = .+;/,
+          "const WASM_BIN_URL = 'data:application/wasm;base64," + bin + "';",
+        )
+        .replace(/const WASM_JS_URL = .+;/, "const WASM_JS_URL = 'data:text/javascript;base64," + js + "';")
+      return { contents, loader: 'js' }
+    })
+  },
+}
+{
+  const name = 'viewer'
+  const res = await esbuild.build({
+    absWorkingDir: process.cwd(),
+    entryPoints: [name + '.js'],
+    write: false,
+    plugins: [plugin],
+    minify: true,
+    bundle: true,
+    platform: 'browser',
+    format: 'iife',
+    target: 'es2022',
+    define: { OFFLINE: String(offline), DATAFILES: JSON.stringify(mapping) },
+  })
+  const output =
+    fs
+      .readFileSync(name + '.html', 'utf8')
+      .replace('/*SCRIPT*/', () => res.outputFiles[0].text.replaceAll('</script', '<\\/script')) +
+    '\n<!--\n' +
+    licenses.replaceAll('-->', '—>').replace(/[ \t]+$/gm, '') +
+    '\n-->\n'
+  fs.writeFileSync(
+    offline ? folder + '/physics.html' : 'index.html',
+    output.replaceAll('\t', '  ').replace(/[ \t]+$/gm, ''),
+  )
+}
+console.log(offline ? 'Offline viewer' : 'Web viewer', items.length, 'assets')

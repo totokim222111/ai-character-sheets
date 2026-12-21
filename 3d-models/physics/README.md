@@ -1,0 +1,80 @@
+# Three.js 캐릭터 실시간 물리
+
+[**실시간 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/physics/index.html)　·　[비교 영상](physics.mp4)　·　[게임 모듈](character-physics.mjs)　·　[검사 수치](checks.json)
+
+[지피 자켓 ON·OFF, 젬, 클로드의 최종 GLB 10개](../compare/README.md)에 공통으로 사용합니다. GLB에는 내장 모션의 키프레임이 들어 있습니다. 게임에서 외부 모션과 IK에 실시간으로 반응하려면 아래 모듈을 렌더 루프에 연결하세요.
+
+![젬이 같은 외부 조깅 동작을 재생하는 화면. 왼쪽은 물리 OFF, 오른쪽은 실시간 물리입니다.](example.jpg)
+
+## 바로 확인하기
+
+`index.html`을 내려받아 Chrome 또는 Edge로 열면 모델과 예제 모션을 GitHub에서 불러옵니다.
+
+1. **외부 · 조깅**과 **외부 · 전력 질주**에는 원래 치마, 머리카락, 상체 탄성 동작이 없습니다. 왼쪽은 신체 모션만 재생하고 오른쪽은 같은 자세에 물리를 적용합니다. 내장 모션을 고르면 왼쪽은 원래 키프레임을 재생합니다.
+2. **직접 조작**에서 좌우 무릎을 번갈아 올리고 몸을 돌리거나 점프하세요. 몸을 멈췄을 때 밑단과 머리 끝이 잦아드는 과정을 볼 수 있습니다. 플리츠 또는 자켓, 헤어, 상체 탄성은 따로 끌 수 있습니다.
+3. **모션 열기**로 같은 골격을 가진 GLB를 기기에서 열 수 있습니다. 파일은 업로드하지 않습니다. 모션에는 `J_Bip_C_Hips`와 다리 관절의 회전이 있어야 합니다. 다른 본 이름, 축, 계층을 사용하는 모션은 먼저 이 캐릭터의 골격에 맞추세요. 무기 동작이 없는 외부 모션에서는 뷰어가 지피의 창을 숨깁니다.
+
+## 게임에 연결하기
+
+Three.js 0.187.0에서 검사했습니다. 게임에는 [character-physics.mjs](character-physics.mjs)와 기존 GLB가 필요합니다. 새 시뮬레이션을 캐릭터 인스턴스마다 하나씩 만들고 **첫 모션을 재생하기 전 기본 자세**에서 초기화하세요. 로더 설정은 [뷰어 소스](viewer.js)를 참고하세요. 지피 게임용은 Meshopt와 KTX2 디코더가 필요합니다.
+
+```js
+import * as THREE from 'three'
+import { createCharacterPhysics } from './character-physics.mjs'
+
+export function createActor(gltf) {
+  const root = gltf.scene
+  const mixer = new THREE.AnimationMixer(root)
+  const physics = createCharacterPhysics(THREE, root)
+  const wind = new THREE.Vector3()
+
+  return {
+    root, mixer, physics, wind,
+    frame(dt, applyIK) {
+      physics.restore()
+      mixer.update(dt)
+      applyIK?.(root)
+      physics.update(dt, wind)
+    },
+    dispose() {
+      physics.dispose()
+      mixer.stopAllAction()
+      mixer.uncacheRoot(root)
+    }
+  }
+}
+```
+
+`dt`는 초 단위입니다. 매 프레임 `actor.frame(dt, applyIK)`를 호출한 다음 장면을 렌더링하세요. 월드 이동과 회전도 물리를 계산하기 전에 적용합니다. 상위 그룹을 포함해 양의 균일 배율을 사용하세요.
+
+- `restore()`는 직전 프레임에서 물리가 변경한 값만 되돌립니다. 믹서 평가와 IK 후 `update()`가 현재 자세를 읽고 담당 본과 주름 가중치를 교체합니다. 클립 혼합도 같은 순서입니다. 기존 `createClaudeRig` 등 같은 본을 쓰는 별도 스프링과 동시에 사용하지 마세요.
+- 캐릭터를 순간이동하거나 재생 위치를 바꿀 때는 `physics.reset()` 후 새 자세를 평가하세요. 큰 위치 변화와 0.125초를 넘는 프레임 간격은 자동으로 초기화합니다.
+- `physics.settings.hair`, `.skirt`, `.bust`, `.jacket`으로 기능을 전환합니다. 해당 기능을 끄면 그 부위에 믹서의 원래 값이 남습니다. `hairGain`, `bustGain`, `hemGain`은 관성 반응 배율이고 기본은 1입니다. `clearance`는 허벅지 충돌 반경에 더하는 미터 단위 값입니다. `actor.wind.set(4, 0, -1)`처럼 월드 방향과 세기를 줍니다.
+- 게임에서 자체적으로 무릎·팔꿈치 보조 본을 제어한다면 `physics.settings.jointFallback = false`로 자동 보완을 끌 수 있습니다.
+
+### 다른 동작 불러오기
+
+이미 캐릭터에 맞춰진 클립은 기존 믹서로 재생하면 됩니다. [body-motion.mjs](body-motion.mjs)는 같은 `J_Bip` 계열의 다른 캐릭터에서 골반 이동과 관절 회전을 가져오는 선택 기능입니다. 두 모델 모두 기본 자세에서 호출합니다. 예제는 저장소의 [지피 v2r 달리기](../motions/dots-verified/chatjip-v2r-run.glb)를 사용합니다.
+
+```js
+import { bodyMotion } from './body-motion.mjs'
+
+const actor = createActor(gltf)
+const source = await loader.loadAsync('chatjip-v2r-run.glb')
+const clip = bodyMotion(THREE, source.animations[0], source.scene, actor.root)
+actor.mixer.clipAction(clip).play()
+```
+
+## 물리 범위와 검증
+
+- 젬과 클로드는 허벅지 두 개의 방향과 굵기에 맞춰 둘레 24구간, 높이 4단의 치마 본을 이동하고 회전합니다. 인접 구간의 장력과 감쇠, 골반 가속도, 중력과 바람을 계산하고 네 영역의 플리츠 모프를 구동합니다.
+- 지피의 단발과 자켓, 젬의 양 갈래와 앞머리, 클로드의 긴 머리와 얼굴 옆 가닥에는 서로 다른 복원 속도를 사용합니다. 긴 가닥은 몸통과 팔을 근사한 충돌체를 사용합니다. 상체 탄성은 몸통의 여러 지점에서 가속도를 구해 의상과 연결된 보조 본에 전달합니다.
+- WebGL 뷰어에서 모델 10개의 내장 모션 160개와 외부 모션 3개씩을 각각 세 시점에서 확인했습니다. [검사 JSON](checks.json)의 `contacts`는 클로드·젬 게임용 내장 동작 전부와 외부 조깅·전력질주를 약 60Hz로 표본화한 결과입니다. 4,478개 시점에서 치마와 스타킹·속안감의 삼각형 교차선은 검출되지 않았습니다. 루프 끝 중복 프레임은 제외했습니다.
+- `bodyTests`는 30·60·120Hz 순서로 수집한 외부 조깅의 왼쪽 상체 보조 본 이동량 RMS(mm)입니다. `timing`은 로컬 Node.js에서 캐릭터 1명의 `update()` 호출을 잰 시간입니다. 믹서, GPU 렌더링과 실기기 성능은 포함하지 않습니다.
+- 본과 단순화한 충돌체를 사용하는 실시간 근사입니다. 천의 모든 삼각형 사이의 충돌, 머리카락끼리의 충돌, 주변 지형·가구·무기, 모든 체형과 임의의 고난도 자세까지 보장하지 않습니다. 원본의 일부 겉감·안감 및 소매·조끼 겹침도 남을 수 있습니다.
+
+## 다시 실행하기
+
+전체 모델 저장소를 받은 후 이 폴더에서 `npm install`, `npm test`, `npm run build`를 실행하면 수치 회귀 검사와 HTML 빌드가 가능합니다. 테스트는 텍스처를 생략한 실제 모델과 외부 모션으로 별도 본 입력, 30·60·120Hz, 감쇠, 순간이동, 원래 포즈 복구를 검사합니다. 브라우저와 삼각형 교차 수치는 별도 검수 기록입니다. `npm run offline`은 `offline/physics.html`과 함께 사용할 `offline/data/`를 생성합니다.
+
+[공용 모션 출처](../motions/dots-verified/README.md) · [Three.js와 meshoptimizer](../compare/MIT.txt) · [KTX](../compare/KTX-LICENSES.txt) · [Basis Universal](../compare/APACHE-2.0.txt)
