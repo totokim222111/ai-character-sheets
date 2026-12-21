@@ -1,0 +1,341 @@
+{
+  "comparedWith": "0f4ec1deecde9b8163f0d5c279c5f96de52676bf",
+  "scope": "Upper garment fit and secondary motion. All variants retain the supplied index buffers, skeleton, UVs, image bytes, material definitions, skin weights, clip names, channel times and all animation data outside the Bust joints.",
+  "method": {
+    "probe": "Left upper bust helper position, distance from rest in mm. Hold a 30 degree root pitch for 90 frames at 60 Hz. Restore upright and settle, lower the root 10 mm per frame for 20 frames and sample the next 60 frames at rest. Lag measured from the last moving frame. This is a controlled probe of a joint, not a measurement of surface displacement.",
+    "live": "60 Hz Three.js. Per variant 305 steps walking, sprinting, reversing and braking, 240 steps of standing and moving jumps, and 255 steps steering with two jumps. Live secondary motion uses body tracks only.",
+    "clips": "All 160 embedded clips sampled at 60 Hz including endpoints, with native secondary tracks and no live solver. Counts include asset variants.",
+    "geometry": "Skinned triangle intersections via BVH. Pair the main top against the listed surfaces in the front torso. Rest triangle centres in |X| < 169 mm and Y from 1170 to 1394 mm (Claude 1237 to 1459 mm). Z > 12 mm except Jipi where Z > -1 mm and |X| > 24 mm. Count a frame when any pair has nonzero total intersection length at 0.01 mm resolution. Skips edge touches, unrelated body parts and ink shells.",
+    "maskedGameClips": "Jipi game clips only. For segments longer than 0.001 mm, sample both atlas alpha channels at 32 midpoints along the segment, using decoded RGBA8 mip 0 and bilinear interpolation. Require alpha >= 128 on both surfaces for opaque length. Round pair totals to 0.001 mm. Transparent atlas geometry can still intersect. The check does not establish visibility with other mip levels, poses or renderers.",
+    "viewer": "Isolated Chromium file mode and local HTTP replay of current and archived GLBs. Loaded both sides, selected every shared clip and switched between difference and paired views."
+  },
+  "variants": {
+    "n": {
+      "file": "chatjip/game/chatjip-game-no-jacket-final.glb",
+      "before": "c3c264cf15445bf95f30af5748a43ee6f190cb5517d4d7ab97a2ca5d6339d0f0",
+      "after": "0ea387c9bdc16c12df9942ee46ad276f369be97d054f6fb3d67973364dbe2103",
+      "triangles": 31445,
+      "editedVertices": 2690,
+      "updatedTracks": 128,
+      "invertedTriangles": 0,
+      "animations": 32,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 18
+      },
+      "probe": {
+        "leanMm": 4.43,
+        "peakMm": 8.82,
+        "peakFrame": 5
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "Skin_Body__exposed_Body__jacket-Chatjip outfit"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 32,
+        "samples": 1375,
+        "geometryContactSamples": 429,
+        "bothOpaqueContactSamples": 0
+      }
+    },
+    "j": {
+      "file": "chatjip/game/chatjip-game-jacket-final.glb",
+      "before": "a34ea92ad1c6b1514fa9eaf4d7c2c8f7707c7be769c005ba4a0de6813ef77124",
+      "after": "707d88962bb7b42d9163e2c0606c9f11c0dc804b134c0744e0b39ca23a87be29",
+      "triangles": 25933,
+      "editedVertices": 1763,
+      "updatedTracks": 128,
+      "invertedTriangles": 0,
+      "animations": 32,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 16
+      },
+      "probe": {
+        "leanMm": 3.36,
+        "peakMm": 6.57,
+        "peakFrame": 4
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "outer",
+          "inner",
+          "shoulder",
+          "side"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 32,
+        "samples": 1375,
+        "geometryContactSamples": 688,
+        "bothOpaqueContactSamples": 0
+      }
+    },
+    "g": {
+      "file": "gemhwang/game/gemhwang-game-final.glb",
+      "before": "d3b09f8a5aa68ed73fece310c68be004d7c55da7e05ddb615d8978db091780d4",
+      "after": "de2ad01446632856847a11a15a925a2d9d5750f79537f59f860e5bb0de9b69b3",
+      "triangles": 93663,
+      "editedVertices": 6295,
+      "updatedTracks": 72,
+      "invertedTriangles": 0,
+      "animations": 12,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "probe": {
+        "leanMm": 3.82,
+        "peakMm": 7.65,
+        "peakFrame": 5
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "bow-bow PBR",
+          "suspenders-suspenders PBR"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 12,
+        "samples": 1174,
+        "geometryContactSamples": 0
+      }
+    },
+    "c": {
+      "file": "claude/game/claude-game-final.glb",
+      "before": "ba0a6dec839063b218da98bb27c03cb754566e507a0959bc594a10089ad1acbb",
+      "after": "2304d549908b50895e4bf2ce39ae74c7d861f63a03f6d7c46c544e5897d7f433",
+      "triangles": 132521,
+      "editedVertices": 6415,
+      "updatedTracks": 108,
+      "invertedTriangles": 0,
+      "animations": 18,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "probe": {
+        "leanMm": 3.03,
+        "peakMm": 5.96,
+        "peakFrame": 4
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "blouse-blouse PBR"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 18,
+        "samples": 3142,
+        "geometryContactSamples": 0
+      }
+    },
+    "N": {
+      "file": "chatjip/original/chatjip-no-jacket-final.glb",
+      "before": "fbc7e15d5514c7387e28ddf0c44b328d136f8a47f9cf3c57c96334f7c1e704c0",
+      "after": "b8b2884447d2285e2d0d880bb35568d9e6daeb337b3a99088c3b4dd5197fe464",
+      "triangles": 92785,
+      "editedVertices": 6797,
+      "updatedTracks": 18,
+      "invertedTriangles": 0,
+      "animations": 3,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "probe": {
+        "leanMm": 4.43,
+        "peakMm": 8.82,
+        "peakFrame": 5
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "Body__exposed-Body",
+          "Body__jacket-Body"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 3,
+        "samples": 289,
+        "geometryContactSamples": 0
+      }
+    },
+    "J": {
+      "file": "chatjip/original/chatjip-jacket-final.glb",
+      "before": "210fb9295f89c5a2b79ed59da3f64b2d1698d29834dd2d27f5eebb52221e9e2b",
+      "after": "5f1a5f79d7d2491d368584f21d200d6cad458c15cb56f56bf53df2b663d60d44",
+      "triangles": 111723,
+      "editedVertices": 12355,
+      "updatedTracks": 18,
+      "invertedTriangles": 0,
+      "animations": 3,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "probe": {
+        "leanMm": 3.36,
+        "peakMm": 6.57,
+        "peakFrame": 4
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "Body__exposed-Body",
+          "jacket-jacket PBR",
+          "jacket-Jacket lining"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 3,
+        "samples": 289,
+        "geometryContactSamples": 0
+      }
+    },
+    "G": {
+      "file": "gemhwang/original/gemhwang-pbr-final.glb",
+      "before": "571b95de3501453ff0d54adde6b79ba45ee2c318e52407de2692ddeba184aefa",
+      "after": "d07403a3d54d211010031e909f6d361bcf7155577c980c31846c3aa51068103c",
+      "triangles": 93663,
+      "editedVertices": 6295,
+      "updatedTracks": 72,
+      "invertedTriangles": 0,
+      "animations": 12,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "probe": {
+        "leanMm": 3.82,
+        "peakMm": 7.65,
+        "peakFrame": 5
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "bow-bow PBR",
+          "suspenders-suspenders PBR"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 12,
+        "samples": 1174,
+        "geometryContactSamples": 0
+      }
+    },
+    "T": {
+      "file": "gemhwang/original/gemhwang-toon-final.glb",
+      "before": "1f50cb2c25751e832dd4039d5257a273d149bfceda18a22b0d4a9b5d7cc50160",
+      "after": "38a3fd4bcb9397776b16307da1379f085e215fff9ac0a82ad83a4ea8dfe3a4f5",
+      "triangles": 184448,
+      "editedVertices": 12578,
+      "updatedTracks": 72,
+      "invertedTriangles": 0,
+      "animations": 12,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "probe": {
+        "leanMm": 3.82,
+        "peakMm": 7.65,
+        "peakFrame": 5
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "bow-bow PBR",
+          "suspenders-suspenders PBR"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 12,
+        "samples": 1174,
+        "geometryContactSamples": 0
+      }
+    },
+    "C": {
+      "file": "claude/original/claude-pbr-final.glb",
+      "before": "5148b909950673815f30fb45bf9042c9a480493fd2dab7df07e4d9c71f8ebb84",
+      "after": "eccca06b4e6c27f18e56d798f132a4be2a4e431f403437ed2b78679741fe1559",
+      "triangles": 285652,
+      "editedVertices": 9714,
+      "updatedTracks": 108,
+      "invertedTriangles": 0,
+      "animations": 18,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "probe": {
+        "leanMm": 3.03,
+        "peakMm": 5.96,
+        "peakFrame": 4
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "blouse-blouse PBR"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 18,
+        "samples": 3142,
+        "geometryContactSamples": 0
+      }
+    },
+    "U": {
+      "file": "claude/original/claude-toon-final.glb",
+      "before": "f2397b2c63759d4075169cee069644dacfd2212bbef1e7b51fc156a4c0b424ea",
+      "after": "0a843b3cc198af5ed8ff2f7ad60f9c344bad91750fba7e8fd6824699f76ff1f9",
+      "triangles": 525926,
+      "editedVertices": 16635,
+      "updatedTracks": 108,
+      "invertedTriangles": 0,
+      "animations": 18,
+      "gltfValidation": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "probe": {
+        "leanMm": 3.03,
+        "peakMm": 5.96,
+        "peakFrame": 4
+      },
+      "live": {
+        "frames": 800,
+        "pairedWith": [
+          "blouse-blouse PBR"
+        ],
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 18,
+        "samples": 3142,
+        "geometryContactSamples": 0
+      }
+    }
+  },
+  "summary": {
+    "variants": 10,
+    "liveSamples": 8000,
+    "embeddedClips": 160,
+    "embeddedSamples": 16276
+  }
+}

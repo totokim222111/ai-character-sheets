@@ -244,9 +244,14 @@ export function createCharacterPhysics(T, root, options = {}) {
     cloth = [],
     legs = [],
     arms = []
-  const freq = claude ? 4.25 : gem ? 3.94 : jacket ? 4.17 : 3.75
-  const damping = claude ? 0.68 : gem ? 0.62 : jacket ? 0.71 : 0.61
-  const amplitude = claude ? 0.012 : gem ? 0.014 : jacket ? 0.0125 : 0.015
+  // The mesh is already at equilibrium in the upright pose. Only the change
+  // in the direction of gravity acts here. Fabric support sets the return
+  // period and dissipation, independent of elapsed time or animation phase.
+  const load = V()
+  const freq = claude ? 3.78 : gem ? 3.42 : jacket ? 3.62 : 3.18
+  const damping = claude ? 0.69 : gem ? 0.62 : jacket ? 0.67 : 0.59
+  const amplitude = claude ? 0.0115 : gem ? 0.0135 : jacket ? 0.012 : 0.015
+  const compliance = claude ? 0.69 : gem ? 0.77 : jacket ? 0.73 : 0.80
   for (const [side, sign] of [
     ['L', 1],
     ['R', -1],
@@ -258,7 +263,7 @@ export function createCharacterPhysics(T, root, options = {}) {
       main,
       follow,
       sign,
-      s: sensor(C, V(sign * 0.066, -0.015, 0.115)),
+      s: sensor(C, V(sign * 0.061, gem ? -0.034 : -0.012, gem ? 0.119 : 0.098)),
       x: restScalar(),
       y: restScalar(),
       z: restScalar(),
@@ -294,13 +299,17 @@ export function createCharacterPhysics(T, root, options = {}) {
       const a = b.s.local,
         c = sternum.local
       if (snap) for (const s of [b.x, b.y, b.z, b.bend, b.tip]) s.x = s.v = 0
-      const ay = 0.72 * c.y + 0.28 * a.y,
-        az = 0.72 * c.z + 0.28 * a.z
-      spring(b.x, 0, -0.46 * a.x, freq + 0.8, 0.74, dt)
-      spring(b.y, 0, -ay - 0.13 * az, freq, damping, dt)
-      spring(b.z, 0, -0.48 * az - 0.23 * ay, freq + 0.55, damping + 0.03, dt)
-      spring(b.bend, b.y.x * 5, 0, 7.6, 0.84, dt)
-      spring(b.tip, b.y.x, 0, 6.4, 0.78, dt)
+      // Blend the sternum and local sensor to retain the differential
+      // acceleration during turns. No artificial offset between the sides.
+      const ay = 0.54 * c.y + 0.46 * a.y - load.y
+      const az = 0.54 * c.z + 0.46 * a.z - load.z
+      spring(b.x, 0, 0.39 * (load.x - a.x), freq + 0.93, 0.79, dt)
+      spring(b.y, 0, -compliance * (ay + 0.11 * az), freq, damping, dt)
+      // Allow the lower edge to swing a little forward as weight transfers
+      // down, with a shorter, more strongly damped response through depth.
+      spring(b.z, 0, -0.42 * az + 0.14 * ay, freq + 0.85, 0.77, dt)
+      spring(b.tip, b.y.x, 0, freq * 1.88, 0.77, dt)
+      spring(b.bend, b.tip.x * 4.4, 0, 8.6, 0.86, dt)
     }
   }
   const euler = new T.Euler()
@@ -309,16 +318,16 @@ export function createCharacterPhysics(T, root, options = {}) {
     for (const b of torso) {
       const a = b.main,
         x = limit(b.x.x * gain, 0.0052),
-        y = limit(b.y.x * gain, amplitude),
-        z = limit(b.z.x * gain, 0.006)
+        y = limit(b.y.x * gain, b.y.x < 0 ? amplitude : 0.87 * amplitude),
+        z = limit(b.z.x * gain, 0.0058)
       // Chest-space displacement and orientation of the clothed support layer.
       a.b.position.copy(a.p).add(temp.set(x, y, z).applyQuaternion(C.bindInv))
-      euler.set(-limit(b.bend.x * gain, 0.074), x * 3, b.sign * y * 0.92)
+      euler.set(-limit(b.bend.x * gain, 0.065), x * 2.7, b.sign * y * 0.77)
       rot.setFromEuler(euler)
       a.b.quaternion.copy(C.bindInv).multiply(rot).multiply(a.bind)
       a.b.updateWorldMatrix(false, false)
       if (b.follow) {
-        const dy = limit((b.tip.x - b.y.x) * gain * 0.29, 0.0035)
+        const dy = limit((b.tip.x - b.y.x) * gain * 0.37, 0.0038)
         temp.set(0, dy, 0).applyQuaternion(C.q).applyQuaternion(readQ(a.b, inv).invert())
         b.follow.b.position.copy(b.follow.p).add(temp)
       }
@@ -773,6 +782,9 @@ export function createCharacterPhysics(T, root, options = {}) {
     }
     airH.copy(wind).applyQuaternion(H.inverse).multiplyScalar(settings.air)
     gravity.set(0, -9.81, 0).applyQuaternion(H.inverse)
+    load.set(0, -9.81, 0).applyQuaternion(C.inverse)
+    load.y += 9.81
+    load.clampLength(0, 9.81)
     if (settings.skirt && panels.length) support()
     const steps = Math.max(1, Math.ceil(elapsed * 120 - 1e-6)),
       h = elapsed / steps

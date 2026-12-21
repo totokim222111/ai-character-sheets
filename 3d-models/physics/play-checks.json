@@ -3,11 +3,11 @@
   "simulationHz": 60,
   "radiusM": 34,
   "hashes": {
-    "play.html": "30cb8747d218f2d20e2829db3696d6595b71ba9a6d769dcd5c8eea2cc25c298d",
+    "play.html": "c6af9c0da8213e1bedc171ab2ff1abcc8e95411627ceda566e4127e41bb29cf8",
     "play.js": "266abf6b53dc74806df7c3542946255b037b934b437c2b46ac2b75a57bc7d292",
     "locomotion.mjs": "657b2875ac676a6abe9a10de47e8ed2928acdf28f4acc1f08208dbb86e008f3b",
     "terrace.mjs": "f83b0ed3b3b599dee091c3112ea750ef24df0ef5641f9257082747e98656b184",
-    "character-physics.mjs": "c880178c8677303b0286e13582c4c40959e02c296604c0eee43f7ce20881fa73"
+    "character-physics.mjs": "bf3265cdc9404abd71dbea64ad4c40134863e26efb5218eb446f10aa08fa5db8"
   },
   "browser": {
     "mode": "Isolated headless Chromium, WebGL 2. Browser keyboard events and timed controller steps.",
@@ -21,7 +21,7 @@
   "models": {
     "j": {
       "file": "chatjip/game/chatjip-game-jacket-final.glb",
-      "sha256": "a34ea92ad1c6b1514fa9eaf4d7c2c8f7707c7be769c005ba4a0de6813ef77124",
+      "sha256": "707d88962bb7b42d9163e2c0606c9f11c0dc804b134c0744e0b39ca23a87be29",
       "liveRigCounts": {
         "hair": 3,
         "skirt": 0,
@@ -31,11 +31,11 @@
       "walkMps": 1.23,
       "runMps": 4.65,
       "jumpSampleM": 0.6555,
-      "leftBustOffsetMmAtPausedJump": 9.3342
+      "leftBustOffsetMmAtPausedJump": 8.8346
     },
     "n": {
       "file": "chatjip/game/chatjip-game-no-jacket-final.glb",
-      "sha256": "c3c264cf15445bf95f30af5748a43ee6f190cb5517d4d7ab97a2ca5d6339d0f0",
+      "sha256": "0ea387c9bdc16c12df9942ee46ad276f369be97d054f6fb3d67973364dbe2103",
       "liveRigCounts": {
         "hair": 3,
         "skirt": 0,
@@ -45,11 +45,11 @@
       "walkMps": 1.23,
       "runMps": 4.65,
       "jumpSampleM": 0.6555,
-      "leftBustOffsetMmAtPausedJump": 11.1826
+      "leftBustOffsetMmAtPausedJump": 11.5806
     },
     "g": {
       "file": "gemhwang/game/gemhwang-game-final.glb",
-      "sha256": "d3b09f8a5aa68ed73fece310c68be004d7c55da7e05ddb615d8978db091780d4",
+      "sha256": "de2ad01446632856847a11a15a925a2d9d5750f79537f59f860e5bb0de9b69b3",
       "liveRigCounts": {
         "hair": 7,
         "skirt": 96,
@@ -59,7 +59,7 @@
       "walkMps": 1.23,
       "runMps": 4.65,
       "jumpSampleM": 0.6555,
-      "leftBustOffsetMmAtPausedJump": 10.3369,
+      "leftBustOffsetMmAtPausedJump": 10.5797,
       "contacts": {
         "move": {
           "samples": 305,
@@ -92,7 +92,7 @@
     },
     "c": {
       "file": "claude/game/claude-game-final.glb",
-      "sha256": "ba0a6dec839063b218da98bb27c03cb754566e507a0959bc594a10089ad1acbb",
+      "sha256": "2304d549908b50895e4bf2ce39ae74c7d861f63a03f6d7c46c544e5897d7f433",
       "liveRigCounts": {
         "hair": 9,
         "skirt": 96,
@@ -102,7 +102,7 @@
       "walkMps": 1.23,
       "runMps": 4.65,
       "jumpSampleM": 0.6555,
-      "leftBustOffsetMmAtPausedJump": 9.5175,
+      "leftBustOffsetMmAtPausedJump": 8.412,
       "contacts": {
         "move": {
           "samples": 305,

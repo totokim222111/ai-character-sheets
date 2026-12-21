@@ -1,5 +1,13 @@
 # 지피 · 젬 · 클로드 최종본
 
+[**상체 수정 전후 비교 HTML 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/balance.html)　·　[게임에서 본 전후 차이 · 0.5배속](balance.mp4)　·　[사선과 측면](balance.jpg)　·　[검사 기록](balance-checks.json)
+
+지피 자켓 OFF·ON, 젬, 클로드의 [직전 버전](https://github.com/totokim222111/ai-character-sheets/commit/0f4ec1deecde9b8163f0d5c279c5f96de52676bf)과 현재 파일을 나란히 봅니다. HTML을 저장하고 브라우저에서 열면 지피 자켓 OFF의 상체가 먼저 나옵니다. **측면**으로 돌려 윗선과 밑선을 비교한 뒤 **차이 강조**로 바뀐 곳을 확인할 수 있습니다.
+
+이 화면은 두 GLB에 저장된 동작을 같은 시각에 재생합니다. 영상은 같은 입력으로 각 버전의 Three.js 실시간 물리를 구동한 결과입니다. 직접 이동하려면 [모션 플레이](../physics/README.md#직접-움직이기)를 여세요.
+
+오프라인판을 만들려면 직전 버전의 최종 GLB 10개를 파일명 그대로 한 폴더에 모으세요. 의존성을 설치한 뒤 이 폴더의 `src`에서 `node build.mjs --offline --balance-from ./previous --dest ./offline-balance`를 실행합니다. `previous`는 이전 파일을 모은 폴더이며 결과물은 `balance.html`과 `data/`입니다. 다른 비교판과는 별도 폴더에 보관하세요.
+
 [**Three.js 실시간 물리와 게임 연결 예제**](../physics/README.md)　·　[외부 모션 비교 영상](../physics/physics.mp4)
 
 [**동작 비교 HTML 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/motion.html)　·　[달리기 비교 영상](motion.mp4)　·　[동작 검사 수치](motion-checks.json)

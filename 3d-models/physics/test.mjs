@@ -138,6 +138,48 @@ for (const [id, meta] of Object.entries(manifest.files)) {
   assert(bust.position.equals(bakedP) && bust.quaternion.equals(bakedQ))
   for (const [o, values] of saved) assert.deepEqual(o.morphTargetInfluences, values)
   action.stop()
+  // Quasi-static forward lean: a tilted but motionless torso must experience
+  // a load in its own frame. In an upright stance the mesh already carries it.
+  const probe = createCharacterPhysics(T, root, { hair: false, jacket: false, skirt: false })
+  const reference = bust.position.clone()
+  const offset = () => bust.position.distanceTo(reference)
+  const settle = () => {
+    for (let i = 0; i < 90; i++) {
+      probe.restore()
+      probe.update(1 / 60)
+    }
+  }
+  const bindQ = root.quaternion.clone()
+  root.rotateX(Math.PI / 6)
+  settle()
+  const tilted = offset()
+  assert(tilted > 0.0008 && tilted < 0.007, 'missing or unbounded gravity response')
+  probe.restore()
+  root.quaternion.copy(bindQ)
+  settle()
+  assert(offset() < 0.0001, 'gravity was applied twice at rest')
+  // Lower the root at constant velocity, stop it and check for a delayed
+  // peak followed by recovery with no additional animation.
+  const startY = root.position.y
+  for (let i = 1; i <= 20; i++) {
+    probe.restore()
+    root.position.y = startY - 0.01 * i
+    probe.update(1 / 60)
+  }
+  const impact = []
+  for (let i = 0; i < 60; i++) {
+    probe.restore()
+    probe.update(1 / 60)
+    impact.push(offset())
+  }
+  const peak = Math.max(...impact)
+  const lag = impact.indexOf(peak) + 1
+  assert(peak > 0.002 && peak < 0.019 && lag > 1 && lag < 13, 'braking response')
+  assert(impact.at(-1) < 0.0001, 'persistent oscillation')
+  probe.dispose()
+  root.position.y = startY
+  console.log(id, 'lean / stop mm / lag frames', (tilted * 1000).toFixed(2), (peak * 1000).toFixed(2), lag)
+
   console.log(id, sim.kind, '30/60/120 Hz · RMS mm', response.map((q) => q.toFixed(2)).join(' / '))
 }
 
