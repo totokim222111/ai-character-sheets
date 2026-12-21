@@ -1,0 +1,137 @@
+{
+  "comparedWith": "9cc7799752c63444a8ac029b1b072d2aa5d5221a",
+  "scope": "Front and sides of black halter, shoulder skin and, where present, jacket shell and lining. Metre units. Unchanged face, UVs, image bytes, triangles, animation tracks and joint hierarchy.",
+  "method": {
+    "live": "60 Hz Three.js. Per variant 305 steps walking, sprinting, reversing and braking, 240 steps of standing and moving jumps, and 255 steps of steering with two jumps. Same pose matrices before and after. Upper garment contacts only.",
+    "clips": "All embedded clips sampled at 60 Hz, including endpoints. No additional live solver.",
+    "geometry": "Blender BVH and triangle intersections after skinning. Rest triangle centre in 1.17 < Y < 1.394, 0.024 < abs(X) < 0.169, Z > -0.001. Live and PBR tests sum unmasked line lengths to 0.01 mm per frame per pair. Counts are frames with positive total length for any tested pair.",
+    "maskedGameClips": "Game atlas UVs, mip 0, bilinear decoded RGBA8 alpha at 32 midpoints per intersection segment over 0.001 mm. Count a sample when both sides meet alpha cutoff 0.5. Masked contacts use 0.001 mm precision per pair. Transparent triangles are still present in geometry. This test does not measure depth, visibility after occlusion, alternative mip levels, other poses or arbitrary user motions.",
+    "profile": "Game jacket OFF, rest shape at 45 degrees. At each 2 mm height from 1240 to 1338 mm take max of (Z +/- X)/sqrt(2) over the halter section at Z > 25 mm. Largest inward difference from a chord between any two measured levels up to 70 mm apart. This is a projected shape measurement, not a physical penetration depth."
+  },
+  "gameNoJacketProfileMm": {
+    "before": [
+      4.5,
+      4.62
+    ],
+    "after": [
+      0.62,
+      0.47
+    ]
+  },
+  "variants": {
+    "n": {
+      "file": "chatjip/game/chatjip-game-no-jacket-final.glb",
+      "before": "abb8f854d10be5ec566348a91f8ef6b0b1646911b176c954d8095fed652c7450",
+      "after": "c3c264cf15445bf95f30af5748a43ee6f190cb5517d4d7ab97a2ca5d6339d0f0",
+      "triangles": 31445,
+      "invertedFaces": 0,
+      "gltfValidationBefore": {
+        "errors": 0,
+        "warnings": 18
+      },
+      "gltfValidationAfter": {
+        "errors": 0,
+        "warnings": 18
+      },
+      "liveBefore": {
+        "frames": 800,
+        "contactFrames": 0
+      },
+      "liveAfter": {
+        "frames": 800,
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 32,
+        "samples": 1375,
+        "geometryContactSamples": 437,
+        "bothOpaqueContactSamples": 0
+      }
+    },
+    "N": {
+      "file": "chatjip/original/chatjip-no-jacket-final.glb",
+      "before": "8c0f0fa963b92233fdb268a8e937509530de48f69931d8a42c42f3411937a946",
+      "after": "fbc7e15d5514c7387e28ddf0c44b328d136f8a47f9cf3c57c96334f7c1e704c0",
+      "triangles": 92785,
+      "invertedFaces": 0,
+      "gltfValidationBefore": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "gltfValidationAfter": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "liveBefore": {
+        "frames": 800,
+        "contactFrames": 15
+      },
+      "liveAfter": {
+        "frames": 800,
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 3,
+        "samples": 289,
+        "geometryContactSamples": 0
+      }
+    },
+    "j": {
+      "file": "chatjip/game/chatjip-game-jacket-final.glb",
+      "before": "72ba58670ba3117b507edef899f366ccc779b30977cee5c7461be4d7445dcc49",
+      "after": "a34ea92ad1c6b1514fa9eaf4d7c2c8f7707c7be769c005ba4a0de6813ef77124",
+      "triangles": 25933,
+      "invertedFaces": 0,
+      "gltfValidationBefore": {
+        "errors": 0,
+        "warnings": 16
+      },
+      "gltfValidationAfter": {
+        "errors": 0,
+        "warnings": 16
+      },
+      "liveBefore": {
+        "frames": 800,
+        "contactFrames": 800
+      },
+      "liveAfter": {
+        "frames": 800,
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 32,
+        "samples": 1375,
+        "geometryContactSamples": 759,
+        "bothOpaqueContactSamples": 0
+      }
+    },
+    "J": {
+      "file": "chatjip/original/chatjip-jacket-final.glb",
+      "before": "ef614844e93423f6e8b92da83336dcaeb1611464ad719371d345a66f2f79a82e",
+      "after": "210fb9295f89c5a2b79ed59da3f64b2d1698d29834dd2d27f5eebb52221e9e2b",
+      "triangles": 111723,
+      "invertedFaces": 0,
+      "gltfValidationBefore": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "gltfValidationAfter": {
+        "errors": 0,
+        "warnings": 0
+      },
+      "liveBefore": {
+        "frames": 800,
+        "contactFrames": 18
+      },
+      "liveAfter": {
+        "frames": 800,
+        "contactFrames": 0
+      },
+      "embedded": {
+        "clips": 3,
+        "samples": 289,
+        "geometryContactSamples": 0
+      }
+    }
+  }
+}

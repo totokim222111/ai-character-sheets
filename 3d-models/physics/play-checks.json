@@ -3,7 +3,7 @@
   "simulationHz": 60,
   "radiusM": 34,
   "hashes": {
-    "play.html": "be446cb6df7dc60a9eb3ab02ae88079291014b3488157179df3a320808b5f767",
+    "play.html": "30cb8747d218f2d20e2829db3696d6595b71ba9a6d769dcd5c8eea2cc25c298d",
     "play.js": "266abf6b53dc74806df7c3542946255b037b934b437c2b46ac2b75a57bc7d292",
     "locomotion.mjs": "657b2875ac676a6abe9a10de47e8ed2928acdf28f4acc1f08208dbb86e008f3b",
     "terrace.mjs": "f83b0ed3b3b599dee091c3112ea750ef24df0ef5641f9257082747e98656b184",
@@ -21,7 +21,7 @@
   "models": {
     "j": {
       "file": "chatjip/game/chatjip-game-jacket-final.glb",
-      "sha256": "72ba58670ba3117b507edef899f366ccc779b30977cee5c7461be4d7445dcc49",
+      "sha256": "a34ea92ad1c6b1514fa9eaf4d7c2c8f7707c7be769c005ba4a0de6813ef77124",
       "liveRigCounts": {
         "hair": 3,
         "skirt": 0,
@@ -35,7 +35,7 @@
     },
     "n": {
       "file": "chatjip/game/chatjip-game-no-jacket-final.glb",
-      "sha256": "abb8f854d10be5ec566348a91f8ef6b0b1646911b176c954d8095fed652c7450",
+      "sha256": "c3c264cf15445bf95f30af5748a43ee6f190cb5517d4d7ab97a2ca5d6339d0f0",
       "liveRigCounts": {
         "hair": 3,
         "skirt": 0,

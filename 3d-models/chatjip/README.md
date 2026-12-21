@@ -7,6 +7,19 @@
 | 자켓 ON | [PBR](original/chatjip-jacket-final.glb) | [게임용](game/chatjip-game-jacket-final.glb) |
 | 자켓 OFF | [PBR](original/chatjip-no-jacket-final.glb) | [게임용](game/chatjip-game-no-jacket-final.glb) |
 
+## 지피 상의 수정 전후
+
+[**지피 비교 HTML 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/fit.html)　·　[WASD 플레이](../physics/README.md)　·　[검사 범위와 결과](fit-checks.json)
+
+![같은 자세와 조명에서 본 게임용 자켓 OFF. 왼쪽은 수정 전, 오른쪽은 수정 후](fit.jpg)
+
+상의 양옆이 겨드랑이 아래에서 꺾이던 부분을 펴고, 팔을 들어 올릴 때 원단과 안쪽 면이 함께 따라가도록 조정했습니다. 얼굴과 의상 무늬, 본 계층, 애니메이션 트랙은 유지했습니다.
+
+비교 파일을 저장해 Chrome이나 Edge에서 열면 왼쪽에 [직전 플레이 버전](https://github.com/totokim222111/ai-character-sheets/tree/9cc7799752c63444a8ac029b1b072d2aa5d5221a/3d-models/chatjip), 오른쪽에 현재 모델이 표시됩니다. 웹 버전은 GitHub에서 모델을 받아 옵니다. 자켓 OFF의 맨손 대기 자세로 시작합니다. 드래그로 회전하고 휠로 확대하세요. **클레이**를 누르면 재질을 걷어 내고 곡면을 볼 수 있습니다. 실시간 물리와 점프는 WASD 플레이에서 확인하세요.
+
+- 자켓 ON과 OFF의 고해상도 원본 및 게임용을 각각 800프레임씩 검사했습니다. 걷기, 달리기, 급정지, 방향 전환, 점프와 착지 중 검사한 상의와 주변 면 사이에서 교차가 검출되지 않았습니다.
+- 내장 동작은 60Hz로 검사했습니다. 게임용에는 투명하게 잘라 낸 천의 삼각형이 다른 면에 닿는 구간이 있습니다. 두 표면에 모두 불투명도가 0.5 이상인 교차 지점은 표본에서 검출되지 않았습니다. 외부 동작을 추가하거나 알파 처리 방식을 바꾸면 해당 조건에서 다시 확인하세요.
+
 [이전 최종본과 나란히 보기 · 검수 결과](../compare/README.md)
 
 v1의 인상을 유지하면서 눈매, 앞머리, 팔꿈치, 옷의 경계와 움직임을 다듬었습니다. 게임용은 13개 공격과 5개 추가 동작에서 창의 궤적을 조정했습니다. 창을 별도의 공격 판정에 연결할 때 [동작별 변경값](../compare/checks.json)을 확인하세요. 아래에는 이전 파일의 사양과 제작 기록이 이어집니다.

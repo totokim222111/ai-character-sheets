@@ -4,9 +4,13 @@
 
 [**동작 비교 HTML 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/motion.html)　·　[달리기 비교 영상](motion.mp4)　·　[동작 검사 수치](motion-checks.json)
 
+[**지피 상의 수정 전후 비교 HTML**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/fit.html)　·　[같은 각도에서 본 차이와 검수 결과](../chatjip/README.md#지피-상의-수정-전후)
+
+지피 전용 비교 화면은 기존 플레이 버전 `9cc7799`와 현재 버전을 불러옵니다. 게임용에는 맨손 대기·걷기·달리기를 같은 조건으로 재생하는 항목 세 개를 더했습니다. 기존 32개 동작도 선택할 수 있습니다.
+
 ## 플리츠와 상체 움직임
 
-동작 비교 화면의 왼쪽은 [직전본 6c1dfa2](https://github.com/totokim222111/ai-character-sheets/tree/6c1dfa28e2a16fabac75a98dee96f16e6e98c632/3d-models)이고 오른쪽은 이번 수정본입니다. HTML을 저장해 열면 두 모델을 GitHub에서 내려받습니다. 로컬 웹 서버로 열 경우에도 왼쪽 파일은 고정된 커밋에서 읽습니다. 아래 마감 비교 화면은 최초 수정 전 버전과 이번 수정본을 보여 줍니다.
+세 캐릭터 동작 비교 화면의 왼쪽은 [직전본 6c1dfa2](https://github.com/totokim222111/ai-character-sheets/tree/6c1dfa28e2a16fabac75a98dee96f16e6e98c632/3d-models)이고 오른쪽은 이번 수정본입니다. HTML을 저장해 열면 두 모델을 GitHub에서 내려받습니다. 로컬 웹 서버로 열 경우에도 왼쪽 파일은 고정된 커밋에서 읽습니다. 아래 마감 비교 화면은 최초 수정 전 버전과 이번 수정본을 보여 줍니다.
 
 ![젬의 무릎이 올라갈 때 양옆으로 떨어지는 플리츠](pleats.jpg)
 
@@ -109,3 +113,11 @@
 [뷰어 소스](src/)에서 `npm install` 후 `npm run build`로 HTML을 다시 만들 수 있습니다. 전체 GLB가 있는 저장소에서 `npm run offline`을 실행하면 `src/offline`에 HTML과 `data` 폴더가 생깁니다. 두 항목을 함께 옮기면 인터넷 없이 열립니다.
 
 모델은 저장소의 [Unlicense](https://unlicense.org)를 따릅니다. [공용 모션 출처](../motions/dots-verified/Quaternius-CC0.txt)와 [클로드 모션 출처](../claude/README.md#sources)를 유지했습니다. 뷰어의 [Three.js와 meshoptimizer](MIT.txt), [ktx-parse와 zstddec](KTX-LICENSES.txt), [Basis Universal](APACHE-2.0.txt)에는 각각의 라이선스가 적용됩니다.
+
+### 지피 전용 오프라인 비교 파일
+
+커밋 `9cc7799`의 `chatjip/original`과 `chatjip/game`에서 파일명이 `-final.glb`로 끝나는 지피 모델 네 개를 한 폴더에 모으세요. 빌드 의존성을 설치한 뒤 `3d-models/compare/src`에서 다음 명령을 실행합니다. `compare.html`과 `data` 폴더를 함께 보관하세요.
+
+```sh
+node build.mjs --offline --fit-from ./previous --dest ./offline-fit
+```
