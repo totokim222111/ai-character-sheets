@@ -1,5 +1,18 @@
 # 지피짱 3D 모델
 
+## 현재 권장 파일
+
+| 착장 | 고해상도 원본 · 3동작 | 모바일 게임용 · 32동작 |
+|---|---|---|
+| 자켓 ON | [PBR](original/chatjip-jacket-final.glb) | [게임용](game/chatjip-game-jacket-final.glb) |
+| 자켓 OFF | [PBR](original/chatjip-no-jacket-final.glb) | [게임용](game/chatjip-game-no-jacket-final.glb) |
+
+[이전 최종본과 나란히 보기 · 검수 결과](../compare/README.md)
+
+v1의 인상을 유지하면서 눈매, 앞머리, 팔꿈치, 옷의 경계와 움직임을 다듬었습니다. 게임용은 13개 공격과 5개 추가 동작에서 창의 궤적을 조정했습니다. 창을 별도의 공격 판정에 연결할 때 [동작별 변경값](../compare/checks.json)을 확인하세요. 아래에는 이전 파일의 사양과 제작 기록이 이어집니다.
+
+## 이전 버전
+
 지피짱의 v1 디자인을 3D로 만든 모델입니다. 자켓을 입은 버전과 벗은 버전이 있고, 각각 **원본**(고품질)과 **게임용**(휴대폰 웹게임에 맞게 줄인 것)이 있습니다. 게임용은 웹 액션 게임 [gp-sample-game](https://github.com/totokim222111/gp-sample-game)([플레이](https://testlancegame.pages.dev))에서 사용하는 경량 규격입니다. 이 브랜치의 수정본은 웹게임 배포본을 변경하지 않습니다.
 
 아래는 [v2 디자인 시트](../../characters/chatjip/sheet-illustration.png)의 외형을 적용한 일러스트입니다. 실제 3D 렌더는 [v1 미리보기](https://github.com/totokim222111/ai-character-sheets/tree/24f4b556e2d60c6a94a64052304325ca33bc5231/3d-models/chatjip/previews)에서 볼 수 있습니다.
@@ -8,11 +21,11 @@
 |---|---|
 | ![원본 앞·옆·뒤](previews/original-turnaround.png) | ![게임용 앞·옆·뒤](previews/game-turnaround.png) |
 
-## 버전: v1이 최종 권장
+## 디자인 비교
 
 | 버전 | 폴더 | 상태 |
 |---|---|---|
-| **v1** | [`original/`](original), [`game/`](game) | **최종 권장.** 가져다 쓸 때는 이 버전을 씁니다 |
+| **v1** | [`original/`](original), [`game/`](game) | 최종본에 사용한 디자인 |
 | v2 | [`v2/`](v2) | 실험판(권장하지 않음). v2 디자인 시트로 처음부터 다시 만든 모델 |
 | v2r | [`v2r/`](v2r) | 실험판(권장하지 않음). v2의 몸·얼굴에 머리카락과 의상만 다시 생성한 모델 |
 
@@ -31,7 +44,7 @@
 |---|---|
 | ![v2](previews/v2-turnaround.jpg) | ![v2r](previews/v2r-turnaround.jpg) |
 
-## 파일
+## 이전 파일
 
 | 파일 | 옷 | 삼각형 | 크기 | 내용 |
 |---|---|---:|---:|---|
@@ -71,6 +84,6 @@ AI 도구들과 함께 만들었습니다. 캐릭터는 성인으로 설정했�
 
 A 3D model based on the v1 Chatjip design, with and without the jacket, as a high-quality **original** and a mobile-optimised **game** build (the asset format used by [gp-sample-game](https://github.com/totokim222111/gp-sample-game); the deployed build is unchanged). The turnaround illustrations use the v2 character design. Original files open directly in glTF tools; game files use meshopt + KTX2 compression and include 32 animations, a spear and a flask. Body pieces hidden under worn clothing are not included in any file.
 
-**Versions.** v1 (`original/`, `game/`) is the final recommended version. `v2/` and `v2r/` are experimental builds kept for comparison and are not recommended. v2 was rebuilt from the v2 design sheet: the drawing is prettier, but in 3D the eyes came out too large, the shoulders too wide and the outfit less detailed. v2r keeps v2's body and face and regenerates only the hair and the outfit. Both follow the same rule as v1: body pieces hidden under worn clothing are not included (the sheer mesh and stockings are alpha-blended, so the body under them is).
+**Versions.** Use the [final builds](../compare/README.md) based on v1. The older files are retained for comparison. `v2/` and `v2r/` are experimental builds kept for comparison and are not recommended. v2 was rebuilt from the v2 design sheet: the drawing is prettier, but in 3D the eyes came out too large, the shoulders too wide and the outfit less detailed. v2r keeps v2's body and face and regenerates only the hair and the outfit. Both follow the same rule as v1: body pieces hidden under worn clothing are not included (the sheer mesh and stockings are alpha-blended, so the body under them is).
 
 Released under the [Unlicense](https://unlicense.org). The original character author is unknown; we will follow any request from the original author. Unofficial fan character, not affiliated with or endorsed by any company; logos and trademarks belong to their owners. Base motions: Quaternius Universal Animation Library (CC0). Parts were generated with Tripo Studio (paid plan) and TRELLIS.2, then assembled, sculpted and rigged in Blender with AI assistance.

@@ -1,0 +1,31 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import { createRequire } from 'node:module'
+import { fileURLToPath } from 'node:url'
+import * as esbuild from 'esbuild'
+process.chdir(fileURLToPath(new URL('.',import.meta.url)))
+const THREE=path.resolve(path.dirname(createRequire(import.meta.url).resolve('three')),'..')
+const root='../../', info=JSON.parse(fs.readFileSync(root+'compare/manifest.json'))
+const folder=process.argv.includes('--dest') && process.argv[process.argv.indexOf('--dest')+1]
+ ? path.resolve(process.argv[process.argv.indexOf('--dest')+1]) : 'offline'
+const offline=process.argv.includes('--offline')
+if(offline)fs.mkdirSync(folder+'/data',{recursive:true})
+const items=[...new Set([...Object.values(info.files).flatMap(m=>[m.baseline,m.file]),...['chatjip-v1-locomotion','gemhwang-v4-stand','gemhwang-v4-gait','gemhwang-v4-gestures'].map(n=>'motions/dots-verified/'+n+'.glb')])]
+const mapping=Object.fromEntries(items.map((v,i)=>[v,'m'+i]))
+if(offline)for(const [file,k] of Object.entries(mapping)){
+ const content=fs.readFileSync(root+file)
+ fs.writeFileSync(folder+'/data/'+k+'.js','window.load'+k+'("'+content.toString('base64')+'");')
+}
+const wasm=THREE+'/examples/jsm/libs/basis/basis_transcoder.'
+const js=fs.readFileSync(wasm+'js').toString('base64'),bin=fs.readFileSync(wasm+'wasm').toString('base64')
+const licenses=['../MIT.txt','../KTX-LICENSES.txt',THREE+'/examples/jsm/libs/basis/README.md','../APACHE-2.0.txt'].map(f=>fs.readFileSync(f,'utf8').trim()).join('\n\n')
+const plugin={name:'inline-basis',setup(build){build.onLoad({filter:/KTX2Loader\.js$/},async({path})=>{
+ let contents=fs.readFileSync(path,'utf8').replace(/const WASM_BIN_URL = .+;/,"const WASM_BIN_URL = 'data:application/wasm;base64,"+bin+"';").replace(/const WASM_JS_URL = .+;/,"const WASM_JS_URL = 'data:text/javascript;base64,"+js+"';")
+ return {contents,loader:'js'}
+})}}
+{
+ const res=await esbuild.build({entryPoints:['viewer.js'],write:false,plugins:[plugin],minify:true,bundle:true,platform:'browser',format:'iife',target:'es2022',define:{OFFLINE:String(offline),DATAFILES:JSON.stringify(mapping)}})
+ const output=fs.readFileSync('viewer.html','utf8').replace('/*SCRIPT*/',()=>res.outputFiles[0].text.replaceAll('</script','<\\/script'))+'\n<!--\n'+licenses.replaceAll('-->','—>').replace(/[ \t]+$/gm,'')+'\n-->\n'
+ fs.writeFileSync(offline?folder+'/캐릭터 비교.html':root+'compare/index.html',output.replaceAll("\t","  ").replace(/[ \t]+$/gm,''))
+}
+console.log(offline?'Offline viewer':'Web viewer',items.length,'assets')

@@ -1,6 +1,14 @@
 # 클로드짱 · Claude
 
-**v3가 최신본입니다.** 이전 판(Dots Polished)은 비교용으로 [`v2/`](v2/README.md)에 그대로 두었습니다.
+## 현재 권장 파일
+
+[고해상도 PBR](original/claude-pbr-final.glb)　·　[카툰](original/claude-toon-final.glb)　·　[PC 게임용](game/claude-game-final.glb)　·　[전후 비교와 검수 결과](../compare/README.md)
+
+v3의 안경과 머리 장식, 18개 동작과 표정 키를 유지했습니다. 눈을 감을 때 드러나는 흰자, 소매와 조끼의 접점, 긴 머리와 치맛단이 멈출 때의 움직임을 다듬었습니다.
+
+## v3 제작 기록
+
+아래 뷰어와 수치는 v3 기준입니다. 이전 판(Dots Polished)은 비교용으로 [`v2/`](v2/README.md)에 그대로 두었습니다.
 
 [3D 뷰어 다운로드](review.html)　 [게임용 GLB](game/claude-game_v3.glb)　 [고해상도 PBR](original/claude-pbr_v3.glb)　 [카툰 GLB](original/claude-toon_v3.glb)　 [동작과 본 목록](manifest.json)
 
@@ -96,7 +104,7 @@ function update(dt) {
 
 ## Sources
 
-v3 is the current edition; v2 (Dots Polished) is kept in [`v2/`](v2/README.md) for comparison. The dressed character uses the Claude v1 facial reference and v2 wardrobe. v3 replaces the crown, fringe, braids and ribbons, reseats the eyes, lashes and glasses, adds `lookUp` / `lookDown` lid shapes, and slims the sleeves and waist. The skeleton, 18 embedded animations and body shape keys are carried over from v2.
+Use [the final edition based on v3](../compare/README.md). The earlier v2 (Dots Polished) is kept in [`v2/`](v2/README.md) for comparison. The dressed character uses the Claude v1 facial reference and v2 wardrobe. v3 replaces the crown, fringe, braids and ribbons, reseats the eyes, lashes and glasses, adds `lookUp` / `lookDown` lid shapes, and slims the sleeves and waist. The skeleton, 18 embedded animations and body shape keys are carried over from v2.
 
 Motion sources include original acting, [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html), [Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html) and [Carnegie Mellon Graphics Lab Motion Capture Database](https://mocap.cs.cmu.edu/). Individual clip sources are listed in the manifest. Only retargeted character animation is included.
 

@@ -1,0 +1,1424 @@
+{
+  "checks": {
+    "J": {
+      "validatorErrors": 0,
+      "validatorWarnings": 0,
+      "distinctClips": 3,
+      "sampledTimes": 15,
+      "nonFiniteBones": 0
+    },
+    "N": {
+      "validatorErrors": 0,
+      "validatorWarnings": 0,
+      "distinctClips": 3,
+      "sampledTimes": 15,
+      "nonFiniteBones": 0
+    },
+    "j": {
+      "validatorErrors": 0,
+      "validatorWarnings": 16,
+      "distinctClips": 32,
+      "sampledTimes": 160,
+      "nonFiniteBones": 0,
+      "additionalSamples60Hz": 1375
+    },
+    "n": {
+      "validatorErrors": 0,
+      "validatorWarnings": 18,
+      "distinctClips": 32,
+      "sampledTimes": 160,
+      "nonFiniteBones": 0,
+      "additionalSamples60Hz": 1375
+    },
+    "G": {
+      "validatorErrors": 0,
+      "validatorWarnings": 0,
+      "distinctClips": 12,
+      "sampledTimes": 60,
+      "nonFiniteBones": 0
+    },
+    "T": {
+      "validatorErrors": 0,
+      "validatorWarnings": 0,
+      "distinctClips": 12,
+      "sampledTimes": 60,
+      "nonFiniteBones": 0
+    },
+    "g": {
+      "validatorErrors": 0,
+      "validatorWarnings": 0,
+      "distinctClips": 12,
+      "sampledTimes": 60,
+      "nonFiniteBones": 0
+    },
+    "C": {
+      "validatorErrors": 0,
+      "validatorWarnings": 0,
+      "distinctClips": 18,
+      "sampledTimes": 90,
+      "nonFiniteBones": 0
+    },
+    "U": {
+      "validatorErrors": 0,
+      "validatorWarnings": 0,
+      "distinctClips": 18,
+      "sampledTimes": 90,
+      "nonFiniteBones": 0
+    },
+    "c": {
+      "validatorErrors": 0,
+      "validatorWarnings": 0,
+      "distinctClips": 18,
+      "sampledTimes": 90,
+      "nonFiniteBones": 0
+    }
+  },
+  "contactSegments": {
+    "J": {
+      "shell lining": {
+        "samples": 245,
+        "beforeLengthMM": 1408825.71,
+        "afterLengthMM": 963500.69,
+        "beforeContacts": 245,
+        "afterContacts": 245,
+        "added": []
+      },
+      "halter jacket": {
+        "samples": 245,
+        "beforeLengthMM": 106.79,
+        "afterLengthMM": 107.34,
+        "beforeContacts": 7,
+        "afterContacts": 7,
+        "added": []
+      },
+      "thigh shorts": {
+        "samples": 245,
+        "beforeLengthMM": 280558.38,
+        "afterLengthMM": 278073.33,
+        "beforeContacts": 245,
+        "afterContacts": 245,
+        "added": []
+      },
+      "thigh stockings": {
+        "samples": 245,
+        "beforeLengthMM": 6359.68,
+        "afterLengthMM": 2674.02,
+        "beforeContacts": 29,
+        "afterContacts": 15,
+        "added": []
+      },
+      "hem thigh": {
+        "samples": 245,
+        "beforeLengthMM": 57922.68,
+        "afterLengthMM": 35704.34,
+        "beforeContacts": 243,
+        "afterContacts": 202,
+        "added": []
+      },
+      "hem shorts": {
+        "samples": 245,
+        "beforeLengthMM": 132965.98,
+        "afterLengthMM": 16124.75,
+        "beforeContacts": 245,
+        "afterContacts": 210,
+        "added": []
+      },
+      "neck halter": {
+        "samples": 245,
+        "beforeLengthMM": 13488.61,
+        "afterLengthMM": 8216.33,
+        "beforeContacts": 245,
+        "afterContacts": 200,
+        "added": []
+      },
+      "locks jacket": {
+        "samples": 245,
+        "beforeLengthMM": 0.0,
+        "afterLengthMM": 0.0,
+        "beforeContacts": 0,
+        "afterContacts": 0,
+        "added": []
+      }
+    },
+    "N": {
+      "thigh shorts": {
+        "samples": 245,
+        "beforeLengthMM": 280558.38,
+        "afterLengthMM": 278073.33,
+        "beforeContacts": 245,
+        "afterContacts": 245,
+        "added": []
+      },
+      "thigh stockings": {
+        "samples": 245,
+        "beforeLengthMM": 6359.68,
+        "afterLengthMM": 2674.02,
+        "beforeContacts": 29,
+        "afterContacts": 15,
+        "added": []
+      },
+      "torso halter": {
+        "samples": 245,
+        "beforeLengthMM": 4051.97,
+        "afterLengthMM": 3286.96,
+        "beforeContacts": 122,
+        "afterContacts": 109,
+        "added": []
+      },
+      "neck halter": {
+        "samples": 245,
+        "beforeLengthMM": 9298.12,
+        "afterLengthMM": 7308.16,
+        "beforeContacts": 245,
+        "afterContacts": 190,
+        "added": []
+      }
+    },
+    "G": {
+      "skirt stockings": {
+        "samples": 84,
+        "beforeLengthMM": 0.0,
+        "afterLengthMM": 0.0,
+        "beforeContacts": 0,
+        "afterContacts": 0,
+        "added": []
+      },
+      "skirt liner": {
+        "samples": 84,
+        "beforeLengthMM": 0.0,
+        "afterLengthMM": 0.0,
+        "beforeContacts": 0,
+        "afterContacts": 0,
+        "added": []
+      },
+      "shirt suspenders": {
+        "samples": 84,
+        "beforeLengthMM": 261.82,
+        "afterLengthMM": 175.14,
+        "beforeContacts": 10,
+        "afterContacts": 8,
+        "added": [
+          {
+            "clip": "GemV4_SpellFocus_Loop",
+            "fraction": "0/6",
+            "mm": 23.96
+          },
+          {
+            "clip": "GemV4_SpellFocus_Loop",
+            "fraction": "1/6",
+            "mm": 17.42
+          },
+          {
+            "clip": "GemV4_SpellFocus_Loop",
+            "fraction": "2/6",
+            "mm": 1.53
+          },
+          {
+            "clip": "GemV4_SpellFocus_Loop",
+            "fraction": "3/6",
+            "mm": 23.01
+          },
+          {
+            "clip": "GemV4_SpellFocus_Loop",
+            "fraction": "6/6",
+            "mm": 23.96
+          }
+        ]
+      },
+      "locks shirt": {
+        "samples": 84,
+        "beforeLengthMM": 27766.76,
+        "afterLengthMM": 12946.42,
+        "beforeContacts": 84,
+        "afterContacts": 84,
+        "added": []
+      },
+      "neck shirt": {
+        "samples": 84,
+        "beforeLengthMM": 7909.8,
+        "afterLengthMM": 1691.46,
+        "beforeContacts": 84,
+        "afterContacts": 84,
+        "added": []
+      }
+    },
+    "C": {
+      "sleeve vest": {
+        "samples": 126,
+        "beforeLengthMM": 3658.45,
+        "afterLengthMM": 2501.33,
+        "beforeContacts": 57,
+        "afterContacts": 56,
+        "added": [
+          {
+            "clip": "sitdown",
+            "fraction": "0/6",
+            "mm": 0.19
+          },
+          {
+            "clip": "standup",
+            "fraction": "6/6",
+            "mm": 0.27
+          }
+        ]
+      },
+      "torso vest": {
+        "samples": 126,
+        "beforeLengthMM": 34445.22,
+        "afterLengthMM": 32199.86,
+        "beforeContacts": 126,
+        "afterContacts": 126,
+        "added": []
+      },
+      "locks vest": {
+        "samples": 126,
+        "beforeLengthMM": 0.0,
+        "afterLengthMM": 0.0,
+        "beforeContacts": 0,
+        "afterContacts": 0,
+        "added": []
+      },
+      "skirt stockings": {
+        "samples": 126,
+        "beforeLengthMM": 0.0,
+        "afterLengthMM": 0.0,
+        "beforeContacts": 0,
+        "afterContacts": 0,
+        "added": []
+      },
+      "skirt Fine": {
+        "samples": 126,
+        "beforeLengthMM": 0.0,
+        "afterLengthMM": 0.0,
+        "beforeContacts": 0,
+        "afterContacts": 0,
+        "added": []
+      },
+      "skirt liner": {
+        "samples": 126,
+        "beforeLengthMM": 0.0,
+        "afterLengthMM": 0.0,
+        "beforeContacts": 0,
+        "afterContacts": 0,
+        "added": []
+      },
+      "thigh stockings": {
+        "samples": 126,
+        "beforeLengthMM": 0.0,
+        "afterLengthMM": 0.0,
+        "beforeContacts": 0,
+        "afterContacts": 0,
+        "added": []
+      }
+    },
+    "c": {
+      "sleeve vest": {
+        "samples": 126,
+        "beforeLengthMM": 3808.17,
+        "afterLengthMM": 2695.11,
+        "beforeContacts": 59,
+        "afterContacts": 65,
+        "added": [
+          {
+            "clip": "walk",
+            "fraction": "1/6",
+            "mm": 0.3
+          },
+          {
+            "clip": "walk",
+            "fraction": "5/6",
+            "mm": 0.79
+          },
+          {
+            "clip": "sprint",
+            "fraction": "5/6",
+            "mm": 6.02
+          },
+          {
+            "clip": "sitdown",
+            "fraction": "0/6",
+            "mm": 4.81
+          },
+          {
+            "clip": "standup",
+            "fraction": "3/6",
+            "mm": 0.26
+          },
+          {
+            "clip": "standup",
+            "fraction": "6/6",
+            "mm": 6.69
+          },
+          {
+            "clip": "talk",
+            "fraction": "4/6",
+            "mm": 0.72
+          }
+        ]
+      },
+      "torso vest": {
+        "samples": 126,
+        "beforeLengthMM": 32329.96,
+        "afterLengthMM": 32163.96,
+        "beforeContacts": 126,
+        "afterContacts": 126,
+        "added": []
+      },
+      "locks vest": {
+        "samples": 126,
+        "beforeLengthMM": 0.0,
+        "afterLengthMM": 0.0,
+        "beforeContacts": 0,
+        "afterContacts": 0,
+        "added": []
+      },
+      "skirt stockings": {
+        "samples": 126,
+        "beforeLengthMM": 0.0,
+        "afterLengthMM": 0.0,
+        "beforeContacts": 0,
+        "afterContacts": 0,
+        "added": []
+      },
+      "skirt Fine": {
+        "samples": 126,
+        "beforeLengthMM": 0.0,
+        "afterLengthMM": 0.0,
+        "beforeContacts": 0,
+        "afterContacts": 0,
+        "added": []
+      },
+      "skirt liner": {
+        "samples": 126,
+        "beforeLengthMM": 0.0,
+        "afterLengthMM": 0.0,
+        "beforeContacts": 0,
+        "afterContacts": 0,
+        "added": []
+      },
+      "thigh stockings": {
+        "samples": 126,
+        "beforeLengthMM": 0.0,
+        "afterLengthMM": 0.0,
+        "beforeContacts": 0,
+        "afterContacts": 0,
+        "added": []
+      }
+    }
+  },
+  "blenderGameProfile": {
+    "J": {
+      "beforeErrors": 17,
+      "afterErrors": 14,
+      "passed": false
+    },
+    "N": {
+      "beforeErrors": 16,
+      "afterErrors": 12,
+      "passed": false
+    },
+    "G": {
+      "beforeErrors": 18,
+      "afterErrors": 18,
+      "passed": false
+    },
+    "C": {
+      "beforeErrors": 23,
+      "afterErrors": 23,
+      "passed": false
+    }
+  },
+  "chatjipGame": {
+    "shaft60Hz": {
+      "airborne": {
+        "samples": 37,
+        "baseline": {
+          "contacts": 0,
+          "clearanceMM": 60.178
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 60.178
+        }
+      },
+      "awaken": {
+        "samples": 41,
+        "baseline": {
+          "contacts": 0,
+          "clearanceMM": 93.115
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 93.115
+        }
+      },
+      "blood": {
+        "samples": 29,
+        "baseline": {
+          "contacts": 0,
+          "clearanceMM": 83.741
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 83.741
+        }
+      },
+      "carry": {
+        "samples": 33,
+        "baseline": {
+          "contacts": 0,
+          "clearanceMM": 99.844
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 99.844
+        }
+      },
+      "carryIdle": {
+        "samples": 81,
+        "baseline": {
+          "contacts": 0,
+          "clearanceMM": 94.615
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 94.615
+        }
+      },
+      "dash": {
+        "samples": 17,
+        "baseline": {
+          "contacts": 0,
+          "clearanceMM": 56.787
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 56.787
+        }
+      },
+      "dashSmash": {
+        "samples": 35,
+        "baseline": {
+          "contacts": 35,
+          "clearanceMM": -125.219
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 6.478
+        }
+      },
+      "death": {
+        "samples": 49,
+        "baseline": {
+          "contacts": 6,
+          "clearanceMM": -24.481
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 3.945
+        }
+      },
+      "down": {
+        "samples": 37,
+        "baseline": {
+          "contacts": 1,
+          "clearanceMM": -4.13
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 3.973
+        }
+      },
+      "drink": {
+        "samples": 37,
+        "baseline": {
+          "contacts": 0,
+          "clearanceMM": 84.915
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 84.915
+        }
+      },
+      "exhaust": {
+        "samples": 30,
+        "baseline": {
+          "contacts": 0,
+          "clearanceMM": 60.632
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 60.632
+        }
+      },
+      "flinch": {
+        "samples": 21,
+        "baseline": {
+          "contacts": 0,
+          "clearanceMM": 85.029
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 85.029
+        }
+      },
+      "fury": {
+        "samples": 44,
+        "baseline": {
+          "contacts": 32,
+          "clearanceMM": -120.027
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 6.466
+        }
+      },
+      "getUp": {
+        "samples": 25,
+        "baseline": {
+          "contacts": 0,
+          "clearanceMM": 44.684
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 44.684
+        }
+      },
+      "heavy1": {
+        "samples": 43,
+        "baseline": {
+          "contacts": 43,
+          "clearanceMM": -125.587
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 6.299
+        }
+      },
+      "heavy2": {
+        "samples": 57,
+        "baseline": {
+          "contacts": 57,
+          "clearanceMM": -127.23
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 6.446
+        }
+      },
+      "heavy2_2": {
+        "samples": 57,
+        "baseline": {
+          "contacts": 57,
+          "clearanceMM": -149.038
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 4.493
+        }
+      },
+      "heavy2_3": {
+        "samples": 57,
+        "baseline": {
+          "contacts": 50,
+          "clearanceMM": -138.786
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 6.059
+        }
+      },
+      "heavy3": {
+        "samples": 41,
+        "baseline": {
+          "contacts": 28,
+          "clearanceMM": -147.157
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 4.965
+        }
+      },
+      "heavy4": {
+        "samples": 49,
+        "baseline": {
+          "contacts": 49,
+          "clearanceMM": -150.906
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 6.829
+        }
+      },
+      "idle": {
+        "samples": 97,
+        "baseline": {
+          "contacts": 0,
+          "clearanceMM": 85.812
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 85.812
+        }
+      },
+      "lift": {
+        "samples": 31,
+        "baseline": {
+          "contacts": 8,
+          "clearanceMM": -82.813
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 3.505
+        }
+      },
+      "light1": {
+        "samples": 36,
+        "baseline": {
+          "contacts": 16,
+          "clearanceMM": -133.998
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 6.526
+        }
+      },
+      "light2": {
+        "samples": 38,
+        "baseline": {
+          "contacts": 19,
+          "clearanceMM": -131.628
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 4.719
+        }
+      },
+      "light3": {
+        "samples": 43,
+        "baseline": {
+          "contacts": 42,
+          "clearanceMM": -119.937
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 5.79
+        }
+      },
+      "light4": {
+        "samples": 78,
+        "baseline": {
+          "contacts": 31,
+          "clearanceMM": -130.95
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 6.695
+        }
+      },
+      "recover": {
+        "samples": 35,
+        "baseline": {
+          "contacts": 0,
+          "clearanceMM": 57.956
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 57.956
+        }
+      },
+      "roll": {
+        "samples": 41,
+        "baseline": {
+          "contacts": 41,
+          "clearanceMM": -17.893
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 3.944
+        }
+      },
+      "slam": {
+        "samples": 54,
+        "baseline": {
+          "contacts": 26,
+          "clearanceMM": -68.743
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 3.658
+        }
+      },
+      "spinFinish": {
+        "samples": 41,
+        "baseline": {
+          "contacts": 41,
+          "clearanceMM": -149.389
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 6.147
+        }
+      },
+      "toss": {
+        "samples": 38,
+        "baseline": {
+          "contacts": 0,
+          "clearanceMM": 35.443
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 35.443
+        }
+      },
+      "walk": {
+        "samples": 23,
+        "baseline": {
+          "contacts": 0,
+          "clearanceMM": 30.467
+        },
+        "final": {
+          "contacts": 0,
+          "clearanceMM": 30.467
+        }
+      }
+    },
+    "otherSpearEdits": {
+      "death": {
+        "samples": 49,
+        "minBeforeMM": -24.48,
+        "minAfterMM": 3.945,
+        "insideBefore": 6,
+        "insideAfter": 0,
+        "maxShiftMM": 28.47,
+        "gripErrorMM": 0.000151
+      },
+      "down": {
+        "samples": 37,
+        "minBeforeMM": -4.13,
+        "minAfterMM": 3.9732,
+        "insideBefore": 1,
+        "insideAfter": 0,
+        "maxShiftMM": 8.1,
+        "gripErrorMM": 8.4e-05
+      },
+      "lift": {
+        "samples": 31,
+        "minBeforeMM": -82.81,
+        "minAfterMM": 3.5055,
+        "insideBefore": 8,
+        "insideAfter": 0,
+        "maxShiftMM": 86.52
+      },
+      "roll": {
+        "samples": 41,
+        "minBeforeMM": -17.89,
+        "minAfterMM": 3.9438,
+        "insideBefore": 41,
+        "insideAfter": 0,
+        "maxShiftMM": 21.94,
+        "gripErrorMM": 0.000131
+      },
+      "slam": {
+        "samples": 54,
+        "minBeforeMM": -68.74,
+        "minAfterMM": 3.658,
+        "insideBefore": 26,
+        "insideAfter": 0,
+        "maxShiftMM": 86.47
+      }
+    },
+    "twoHandSpear": {
+      "dashSmash": {
+        "samples": 35,
+        "minBeforeMM": -125.22,
+        "minAfterMM": 6.478,
+        "insideBefore": 35,
+        "insideAfter": 0,
+        "maxShiftMM": 201.07,
+        "maxAngle": 49.44,
+        "gripErrorMM": 0.000248,
+        "gripAngleDeg": 0.000147
+      },
+      "fury": {
+        "samples": 44,
+        "minBeforeMM": -120.03,
+        "minAfterMM": 6.466,
+        "insideBefore": 32,
+        "insideAfter": 0,
+        "maxShiftMM": 110.5,
+        "maxAngle": 29.41,
+        "gripErrorMM": 0.000146,
+        "gripAngleDeg": 0.000152
+      },
+      "heavy1": {
+        "samples": 43,
+        "minBeforeMM": -125.59,
+        "minAfterMM": 6.299,
+        "insideBefore": 43,
+        "insideAfter": 0,
+        "maxShiftMM": 211.38,
+        "maxAngle": 41.23,
+        "gripErrorMM": 0.000621,
+        "gripAngleDeg": 0.000404
+      },
+      "heavy2": {
+        "samples": 57,
+        "minBeforeMM": -127.23,
+        "minAfterMM": 6.446,
+        "insideBefore": 57,
+        "insideAfter": 0,
+        "maxShiftMM": 126.39,
+        "maxAngle": 43.12,
+        "gripErrorMM": 0.000604,
+        "gripAngleDeg": 0.000179
+      },
+      "heavy2_2": {
+        "samples": 57,
+        "minBeforeMM": -149.04,
+        "minAfterMM": 4.493,
+        "insideBefore": 57,
+        "insideAfter": 0,
+        "maxShiftMM": 464.33,
+        "maxAngle": 30.62,
+        "gripErrorMM": 0.000745,
+        "gripAngleDeg": 0.000169
+      },
+      "heavy2_3": {
+        "samples": 57,
+        "minBeforeMM": -138.79,
+        "minAfterMM": 6.059,
+        "insideBefore": 50,
+        "insideAfter": 0,
+        "maxShiftMM": 162.25,
+        "maxAngle": 37.32,
+        "gripErrorMM": 0.000645,
+        "gripAngleDeg": 8.1e-05
+      },
+      "heavy3": {
+        "samples": 41,
+        "minBeforeMM": -147.16,
+        "minAfterMM": 4.965,
+        "insideBefore": 28,
+        "insideAfter": 0,
+        "maxShiftMM": 222.57,
+        "maxAngle": 29.18,
+        "gripErrorMM": 0.000445,
+        "gripAngleDeg": 0.000494
+      },
+      "heavy4": {
+        "samples": 49,
+        "minBeforeMM": -150.91,
+        "minAfterMM": 6.829,
+        "insideBefore": 49,
+        "insideAfter": 0,
+        "maxShiftMM": 114.35,
+        "maxAngle": 26.08,
+        "gripErrorMM": 0.000195,
+        "gripAngleDeg": 2.8e-05
+      },
+      "light1": {
+        "samples": 36,
+        "minBeforeMM": -134.0,
+        "minAfterMM": 6.526,
+        "insideBefore": 16,
+        "insideAfter": 0,
+        "maxShiftMM": 148.44,
+        "maxAngle": 32.17,
+        "gripErrorMM": 0.000295,
+        "gripAngleDeg": 6.1e-05
+      },
+      "light2": {
+        "samples": 38,
+        "minBeforeMM": -131.63,
+        "minAfterMM": 4.719,
+        "insideBefore": 19,
+        "insideAfter": 0,
+        "maxShiftMM": 175.28,
+        "maxAngle": 32.17,
+        "gripErrorMM": 0.000187,
+        "gripAngleDeg": 4.8e-05
+      },
+      "light3": {
+        "samples": 43,
+        "minBeforeMM": -119.94,
+        "minAfterMM": 5.79,
+        "insideBefore": 42,
+        "insideAfter": 0,
+        "maxShiftMM": 215.39,
+        "maxAngle": 46.57,
+        "gripErrorMM": 0.000919,
+        "gripAngleDeg": 0.000134
+      },
+      "light4": {
+        "samples": 78,
+        "minBeforeMM": -130.95,
+        "minAfterMM": 6.695,
+        "insideBefore": 31,
+        "insideAfter": 0,
+        "maxShiftMM": 184.27,
+        "maxAngle": 15.87,
+        "gripErrorMM": 0.000514,
+        "gripAngleDeg": 0.00037
+      },
+      "spinFinish": {
+        "samples": 41,
+        "minBeforeMM": -149.39,
+        "minAfterMM": 6.147,
+        "insideBefore": 41,
+        "insideAfter": 0,
+        "maxShiftMM": 157.81,
+        "maxAngle": 28.24,
+        "gripErrorMM": 0.000279,
+        "gripAngleDeg": 5.9e-05
+      }
+    },
+    "maxStep60Hz": {
+      "dash": {
+        "R": {
+          "beforeDegrees": [
+            104.971,
+            147.067
+          ],
+          "afterDegrees": [
+            11.275,
+            16.559
+          ]
+        }
+      },
+      "dashSmash": {
+        "L": {
+          "beforeDegrees": [
+            84.742,
+            117.855
+          ],
+          "afterDegrees": [
+            26.741,
+            82.832
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            110.543,
+            168.185
+          ],
+          "afterDegrees": [
+            60.965,
+            62.608
+          ]
+        }
+      },
+      "death": {
+        "L": {
+          "beforeDegrees": [
+            27.394,
+            39.115
+          ],
+          "afterDegrees": [
+            27.394,
+            39.114
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            43.712,
+            154.153
+          ],
+          "afterDegrees": [
+            33.086,
+            32.371
+          ]
+        }
+      },
+      "down": {
+        "L": {
+          "beforeDegrees": [
+            16.354,
+            12.996
+          ],
+          "afterDegrees": [
+            16.351,
+            12.985
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            62.145,
+            65.534
+          ],
+          "afterDegrees": [
+            13.891,
+            11.848
+          ]
+        }
+      },
+      "fury": {
+        "L": {
+          "beforeDegrees": [
+            40.443,
+            51.063
+          ],
+          "afterDegrees": [
+            18.83,
+            30.805
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            117.526,
+            163.921
+          ],
+          "afterDegrees": [
+            19.503,
+            30.015
+          ]
+        }
+      },
+      "getUp": {
+        "R": {
+          "beforeDegrees": [
+            164.075,
+            133.449
+          ],
+          "afterDegrees": [
+            15.44,
+            34.114
+          ]
+        }
+      },
+      "heavy1": {
+        "L": {
+          "beforeDegrees": [
+            90.405,
+            128.028
+          ],
+          "afterDegrees": [
+            41.299,
+            85.464
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            119.478,
+            162.516
+          ],
+          "afterDegrees": [
+            48.187,
+            64.944
+          ]
+        }
+      },
+      "heavy2": {
+        "L": {
+          "beforeDegrees": [
+            79.689,
+            19.499
+          ],
+          "afterDegrees": [
+            31.428,
+            33.801
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            110.907,
+            130.638
+          ],
+          "afterDegrees": [
+            27.608,
+            61.812
+          ]
+        }
+      },
+      "heavy2_2": {
+        "L": {
+          "beforeDegrees": [
+            66.489,
+            37.476
+          ],
+          "afterDegrees": [
+            26.957,
+            72.365
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            65.36,
+            121.661
+          ],
+          "afterDegrees": [
+            20.447,
+            56.329
+          ]
+        }
+      },
+      "heavy2_3": {
+        "L": {
+          "beforeDegrees": [
+            131.822,
+            33.703
+          ],
+          "afterDegrees": [
+            38.638,
+            17.448
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            157.241,
+            174.396
+          ],
+          "afterDegrees": [
+            34.585,
+            70.844
+          ]
+        }
+      },
+      "heavy3": {
+        "L": {
+          "beforeDegrees": [
+            31.007,
+            42.805
+          ],
+          "afterDegrees": [
+            19.958,
+            28.922
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            126.525,
+            174.273
+          ],
+          "afterDegrees": [
+            44.702,
+            51.616
+          ]
+        }
+      },
+      "heavy4": {
+        "L": {
+          "beforeDegrees": [
+            11.602,
+            3.256
+          ],
+          "afterDegrees": [
+            8.736,
+            7.54
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            16.397,
+            24.065
+          ],
+          "afterDegrees": [
+            7.183,
+            14.762
+          ]
+        }
+      },
+      "lift": {
+        "L": {
+          "beforeDegrees": [
+            19.121,
+            68.853
+          ],
+          "afterDegrees": [
+            18.491,
+            31.772
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            34.226,
+            62.15
+          ],
+          "afterDegrees": [
+            16.971,
+            29.467
+          ]
+        }
+      },
+      "light1": {
+        "L": {
+          "beforeDegrees": [
+            40.241,
+            53.84
+          ],
+          "afterDegrees": [
+            16.43,
+            38.758
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            113.123,
+            172.537
+          ],
+          "afterDegrees": [
+            29.288,
+            61.485
+          ]
+        }
+      },
+      "light2": {
+        "L": {
+          "beforeDegrees": [
+            32.1,
+            48.391
+          ],
+          "afterDegrees": [
+            18.108,
+            40.957
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            118.645,
+            170.533
+          ],
+          "afterDegrees": [
+            19.621,
+            53.472
+          ]
+        }
+      },
+      "light3": {
+        "L": {
+          "beforeDegrees": [
+            157.243,
+            162.298
+          ],
+          "afterDegrees": [
+            55.292,
+            64.748
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            160.818,
+            175.541
+          ],
+          "afterDegrees": [
+            40.977,
+            62.596
+          ]
+        }
+      },
+      "light4": {
+        "L": {
+          "beforeDegrees": [
+            39.906,
+            40.606
+          ],
+          "afterDegrees": [
+            17.727,
+            39.087
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            97.11,
+            155.946
+          ],
+          "afterDegrees": [
+            49.629,
+            65.82
+          ]
+        }
+      },
+      "recover": {
+        "R": {
+          "beforeDegrees": [
+            96.436,
+            76.606
+          ],
+          "afterDegrees": [
+            24.472,
+            18.645
+          ]
+        }
+      },
+      "roll": {
+        "L": {
+          "beforeDegrees": [
+            129.528,
+            131.847
+          ],
+          "afterDegrees": [
+            27.484,
+            47.763
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            33.267,
+            26.837
+          ],
+          "afterDegrees": [
+            33.877,
+            27.093
+          ]
+        }
+      },
+      "slam": {
+        "L": {
+          "beforeDegrees": [
+            81.374,
+            62.905
+          ],
+          "afterDegrees": [
+            36.789,
+            62.537
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            83.83,
+            58.226
+          ],
+          "afterDegrees": [
+            36.365,
+            57.782
+          ]
+        }
+      },
+      "spinFinish": {
+        "L": {
+          "beforeDegrees": [
+            35.025,
+            30.707
+          ],
+          "afterDegrees": [
+            24.798,
+            20.682
+          ]
+        },
+        "R": {
+          "beforeDegrees": [
+            125.845,
+            136.928
+          ],
+          "afterDegrees": [
+            35.113,
+            35.666
+          ]
+        }
+      },
+      "toss": {
+        "R": {
+          "beforeDegrees": [
+            31.778,
+            49.267
+          ],
+          "afterDegrees": [
+            26.58,
+            35.343
+          ]
+        }
+      }
+    },
+    "remainingShaftProxyContacts": {}
+  }
+}

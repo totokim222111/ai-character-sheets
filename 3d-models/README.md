@@ -1,16 +1,22 @@
 # 3D 모델 & 제작 스킬 모음
 
+[**지피·젬·클로드 최종본 받기**](compare/README.md)　·　[HTML 비교 뷰어](compare/index.html)　·　[파일·동작 목록](compare/manifest.json)
+
+현재 권장 파일은 이름이 `-final.glb`로 끝납니다. 자켓을 입은 지피와 벗은 지피를 따로 제공하며, 기존 파일은 비교와 하위 호환을 위해 유지합니다.
+
+[![네 착장의 게임 동작과 얼굴](compare/cast.jpg)](compare/README.md)
+
 캐릭터별 3D 모델(`chatjip`, `chatjip-chibi`, `chatjip-chibi-v4`, `gemhwang`, `gemhwang-chibi`, `deepseek-chibi`, `grok-chibi`, `claude`, `claude-chibi`)과 제작에 사용한 AI 에이전트 3D 스킬(`skills_astra`, `skills_fable`, `skills_neon`)을 함께 정리했습니다. 이 폴더 아래의 모델과 스킬 문서는 [Unlicense](https://unlicense.org)로 공개합니다.
 
 ## 캐릭터별 3D 모델
 
 | 캐릭터 | 폴더 | 상태 | 포함 파일 |
 |---|---|---|---|
-| **지피짱** (`chatjip`) | [`chatjip/`](chatjip/README.md) | 원본·게임용 완성(**v1 최종 권장**) | 원본 PBR 2종(자켓 입음/벗음), 휴대폰 웹게임용 2종(동작 32개 포함). 비교용 실험판 v2·v2r 각 2종(권장하지 않음) |
+| **지피짱** (`chatjip`) | [파일](chatjip/README.md) | **v1 기반 최종본** | 자켓 ON·OFF 각각 고해상도 PBR 3동작, 모바일 게임용 32동작 |
 | **지피짱 치비** (`chatjip-chibi`) | [`chatjip-chibi/`](chatjip-chibi/README.md) | **v3.1 Astra Orbit 최종본** | [자켓 PBR](chatjip-chibi/final/chatjip-chibi-jacket_v3.1-astra.glb), [모션 8개 포함](chatjip-chibi/final/chatjip-chibi-review_v3.1-astra.glb), [비교 영상](chatjip-chibi/qa/README.md), 원본과 다른 착장 |
 | **지피짱 치비 v4** (`chatjip-chibi-v4`) | [`chatjip-chibi-v4/`](chatjip-chibi-v4/README.md) | **애니메이션용 완성본** (v3.1과 다른 SD 모델) | [PBR GLB](chatjip-chibi-v4/chatjip-chibi-v4.glb)(시선·눈·입·효과 셰이프 키 47개, 시트 표정 12종 포함 동작 18개), [조작 화면](chatjip-chibi-v4/viewer.html) |
-| **클로드짱** (`claude`) | [`claude/`](claude/README.md) | **v3가 최신본**, v2는 비교용 | PBR, 카툰+외곽선, PC 게임용. 각 파일에 동작 18개와 표정 키 29개 포함 |
-| **젬짱** (`gemhwang`) | [`gemhwang/`](gemhwang/README.md) | **v4가 정본**, v1·v2·v3는 비교용 | 판마다 원본 PBR, 카툰+외곽선, 공용 베이스 소체 · 리타겟팅 모션 7종(공용) |
+| **클로드짱** (`claude`) | [파일](claude/README.md) | **v3 기반 최종본** | PBR, 카툰과 외곽선, PC 게임용. 각각 18동작 |
+| **젬짱** (`gemhwang`) | [파일](gemhwang/README.md) | **v4 기반 최종본** | PBR, 카툰과 외곽선, PC 게임용. 각각 12동작 |
 | **젬짱 치비** (`gemhwang-chibi`) | [`gemhwang-chibi/`](gemhwang-chibi/README.md) | **애니메이션용 완성본** | [PBR GLB](gemhwang-chibi/gemhwang-chibi.glb)(시선·눈·입·효과 셰이프 키 45개, 시트 표정 12종 포함 동작 18개), [조작 화면](gemhwang-chibi/viewer.html) |
 | **딥시크짱 치비** (`deepseek-chibi`) | [`deepseek-chibi/`](deepseek-chibi/README.md) | **완성본** | [PBR GLB](deepseek-chibi/deepseek-chibi.glb)(뼈 42개, 동작 3개, 눈 깜박임·입 다물기 키), 치마 구멍으로 빼낸 고래 꼬리 |
 | **그록짱 치비** (`grok-chibi`) | [`grok-chibi/`](grok-chibi/README.md) | **애니메이션용 완성본** | [PBR GLB](grok-chibi/grok-chibi.glb)(손가락 뼈 20개, 셰이프 키 43개, 시트 표정 12종·손 모양 7종 포함 동작 26개), [게임용 GLB](grok-chibi/grok-chibi-game.glb), [조작 화면](grok-chibi/viewer.html) |
@@ -34,6 +40,7 @@
 ```
 3d-models/
   README.md                 이 문서
+  compare/                  최종본 목록, HTML 비교 뷰어 및 검수 결과
   chatjip/                  지피짱 3D 모델
     original/               고품질 원본 GLB (자켓 입음/벗음)
     game/                   휴대폰 웹게임용 경량 GLB (meshopt + KTX2)
@@ -44,12 +51,13 @@
     previews/               자켓 입음/벗음 턴어라운드 미리보기
   chatjip-chibi-v4/         지피짱 치비(SD) v4 애니메이션용 3D 모델 (GLB · 조작 화면 · 표정 조합 · 미리보기)
   claude/                   클로드짱 3D 모델
-    original/               최신본 v3: 고해상도 PBR · 카툰+외곽선
-    game/                   최신본 v3: PC 게임용 GLB · 이동 궤적 · 바람과 표정 제어
+    original/               v3 및 최종본 · 고해상도 PBR · 카툰+외곽선
+    game/                   v3 및 최종본 · PC 게임용 GLB · 이동 궤적 · 바람과 표정 제어
     previews/ · qa/         전신·얼굴·동작 렌더와 관통 검사 결과
     v2/                     비교용 v2: Dots Polished (PBR · 카툰 · 게임용 · 전용 뷰어)
   gemhwang/                 젬짱 3D 모델
-    original/               정본 v4: 고품질 원본 GLB (PBR · 카툰 · 공용 베이스 · 모션 7종)
+    original/               v4 및 최종본 · 고품질 원본 GLB (PBR · 카툰 · 공용 베이스 · 모션 7종)
+    game/                   젬짱 PC 게임용 GLB
     v1/                     비교용 v1: Neon이 만든 원본 (PBR · 카툰 · 공용 베이스)
     v2/                     비교용 v2: v1에 디테일 패스를 건 판 (PBR · 카툰 · 공용 베이스)
     v3/                     비교용 v3: v1에 v2의 눈 모양만 옮긴 판 (PBR · 카툰 · 공용 베이스)
@@ -67,13 +75,15 @@
 
 # 3D Models & Production Skills (English)
 
+[Final models, synchronized HTML comparison and QA](compare/README.md). Choose `-final.glb` for Chatjip, Gemhwang and Claude.
+
 Character 3D models and the AI agent 3D production skills used to build and polish them under `3d-models/`:
 
-- [`chatjip/`](chatjip/README.md) — Chatjip high-quality original GLBs (jacket on/off) and mobile-optimized game GLBs (meshopt + KTX2, 32 animations). v1 is the final recommended version; experimental `v2/` and `v2r/` builds are included for comparison only.
+- [`chatjip/`](chatjip/README.md) — Chatjip high-quality original GLBs (jacket on/off) and mobile-optimized game GLBs (meshopt + KTX2, 32 animations). The final files use the v1 design. Experimental `v2/` and `v2r/` builds are included for comparison only.
 - [`chatjip-chibi/`](chatjip-chibi/README.md) — [Final v3.1 Astra Orbit jacket](chatjip-chibi/final/chatjip-chibi-jacket_v3.1-astra.glb), [animated copy](chatjip-chibi/final/chatjip-chibi-review_v3.1-astra.glb), and legacy variants including PBR (jacket on/off), Toon (+ inverted-hull outline), base body, and 7 retargeted CC0 motions (65 bones incl. 6 secondary hair bones, 15 blendshapes).
 - [`chatjip-chibi-v4/`](chatjip-chibi-v4/README.md) — Chatjip chibi v4, a separate SD model built for animation: one PBR GLB with 47 shape keys (gaze with correctives, blinks, lid shapes, brows, visemes, expressive mouths, effect parts) and 18 looping clips including the sheet's 12 expressions, plus a self-contained viewer with gaze and Korean lip sync.
-- [`claude/`](claude/README.md) — Claude **v3** (current): new crown, braids and ribbons, reseated eyes and slimmer sleeves, with 18 animations, 29 facial shape keys, and matching PBR, cel and desktop game builds. The previous Dots Polished edition is kept in `v2/`. [Motion credits and QA](claude/README.md#sources).
-- [`gemhwang/`](gemhwang/README.md) — Gemhwang in four versions: **v4 is canonical** (`original/`: v3 with legs slimmed to the design sheet's proportions), with v1 (Neon's original), v2 (detail pass) and v3 (v1 with v2's eye shape) kept for comparison. Each has standalone PBR, Toon (+ inverted-hull outline) and a shared base body, plus 7 retargeted CC0 motions and turnaround/expression/comparison previews.
+- [`claude/`](claude/README.md) — Claude **v3** and its final revision with new crown, braids and ribbons, reseated eyes and slimmer sleeves, with 18 animations, 29 facial shape keys, and matching PBR, cel and desktop game builds. The previous Dots Polished edition is kept in `v2/`. [Motion credits and QA](claude/README.md#sources).
+- [`gemhwang/`](gemhwang/README.md) — Gemhwang in four versions: **the final release builds on v4** (`original/`: v3 with legs slimmed to the design sheet's proportions), with v1 (Neon's original), v2 (detail pass) and v3 (v1 with v2's eye shape) kept for comparison. Each has standalone PBR, Toon (+ inverted-hull outline) and a shared base body, plus 7 retargeted CC0 motions and turnaround/expression/comparison previews.
 - [`gemhwang-chibi/`](gemhwang-chibi/README.md) — Gemhwang chibi built for animation: one PBR GLB with 45 shape keys (gaze with correctives, blinks, brows, visemes, expressive mouths, effect parts) and 18 looping clips including the sheet's 12 expressions, plus a self-contained viewer with cursor gaze and Korean lip sync.
 - [`deepseek-chibi/`](deepseek-chibi/README.md) — DeepSeek chibi: one PBR GLB (42 bones, 3 looping clips — idle, walk, wave — and blink / mouth-close shape keys) with a short whale tail that comes out through a tail hole in the back of the skirt.
 - [`grok-chibi/`](grok-chibi/README.md) — Grok chibi built for animation: 20 finger bones with seven hand poses (V sign, thumbs-up, pointing …), 43 shape keys (gaze with correctives, ^^ eyes, brows, visemes, expressive mouths, effect parts) and 26 clips including the sheet's 12 expressions, a lighter game build, and a self-contained viewer.
@@ -84,6 +94,6 @@ Character 3D models and the AI agent 3D production skills used to build and poli
 
 All models and skill documents in this directory are released under the [Unlicense](https://unlicense.org).
 
-[3D 마감 수정본과 전후 비교](polish-review/README.md)
+[이전 마감 작업 기록](polish-review/README.md)
 
 [공용 모션과 재생 방법](motions/dots-verified/README.md)

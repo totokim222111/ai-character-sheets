@@ -1,10 +1,18 @@
 # 젬짱 3D 모델
 
-[`characters/gemhwang`](../../characters/gemhwang)의 디자인 시트를 3D로 만든 젬짱 모델입니다. 네 판이 있고 **v4가 정본**입니다. 가져다 쓸 때는 `original/`의 v4를 쓰세요. v1·v2·v3는 비교용으로 함께 둡니다.
+## 현재 권장 파일
+
+[고해상도 PBR](original/gemhwang-pbr-final.glb)　·　[카툰](original/gemhwang-toon-final.glb)　·　[PC 게임용](game/gemhwang-game-final.glb)　·　[전후 비교와 검수 결과](../compare/README.md)
+
+v4의 비율과 표정을 바탕으로 눈가와 옆머리, 목둘레와 멜빵을 정리했습니다. 세 파일 모두 착석 4개와 기립·이동·제스처 8개를 포함합니다. 게임용은 텍스처를 줄이고 PBR의 메시와 표정 키를 유지했습니다.
+
+## 이전 버전
+
+[`characters/gemhwang`](../../characters/gemhwang)의 디자인 시트를 3D로 만든 젬짱 모델입니다. 최종본의 바탕은 v4입니다. v1·v2·v3는 비교용으로 함께 둡니다.
 
 | 판 | 폴더 | 상태 | 내용 |
 |---|---|---|---|
-| **v4** | `original/` | **정본** | v3에서 다리만 디자인 시트 비율로 가늘게 한 판 |
+| **v4** | `original/` | 최종본의 바탕 | v3에서 다리만 디자인 시트 비율로 가늘게 한 판 |
 | v3 | `v3/` | 비교용 | v1을 바탕으로 눈 모양만 v2의 것으로 바꾼 판. 홍채는 v1의 그림을 커진 눈에 맞춰 키웠고, 귀 둘레 머리카락의 찢어진 조각을 정리했습니다 |
 | v1 | `v1/` | 비교용 | Neon이 만든 원본. 실제 3D 속눈썹·쌍꺼풀·눈썹 조각이 있습니다 |
 | v2 | `v2/` | 비교용 | v1에 디테일 패스를 건 판. 얼굴을 디자인 시트 그림으로 다시 칠하고 눈을 키웠으며, 머리카락 색과 셔츠·치마·스타킹·로퍼 재질을 다시 잡았습니다 |
@@ -41,7 +49,7 @@
 
 ## 파일
 
-### v4 (정본) — `original/`
+### v4 (이전 버전) — `original/`
 
 | 파일 | 구성 | 삼각형 | 크기 | 내용 |
 |---|---|---:|---:|---|
@@ -99,9 +107,9 @@ AI 도구들과 함께 만들었습니다. 캐릭터는 성인으로 설정했�
 
 # Gemhwang 3D model (English)
 
-3D model release for Gemhwang ([`characters/gemhwang`](../../characters/gemhwang)) in four versions. **v4 is the canonical one** and lives in `original/`; v1, v2 and v3 are kept for comparison.
+3D model release for Gemhwang ([`characters/gemhwang`](../../characters/gemhwang)) in four versions. Use the [final files](../compare/README.md) based on v4, including the desktop game build. V1, v2 and v3 are kept for comparison.
 
-- **v4 (`original/`, canonical)**: v3 with slimmer legs. v3's legs were 15–20% thicker than the design sheet below the knee and about 10% thicker at the thigh; the model's own body morphs (`thick_thigh` −0.8, `thick_calf` −1.2) were baked into the rest shape so the leg widths match the sheet within 3–5%. Face, hair and outfit are identical to v3. The morphs are still present, so +0.8 / +1.2 on the base file restores v3's legs.
+- **v4 (`original/`, previous release)**: v3 with slimmer legs. v3's legs were 15–20% thicker than the design sheet below the knee and about 10% thicker at the thigh; the model's own body morphs (`thick_thigh` −0.8, `thick_calf` −1.2) were baked into the rest shape so the leg widths match the sheet within 3–5%. Face, hair and outfit are identical to v3. The morphs are still present, so +0.8 / +1.2 on the base file restores v3's legs.
 - **v3 (`v3/`)**: v1 with only the eye shape taken from v2. The eye opening is taller (22.8 → 27.6 mm, same width), lashes and the eyelid crease use v2's painted texture instead of v1's 3D lash pieces, and the iris keeps v1's artwork scaled to the larger eye. Ragged hair fragments around the ears were cleaned up.
 - **v1 (`v1/`)**: Neon's original build with true 3D eyelashes, crease and eyebrows.
 - **v2 (`v2/`)**: v1 with a full detail pass (face repainted from the design sheet, larger eyes, regraded hair, reworked shirt, skirt, stockings and loafer materials).
