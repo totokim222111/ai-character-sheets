@@ -1,10 +1,31 @@
 # 지피 · 젬 · 클로드 최종본
 
+[**실루엣 비교 HTML 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/contour.html)　·　[게임에서 본 차이 · 0.5배속](contour.mp4)　·　[측면과 단색 렌더](contour.jpg)　·　[모델별 검사 기록](contour-checks.json)
+
+[직전본 8c564f8](https://github.com/totokim222111/ai-character-sheets/commit/8c564f87b5151478c28639c8a194a723251e4b45)과 현재 모델을 같은 카메라와 시간으로 비교합니다. 지피 자켓 OFF의 맨손 대기 자세로 열립니다. **측면**에서 목 아래부터 허리까지 선을 따라가 보세요. **클레이**를 켜면 색과 원단 무늬가 빠지고 알파 마스크의 재단선은 남습니다. **차이 강조**는 화면에 나타난 색과 음영 차이도 함께 표시합니다.
+
+| 게임용 모델 | 상의 단면 높이 | 위쪽 앞면의 변화 | 가장 돌출된 지점의 전후 변화 |
+|---|---:|---:|---:|
+| 지피 자켓 OFF | 1,325 mm | −16.8 mm | +5.7 mm |
+| 지피 자켓 ON 안쪽 상의 | 1,325 mm | −18.1 mm | +3.9 mm |
+| 젬 셔츠 | 1,320 mm | −21.4 mm | +6.3 mm |
+| 클로드 조끼 | 1,415 mm | −18.6 mm | +7.7 mm |
+
+기본 자세에서 몸통 중심으로부터 좌우 42~88 mm 구간의 상의를 수평으로 잘라 가장 앞쪽의 Z 좌표를 비교했습니다. 마지막 열은 표에 적힌 높이에서 22~105 mm 아래를 1 mm 간격으로 살펴 찾은 최대 Z의 변화입니다. 음수는 몸통 쪽, 양수는 앞쪽입니다. 수치는 원본 좌표계에서 잰 옷의 위치 변화입니다.
+
+실루엣을 검토할 때 [You + All의 긴소매 상의 착용 사진](https://youandallfashion.com/products/black-top-long-sleeve-side-ruched-supersoft-cjc2006-84jb-1)과 [Athletic Grace의 측면 렌더](https://www.turbosquid.com/3d-models/athletic-grace-3d-model-2183408)를 참고했습니다. 기존 캐릭터의 메시, 배색, 표정과 리그를 사용했습니다.
+
+내장 동작 160개는 원래 키프레임을 그대로 재생합니다. 지피 게임용에는 비교를 위한 맨손 대기·걷기·달리기를 더했습니다. 실시간 물리가 적용된 움직임은 영상과 [WASD 플레이](../physics/README.md#직접-움직이기)에서 확인하세요.
+
+오프라인 비교판을 만들려면 `8c564f8`의 최종 GLB 10개를 원래 파일명으로 한 폴더에 모으세요. 의존성 설치 후 `compare/src`에서 `node build.mjs --offline --contour-from ./previous --dest ./offline-contour`를 실행합니다. `previous`는 이전 GLB를 모은 폴더입니다. `contour.html`과 같은 빌드의 `data/`를 함께 옮기세요.
+
+## 이전 상체 조정
+
 [**상체 수정 전후 비교 HTML 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/balance.html)　·　[게임에서 본 전후 차이 · 0.5배속](balance.mp4)　·　[사선과 측면](balance.jpg)　·　[검사 기록](balance-checks.json)
 
-지피 자켓 OFF·ON, 젬, 클로드의 [직전 버전](https://github.com/totokim222111/ai-character-sheets/commit/0f4ec1deecde9b8163f0d5c279c5f96de52676bf)과 현재 파일을 나란히 봅니다. HTML을 저장하고 브라우저에서 열면 지피 자켓 OFF의 상체가 먼저 나옵니다. **측면**으로 돌려 윗선과 밑선을 비교한 뒤 **차이 강조**로 바뀐 곳을 확인할 수 있습니다.
+이전 비교 화면은 지피 자켓 OFF·ON, 젬, 클로드의 [기준 버전](https://github.com/totokim222111/ai-character-sheets/commit/0f4ec1deecde9b8163f0d5c279c5f96de52676bf)과 현재 파일을 나란히 보여 줍니다. HTML을 저장하고 브라우저에서 열면 지피 자켓 OFF의 상체가 먼저 나옵니다. **측면**으로 돌려 윗선과 밑선을 비교한 뒤 **차이 강조**로 바뀐 곳을 확인할 수 있습니다.
 
-이 화면은 두 GLB에 저장된 동작을 같은 시각에 재생합니다. 영상은 같은 입력으로 각 버전의 Three.js 실시간 물리를 구동한 결과입니다. 직접 이동하려면 [모션 플레이](../physics/README.md#직접-움직이기)를 여세요.
+이 화면은 두 GLB에 저장된 동작을 같은 시각에 재생합니다. 이 절의 영상과 측정값은 `0f4ec1d`에서 `8c564f8`로 바뀌었을 때의 기록입니다. 영상은 같은 입력으로 각 버전의 Three.js 실시간 물리를 구동한 결과입니다. 직접 이동하려면 [모션 플레이](../physics/README.md#직접-움직이기)를 여세요.
 
 오프라인판을 만들려면 직전 버전의 최종 GLB 10개를 파일명 그대로 한 폴더에 모으세요. 의존성을 설치한 뒤 이 폴더의 `src`에서 `node build.mjs --offline --balance-from ./previous --dest ./offline-balance`를 실행합니다. `previous`는 이전 파일을 모은 폴더이며 결과물은 `balance.html`과 `data/`입니다. 다른 비교판과는 별도 폴더에 보관하세요.
 

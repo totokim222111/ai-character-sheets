@@ -50,7 +50,7 @@ function dispose(p){
  p.mixer.stopAllAction();p.mixer.uncacheRoot(p.root);scene.remove(p.root)
  const seen=new Set()
  p.root.traverse(o=>{if(!o.isMesh)return
-  o.geometry.dispose();o.skeleton?.dispose()
+  o.geometry.dispose();o.skeleton?.dispose();o.userData.cutoutClay?.dispose()
   for(const m of [].concat(o.userData.original||o.material)){
    if(seen.has(m))continue
    seen.add(m);for(const t of Object.values(m))if(t?.isTexture){t.dispose();t.source.data?.close?.()}m.dispose()
@@ -117,10 +117,24 @@ function selectClip(name,run=false){
 function toggle(){if(!window.ready||!players.length)return
  if(!S.len){const opt=[...$('clip').options].find(x=>/^(walk|ChatjipV1_Walk_Loop|GemV4_Walk_Loop)$/.test(x.value));selectClip((opt||$('clip').options[1]).value,true);if(S.focus==='body')focus('all')}
  else play(!S.playing)}
+// Keep cutouts in the game atlas. Removing its alpha channel fills the armholes.
+function clayFor(o){
+ const source=o.userData.original
+ if(!(source.alphaTest>0 && (source.map||source.alphaMap)))return clay
+ if(!o.userData.cutoutClay){
+  const m=clay.clone()
+  m.map=source.map;m.alphaMap=source.alphaMap;m.alphaTest=source.alphaTest;m.side=source.side
+  m.onBeforeCompile=shader=>{
+   shader.fragmentShader=shader.fragmentShader.replace('#include <map_fragment>','#include <map_fragment>\ndiffuseColor.rgb=diffuse;')
+  }
+  o.userData.cutoutClay=m
+ }
+ return o.userData.cutoutClay
+}
 function setClay(on){
  enable('clay',on)
  for(const p of players){
-  p.root.traverse(o=>{if(o.isMesh)o.material=on?clay:o.userData.original})
+  p.root.traverse(o=>{if(o.isMesh)o.material=on?clayFor(o):o.userData.original})
   p.hide.forEach(o=>o.visible=!on)
  }
 }
@@ -130,11 +144,11 @@ async function load(actor=S.actor){
  const fmt=$('format');fmt.options[2].disabled='JN'.includes(actor);if(fmt.options[2].disabled&&fmt.value==='toon')fmt.value='full'
  id=fmt.value==='game'?actor.toLowerCase():fmt.value==='toon'?(actor==='G'?'T':'U'):actor
  const meta=manifest.files[id]
- const revision=(FIT||BALANCE)?FIT_REF:'6c1dfa28e2a16fabac75a98dee96f16e6e98c632'
+ const revision=COMPARISON_REF
  const previous='https://raw.githubusercontent.com/totokim222111/ai-character-sheets/'+revision+'/3d-models/'+meta.file
  $('shade').hidden=false;$('retry').hidden=true;$('bar').hidden=false;$('message').textContent='모델을 불러오는 중';$('bar').max=2;$('bar').value=0
  $('play').disabled=true;$('clip').disabled=true;$('time').disabled=true;$('spec').textContent=''
- $('old').textContent=(FIT||BALANCE)?'수정 전':'직전본';$('new').textContent=(FIT||BALANCE)?'수정 후':'재조정본'
+ $('old').textContent=(FIT||BALANCE||CONTOUR)?'수정 전':'직전본';$('new').textContent=(FIT||BALANCE||CONTOUR)?'수정 후':'재조정본'
  for(const p of players.splice(0))dispose(p)
  renderer.renderLists.dispose()
  const temp=[]
@@ -146,7 +160,7 @@ async function load(actor=S.actor){
   }
   // Start game comparisons in the same unarmed posture as the play stage.
   // Keep every embedded weapon clip and use its original animation when selected.
-  const unarmed=FIT && 'jn'.includes(id)
+  const unarmed=(FIT||CONTOUR) && 'jn'.includes(id)
   if(unarmed){
    sourceMotion??=read(moveFile).catch(err=>{sourceMotion=null;throw err})
    const source=await sourceMotion
@@ -160,11 +174,11 @@ async function load(actor=S.actor){
   $('clip').replaceChildren(new Option('기본 자세',''),...shared.map(a=>new Option((names[a.name]||a.name)+(unarmed&&a.name.startsWith('ChatjipV1_')?' · 맨손':''),a.name)))
   $('face').replaceChildren(...Object.keys(faces).filter(k=>players.every(p=>p.face.some(o=>o.morphTargetDictionary[k]!==undefined))).map(k=>new Option(faces[k],k)))
   $('weight').value=0;$('intensity').textContent='0%';setClay(S.clay);reset()
-  if(BALANCE){
+  if(BALANCE||CONTOUR){
    // Match native GLB tracks at the same timestamp on both revisions.
    const idle=shared.find(a=>/^(idle|ChatjipV1_Idle_Loop|GemV4_StandBreathe_Loop)$/.test(a.name))
    selectClip((idle||shared[0]).name,false)
-   S.yaw=-54;S.tilt=1;S.seconds=Math.min(.34,S.len*.3)
+   S.yaw=CONTOUR?-73:-54;S.tilt=1;S.seconds=Math.min(.34,S.len*.3)
   }else if(FIT){
    selectClip('ChatjipV1_Idle_Loop',false)
    S.yaw=-41;S.tilt=1;S.seconds=Math.min(.34,S.len*.3)
@@ -172,7 +186,7 @@ async function load(actor=S.actor){
    const goal=shared.find(a=>/^(run|ChatjipV1_Run_Loop|GemV4_Jog_Loop|dash)$/.test(a.name))||shared[0]
    selectClip(goal.name,!matchMedia('(prefers-reduced-motion:reduce)').matches);S.yaw=-90;S.seconds=S.len*.44
   }
-  $('spec').textContent=((FIT||BALANCE)?'수정 후　':'재조정본　')+meta.triangles.toLocaleString('ko-KR')+' tris　·　'+meta.clips.length+'개 동작　·　'+(meta.bytes/1048576).toFixed(1)+' MiB'
+  $('spec').textContent=((FIT||BALANCE||CONTOUR)?'수정 후　':'재조정본　')+meta.triangles.toLocaleString('ko-KR')+' tris　·　'+meta.clips.length+'개 동작　·　'+(meta.bytes/1048576).toFixed(1)+' MiB'
   $('shade').hidden=true
   draw();window.ready=true
  }catch(err){
@@ -215,10 +229,10 @@ function draw(shift=0){
  const root=players[0].root,head=root.getObjectByName('J_Bip_C_Head'),hips=root.getObjectByName('J_Bip_C_Hips'),chest=root.getObjectByName('J_Bip_C_UpperChest')
  const pos=o=>o.getWorldPosition(V()), hp=pos(hips),hd=pos(head),cp=pos(chest)
  const upper=hd.clone().lerp(cp,.61).add(V(0,.052,0))
- const aim=S.focus==='torso'?cp.clone().add(V(0,(FIT||BALANCE) ? .027 : -.018,(FIT||BALANCE) ? .045 : .055)):S.focus==='pleat'?hp.clone().add(V(0,-.05,.035)):S.focus==='motion'?hp.clone().lerp(cp,.53).add(V(0,-.012,.03)):S.focus==='all'?V(hp.x,.87+Math.max(0,hp.y-1.04)*.6,hp.z):
+ const aim=S.focus==='torso'?cp.clone().add(V(0,(FIT||BALANCE||CONTOUR) ? .027 : -.018,(FIT||BALANCE||CONTOUR) ? .045 : .055)):S.focus==='pleat'?hp.clone().add(V(0,-.05,.035)):S.focus==='motion'?hp.clone().lerp(cp,.53).add(V(0,-.012,.03)):S.focus==='all'?V(hp.x,.87+Math.max(0,hp.y-1.04)*.6,hp.z):
   S.focus==='body'?upper:S.focus==='hip'?hp.clone().add(V(0,-.17,0)):
   hd.clone().add(V(0,S.actor==='C'?.052:.056,S.focus==='eyes'?.072:.022))
- const framing={motion:[1.12,.88],torso:(FIT||BALANCE)?[.87,.73]:[.56,.62],pleat:[.65,.80],all:[2.04,1.11],body:[.79,.84],head:[.389,S.actor==='G'?.465:.384],eyes:[.14,.206],hip:[.97,.78]}[S.focus]
+ const framing={motion:[1.12,.88],torso:(FIT||BALANCE||CONTOUR)?[.87,.73]:[.56,.62],pleat:[.65,.80],all:[2.04,1.11],body:[.79,.84],head:[.389,S.actor==='G'?.465:.384],eyes:[.14,.206],hip:[.97,.78]}[S.focus]
  span=Math.max(framing[0],framing[1]/aspect)/S.zoom
  const y=S.yaw*Math.PI/180,p=S.tilt*Math.PI/180,d=V(Math.sin(y)*Math.cos(p),Math.sin(p),Math.cos(y)*Math.cos(p))
  const right=V(Math.cos(y),0,-Math.sin(y)),up=V().crossVectors(d,right)
@@ -300,19 +314,20 @@ if(FIT){
  $('format').options[2].hidden=true
  $('focus').querySelector('[data-v="pleat"]').textContent='허리'
 }
-if(BALANCE){
- document.title='상체 비교 · 지피 · 젬 · 클로드'
- document.querySelector('h1').lastChild.textContent='상체 비교'
+if(BALANCE||CONTOUR){
+ const title=CONTOUR?'실루엣 비교':'상체 비교'
+ document.title=title+' · 지피 · 젬 · 클로드'
+ document.querySelector('h1').lastChild.textContent=title
 }
-if(FIT||BALANCE){
+if(FIT||BALANCE||CONTOUR){
  $('mode').querySelector('[data-v="old"]').textContent='수정 전'
  $('mode').querySelector('[data-v="new"]').textContent='수정 후'
  const labels=$('diff').querySelectorAll('span')
  labels[0].textContent='수정 전';labels[1].textContent='수정 후'
 }
 const allowed=FIT?/^[JNjn]$/:/^[JNGCjngcUT]$/
-const initial=allowed.test(params.get('id'))?params.get('id'):(FIT||BALANCE)?'n':'C'
+const initial=allowed.test(params.get('id'))?params.get('id'):(FIT||BALANCE||CONTOUR)?'n':'C'
 if('jngc'.includes(initial))$('format').value='game'
 else if('UT'.includes(initial))$('format').value='toon'
-mode('pair');focus(FIT||BALANCE?'torso':'motion');requestAnimationFrame(tick)
+mode('pair');focus(FIT||BALANCE||CONTOUR?'torso':'motion');requestAnimationFrame(tick)
 load(({U:'C',T:'G'})[initial]||initial.toUpperCase())
