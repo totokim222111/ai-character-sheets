@@ -121,8 +121,9 @@ export function createClaudeRig(T,root) {
    const gy=clamp(opts.gazeY||0,-1,1)*.047
    if(opts.gazeX||opts.gazeY){
      const x=clamp(opts.gazeX||0,-1,1)*.094
+     // The eye bones face backwards (180 deg about Y), so a positive X turn looks up.
      for(const e of eyes){
-       e.obj.quaternion.copy(e.base).multiply(rot.setFromEuler(new T.Euler(-gy,x,0,'YXZ')))
+       e.obj.quaternion.copy(e.base).multiply(rot.setFromEuler(new T.Euler(gy,x,0,'YXZ')))
      }
    }
    // v3: the lids follow the eyeballs. lookUp reaches 1 at 4 deg up, lookDown at 5 deg down.

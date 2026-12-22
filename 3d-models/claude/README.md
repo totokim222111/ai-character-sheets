@@ -1,14 +1,122 @@
 # 클로드짱 · Claude
 
-## 현재 권장 파일
+## 현재 권장 파일 · v4
+
+[3D 뷰어 다운로드](viewer_v4.html)　·　[게임용 고품질](game/claude-game-high_v4.glb)　·　[게임용 중품질](game/claude-game-mid_v4.glb)　·　[고해상도 PBR](original/claude-pbr_v4.glb)　·　[목록](manifest_v4.json)
+
+![앞, 사선, 옆, 뒤](previews/v4/pbr-turnaround.jpg)
+
+v4는 직전 최종본(`-final`)의 얼굴, 머리, 옷 디자인과 동작 18개를 그대로 두고 움직일 때의 마감을 고친 판입니다. 팔을 들 때의 어깨와 겨드랑이, 걷기와 전력 질주의 팔 흔들림, 가슴 움직임, 옷과 몸 사이의 틈, 시선과 표정을 다뤘습니다.
+
+| 파일 | 쓰는 곳 | 삼각형 | 텍스처 | 용량 |
+|---|---|---:|---|---:|
+| [고품질](game/claude-game-high_v4.glb) | PC 게임의 주인공, 대화 장면 | 137,772 | 최대 2K | 34.2 MiB |
+| [중품질](game/claude-game-mid_v4.glb) | 여러 명이 나오는 장면, 웹게임, 중간 거리 | 66,670 | 최대 1K | 15.9 MiB |
+| [PBR](original/claude-pbr_v4.glb) | 근접 촬영과 편집 | 315,135 | 최대 4K | 76.0 MiB |
+
+세 파일은 관절 261개, 동작 18개, 얼굴 키 29개, 팔 보정 키 6개가 같아서 코드와 동작을 바꾸지 않고 갈아 끼울 수 있습니다. 중품질에는 체형 키(`waistIn`, `hipWidth` 등)가 없습니다. 재질 조각은 모두 38개입니다. 중품질도 드로우콜은 줄지 않으므로 한 화면에 많이 세울 때는 이 점을 감안하세요.
+
+![고품질과 중품질](previews/v4/tiers.jpg)
+
+`viewer_v4.html`은 **Download raw file**로 저장한 뒤 Chrome 또는 Edge에서 엽니다. 중품질 모델이 들어 있어 서버와 인터넷 연결이 필요 없습니다. 시선이 카메라나 마우스를 따라가게 하고, 표정 12개와 팔 들기, 실시간 물리를 직접 조절할 수 있습니다.
+
+### 직전 최종본에서 달라진 점
+
+![팔을 드는 자세 비교](previews/v4/arms-before-after.jpg)
+
+- **어깨와 겨드랑이**: 소매가 몸통과 한 덩어리로 붙어 있어 팔을 들면 진동 둘레가 찢어진 듯 벌어지고 어깨가 꺼졌습니다. 소매를 둘레를 따라 새로 짜고, 진동 둘레와 위팔 사이에 휘는 보조 관절을 한쪽에 세 개씩 넣었습니다. 원본 소매의 주름과 색은 옮겨 담았습니다.
+- **팔 흔들림**: 걷기의 오른팔은 뒤쪽에서만 움직였고, 전력 질주는 두 팔이 거의 흔들리지 않았습니다. 두 동작 모두 반대쪽 다리에 맞춰 앞뒤로 흔들리게 고쳤습니다. 달리기는 이미 자연스러워 각도를 그대로 뒀습니다. 팔을 드는 동작에서는 쇄골도 함께 올라갑니다.
+- **가슴과 조끼**: 팔을 올리거나 앞뒤로 뻗으면 가슴과 등판이 함께 당겨집니다. 달릴 때 좌우가 똑같이 튀던 움직임에는 디딘 발에 따른 차이를 조금 넣었습니다.
+- **시선**: 이전 보조 모듈은 위를 보라고 하면 눈동자가 아래로 갔습니다. 이를 고치고, 눈이 먼저 움직인 다음 고개가 따라오는 새 모듈을 더했습니다.
+- **표정**: 캐릭터 시트의 표정 12개를 키 조합으로 만들었습니다. 웃는 눈과 깜박임이 겹칠 때 눈꺼풀이 지나치게 감기던 문제도 막았습니다.
+
+![걷기, 달리기, 전력 질주 비교](previews/v4/gait-before-after.jpg)
+
+![시선 방향과 따라오는 순서](previews/v4/gaze.jpg)
+
+위 두 줄은 바라보는 방향이고, 아랫줄은 목표가 옆으로 45도 튄 뒤 1초 동안의 모습입니다.
+
+![표정 12개와 웃음의 세기](previews/v4/moods.jpg)
+
+![얼굴 네 방향](previews/v4/portrait.jpg)
+
+![동작 18개](previews/v4/motions.jpg)
+
+### 게임에 붙이기
+
+동작만 재생할 때는 GLB 하나면 됩니다. 보조 관절과 팔 보정이 동작 안에 들어 있습니다. 시선, 표정, IK, 실시간 물리를 쓸 때만 아래 모듈을 더합니다.
+
+| 모듈 | 하는 일 |
+|---|---|
+| [claude-face.mjs](game/claude-face.mjs) | 시선, 고개 따라가기, 깜박임, 표정, 입 모양 |
+| [claude-body.mjs](game/claude-body.mjs) | IK나 다른 동작으로 팔을 움직일 때 어깨 관절과 옷 보정을 다시 계산 |
+| [character-physics.mjs](../physics/character-physics.mjs) | 머리, 치마, 가슴의 실시간 물리 |
+
+```js
+import { createFace } from './game/claude-face.mjs'
+import { createBody } from './game/claude-body.mjs'
+import { createCharacterPhysics } from '../physics/character-physics.mjs'
+
+const root = gltf.scene
+const mixer = new THREE.AnimationMixer(root)
+const face = createFace(THREE, root)
+const body = createBody(THREE, root)
+const physics = createCharacterPhysics(THREE, root)
+
+mixer.clipAction(gltf.animations.find(a => a.name === 'idle')).play()
+face.lookAt(camera)                     // Object3D, 월드 좌표 Vector3, null
+face.setMood('smile', { amount: 0.8 })  // null이면 동작의 표정으로 돌아갑니다
+
+function update(dt) {
+  physics.restore(); body.restore(); face.restore()
+  mixer.update(dt)
+  // IK는 여기서
+  face.update(dt); body.update(); physics.update(dt)
+}
+```
+
+- 표정 이름은 `neutral`, `smile`, `laugh`, `scold`, `stern`, `wince`, `surprise`, `worry`, `annoyed`, `shy`, `sleepy`, `explain`입니다. `face.speak({ aa: 0.6 })`로 입 모양을 얹습니다.
+- 동작에 없는 팔 들기를 IK로 만들면 `body.settings.clavicle = 1`로 쇄골이 따라 올라가게 합니다. 내장 동작은 0으로 둡니다.
+- 고품질과 중품질을 거리로 바꿀 때는 두 모델을 같은 시간으로 재생합니다.
+- [claude-runtime.js](game/claude-runtime.js)는 위아래 시선만 고친 이전 모듈입니다. 같은 눈과 머리카락을 움직이므로 새 모듈과 함께 쓰지 않습니다.
+
+### 검수 결과
+
+세 GLB 모두 Khronos glTF Validator 오류 0개, 경고 0개입니다. 아래 칸은 **3mm 넘게 들어간 점의 수 / 가장 깊은 값**입니다.
+
+| 부위 | 직전 최종본 | v4 고품질 | v4 중품질 |
+|---|---:|---:|---:|
+| 조끼 → 몸통 | 185 / 22.9mm | 11 / 4.1mm | 3 / 8.9mm |
+| 몸통 → 조끼 | 284 / 22.2mm | 326 / 25.8mm | 127 / 25.3mm |
+| 소매 → 조끼 | 2 / 9.0mm | 18 / 18.0mm | 6 / 14.7mm |
+| 뒷머리 → 소매 | 0 | 6 / 14.1mm | 0 |
+| 뒷머리 → 조끼 | 2 / 6.3mm | 2 / 6.3mm | 0 |
+| 손, 커프스, 치마, 다리 | 0 | 0 | 0 |
+
+| 위팔이 흔들리는 범위 (뒤 − / 앞 +) | 직전 왼팔 | 직전 오른팔 | v4 왼팔 | v4 오른팔 |
+|---|---:|---:|---:|---:|
+| 걷기 | −19° ~ 10° | −23° ~ −7° | −14° ~ 21° | −14° ~ 18° |
+| 달리기 | −39° ~ 36° | −41° ~ 28° | −39° ~ 36° | −41° ~ 28° |
+| 전력 질주 | −16° ~ 14° | −27° ~ −14° | −34° ~ 41° | −36° ~ 33° |
+
+동작마다 10개 시점(`distance`는 30개)에서 정점을 셋에 하나씩 뽑아 잰 값이라 모든 프레임을 보장하지 않습니다. 점의 수는 정점 밀도에 따라 달라지므로 중품질과 고품질의 수를 바로 견주지 마세요. 전체 값은 [qa/v4.json](qa/v4.json)에 있습니다.
+
+알려진 한계:
+
+- 조끼 안쪽의 블라우스가 조끼를 넘는 지점(몸통 → 조끼)은 줄지 않았습니다.
+- 앉아서 대화할 때 겨드랑이에 접힌 소매가 조끼 안쪽으로 들어갑니다. 전력 질주에서는 뒷머리 몇 가닥이 팔꿈치 뒤에 닿습니다.
+- 카툰판은 v4로 다시 만들지 않았습니다. 카툰은 [직전 최종본](original/claude-toon-final.glb)을 쓰세요.
+- 실제 게임 엔진과 기기에서의 프레임 속도는 재지 않았습니다.
+
+### 직전 최종본
 
 [고해상도 PBR](original/claude-pbr-final.glb)　·　[카툰](original/claude-toon-final.glb)　·　[PC 게임용](game/claude-game-final.glb)　·　[전후 비교와 검수 결과](../compare/README.md)
 
-v3의 안경과 머리 장식, 18개 동작과 표정 키를 유지했습니다. 눈을 감을 때 드러나는 흰자, 소매와 조끼의 접점, 긴 머리와 치맛단이 멈출 때의 움직임을 다듬었습니다.
+[플레이 화면](../physics/README.md)과 비교 화면은 아직 이 파일로 움직입니다.
 
 ## v3 제작 기록
 
-아래 뷰어와 수치는 v3 기준입니다. 이전 판(Dots Polished)은 비교용으로 [`v2/`](v2/README.md)에 그대로 두었습니다.
+아래 뷰어와 수치는 v3 기준입니다. 새로 시작한다면 위의 v4를 쓰세요. 이전 판(Dots Polished)은 비교용으로 [`v2/`](v2/README.md)에 그대로 두었습니다.
 
 [3D 뷰어 다운로드](review.html)　 [게임용 GLB](game/claude-game_v3.glb)　 [고해상도 PBR](original/claude-pbr_v3.glb)　 [카툰 GLB](original/claude-toon_v3.glb)　 [동작과 본 목록](manifest.json)
 
@@ -66,7 +174,7 @@ GitHub에서는 `review.html`을 열고 **Download raw file**로 저장한 뒤 C
 
 머리는 `hair` 메시 하나에 재질 세 개로 나뉩니다. 정수리·앞머리·땋은 머리·리본 고리는 `hair PBR`, 뒷머리 컬과 긴 옆가닥은 `Hair strands`, 리본 끈은 `Ribbon silk`입니다. v2의 `Hair lining` 메시와 `extras.rearCurls` 정보는 없어졌습니다. 머리 본 이름(`Sway_Hair_*`)은 같으니 엔진에서 끝 본까지 유지하세요.
 
-[Three.js 보조 모듈](game/claude-runtime.js)은 바람, 시선, 표정 조작을 더합니다. 쓰는 법은 v2와 같고, v3에서는 시선에 맞춰 눈꺼풀도 움직입니다. v3 GLB에는 이 폴더의 모듈을 쓰세요.
+[Three.js 보조 모듈](game/claude-runtime.js)은 바람, 시선, 표정 조작을 더합니다. 쓰는 법은 v2와 같고, v3에서는 시선에 맞춰 눈꺼풀도 움직입니다. v3 GLB에는 이 폴더의 모듈을 쓰세요. `gazeY`의 위아래가 뒤집혀 있던 문제는 v4와 함께 고쳤습니다. 양수가 위입니다.
 
 ```js
 import { createClaudeRig } from './game/claude-runtime.js'
@@ -104,7 +212,7 @@ function update(dt) {
 
 ## Sources
 
-Use [the final edition based on v3](../compare/README.md). The earlier v2 (Dots Polished) is kept in [`v2/`](v2/README.md) for comparison. The dressed character uses the Claude v1 facial reference and v2 wardrobe. v3 replaces the crown, fringe, braids and ribbons, reseats the eyes, lashes and glasses, adds `lookUp` / `lookDown` lid shapes, and slims the sleeves and waist. The skeleton, 18 embedded animations and body shape keys are carried over from v2.
+Use v4: [high](game/claude-game-high_v4.glb), [mid](game/claude-game-mid_v4.glb) or [PBR](original/claude-pbr_v4.glb). It keeps the design and clips of [the final edition based on v3](../compare/README.md) and rebuilds the sleeves and shoulders, arm swing, gaze and expressions. The earlier v2 (Dots Polished) is kept in [`v2/`](v2/README.md) for comparison. The dressed character uses the Claude v1 facial reference and v2 wardrobe. v3 replaces the crown, fringe, braids and ribbons, reseats the eyes, lashes and glasses, adds `lookUp` / `lookDown` lid shapes, and slims the sleeves and waist. The skeleton, 18 embedded animations and body shape keys are carried over from v2.
 
 Motion sources include original acting, [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html), [Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html) and [Carnegie Mellon Graphics Lab Motion Capture Database](https://mocap.cs.cmu.edu/). Individual clip sources are listed in the manifest. Only retargeted character animation is included.
 

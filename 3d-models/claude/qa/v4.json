@@ -1,0 +1,319 @@
+{
+ "before": "game/claude-game-final.glb",
+ "method": "Points deeper than 3 mm, summed over the worst sampled moment of each of the 18 clips. Sampled vertices and times, not an every-frame guarantee.",
+ "penetration": {
+  "sleeve>vest": {
+   "before": {
+    "points": 2,
+    "maxMm": 9.0,
+    "at": "seattalk@0.0"
+   },
+   "high": {
+    "points": 18,
+    "maxMm": 18.0,
+    "at": "seattalk@0.0"
+   },
+   "mid": {
+    "points": 6,
+    "maxMm": 14.7,
+    "at": "seattalk@0.0"
+   }
+  },
+  "cuff>skirt": {
+   "before": {
+    "points": 0,
+    "maxMm": 0
+   },
+   "high": {
+    "points": 0,
+    "maxMm": 0
+   },
+   "mid": {
+    "points": 0,
+    "maxMm": 0
+   }
+  },
+  "hand>skirt": {
+   "before": {
+    "points": 0,
+    "maxMm": 0
+   },
+   "high": {
+    "points": 0,
+    "maxMm": 0
+   },
+   "mid": {
+    "points": 0,
+    "maxMm": 0
+   }
+  },
+  "hand>vest": {
+   "before": {
+    "points": 0,
+    "maxMm": 0
+   },
+   "high": {
+    "points": 0,
+    "maxMm": 0
+   },
+   "mid": {
+    "points": 0,
+    "maxMm": 0
+   }
+  },
+  "vest>torso": {
+   "before": {
+    "points": 185,
+    "maxMm": 22.9,
+    "at": "dance@0.0"
+   },
+   "high": {
+    "points": 11,
+    "maxMm": 4.1,
+    "at": "standup@0.344"
+   },
+   "mid": {
+    "points": 3,
+    "maxMm": 8.9,
+    "at": "sprint@0.148"
+   }
+  },
+  "torso>vest": {
+   "before": {
+    "points": 284,
+    "maxMm": 22.2,
+    "at": "folio@1.111"
+   },
+   "high": {
+    "points": 326,
+    "maxMm": 25.8,
+    "at": "leap@0.224"
+   },
+   "mid": {
+    "points": 127,
+    "maxMm": 25.3,
+    "at": "sprint@0.296"
+   }
+  },
+  "hand>back": {
+   "before": {
+    "points": 0,
+    "maxMm": 0
+   },
+   "high": {
+    "points": 0,
+    "maxMm": 0
+   },
+   "mid": {
+    "points": 0,
+    "maxMm": 0
+   }
+  },
+  "hand>lock": {
+   "before": {
+    "points": 0,
+    "maxMm": 0
+   },
+   "high": {
+    "points": 0,
+    "maxMm": 0
+   },
+   "mid": {
+    "points": 0,
+    "maxMm": 0
+   }
+  },
+  "back>sleeve": {
+   "before": {
+    "points": 0,
+    "maxMm": 0
+   },
+   "high": {
+    "points": 6,
+    "maxMm": 14.1,
+    "at": "sprint@0.222"
+   },
+   "mid": {
+    "points": 0,
+    "maxMm": 0
+   }
+  },
+  "back>vest": {
+   "before": {
+    "points": 2,
+    "maxMm": 6.3,
+    "at": "leap@0.224"
+   },
+   "high": {
+    "points": 2,
+    "maxMm": 6.3,
+    "at": "leap@0.224"
+   },
+   "mid": {
+    "points": 0,
+    "maxMm": 0
+   }
+  },
+  "skirt>leg": {
+   "before": {
+    "points": 0,
+    "maxMm": 0
+   },
+   "high": {
+    "points": 0,
+    "maxMm": 0
+   },
+   "mid": {
+    "points": 0,
+    "maxMm": 0
+   }
+  }
+ },
+ "armSwingDeg": {
+  "note": "Upper-arm angle in the chest frame, back(-) to front(+)",
+  "walk": {
+   "before": {
+    "L": [
+     -19,
+     10
+    ],
+    "R": [
+     -23,
+     -7
+    ]
+   },
+   "v4": {
+    "L": [
+     -14,
+     21
+    ],
+    "R": [
+     -14,
+     18
+    ]
+   }
+  },
+  "run": {
+   "before": {
+    "L": [
+     -39,
+     36
+    ],
+    "R": [
+     -41,
+     28
+    ]
+   },
+   "v4": {
+    "L": [
+     -39,
+     36
+    ],
+    "R": [
+     -41,
+     28
+    ]
+   }
+  },
+  "sprint": {
+   "before": {
+    "L": [
+     -16,
+     14
+    ],
+    "R": [
+     -27,
+     -14
+    ]
+   },
+   "v4": {
+    "L": [
+     -34,
+     41
+    ],
+    "R": [
+     -36,
+     33
+    ]
+   }
+  }
+ },
+ "armLegPhaseDeg": {
+  "ideal": 180,
+  "sprint": {
+   "before": {
+    "L": 118,
+    "R": 122
+   },
+   "v4": {
+    "L": -176,
+    "R": -156
+   }
+  }
+ },
+ "chestVerticalMm": {
+  "walk": {
+   "before": {
+    "L": 6.1,
+    "R": 6.1
+   },
+   "v4": {
+    "L": 6.1,
+    "R": 6.0
+   }
+  },
+  "run": {
+   "before": {
+    "L": 11.1,
+    "R": 11.2
+   },
+   "v4": {
+    "L": 10.7,
+    "R": 11.6
+   }
+  },
+  "sprint": {
+   "before": {
+    "L": 14.0,
+    "R": 13.8
+   },
+   "v4": {
+    "L": 15.5,
+    "R": 16.1
+   }
+  }
+ },
+ "modules": {
+  "solverVsBakedMm": {
+   "high": 0.182,
+   "mid": 0.22
+  },
+  "restoreErrorMm": 0,
+  "cpuMsPerFrame": {
+   "high": 1.08,
+   "mid": 1.0,
+   "note": "Mixer, face, body and physics for one character in desktop Chromium. Rendering is not included."
+  }
+ },
+ "loopSeamMm": {
+  "crouch": {
+   "high": 2.8,
+   "mid": 2.3
+  },
+  "otherLoops": 0
+ },
+ "validator": {
+  "pbr": {
+   "errors": 0,
+   "warnings": 0
+  },
+  "high": {
+   "errors": 0,
+   "warnings": 0
+  },
+  "mid": {
+   "errors": 0,
+   "warnings": 0
+  }
+ }
+}
