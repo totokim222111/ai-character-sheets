@@ -6,7 +6,7 @@
 
 [**지피·젬·클로드 최종본 받기**](compare/README.md)　·　[동작 비교](compare/motion.html)　·　[마감 비교](compare/index.html)　·　[파일·동작 목록](compare/manifest.json)
 
-지피는 [원본·고품질·중품질](chatjip/README.md#현재-권장-파일), 클로드는 [v4](claude/README.md), 젬은 [v5](gemhwang/README.md)가 최신입니다. 자켓을 입은 지피와 벗은 지피를 따로 제공합니다. 지피의 비교 뷰어와 WASD 플레이는 최신판을 불러옵니다. 젬과 클로드는 이름이 `-final.glb`로 끝나는 직전 최종본을 불러옵니다.
+지피는 [원본·고품질·중품질](chatjip/README.md#현재-권장-파일), 클로드는 [v4](claude/README.md), 젬은 [v5](gemhwang/README.md)가 최신입니다. 자켓을 입은 지피와 벗은 지피를 따로 제공합니다. 비교 뷰어와 WASD 플레이에서 지피와 젬은 최신판을, 클로드는 이름이 `-final.glb`로 끝나는 직전 최종본을 불러옵니다.
 
 [![네 착장의 게임 동작과 얼굴](compare/cast.jpg)](compare/README.md)
 
@@ -82,7 +82,7 @@
 
 # 3D Models & Production Skills (English)
 
-[Final models, synchronized HTML comparison and QA](compare/README.md). The latest revisions are the [refined original, high and medium builds](chatjip/README.md) for Chatjip, [v5](gemhwang/README.md) for Gemhwang and [v4](claude/README.md) for Claude. The compare viewer and WASD demo load the refined Chatjip files, and the previous `-final.glb` files for Gemhwang and Claude.
+[Final models, synchronized HTML comparison and QA](compare/README.md). The latest revisions are the [refined original, high and medium builds](chatjip/README.md) for Chatjip, [v5](gemhwang/README.md) for Gemhwang and [v4](claude/README.md) for Claude. The compare viewer and WASD demo load the refined Chatjip files and Gemhwang v5, and the previous `-final.glb` file for Claude.
 
 Character 3D models and the AI agent 3D production skills used to build and polish them under `3d-models/`:
 

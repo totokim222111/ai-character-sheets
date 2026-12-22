@@ -6,6 +6,7 @@ import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.j
 import manifest from '../compare/manifest.json'
 import latest from '../compare/latest.json'
 import { createChatjipLife } from '../chatjip/chatjip-life.mjs'
+import { createCharacterLife } from '../gemhwang/game/gemhwang-life.mjs'
 import { createCharacterPhysics } from './character-physics.mjs'
 import { bodyMotion } from './body-motion.mjs'
 import { clone } from 'three/examples/jsm/utils/SkeletonUtils.js'
@@ -385,10 +386,12 @@ async function load(actor = S.actor) {
     temp.push(make({ scene: base.scene, animations: shared.slice() }))
     temp.push(make({ scene: other, animations: shared.slice() }))
     temp[1].physics = createCharacterPhysics(T, other)
-    // External motion has no keys for the shoulder helpers of the refined Jipi files.
+    // External motion has no keys for the shoulder helpers of the newest Jipi and Gem files.
     if ('JN'.includes(actor))
       for (const p of temp)
         p.life = createChatjipLife(T, p.root, { gaze: false, blink: false, expression: false })
+    if (actor === 'G')
+      for (const p of temp) p.life = { restore() {}, update: createCharacterLife(T, p.root).helpers }
     $('bar').value = 2
     const hasSkirt = temp[1].physics.counts.skirt > 0
     $('cloth').disabled = !hasSkirt && !temp[1].physics.counts.jacket
@@ -404,6 +407,8 @@ async function load(actor = S.actor) {
     $('face').replaceChildren(
       ...Object.keys(faces)
         .filter((k) => players.every((p) => p.face.some((o) => o.morphTargetDictionary[k] !== undefined)))
+        // Gem's look* keys only shape the lids around her eye bones.
+        .filter((k) => actor !== 'G' || !k.startsWith('look'))
         .map((k) => new Option(faces[k], k)),
     )
     $('weight').value = 0

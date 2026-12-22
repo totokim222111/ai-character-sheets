@@ -20,6 +20,8 @@ v5는 [v4 기반 최종본](#직전-최종본)의 얼굴, 머리, 옷 디자인�
 
 ![원본과 게임용 비교](previews/v5/tiers.jpg)
 
+[비교 뷰어](../compare/README.md#최초-수정-전과-마감-비교)에서 직전 최종본과 v5를 같은 동작으로 나란히 볼 수 있고, [WASD 플레이](../physics/README.md#직접-움직이기)에서 v5를 직접 움직일 수 있습니다.
+
 `viewer_v5.html`은 **Download raw file**로 저장한 뒤 Chrome 또는 Edge에서 엽니다. 중품질 웹 모델이 들어 있어 서버와 인터넷 연결이 필요 없습니다. 동작, 시선, 표정, 팔 들기, 가슴 크기, 물리와 바람을 직접 조절할 수 있습니다.
 
 ### 직전 최종본에서 달라진 점
@@ -97,6 +99,7 @@ function update(dt) {
 알려진 한계:
 
 - 전력 질주에서 왼쪽 소매가 옆구리에 닿는 순간이 있습니다(약 1 mm).
+- 달리기와 도약에서 스타킹이 치마 허리 안쪽에 닿습니다. WASD 플레이의 조작 순서를 여덟 방향에서 그려 본 화면에서는 치마 밖으로 비치지 않았습니다.
 - 손과 치마의 여유는 손과 다리가 스치는 걷기에서 가장 좁아 약 9 mm입니다. 다른 동작을 붙이면 `life.settings.armMin`으로 팔을 더 벌릴 수 있습니다.
 - 공용 베이스 소체와 별도 모션 파일은 v5로 다시 만들지 않았습니다.
 - 실제 게임 엔진과 기기에서의 프레임 속도는 재지 않았습니다.
@@ -210,14 +213,14 @@ AI 도구들과 함께 만들었습니다. 캐릭터는 성인으로 설정했�
 
 3D model release for Gemhwang ([`characters/gemhwang`](../../characters/gemhwang)) in five versions. The [previous final files](../compare/README.md) based on v4 are still here, and v1, v2 and v3 are kept for comparison.
 
-**Recommended: v5.** It keeps the design and the 12 clips of the v4-based final release and fixes how the model moves. Files: [high game build](game/gemhwang-game-high_v5.glb) (73,964 triangles, 16 draw calls, 15.8 MiB), [mid game build](game/gemhwang-game-mid_v5.glb) (45,886 triangles, 4 draw calls, 8.0 MiB), a [meshopt/WebP copy of the mid build](game/gemhwang-game-mid-web_v5.glb) (3.4 MiB), [PBR](original/gemhwang-pbr_v5.glb), [toon + outline](original/gemhwang-toon_v5.glb) and an [offline viewer](viewer_v5.html). All five share the same 189 joints and 12 clip names, so they are interchangeable.
+**Recommended: v5.** It keeps the design and the 12 clips of the v4-based final release and fixes how the model moves. Files: [high game build](game/gemhwang-game-high_v5.glb) (73,964 triangles, 16 draw calls, 15.8 MiB), [mid game build](game/gemhwang-game-mid_v5.glb) (45,886 triangles, 4 draw calls, 8.0 MiB), a [meshopt/WebP copy of the mid build](game/gemhwang-game-mid-web_v5.glb) (3.4 MiB), [PBR](original/gemhwang-pbr_v5.glb), [toon + outline](original/gemhwang-toon_v5.glb) and an [offline viewer](viewer_v5.html). All five share the same 189 joints and 12 clip names, so they are interchangeable. The [comparison viewer](../compare/README.md) shows v5 next to the previous final release, and the [WASD demo](../physics/README.md) loads v5.
 
 - **Arms**: jog and sprint used to hold both arms out to the side and swing them only behind the body. They now swing forward and back against the opposite leg, 13–22° from the torso instead of 25–47°.
 - **Armpits and sitting**: re-solved shirt weights with two bending helper joints per upper arm. Seven clips had no keys for the thigh and knee helpers, which folded the stockings when seated; the stand-up-and-walk clip had knee helpers up to 32° off. All 12 clips are re-baked.
 - **Clothing gaps**: the waistband sits on the shirt, the skirt falls in a straight A-line like the design sheet, and suspenders, clips, buttons and cuffs are rebuilt meshes that follow `bust_large` / `bust_small`.
 - **Gaze and face**: [`gemhwang-life.mjs`](game/gemhwang-life.mjs) moves the eyes first and the head about 0.2 s later, with blinking, lip shapes and 11 expressions. The face shape keys have their proper names back (`browAngry`, `eyeJoy`, …) instead of `target_5` and so on.
 
-All five files pass the Khronos glTF Validator with 0 errors and 0 warnings. The base body and the separate motion file were not rebuilt for v5.
+All five files pass the Khronos glTF Validator with 0 errors and 0 warnings. The base body and the separate motion file were not rebuilt for v5. While running and jumping, the stockings touch the inner side of the skirt below the waistband; in renders from eight directions this did not show through the skirt.
 
 Earlier versions:
 

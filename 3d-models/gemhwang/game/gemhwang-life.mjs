@@ -147,6 +147,7 @@ export function createCharacterLife(T, root, options = {}) {
     const gp = (animPitch + wander.pitch * set.idle) * (1 - lookW) + goal.pitch * lookW + exprGoal.gaze[1] * (0.4 + 0.6 * (1 - lookW))
 
     // 2) 고개: 눈이 편한 범위를 넘는 만큼만, 조금 늦게 따라간다. 목 40%, 머리 60%, 크게 돌 때 가슴 일부
+    if (snap) { lastGoalYaw = gy; lastGoalPitch = gp }
     const jump = Math.hypot(wrap(gy - lastGoalYaw), gp - lastGoalPitch); if (jump > 9) { latency = 0.09 + Math.min(0.09, jump * 0.0016); if (jump > 22 && rnd() < 0.75) blinkNow(1.1); lastGoalYaw = gy; lastGoalPitch = gp }
     latency = Math.max(0, latency - dt)
     const ey = gy - animYaw, ep = gp - animPitch, soft = (x, d) => Math.sign(x) * Math.max(0, Math.sqrt(x * x + d * d) - d)
@@ -195,6 +196,6 @@ export function createCharacterLife(T, root, options = {}) {
     if (set.arms > 0) clearArms(dt, scale)
     solveFans(); root.updateMatrixWorld(true); snap = false
   }
-  function reset() { restore(); snap = true; lid.t = -1; lid.v = 0; latency = 0; for (const a of arms) a.push = 0; for (const k in now) now[k] = 0; for (const f of faces) f.morphTargetInfluences.fill(0) }
+  function reset() { restore(); snap = true; seed = set.seed >>> 0 || 1; time = 0; Object.assign(wander, { yaw: 0, pitch: 0, next: 1.2 }); Object.assign(hop, { yaw: 0, pitch: 0, next: 0.8 }); Object.assign(lid, { t: -1, v: 0, next: 2.2, twice: false }); latency = 0; for (const a of arms) a.push = 0; for (const k in now) now[k] = 0; for (const f of faces) f.morphTargetInfluences.fill(0) }
   return { settings: set, lookAt, setExpression, say, blink: blinkNow, restore, update, reset, helpers: () => { solveFans(); root.updateMatrixWorld(true) }, state: { head, eye, lid, get lookWeight() { return lookW } } }
 }

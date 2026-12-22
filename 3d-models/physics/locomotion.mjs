@@ -1,6 +1,7 @@
 import { createCharacterPhysics } from './character-physics.mjs'
 import { bodyMotion } from './body-motion.mjs'
 import { createChatjipLife } from '../chatjip/chatjip-life.mjs'
+import { createCharacterLife } from '../gemhwang/game/gemhwang-life.mjs'
 
 // Flat, metre-scale play space. Align gait phase at left stance, not clip start.
 // The four game files have different shoe soles, strides and initial poses.
@@ -175,6 +176,47 @@ function sampleSoles(T, root) {
   })
 }
 
+// Gem v5 has her own gaze module, which also keeps the arms clear of the skirt.
+// Give it the same calls as the Jipi one.
+const gemMoods = {
+  fun: ['smile', 0.55],
+  effort: [{ browAngry: 0.3, eyeFun: 0.15, mouthFun: 0.12 }, 1],
+  surprised: ['surprised', 0.55],
+}
+function createGemLife(T, root, options) {
+  const life = createCharacterLife(T, root, options)
+  const eye = root.getObjectByName('J_Adj_L_FaceEye')
+  const ahead = new T.Vector3()
+  return {
+    restore: life.restore,
+    reset: life.reset,
+    update(dt, { velocity, target, mood }) {
+      const speed = velocity.length()
+      const moving = speed > 0.25
+      if (moving) {
+        eye.getWorldPosition(ahead).addScaledVector(velocity, 1.1 + 2.4 / speed)
+        ahead.y -= 0.1
+      }
+      life.lookAt(target || (moving ? ahead : null))
+      life.setExpression(...gemMoods[mood])
+      life.update(dt)
+    },
+    // Yaw in degrees: head against the animated pose, eyes against the head.
+    state: {
+      head: {
+        get x() {
+          return life.state.head.y
+        },
+      },
+      eye: {
+        get x() {
+          return life.state.eye.yaw
+        },
+      },
+    },
+  }
+}
+
 // Construct in bind pose. New Jipi game files include their own unarmed
 // locomotion. Older versions can still take a separate unarmed source.
 export function createRunner(T, id, gltf, source = gltf) {
@@ -190,8 +232,11 @@ export function createRunner(T, id, gltf, source = gltf) {
   group.add(root)
   const soles = sampleSoles(T, root)
   const physics = createCharacterPhysics(T, root)
-  // The refined Jipi files take gaze, blinks and shoulder helpers from this module.
-  const life = node('Finish_Shoulder_L1') ? createChatjipLife(T, root, { seed: 5 }) : null
+  // The newest Jipi and Gem files take gaze, blinks and shoulder helpers from these modules.
+  const createLife = node('Finish_Shoulder_L1')
+    ? createChatjipLife
+    : node('J_Adj_L_UpperArmFan33') && createGemLife
+  const life = createLife ? createLife(T, root, { seed: 5 }) : null
   const glance = new T.Vector3(),
     toward = new T.Vector3()
   let watched = false

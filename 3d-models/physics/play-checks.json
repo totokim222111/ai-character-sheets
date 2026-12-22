@@ -3,14 +3,15 @@
   "simulationHz": 60,
   "radiusM": 34,
   "hashes": {
-    "play.html": "11b1d2987541606ad5f45d9ec718c71ee4c414c1ce241225770a97802119b076",
-    "play.js": "9e8a5909f6efcca8d283a4e58f3ae0db3d1bbe04c1b2b8596e2c41cd1c48e6c4",
-    "locomotion.mjs": "01f212e3d17be623a06106cb75bc7c7beb76e72d00cd82e2d558bded63ef1529",
+    "play.html": "f1b44e19002d501bbf160c889232d658075e2cf5af3a195ad8153b6a2f5665c1",
+    "play.js": "93fbd8c213f57a7037e6e1d236ed27107b2afecaf62d9f26352e2aead21d33cb",
+    "locomotion.mjs": "4abbd3c75fc660938622c1452b52aacdf4a1650681a933c2b33acf4de3bf315f",
     "terrace.mjs": "f83b0ed3b3b599dee091c3112ea750ef24df0ef5641f9257082747e98656b184",
     "character-physics.mjs": "ebdc9153517902938deafe849b19f5ad9f5f694d3bb8cd0f20b4003607ad0840",
     "body-motion.mjs": "f2bc8ec6dff1a36b2e336ed20c1469a5e568d817348b52d2141f60d308f085ea",
     "jipi-motion.mjs": "b079866fb5f91d86e788432540f3f95feac015aacb66619cdc02d0548819262b",
-    "../chatjip/chatjip-life.mjs": "cb7f513d1439aa624b51536155c94e4b90ed8e1e2a57e9d54f053669903ef5c6"
+    "../chatjip/chatjip-life.mjs": "cb7f513d1439aa624b51536155c94e4b90ed8e1e2a57e9d54f053669903ef5c6",
+    "../gemhwang/game/gemhwang-life.mjs": "1a054ea11af8ffb770945c649035cf949d8aa5027529a67e5774ecb932ee9c32"
   },
   "browser": {
     "mode": "Isolated headless Chromium, WebGL 2. Browser keyboard events and timed controller steps.",
@@ -19,8 +20,8 @@
       "HTTP / all four actors, walk, run, 180-degree reversal, brake, jump, landing",
       "orbit while holding a direction, pause, camera rotation and zoom, advance a frame, A/B and reset",
       "window blur releases held movement",
-      "refined Jipi files: standing still she turns eyes, then head, to the camera in front; ignores it from behind",
-      "390x844 touch emulation loads the medium Jipi build (not a physical device)"
+      "refined Jipi and Gem v5 files: standing still she turns eyes, then head, to the camera in front; ignores it from behind",
+      "390x844 touch emulation loads the medium Jipi and Gem builds (not a physical device)"
     ]
   },
   "models": {
@@ -85,8 +86,8 @@
       "previousFinalAtStandingJump": 7.2878
     },
     "g": {
-      "file": "gemhwang/game/gemhwang-game-final.glb",
-      "sha256": "f9cad87b1056187a9ee46da35fad3209bb1314a2a3e797b715ca84ac2a0167f9",
+      "file": "gemhwang/game/gemhwang-game-high_v5.glb",
+      "sha256": "020619c880a00ddd693c9b9d6476114f772224457670bcd8571d71fea13fd36d",
       "liveRigCounts": {
         "hair": 7,
         "skirt": 96,
@@ -96,36 +97,57 @@
       "walkMps": 1.23,
       "runMps": 4.65,
       "jumpSampleM": 0.6555,
-      "leftBustOffsetMmAtPausedJump": 6.0662,
+      "leftBustOffsetMmAtStandingJump": 6.3629,
+      "previousFinalAtStandingJump": 6.3618,
       "contacts": {
         "move": {
-          "samples": 305,
+          "samples": 153,
           "peakIntersectionLengthMm": {
-            "skirt stockings": 0,
+            "skirt stockings": 93.49,
             "skirt liner": 0,
-            "shirt straps": 0,
+            "shirt straps": 612.93,
             "shirt bow": 0
           }
         },
         "jump": {
-          "samples": 240,
+          "samples": 120,
           "peakIntersectionLengthMm": {
-            "skirt stockings": 0,
+            "skirt stockings": 77.72,
             "skirt liner": 0,
-            "shirt straps": 0,
+            "shirt straps": 609.85,
             "shirt bow": 0
           }
         },
         "retake": {
-          "samples": 255,
+          "samples": 128,
           "peakIntersectionLengthMm": {
-            "skirt stockings": 0,
+            "skirt stockings": 80.99,
             "skirt liner": 0,
-            "shirt straps": 0,
+            "shirt straps": 608.66,
             "shirt bow": 0
           }
         }
+      },
+      "contactNotes": {
+        "sampling": "30 samples/s (every second step), triangle intersection line length computed without Blender. The same tool, at 10 samples/s, gives 0 for the previous final on all four pairs.",
+        "skirt stockings": "The stockings touch the inner side of the skirt just below the waistband during takeoff and running. Rendered from 8 directions at 10 frames/s with flat colours, no stocking pixels show through the skirt apart from its hem edge, in v5 and in the previous final.",
+        "shirt straps": "This mesh also holds the shirt buttons and clips, which are seated in the shirt on purpose. Share of the outer strap surface covered by the shirt: 3.6-3.9 % on average, 3.7 % for the previous final (move sequence)."
       }
+    },
+    "g-medium": {
+      "file": "gemhwang/game/gemhwang-game-mid_v5.glb",
+      "sha256": "8734fe56ca0a6620d22baba8a7e4859f718139b27fb1d61498d9dd3b944ddabf",
+      "liveRigCounts": {
+        "hair": 7,
+        "skirt": 96,
+        "bust": 2,
+        "jacket": 0
+      },
+      "walkMps": 1.23,
+      "runMps": 4.65,
+      "jumpSampleM": 0.6555,
+      "leftBustOffsetMmAtStandingJump": 6.3629,
+      "previousFinalAtStandingJump": 6.3618
     },
     "c": {
       "file": "claude/game/claude-game-final.glb",
@@ -168,12 +190,12 @@
       }
     }
   },
-  "contactMethod": "Skinned triangles incl. skirt morphs. Blender BVH overlap followed by triangle intersection line length in mm, rounded to 0.01 mm per frame. Flat-ground scripted inputs, 60 samples/s. Checks selected surfaces only.",
+  "contactMethod": "Skinned triangles incl. skirt morphs. Blender BVH overlap followed by triangle intersection line length in mm, rounded to 0.01 mm per frame. Flat-ground scripted inputs, 60 samples/s. Checks selected surfaces only. Gem v5: see contactNotes.",
   "sequences": {
     "move": "Walk, sprint, reverse, diagonal movement, speed change, stop",
     "jump": "Stationary jump, running jump, braking, stationary jump",
     "retake": "Two running jumps with steering and a reversal"
   },
   "hashMethod": "SHA-256 of Git blobs (LF)",
-  "standingJump": "From rest, Space pressed once, read 28 simulation steps (60 Hz) later. Same input for the previous final and the refined file."
+  "standingJump": "From rest, Space pressed once, read 28 simulation steps (60 Hz) later. Same input for the previous final and the latest file."
 }

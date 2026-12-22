@@ -45,7 +45,7 @@ async function read(path) {
   return loader.parseAsync(bytes, '')
 }
 const models = { ...manifest.files, ...latest.files }
-// Phones and tablets get the medium Jipi build. ?quality=high or medium overrides this.
+// Phones and tablets get the medium Jipi and Gem builds. ?quality=high or medium overrides this.
 const medium =
   !OFFLINE &&
   (params.get('quality') || (matchMedia('(pointer: coarse)').matches ? 'medium' : 'high')) === 'medium'

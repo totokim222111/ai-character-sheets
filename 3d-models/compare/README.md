@@ -82,11 +82,11 @@
 
 ## 최초 수정 전과 마감 비교
 
-[**HTML 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/index.html)　·　[파일과 동작 목록](manifest.json)　·　[지피 최신판 목록](latest.json)　·　[검사 수치](checks.json)　·　[다각도 얼굴 사진](orbit.jpg)
+[**HTML 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/index.html)　·　[파일과 동작 목록](manifest.json)　·　[지피·젬 최신판 목록](latest.json)　·　[검사 수치](checks.json)　·　[다각도 얼굴 사진](orbit.jpg)
 
-이 뷰어에서 지피는 직전 최종본(`*-final.glb`)과 [새 원본·고품질·중품질](../chatjip/README.md#현재-권장-파일)을 비교합니다. 젬과 클로드는 최초 수정 전 파일과 아래 표의 파일을 비교합니다.
+이 뷰어에서 지피와 젬은 직전 최종본(`*-final.glb`)과 최신판을 비교합니다. 최신판은 지피의 [새 원본·고품질·중품질](../chatjip/README.md#현재-권장-파일)과 젬의 [v5](../gemhwang/README.md#현재-권장-파일--v5)입니다. 클로드는 최초 수정 전 파일과 아래 표의 파일을 비교합니다.
 
-아래 그림은 왼쪽부터 지피 자켓 ON, 지피 자켓 OFF, 젬, 클로드이며, 지피도 직전 최종본일 때 찍은 것입니다. 젬과 클로드의 이전 파일은 [수정 전 커밋](https://github.com/totokim222111/ai-character-sheets/tree/febeb19483348a3f64fced1895178ce7cf343bbd/3d-models)과 같은 경로에 그대로 있습니다.
+아래 그림은 왼쪽부터 지피 자켓 ON, 지피 자켓 OFF, 젬, 클로드이며, 지피와 젬도 직전 최종본일 때 찍은 것입니다. 젬과 클로드의 이전 파일은 [수정 전 커밋](https://github.com/totokim222111/ai-character-sheets/tree/febeb19483348a3f64fced1895178ce7cf343bbd/3d-models)과 같은 경로에 그대로 있습니다.
 
 ![네 착장의 상반신과 이동 동작](cast.jpg)
 
@@ -96,7 +96,8 @@
 | **지피 자켓 OFF 최신판** | [PBR](../chatjip/original/chatjip-no-jacket-refined.glb) | [고품질 22.0 MiB](../chatjip/game/chatjip-game-no-jacket-high.glb) · [중품질 8.1 MiB](../chatjip/game/chatjip-game-no-jacket-medium.glb) | 74,145 / 47,419 | 원본 3개, 게임 35개 |
 | 지피 자켓 ON 직전 최종본 | [PBR](../chatjip/original/chatjip-jacket-final.glb) | [모바일 3.23 MiB](../chatjip/game/chatjip-game-jacket-final.glb) | 25,933 | 원본 3개, 게임 35개 |
 | 지피 자켓 OFF 직전 최종본 | [PBR](../chatjip/original/chatjip-no-jacket-final.glb) | [모바일 3.05 MiB](../chatjip/game/chatjip-game-no-jacket-final.glb) | 31,445 | 원본 3개, 게임 35개 |
-| 젬 | [PBR](../gemhwang/original/gemhwang-pbr-final.glb) · [카툰](../gemhwang/original/gemhwang-toon-final.glb) | [PC 30.05 MiB](../gemhwang/game/gemhwang-game-final.glb) | 93,663 | 각 12개 |
+| **젬 최신판 (v5)** | [PBR](../gemhwang/original/gemhwang-pbr_v5.glb) · [카툰](../gemhwang/original/gemhwang-toon_v5.glb) | [고품질 15.8 MiB](../gemhwang/game/gemhwang-game-high_v5.glb) · [중품질 8.0 MiB](../gemhwang/game/gemhwang-game-mid_v5.glb) | 73,964 / 45,886 | 각 12개 |
+| 젬 직전 최종본 | [PBR](../gemhwang/original/gemhwang-pbr-final.glb) · [카툰](../gemhwang/original/gemhwang-toon-final.glb) | [PC 30.05 MiB](../gemhwang/game/gemhwang-game-final.glb) | 93,663 | 각 12개 |
 | 클로드 | [PBR](../claude/original/claude-pbr-final.glb) · [카툰](../claude/original/claude-toon-final.glb) | [PC 32.84 MiB](../claude/game/claude-game-final.glb) | 132,521 | 각 18개 |
 
 ## 같은 시점으로 비교하기
@@ -106,11 +107,11 @@
 ![동기화 비교 화면](viewer.jpg)
 
 - 두 모델은 같은 카메라, 조명, 재생 시간을 공유합니다. 왼쪽이 이전판, 오른쪽이 수정본입니다. 세로 화면에서는 위아래로 배치합니다.
-- 지피는 오른쪽 위 **모델**에서 고해상도 PBR, 게임용 고품질, 게임용 중품질을 고릅니다. **달리기**를 **왼쪽 사선**으로 보면 팔 각도와 겨드랑이의 차이가 잘 보입니다. 표정 목록에서 **새 표정**이라고 적힌 항목은 이전 파일에 없어 오른쪽만 바뀝니다.
+- 지피와 젬은 오른쪽 위 **모델**에서 고해상도 PBR, 게임용 고품질, 게임용 중품질을 고릅니다. 젬에는 카툰도 있습니다. 젬 게임용의 비교 기준은 두 품질 모두 직전 게임용입니다. **달리기**를 **왼쪽 사선**으로 보면 팔 각도와 겨드랑이의 차이가 잘 보입니다. 표정 목록에서 **새 표정**이라고 적힌 항목은 이전 파일에 없어 오른쪽만 바뀝니다.
 - 드래그로 회전하고 휠이나 두 손가락으로 확대합니다. 우클릭 드래그로 중심을 옮기고 더블클릭으로 시점을 초기화합니다.
 - **눈 → 왼쪽 사선 → 눈 감기**로 놓고 강도를 천천히 올리면 앞머리, 속눈썹, 흰자의 경계를 볼 수 있습니다. **클레이**로 바꾸면 면의 굴곡을 확인할 수 있습니다.
 - **게임용 → 지피 → light3**에서 재생 속도를 0.25배로 바꾸고 0.20초 근처를 보세요. 시간 막대로 비교하거나 캔버스를 누른 뒤 좌우 방향키로 1/60초씩 옮길 수 있습니다. 젬은 전력 질주와 앉기, 클로드는 달리기와 주문 동작에서 머리카락과 치맛단을 비교하기 좋습니다.
-- 이전 젬의 일부 동작에는 [같은 캐릭터용 공용 모션](../motions/dots-verified/README.md)을 연결합니다. 젬 게임용은 이번에 처음 추가되어 비교 기준이 이전 고해상도 PBR입니다. 게임용은 같은 메시에서 텍스처의 해상도를 조정했습니다.
+- 클로드 게임용은 원본과 같은 메시에서 텍스처의 해상도를 조정했습니다.
 
 ## 얼굴과 실루엣
 
@@ -167,7 +168,7 @@
 
 ## 소스와 이용 조건
 
-[목록](manifest.json)의 J와 N은 지피 자켓 ON과 OFF, G와 C는 젬과 클로드입니다. 소문자는 게임용이고 T와 U는 젬과 클로드 카툰입니다. 비교 뷰어, [실시간 물리 비교](../physics/README.md#실시간-물리-비교), [WASD 플레이](../physics/README.md#직접-움직이기)는 지피의 J·N·j·n을 [최신판 목록](latest.json)의 파일로 바꿔 읽습니다. 반동·실루엣·상체·동작·상의 비교 화면은 당시 기록이므로 원래 목록을 씁니다. 파일별 SHA-256, 기준 파일, 크기, 삼각형 수, 동작 이름을 함께 기록했습니다.
+[목록](manifest.json)의 J와 N은 지피 자켓 ON과 OFF, G와 C는 젬과 클로드입니다. 소문자는 게임용이고 T와 U는 젬과 클로드 카툰입니다. 비교 뷰어, [실시간 물리 비교](../physics/README.md#실시간-물리-비교), [WASD 플레이](../physics/README.md#직접-움직이기)는 지피의 J·N·j·n과 젬의 G·T·g를 [최신판 목록](latest.json)의 파일로 바꿔 읽습니다. 반동·실루엣·상체·동작·상의 비교 화면은 당시 기록이므로 원래 목록을 씁니다. 파일별 SHA-256, 기준 파일, 크기, 삼각형 수, 동작 이름을 함께 기록했습니다.
 
 [뷰어 소스](src/)에서 `npm install` 후 `npm run build`로 HTML을 다시 만들 수 있습니다. 전체 GLB가 있는 저장소에서 `npm run offline`을 실행하면 `src/offline`에 HTML과 `data` 폴더가 생깁니다. 두 항목을 함께 옮기면 인터넷 없이 열립니다.
 

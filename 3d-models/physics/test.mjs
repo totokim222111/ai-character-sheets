@@ -276,7 +276,7 @@ function checkGaze(actor) {
 }
 const playable = [
   ...Array.from('jngc', (k) => [k, manifest.files[k]]),
-  ...['j', 'n', 'j-medium', 'n-medium'].map((k) => [k, latest.files[k]]),
+  ...['j', 'n', 'g', 'j-medium', 'n-medium', 'g-medium'].map((k) => [k, latest.files[k]]),
 ]
 for (const [key, meta] of playable) {
   const id = key[0]
