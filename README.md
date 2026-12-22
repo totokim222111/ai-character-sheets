@@ -49,7 +49,7 @@ AI 서비스를 미소녀로 의인화한 캐릭터 25명의 디자인 시트 �
 - [**지피짱**](3d-models/chatjip/README.md) 자켓 착용·미착용 각각 고해상도 원본과 모바일 게임용 파일을 제공합니다. v1 기반 최종본에 게임 동작 32개를 담았습니다.
 - **지피짱 치비** ([`3d-models/chatjip-chibi`](3d-models/chatjip-chibi/README.md)): [v3.1 Astra Orbit 최종 자켓 PBR](3d-models/chatjip-chibi/final/chatjip-chibi-jacket_v3.1-astra.glb) · [모션 8개 포함](3d-models/chatjip-chibi/final/chatjip-chibi-review_v3.1-astra.glb) · [눈가 전후 검수](3d-models/chatjip-chibi/qa/README.md)
 - **지피짱 치비 v4** ([`3d-models/chatjip-chibi-v4`](3d-models/chatjip-chibi-v4/README.md)): 애니메이션용 SD 모델(위 v3.1과 다른 모델). 시선·눈·입·표정 효과 셰이프 키 47개, 시트 표정 12종을 포함한 동작 18개, 서버 없이 열리는 [조작 화면](3d-models/chatjip-chibi-v4/viewer.html).
-- [**젬짱**](3d-models/gemhwang/README.md) v4 기반 PBR·카툰·PC 게임용 최종본에 동작 12개를 담았습니다. 의상 교체용 베이스와 이전 버전도 유지했습니다.
+- [**젬짱**](3d-models/gemhwang/README.md) **v5**의 PBR·카툰과 게임용 고품질·중품질에 동작 12개를 담았습니다. 서버 없이 열리는 [조작 화면](3d-models/gemhwang/viewer_v5.html)이 있고, 직전 최종본과 이전 버전도 유지했습니다.
 - [**클로드짱**](3d-models/claude/README.md) v3 기반 PBR·카툰·PC 게임용 최종본에 동작 18개를 담았습니다.
 - [**딥시크짱**](3d-models/deepseek/README.md) PBR 원본과 게임용 파일에 동작 12개, 시트 표정 12종, 셰이프 키 36개를 담았습니다. 겉치마·속치마·블루머와 꼬리 구멍까지 겹마다 따로 만들었고, 서버 없이 열리는 [조작 화면](3d-models/deepseek/viewer.html)이 있습니다.
 - **젬짱 치비** ([`3d-models/gemhwang-chibi`](3d-models/gemhwang-chibi/README.md)): 애니메이션용 SD 모델. 시선·눈·입·표정 효과 셰이프 키 45개, 시트 표정 12종을 포함한 동작 18개, 서버 없이 열리는 [조작 화면](3d-models/gemhwang-chibi/viewer.html).
@@ -61,7 +61,7 @@ AI 서비스를 미소녀로 의인화한 캐릭터 25명의 디자인 시트 �
 
 | 지피짱 (`3d-models/chatjip`) | 지피짱 치비 (`3d-models/chatjip-chibi`) | 젬짱 (`3d-models/gemhwang`) |
 |---|---|---|
-| [![지피짱 3D](3d-models/chatjip/previews/original-turnaround.png)](3d-models/chatjip/README.md) | [![지피짱 치비 3D](3d-models/chatjip-chibi/previews/original-turnaround.png)](3d-models/chatjip-chibi/README.md) | [![젬짱 3D](3d-models/gemhwang/previews/pbr-turnaround.png)](3d-models/gemhwang/README.md) |
+| [![지피짱 3D](3d-models/chatjip/previews/original-turnaround.png)](3d-models/chatjip/README.md) | [![지피짱 치비 3D](3d-models/chatjip-chibi/previews/original-turnaround.png)](3d-models/chatjip-chibi/README.md) | [![젬짱 3D](3d-models/gemhwang/previews/v5/turnaround.jpg)](3d-models/gemhwang/README.md) |
 
 ## 폴더 구성
 
@@ -81,7 +81,7 @@ characters/<id>/
   chatjip/                      지피짱 3D 모델 (원본·게임용, 자켓 입음/벗음)
   chatjip-chibi/                지피짱 치비(SD) v3.1 Astra Orbit 최종본·원본·모션·검수 자료
   chatjip-chibi-v4/             지피짱 치비(SD) v4 애니메이션용 (GLB · 조작 화면 · 표정 조합 · 미리보기)
-  gemhwang/                     젬짱 3D 모델 (원본 PBR·카툰·공용 베이스·모션 7종)
+  gemhwang/                     젬짱 3D 모델 (v5 원본·게임용 GLB · 조작 화면 · 이전 버전)
   deepseek/                     딥시크짱 3D 모델 (원본·게임용 GLB · 조작 화면 · 표정 조합)
   grok-chibi/                   그록짱 치비(SD) 애니메이션용 3D 모델 (원본·게임용 GLB · 조작 화면 · 표정 조합)
   claude-chibi/                 클로드짱 치비(SD) 애니메이션용 3D 모델 (원본·게임용 GLB · 조작 화면 · 표정 조합)
