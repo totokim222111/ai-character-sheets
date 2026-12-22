@@ -1,6 +1,6 @@
 # 젬짱 3D 모델
 
-## 최신 수정본 · v5
+## 현재 권장 파일 · v5
 
 [3D 뷰어 다운로드](viewer_v5.html)　·　[게임용 고품질](game/gemhwang-game-high_v5.glb)　·　[게임용 중품질](game/gemhwang-game-mid_v5.glb)　·　[고해상도 PBR](original/gemhwang-pbr_v5.glb)　·　[카툰](original/gemhwang-toon_v5.glb)　·　[목록](manifest_v5.json)
 
@@ -109,11 +109,11 @@ v4의 비율과 표정을 바탕으로 눈가와 옆머리, 목둘레와 멜빵�
 
 ## 이전 버전
 
-[`characters/gemhwang`](../../characters/gemhwang)의 디자인 시트를 3D로 만든 젬짱 모델입니다. 최종본의 바탕은 v4입니다. v1·v2·v3는 비교용으로 함께 둡니다.
+[`characters/gemhwang`](../../characters/gemhwang)의 디자인 시트를 3D로 만든 젬짱 모델입니다. 직전 최종본의 바탕은 v4입니다. v1·v2·v3는 비교용으로 함께 둡니다.
 
 | 판 | 폴더 | 상태 | 내용 |
 |---|---|---|---|
-| **v4** | `original/` | 최종본의 바탕 | v3에서 다리만 디자인 시트 비율로 가늘게 한 판 |
+| **v4** | `original/` | 직전 최종본의 바탕 | v3에서 다리만 디자인 시트 비율로 가늘게 한 판 |
 | v3 | `v3/` | 비교용 | v1을 바탕으로 눈 모양만 v2의 것으로 바꾼 판. 홍채는 v1의 그림을 커진 눈에 맞춰 키웠고, 귀 둘레 머리카락의 찢어진 조각을 정리했습니다 |
 | v1 | `v1/` | 비교용 | Neon이 만든 원본. 실제 3D 속눈썹·쌍꺼풀·눈썹 조각이 있습니다 |
 | v2 | `v2/` | 비교용 | v1에 디테일 패스를 건 판. 얼굴을 디자인 시트 그림으로 다시 칠하고 눈을 키웠으며, 머리카락 색과 셔츠·치마·스타킹·로퍼 재질을 다시 잡았습니다 |
@@ -210,7 +210,7 @@ AI 도구들과 함께 만들었습니다. 캐릭터는 성인으로 설정했�
 
 3D model release for Gemhwang ([`characters/gemhwang`](../../characters/gemhwang)) in five versions. The [previous final files](../compare/README.md) based on v4 are still here, and v1, v2 and v3 are kept for comparison.
 
-**Latest revision: v5.** It keeps the design and the 12 clips of the v4-based final release and fixes how the model moves. Files: [high game build](game/gemhwang-game-high_v5.glb) (73,964 triangles, 16 draw calls, 15.8 MiB), [mid game build](game/gemhwang-game-mid_v5.glb) (45,886 triangles, 4 draw calls, 8.0 MiB), a [meshopt/WebP copy of the mid build](game/gemhwang-game-mid-web_v5.glb) (3.4 MiB), [PBR](original/gemhwang-pbr_v5.glb), [toon + outline](original/gemhwang-toon_v5.glb) and an [offline viewer](viewer_v5.html). All five share the same 189 joints and 12 clip names, so they are interchangeable.
+**Recommended: v5.** It keeps the design and the 12 clips of the v4-based final release and fixes how the model moves. Files: [high game build](game/gemhwang-game-high_v5.glb) (73,964 triangles, 16 draw calls, 15.8 MiB), [mid game build](game/gemhwang-game-mid_v5.glb) (45,886 triangles, 4 draw calls, 8.0 MiB), a [meshopt/WebP copy of the mid build](game/gemhwang-game-mid-web_v5.glb) (3.4 MiB), [PBR](original/gemhwang-pbr_v5.glb), [toon + outline](original/gemhwang-toon_v5.glb) and an [offline viewer](viewer_v5.html). All five share the same 189 joints and 12 clip names, so they are interchangeable.
 
 - **Arms**: jog and sprint used to hold both arms out to the side and swing them only behind the body. They now swing forward and back against the opposite leg, 13–22° from the torso instead of 25–47°.
 - **Armpits and sitting**: re-solved shirt weights with two bending helper joints per upper arm. Seven clips had no keys for the thigh and knee helpers, which folded the stockings when seated; the stand-up-and-walk clip had knee helpers up to 32° off. All 12 clips are re-baked.
