@@ -23,6 +23,8 @@
 
 관통 면적은 바닥에 눕거나 구르는 동작 4개를 뺀 31개 동작을 4방향에서 렌더링해, 옷보다 0.6mm 이상 앞에 나온 안쪽 면의 픽셀 비율로 쟀습니다. 이전 최종본의 원본 메시와 이번 원본 메시를 같은 조건으로 비교한 값입니다. 옷 가장자리처럼 원래 피부가 이어지는 자리도 세므로 0이 되지는 않습니다. 물리와 시선을 함께 켠 재생 검사는 [`physics/test-refined.mjs`](../physics/test-refined.mjs)로 다시 실행할 수 있습니다.
 
+[**이전 최종본과 나란히 보는 HTML 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/index.html)　·　[**WASD로 직접 움직이기 HTML 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/physics/play.html)　·　[조작법](../physics/README.md#직접-움직이기)
+
 ### 시선과 표정
 
 ![시선 목표를 옮겼을 때의 눈과 고개, 그리고 표정](refined-gaze.jpg)
@@ -63,7 +65,7 @@ life.setMood('joy')              // 'neutral'로 되돌립니다.
 | 자켓 ON | [PBR](original/chatjip-jacket-final.glb) | [게임용](game/chatjip-game-jacket-final.glb) |
 | 자켓 OFF | [PBR](original/chatjip-no-jacket-final.glb) | [게임용](game/chatjip-game-no-jacket-final.glb) |
 
-[비교 뷰어](../compare/README.md)와 [WASD 플레이](../physics/README.md#직접-움직이기)는 이 파일을 불러옵니다. 아래 두 절의 그림과 검사 기록도 이 파일에서 만들었습니다.
+[비교 뷰어](../compare/README.md#같은-시점으로-비교하기)의 왼쪽(이전)에 나오는 파일입니다. 아래 두 절의 그림과 검사 기록도 이 파일에서 만들었습니다.
 
 ## 맨손 대기와 이동
 
@@ -174,7 +176,7 @@ AI 도구들과 함께 만들었습니다. 캐릭터는 성인으로 설정했�
 
 A 3D model based on the v1 Chatjip design, with and without the jacket, as a high-quality **original** and a mobile-optimised **game** build (the asset format used by [gp-sample-game](https://github.com/totokim222111/gp-sample-game); the deployed build is unchanged). The turnaround illustrations use the v2 character design. Original files open directly in glTF tools; the game files use meshopt + KTX2 compression and start with unarmed idle, walk and run. The 32 spear actions remain available. Use `spear_idle` and `spear_walk` for the old armed poses. Body pieces hidden under worn clothing are not included in any file.
 
-**Current files.** `original/*-refined.glb` (source quality, 3 clips), `game/*-high.glb` (PC and console, about 74–86k triangles, 4096 atlas) and `game/*-medium.glb` (mobile and crowds, about 47–54k triangles, 2048 atlas). The game files carry the same 35 clips as before. This release reworks the shoulders and armpits, arm swing, clothing gaps, expressions and blinking. Add [`chatjip-life.mjs`](chatjip-life.mjs) for eyes that lead and a head that follows; call `physics.restore`, `life.restore`, `mixer.update`, `life.update`, `physics.update` in that order. The previous `*-final.glb` files stay available and are what the viewers load.
+**Current files.** `original/*-refined.glb` (source quality, 3 clips), `game/*-high.glb` (PC and console, about 74–86k triangles, 4096 atlas) and `game/*-medium.glb` (mobile and crowds, about 47–54k triangles, 2048 atlas). The game files carry the same 35 clips as before. This release reworks the shoulders and armpits, arm swing, clothing gaps, expressions and blinking. Add [`chatjip-life.mjs`](chatjip-life.mjs) for eyes that lead and a head that follows; call `physics.restore`, `life.restore`, `mixer.update`, `life.update`, `physics.update` in that order. The [comparison viewer](../compare/README.md) and the [WASD demo](../physics/README.md) load these files; the previous `*-final.glb` files stay available as the "before" side.
 
 **Versions.** All of these builds are based on v1. The older files are retained for comparison. `v2/` and `v2r/` are experimental builds kept for comparison and are not recommended. v2 was rebuilt from the v2 design sheet: the drawing is prettier, but in 3D the eyes came out too large, the shoulders too wide and the outfit less detailed. v2r keeps v2's body and face and regenerates only the hair and the outfit. Both follow the same rule as v1: body pieces hidden under worn clothing are not included (the sheer mesh and stockings are alpha-blended, so the body under them is).
 

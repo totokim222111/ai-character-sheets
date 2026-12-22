@@ -12,6 +12,7 @@ import assert from 'node:assert/strict'
 import fs from 'node:fs'
 const read = (name) => fs.readFileSync(new URL('../' + name, import.meta.url))
 const manifest = JSON.parse(read('compare/manifest.json'))
+const latest = JSON.parse(read('compare/latest.json'))
 const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder)
 async function open(name) {
   const data = read(name),
@@ -247,8 +248,39 @@ function checkUnarmed(gltf) {
   }
   mixer.uncacheRoot(scene)
 }
-for (const id of 'jngc') {
-  const gltf = await open(manifest.files[id].file)
+// Eyes lead a change of direction and the head follows. Standing still, she
+// looks at whoever is in front, and lets go once they walk round behind her.
+function checkGaze(actor) {
+  const { life, state } = actor
+  const total = () => life.state.head.x + life.state.eye.x
+  const go = (n, x = 0, z = 0, fast = false) => {
+    for (let i = 0; i < n; i++) actor.step(x, z, fast, false)
+  }
+  actor.reset()
+  go(60, 0, 1, true)
+  assert(Math.abs(life.state.head.x) < 4, 'she should face a straight run')
+  go(4, 1, 0, true)
+  assert(life.state.eye.x > life.state.head.x + 5, 'eyes should lead the turn')
+  go(90, 1, 0, true)
+  assert(Math.abs(life.state.head.x) < 4, 'the head should settle after the turn')
+  actor.reset()
+  state.watch = vec(2, 1.4, 2.6)
+  go(20)
+  assert(Math.abs(total()) < 9, 'no target yet')
+  go(120)
+  assert(life.state.head.x > 12 && total() > 26 && total() < 50, 'she should look at the target')
+  state.watch = vec(0.4, 1.4, -3)
+  go(150)
+  assert(Math.abs(life.state.head.x) < 3, 'a target behind her is ignored')
+  state.watch = null
+}
+const playable = [
+  ...Array.from('jngc', (k) => [k, manifest.files[k]]),
+  ...['j', 'n', 'j-medium', 'n-medium'].map((k) => [k, latest.files[k]]),
+]
+for (const [key, meta] of playable) {
+  const id = key[0]
+  const gltf = await open(meta.file)
   if ('jn'.includes(id)) checkUnarmed(gltf)
   const actor = createRunner(T, id, gltf)
   const s = actor.state
@@ -310,6 +342,8 @@ for (const id of 'jngc') {
   run(60, 0, 1)
   run(60, 1, 1, true)
   assert(motion.every((v, i) => Math.abs(snap()[i] - v) < 1e-5))
+  assert.equal(!!actor.life, meta === latest.files[key])
+  if (actor.life) checkGaze(actor)
   actor.dispose()
-  console.log(id, 'walk, run, reverse, stop, jump, landing, boundary, reset, physics A/B')
+  console.log(meta.file, 'walk, run, reverse, stop, jump, landing, boundary, reset, physics A/B', actor.life ? '+ gaze' : '')
 }

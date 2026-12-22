@@ -32,11 +32,17 @@
 
 [**모션 플레이 HTML 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/physics/play.html)　·　[같은 키 입력으로 네 착장 보기 · 0.5배속 영상](playcheck.mp4)
 
-`play.html`을 저장하고 Chrome이나 Edge에서 여세요. 웹 버전은 캐릭터를 처음 고를 때 GitHub에서 게임용 모델을 받아 옵니다. 인터넷 없이 쓸 수 있는 단일 파일은 이 폴더에서 `npm install` 후 `npm run play:offline`으로 만듭니다. 생성된 `offline/play/play.html`만 옮기면 됩니다.
+`play.html`을 저장하고 Chrome이나 Edge에서 여세요. 웹 버전은 캐릭터를 처음 고를 때 GitHub에서 게임용 모델을 받아 옵니다. 지피는 [새 고품질 파일](../chatjip/README.md#현재-권장-파일)(22~24 MiB)을 쓰고, 손가락으로 조작하는 휴대폰과 태블릿에서는 중품질(8~9 MiB)을 받습니다. 웹 서버로 열었다면 주소 뒤에 `?quality=high`나 `?quality=medium`을 붙여 직접 고를 수 있습니다. 인터넷 없이 쓸 수 있는 단일 파일은 이 폴더에서 `npm install` 후 `npm run play:offline`으로 만듭니다. 생성된 `offline/play/play.html`만 옮기면 됩니다.
 
-지피 자켓 ON과 OFF는 [맨손 대기·걷기·달리기](../chatjip/README.md#맨손-대기와-이동)로 시작합니다. 최신 게임용 GLB는 `createRunner(T, id, gltf)`로 바로 사용합니다. `id`는 자켓 ON이 `j`, OFF가 `n`입니다. 이전 게임용 모델에 별도의 이동 GLB를 넘기는 네 번째 인자도 지원합니다. 창 동작은 [동작 비교](../compare/README.md)에서 선택하세요.
+지피 자켓 ON과 OFF는 [맨손 대기·걷기·달리기](../chatjip/README.md#맨손-대기와-이동)로 시작합니다. 최신 게임용 GLB는 `createRunner(T, id, gltf)`로 바로 사용합니다. `id`는 자켓 ON이 `j`, OFF가 `n`입니다. 이전 게임용 모델에 별도의 이동 GLB를 넘기는 네 번째 인자도 지원합니다.
+
+**지피의 시선**은 [`chatjip-life.mjs`](../chatjip/chatjip-life.mjs)가 맡습니다. 방향 키를 바꾸면 눈이 먼저 새 방향을 보고 고개와 몸이 뒤따릅니다. 멈춰 서서 0.5초쯤 지나면 앞쪽 약 70° 안에 있는 카메라를 바라보므로, 마우스로 돌려 보면 눈과 고개가 따라옵니다. 게임에서는 `runner.state.watch`에 바라볼 `Object3D`나 월드 좌표를 넣으세요. 비워 두면 정면을 봅니다.
+
+창 동작은 [동작 비교](../compare/README.md)에서 선택하세요.
 
 ![클로드를 직접 조종하는 모션 플레이 화면](play.jpg)
+
+![멈춰 서서 카메라를 바라보는 지피 자켓 OFF 새 고품질 모델](play-gaze.jpg)
 
 | 입력 | 동작 |
 |---|---|
@@ -54,13 +60,13 @@
 - [이동 모듈](locomotion.mjs)이 매초 60회 캐릭터별 보폭에 맞춰 걷기와 달리기를 혼합합니다. 도약·착지, 급정지, 다리의 이중 관절 IK와 신발 밑면 접지 보정 후 [물리 모듈](character-physics.mjs)에 최종 자세, 월드 이동, 회전과 이동에 따른 상대풍을 전달합니다. 네 착장 모두 각 게임용 GLB의 내장 모션을 사용합니다.
 - F는 의상, 헤어, 상체 탄성 효과를 화면에 표시할지 고릅니다. 꺼도 계산은 계속되므로 정지 상태에서 다시 켜면 같은 순간의 결과가 복원됩니다. 지피는 짧은 머리와 자켓을, 젬과 클로드는 플리츠스커트와 각자 다른 길이의 머리를 확인할 수 있습니다.
 - [플레이 검사 기록](play-checks.json)에는 평지에서의 조작과 메시 교차 검사를 담았습니다. 일부 빠른 동작 전환에서는 발이 밀릴 수 있습니다. 테스트 공간은 반경 34m의 평지이며 경사면, 계단, 장애물은 포함하지 않습니다.
-- `npm test`로 모델 10개의 물리와 게임용 네 착장의 조작을 검사합니다. `npm run test:refined`는 지피의 [원본·고품질·중품질](../chatjip/README.md#현재-권장-파일) 파일 6개에서 전 동작을 물리와 시선 모듈을 함께 켜고 검사합니다. `npm run play`는 배포용 `play.html`을 다시 만듭니다.
+- `npm test`로 모델 10개의 물리와 게임용 네 착장의 조작, 지피 새 고품질·중품질 4개의 조작과 시선을 검사합니다. `npm run test:refined`는 지피의 [원본·고품질·중품질](../chatjip/README.md#현재-권장-파일) 파일 6개에서 전 동작을 물리와 시선 모듈을 함께 켜고 검사합니다. `npm run play`는 배포용 `play.html`을 다시 만듭니다.
 
 ## 실시간 물리 비교
 
 [**실시간 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/physics/index.html)　·　[비교 영상](physics.mp4)　·　[게임 모듈](character-physics.mjs)　·　[초기 물리 검사 수치](checks.json)
 
-[지피 자켓 ON·OFF, 젬, 클로드의 최종 GLB 10개](../compare/README.md)에 공통으로 사용합니다. GLB에는 내장 모션의 키프레임이 들어 있습니다. 게임에서 외부 모션과 IK에 실시간으로 반응하려면 아래 모듈을 렌더 루프에 연결하세요.
+[지피 자켓 ON·OFF, 젬, 클로드의 GLB](../compare/README.md)에 공통으로 사용합니다. 비교 뷰어는 지피의 새 원본과 고품질 파일을 불러옵니다. GLB에는 내장 모션의 키프레임이 들어 있습니다. 게임에서 외부 모션과 IK에 실시간으로 반응하려면 아래 모듈을 렌더 루프에 연결하세요.
 
 ![젬이 같은 외부 조깅 동작을 재생하는 화면. 왼쪽은 물리 OFF, 오른쪽은 실시간 물리입니다.](example.jpg)
 

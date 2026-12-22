@@ -3,6 +3,7 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
 import { KTX2Loader } from 'three/examples/jsm/loaders/KTX2Loader.js'
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js'
 import manifest from '../compare/manifest.json'
+import latest from '../compare/latest.json'
 import { createRunner, tick } from './locomotion.mjs'
 import { createStage } from './terrace.mjs'
 const $ = (s) => document.getElementById(s),
@@ -43,6 +44,12 @@ async function read(path) {
   }
   return loader.parseAsync(bytes, '')
 }
+const models = { ...manifest.files, ...latest.files }
+// Phones and tablets get the medium Jipi build. ?quality=high or medium overrides this.
+const medium =
+  !OFFLINE &&
+  (params.get('quality') || (matchMedia('(pointer: coarse)').matches ? 'medium' : 'high')) === 'medium'
+const fileFor = (id) => ((medium && models[id + '-medium']) || models[id]).file
 const ids = 'jngc',
   names = ['지피 · 자켓 ON', '지피 · 자켓 OFF', '젬', '클로드']
 const view = { angle: 0.33, pitch: 0.077, level: 0.92, dist: 3.98, lift: 0.7 }
@@ -75,8 +82,9 @@ function take(id) {
   pending = pending
     .catch(() => {})
     .then(async () => {
-      const model = await read(manifest.files[id].file)
+      const model = await read(fileFor(id))
       const actor = createRunner(T, id, model)
+      actor.state.watch = stage.camera
       actor.root.traverse((o) => {
         if (o.isMesh) o.castShadow = !o.material?.transparent || o.material.alphaTest > 0
       })

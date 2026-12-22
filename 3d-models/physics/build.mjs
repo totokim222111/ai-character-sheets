@@ -6,7 +6,8 @@ import * as esbuild from 'esbuild'
 process.chdir(fileURLToPath(new URL('.', import.meta.url)))
 const THREE = path.resolve(path.dirname(createRequire(import.meta.url).resolve('three')), '..')
 const root = '../',
-  info = JSON.parse(fs.readFileSync(root + 'compare/manifest.json'))
+  info = ['manifest', 'latest'].map((n) => JSON.parse(fs.readFileSync(root + 'compare/' + n + '.json')).files)
+const models = Object.assign({}, ...info)
 const play = process.argv.includes('--play')
 const folder =
   process.argv.includes('--dest') && process.argv[process.argv.indexOf('--dest') + 1]
@@ -18,9 +19,9 @@ const offline = process.argv.includes('--offline')
 if (offline) fs.mkdirSync(play ? folder : folder + '/data', { recursive: true })
 const embedded = []
 const items = play
-  ? Array.from('jngc', (k) => info.files[k].file)
+  ? Array.from('jngc', (k) => models[k].file)
   : [
-      ...Object.values(info.files).map((m) => m.file),
+      ...Object.values(models).map((m) => m.file),
       'motions/dots-verified/chatjip-v2r-run.glb',
       'motions/dots-verified/chatjip-v1-foldarms.glb',
     ]

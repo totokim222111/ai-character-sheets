@@ -4,11 +4,14 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
 import { KTX2Loader } from 'three/examples/jsm/loaders/KTX2Loader.js'
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js'
 import manifest from '../compare/manifest.json'
+import latest from '../compare/latest.json'
+import { createChatjipLife } from '../chatjip/chatjip-life.mjs'
 import { createCharacterPhysics } from './character-physics.mjs'
 import { bodyMotion } from './body-motion.mjs'
 import { clone } from 'three/examples/jsm/utils/SkeletonUtils.js'
 const $ = (s) => document.getElementById(s),
   V = (...a) => new T.Vector3(...a)
+const models = { ...manifest.files, ...latest.files }
 const params = new URLSearchParams(location.search),
   canvas = $('canvas'),
   stage = $('stage')
@@ -129,6 +132,7 @@ function focus(v) {
 }
 function dispose(p) {
   p.physics?.dispose()
+  p.life?.restore()
   p.mixer.stopAllAction()
   p.mixer.uncacheRoot(p.root)
   scene.remove(p.root)
@@ -288,7 +292,10 @@ function selectClip(name, run = false) {
   S.airTime = 0
   S.now = 0
   if (S.direct) focus('all')
-  for (const p of players) p.physics?.reset()
+  for (const p of players) {
+    p.physics?.reset()
+    p.life?.restore()
+  }
   $('old').textContent = name.startsWith('ext-') || S.direct || !name ? '물리 OFF' : '내장 모션'
   play(false)
   S.seconds = S.len = 0
@@ -347,7 +354,7 @@ async function load(actor = S.actor) {
   fmt.options[2].disabled = 'JN'.includes(actor)
   if (fmt.options[2].disabled && fmt.value === 'toon') fmt.value = 'full'
   id = fmt.value === 'game' ? actor.toLowerCase() : fmt.value === 'toon' ? (actor === 'G' ? 'T' : 'U') : actor
-  const meta = manifest.files[id]
+  const meta = models[id]
   $('shade').hidden = false
   $('retry').hidden = true
   $('bar').hidden = false
@@ -378,6 +385,10 @@ async function load(actor = S.actor) {
     temp.push(make({ scene: base.scene, animations: shared.slice() }))
     temp.push(make({ scene: other, animations: shared.slice() }))
     temp[1].physics = createCharacterPhysics(T, other)
+    // External motion has no keys for the shoulder helpers of the refined Jipi files.
+    if ('JN'.includes(actor))
+      for (const p of temp)
+        p.life = createChatjipLife(T, p.root, { gaze: false, blink: false, expression: false })
     $('bar').value = 2
     const hasSkirt = temp[1].physics.counts.skirt > 0
     $('cloth').disabled = !hasSkirt && !temp[1].physics.counts.jacket
@@ -511,6 +522,7 @@ function evaluate() {
     // Drawing a paused pose from another angle must not integrate it again.
     if (p.physics && !S.direct && simTime !== null && simTime === S.seconds) continue
     p.physics?.restore()
+    p.life?.restore()
     for (const o of p.face)
       if (o.userData.savedWeights) {
         o.morphTargetInfluences.splice(0, o.morphTargetInfluences.length, ...o.userData.savedWeights)
@@ -536,6 +548,7 @@ function evaluate() {
       }
     }
     if (S.direct) directPose(p)
+    p.life?.update(0)
     if (p.physics) runPhysics(p, S.direct ? S.now : S.seconds)
     else p.root.updateMatrixWorld(true)
   }

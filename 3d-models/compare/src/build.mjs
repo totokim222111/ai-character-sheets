@@ -7,6 +7,8 @@ import * as esbuild from 'esbuild'
 process.chdir(fileURLToPath(new URL('.',import.meta.url)))
 const THREE=path.resolve(path.dirname(createRequire(import.meta.url).resolve('three')),'..')
 const root='../../', info=JSON.parse(fs.readFileSync(root+'compare/manifest.json'))
+// Only the main viewer follows the newest Jipi files. Dated comparisons stay as recorded.
+const models={...info.files,...JSON.parse(fs.readFileSync(root+'compare/latest.json')).files}
 const folder=process.argv.includes('--dest') && process.argv[process.argv.indexOf('--dest')+1]
  ? path.resolve(process.argv[process.argv.indexOf('--dest')+1]) : 'offline'
 const offline=process.argv.includes('--offline')
@@ -27,7 +29,7 @@ const flag='--'+single+'-from'
 const snapshot=single?path.resolve(process.argv[process.argv.indexOf(flag)+1]):null
 const before=single?'https://raw.githubusercontent.com/totokim222111/ai-character-sheets/'+spec.revision+'/3d-models/':''
 const files=(spec?.keys||Object.keys(info.files)).map(k=>info.files[k].file)
-const items=snapshot?[...files.flatMap(f=>[before+f,f])]:[...new Set([...Object.values(info.files).flatMap(m=>[m.baseline,m.file]),...['chatjip-v1-locomotion','gemhwang-v4-stand','gemhwang-v4-gait','gemhwang-v4-gestures'].map(n=>'motions/dots-verified/'+n+'.glb')])]
+const items=snapshot?[...files.flatMap(f=>[before+f,f])]:[...new Set([...Object.values(models).flatMap(m=>[m.baseline,m.file]),...['gemhwang-v4-stand','gemhwang-v4-gait','gemhwang-v4-gestures'].map(n=>'motions/dots-verified/'+n+'.glb')])]
 const mapping=Object.fromEntries(items.map((v,i)=>[v,'m'+i]))
 if(offline)for(const [file,k] of Object.entries(mapping)){
  const content=fs.readFileSync(snapshot && file.startsWith(before) ? path.join(snapshot,path.basename(file)) : root+file)

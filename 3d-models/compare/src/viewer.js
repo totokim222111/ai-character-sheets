@@ -4,6 +4,9 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
 import { KTX2Loader } from 'three/examples/jsm/loaders/KTX2Loader.js'
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js'
 import manifest from '../manifest.json'
+import latest from '../latest.json'
+// The refined Jipi files replace the ones that the dated comparison pages keep using.
+const models={...manifest.files,...latest.files}
 const $=s=>document.getElementById(s), V=(...a)=>new T.Vector3(...a)
 const params=new URLSearchParams(location.search), canvas=$('canvas'), stage=$('stage')
 const renderer=new T.WebGLRenderer({canvas,alpha:false,antialias:true,preserveDrawingBuffer:true,powerPreference:'high-performance'})
@@ -27,7 +30,7 @@ scene.add(key,fill,rim,new T.HemisphereLight(0xffffff,0xd6c3c2,.58))
 const ktx=new KTX2Loader().detectSupport(renderer).setWorkerLimit(2), loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).setKTX2Loader(ktx)
 const states={actor:'J',mode:'pair',focus:'body',yaw:0,tilt:0,zoom:1,panX:0,panY:0,spin:false,clay:false,playing:false,seconds:0,len:0}
 const S=states,players=[],clay=new T.MeshStandardMaterial({color:0xddd9d4,roughness:.86,side:T.DoubleSide})
-const hclips=['motions/dots-verified/chatjip-v1-locomotion.glb'], gclips=['stand','gait','gestures'].map(name=>'motions/dots-verified/gemhwang-v4-'+name+'.glb')
+const gclips=['stand','gait','gestures'].map(name=>'motions/dots-verified/gemhwang-v4-'+name+'.glb')
 let serial=0, dirty=true, id='',stack=false,w=0,h=0,span=0,last=0
 const interactive=()=>{dirty=true}
 function tabs(name,val){for(const b of $(name).querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.v===val))}
@@ -81,7 +84,8 @@ function make(gltf){
  const p={root,mixer,face,rest,hide,clips:gltf.animations,action:null}
  root.visible=false;scene.add(root);return p
 }
-const faces={blink:'눈 감기',blink_l:'왼쪽 윙크',blink_r:'오른쪽 윙크',joy:'활짝 웃기',fun:'미소',sorrow:'슬픔',angry:'화남',aa:'아',ih:'이',ou:'우',ee:'에',oh:'오',eyeWide:'눈 크게',eyeHappy:'웃는 눈',eyeSquint:'눈 가늘게',lookUp:'위 보기',lookDown:'아래 보기',mouthLaugh:'웃기',surprise:'놀람'}
+const faces={blink:'눈 감기',blink_l:'왼쪽 윙크',blink_r:'오른쪽 윙크',joy:'활짝 웃기',fun:'미소',sorrow:'슬픔',angry:'화남',aa:'아',ih:'이',ou:'우',ee:'에',oh:'오',eyeWide:'눈 크게',eyeHappy:'웃는 눈',eyeSquint:'눈 가늘게',lookUp:'위 보기',lookDown:'아래 보기',mouthLaugh:'웃기',surprise:'놀람',surprised:'놀람',think:'생각',shy:'수줍음',effort:'힘주기',pain:'아픔',talk:'말하기',blush:'홍조',look_up:'위 보기',look_down:'아래 보기'}
+const moods=['joy','fun','sorrow','angry','surprised','think','shy','effort','pain','talk','aa']
 const names={idle:'대기',walk:'걷기',run:'달리기',sprint:'전력 질주',leap:'도약',crouch:'숙이기',low:'낮은 자세',sit:'앉기',sitdown:'의자에 앉기',standup:'일어서기',seattalk:'앉아서 대화',talk:'대화',dance:'춤',interact:'상호작용',cast:'주문',nod:'끄덕이기',folio:'책 안기',distance:'원거리',lift:'팔 들어 올리기',roll:'구르기',awaken:'일어나기',Sitting_Idle_Loop:'앉은 자세',UAL1_Sitting_Enter:'앉기',UAL1_Sitting_Idle_Loop:'앉은 자세 2',UAL1_Sitting_Exit:'일어서기',GemV4_StandBreathe_Loop:'대기',GemV4_Walk_Loop:'걷기',GemV4_Jog_Loop:'달리기',GemV4_Sprint_Loop:'전력 질주',GemV4_ExitToWalk:'걷기 전환',GemV4_Disagree_Loop:'고개 젓기',GemV4_PhoneTalk_Loop:'통화',GemV4_SpellFocus_Loop:'주문',ChatjipV1_Walk_Loop:'걷기',ChatjipV1_Run_Loop:'달리기',ChatjipV1_Idle_Loop:'대기'}
 function play(yes){S.playing=yes;$('play').textContent=yes?'정지':'재생';interactive()}
 function selectClip(name,run=false){
@@ -113,13 +117,20 @@ function setClay(on){
 async function load(actor=S.actor){
  const token=++serial
  play(false);S.actor=actor;tabs('actors',actor);window.ready=false
- const fmt=$('format');fmt.options[2].disabled='JN'.includes(actor);if(fmt.options[2].disabled&&fmt.value==='toon')fmt.value='full'
- id=fmt.value==='game'?actor.toLowerCase():fmt.value==='toon'?(actor==='G'?'T':'U'):actor
- const meta=manifest.files[id], previous=meta.baseline
- const guest='JN'.includes(id)?hclips:'GgT'.includes(id)?gclips:[]
+ const fmt=$('format'),jipi='JN'.includes(actor)
+ for(const o of fmt.options){
+  if(o.value==='toon')o.disabled=o.hidden=jipi
+  if(o.value==='medium')o.disabled=o.hidden=!jipi
+  if(o.value==='game')o.textContent=jipi?'게임용 · 고품질':'게임용'
+ }
+ if(fmt.selectedOptions[0].disabled)fmt.value=fmt.value==='medium'?'game':'full'
+ const game=fmt.value==='game'||fmt.value==='medium'
+ id=game?actor.toLowerCase()+(fmt.value==='medium'?'-medium':''):fmt.value==='toon'?(actor==='G'?'T':'U'):actor
+ const meta=models[id], previous=meta.baseline
+ const guest='GgT'.includes(id)?gclips:[]
  $('shade').hidden=false;$('retry').hidden=true;$('bar').hidden=false;$('message').textContent='모델을 불러오는 중';$('bar').max=2+guest.length;$('bar').value=0
  $('play').disabled=true;$('clip').disabled=true;$('time').disabled=true;$('spec').textContent=''
- $('old').textContent=id==='g'?'이전 고해상도 PBR':'이전 최종본';$('new').textContent=id==='g'?'수정 게임용':'수정본'
+ $('old').textContent=id==='g'?'이전 고해상도 PBR':'이전 최종본';$('new').textContent=id==='g'?'수정 게임용':jipi?({full:'새 원본',game:'새 고품질',medium:'새 중품질'})[fmt.value]:'수정본'
  for(const p of players.splice(0))dispose(p)
  renderer.renderLists.dispose()
  const temp=[]
@@ -134,14 +145,16 @@ async function load(actor=S.actor){
    if(serial!==token){temp.forEach(dispose);return}
    $('bar').value++
   }
-  if('jn'.includes(id))matchJipiPair(T,temp)
+  if(jipi&&game)matchJipiPair(T,temp)
   const shared=temp[1].clips.filter(c=>temp[0].clips.some(x=>x.name===c.name))
   if(shared.length!==meta.clips.length)throw Error('동작 이름이 일치하지 않습니다.')
   players.push(...temp);$('play').disabled=false;$('clip').disabled=false
-  $('clip').replaceChildren(...motionOptions(id,shared,names))
-  $('face').replaceChildren(...Object.keys(faces).filter(k=>players.every(p=>p.face.some(o=>o.morphTargetDictionary[k]!==undefined))).map(k=>new Option(faces[k],k)))
+  $('clip').replaceChildren(...motionOptions(jipi?id[0]:id,shared,names))
+  // An expression may exist only in the newer file. Show it, and say so.
+  const has=(p,k)=>p.face.some(o=>o.morphTargetDictionary[k]!==undefined)
+  $('face').replaceChildren(...Object.keys(faces).filter(k=>has(players[1],k)).map(k=>new Option(faces[k]+(has(players[0],k)?'':' · 새 표정'),k)))
   $('weight').value=0;$('intensity').textContent='0%';setClay(S.clay);reset()
-  selectClip('JN'.includes(actor)?('jn'.includes(id)?'idle':'ChatjipV1_Idle_Loop'):'');$('spec').textContent='수정본　'+meta.triangles.toLocaleString('ko-KR')+' tris　·　'+meta.clips.length+'개 동작　·　'+(meta.bytes/1048576).toFixed(1)+' MiB'
+  selectClip(jipi?(game?'idle':'ChatjipV1_Idle_Loop'):'');$('spec').textContent=$('new').textContent+'　'+meta.triangles.toLocaleString('ko-KR')+' tris　·　'+meta.clips.length+'개 동작　·　'+(meta.bytes/1048576).toFixed(1)+' MiB'
   $('shade').hidden=true
   draw();window.ready=true
  }catch(err){
@@ -165,6 +178,8 @@ function evaluate(){
    if(amt>0&&d[key]!==undefined){
     o.userData.savedWeights=weights.slice()
     if(key.startsWith('blink'))for(const name of ['blink','blink_l','blink_r'])if(d[name]!==undefined)weights[d[name]]=0
+    // Clips of the refined files act with the face. Fade that out under the chosen expression.
+    if(models[id].file.startsWith('chatjip/'))for(const name of moods)if(d[name]!==undefined)weights[d[name]]*=1-amt
     weights[d[key]]=amt
    }
   }
@@ -257,8 +272,9 @@ addEventListener('keydown',e=>{
 new ResizeObserver(interactive).observe(stage)
 window.__qaHook={freeze:()=>{play(false);enable('spin',false)},render:draw,step:d=>{S.seconds=Math.min(S.len,Math.max(0,S.seconds+d));draw()}}
 window.review={state:S,load,draw,selectClip,focus,mode,players,show:(az,el,part,t)=>{Object.assign(S,{yaw:az,tilt:el,seconds:t,playing:false,spin:false});focus(part);draw()}}
-const initial=/^[JNGCjngcUT]$/.test(params.get('id'))?params.get('id'):'J'
-if('jngc'.includes(initial))$('format').value='game'
+const initial=/^([JNGCjngcUT]|[jn]-medium)$/.test(params.get('id'))?params.get('id'):'J'
+if(initial.endsWith('-medium'))$('format').value='medium'
+else if('jngc'.includes(initial))$('format').value='game'
 else if('UT'.includes(initial))$('format').value='toon'
 mode('pair');focus('body');requestAnimationFrame(tick)
-load(({U:'C',T:'G'})[initial]||initial.toUpperCase())
+load(({U:'C',T:'G'})[initial]||initial[0].toUpperCase())

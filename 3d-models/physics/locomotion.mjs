@@ -1,5 +1,6 @@
 import { createCharacterPhysics } from './character-physics.mjs'
 import { bodyMotion } from './body-motion.mjs'
+import { createChatjipLife } from '../chatjip/chatjip-life.mjs'
 
 // Flat, metre-scale play space. Align gait phase at left stance, not clip start.
 // The four game files have different shoe soles, strides and initial poses.
@@ -189,6 +190,11 @@ export function createRunner(T, id, gltf, source = gltf) {
   group.add(root)
   const soles = sampleSoles(T, root)
   const physics = createCharacterPhysics(T, root)
+  // The refined Jipi files take gaze, blinks and shoulder helpers from this module.
+  const life = node('Finish_Shoulder_L1') ? createChatjipLife(T, root, { seed: 5 }) : null
+  const glance = new T.Vector3(),
+    toward = new T.Vector3()
+  let watched = false
   const mixer = new T.AnimationMixer(root)
   const nativeIdle = preset === presets.j && source.animations.some((c) => c.name === 'spear_idle')
   const motions = nativeIdle ? ['idle', 'walk', 'run'] : preset.clips
@@ -261,11 +267,15 @@ export function createRunner(T, id, gltf, source = gltf) {
     desired = new T.Vector3(),
     delta = new T.Vector3(),
     normal = new T.Vector3()
-  const state = { velocity, position: group.position, soleHeights: [0, 0] }
+  // `watch` is an Object3D or world position she looks at once she stands still.
+  const state = { velocity, position: group.position, soleHeights: [0, 0], watch: null }
   function reset() {
     const active = show
     visibility(true)
     physics.reset()
+    life?.reset()
+    glance.setScalar(0)
+    watched = false
     velocity.setScalar(0)
     group.position.setScalar(0)
     group.rotation.set(0, 0, 0)
@@ -288,6 +298,7 @@ export function createRunner(T, id, gltf, source = gltf) {
       height: 0,
       move: '대기',
       damp: 0,
+      rest: 0,
     })
     pose(0)
     visibility(active)
@@ -336,6 +347,10 @@ export function createRunner(T, id, gltf, source = gltf) {
       velocity.addScaledVector(normal, -Math.max(0, velocity.dot(normal)))
     }
     s.speed = velocity.length()
+    s.rest = active || s.speed > 0.05 || s.jump >= 0 ? 0 : s.rest + dt
+    // Look where the stick points, so the eyes lead a change of direction.
+    if (active) glance.set(x, 0, z).setLength(Math.max(1.7, s.speed))
+    else glance.copy(velocity)
     if (previous > 2.15 && (braking || s.edge) && !air) s.brake = 0.32
     else s.brake = Math.max(0, s.brake - dt)
     s.turn = chase(s.turn, turn / (dt * turnRate), 17, dt)
@@ -383,10 +398,20 @@ export function createRunner(T, id, gltf, source = gltf) {
                     : '대기'
     pose(dt)
   }
+  // Someone standing in front is worth a look. The two limits keep her from
+  // flickering between looking and not looking at the edge of the range.
+  function attention() {
+    if (!s.watch || s.rest < 0.45) return (watched = false)
+    if (s.watch.isObject3D) s.watch.getWorldPosition(toward)
+    else toward.copy(s.watch)
+    const side = Math.abs(wrap(Math.atan2(toward.x - group.position.x, toward.z - group.position.z) - s.yaw))
+    return (watched = side < (watched ? 1.4 : 1.2))
+  }
   function pose(dt) {
     const active = show
     visibility(true)
     physics.restore()
+    life?.restore()
     // Restore even when the mixer skips writing an unchanged sampled value.
     for (const [b, q] of offsets) b.quaternion.copy(q)
     const inAir = ease(s.height / 0.36)
@@ -437,7 +462,7 @@ export function createRunner(T, id, gltf, source = gltf) {
       l.hand.rotateY(-sign * (lead ? 0.21 : 0.46) * inAir)
     }
     const blink = 1 - ease(Math.abs(((s.seconds + 1.57) % 3.87) - 0.091) / 0.091)
-    for (const o of faces) o.morphTargetInfluences[o.morphTargetDictionary.blink] = blink
+    if (!life) for (const o of faces) o.morphTargetInfluences[o.morphTargetDictionary.blink] = blink
     group.rotation.y = s.yaw
     group.position.y = 0
     root.position.y = preset.floor
@@ -471,6 +496,12 @@ export function createRunner(T, id, gltf, source = gltf) {
     const y = root.position.y - preset.floor + s.height
     group.updateMatrixWorld(true)
     for (let i = 0; i < 2; i++) s.soleHeights[i] = soles[i].plant(legs[i], y, s.turn, dt)
+    life?.update(dt, {
+      velocity: glance,
+      target: attention() ? toward : null,
+      mood: inAir > 0.3 ? 'surprised' : s.run > 0.4 || bend > 0.5 ? 'effort' : 'fun',
+      moodWeight: inAir > 0.3 ? 0.3 : s.run > 0.4 || bend > 0.5 ? 0.22 : 0.18,
+    })
     airFlow.copy(velocity).multiplyScalar(-1)
     if (s.height > 0) airFlow.y = 10.8 * (lift - 0.5) * flight
     physics.update(dt, airFlow)
@@ -481,6 +512,7 @@ export function createRunner(T, id, gltf, source = gltf) {
     group,
     root,
     physics,
+    life,
     state,
     step,
     reset,
@@ -489,6 +521,7 @@ export function createRunner(T, id, gltf, source = gltf) {
     dispose() {
       visibility(true)
       physics.dispose()
+      life?.restore()
       mixer.stopAllAction()
       mixer.uncacheRoot(root)
       group.remove(root)
