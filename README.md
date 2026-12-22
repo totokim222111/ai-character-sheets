@@ -51,6 +51,7 @@ AI 서비스를 미소녀로 의인화한 캐릭터 25명의 디자인 시트 �
 - **지피짱 치비 v4** ([`3d-models/chatjip-chibi-v4`](3d-models/chatjip-chibi-v4/README.md)): 애니메이션용 SD 모델(위 v3.1과 다른 모델). 시선·눈·입·표정 효과 셰이프 키 47개, 시트 표정 12종을 포함한 동작 18개, 서버 없이 열리는 [조작 화면](3d-models/chatjip-chibi-v4/viewer.html).
 - [**젬짱**](3d-models/gemhwang/README.md) v4 기반 PBR·카툰·PC 게임용 최종본에 동작 12개를 담았습니다. 의상 교체용 베이스와 이전 버전도 유지했습니다.
 - [**클로드짱**](3d-models/claude/README.md) v3 기반 PBR·카툰·PC 게임용 최종본에 동작 18개를 담았습니다.
+- [**딥시크짱**](3d-models/deepseek/README.md) PBR 원본과 게임용 파일에 동작 12개, 시트 표정 12종, 셰이프 키 36개를 담았습니다. 겉치마·속치마·블루머와 꼬리 구멍까지 겹마다 따로 만들었고, 서버 없이 열리는 [조작 화면](3d-models/deepseek/viewer.html)이 있습니다.
 - **젬짱 치비** ([`3d-models/gemhwang-chibi`](3d-models/gemhwang-chibi/README.md)): 애니메이션용 SD 모델. 시선·눈·입·표정 효과 셰이프 키 45개, 시트 표정 12종을 포함한 동작 18개, 서버 없이 열리는 [조작 화면](3d-models/gemhwang-chibi/viewer.html).
 - **그록짱 치비** ([`3d-models/grok-chibi`](3d-models/grok-chibi/README.md)): 애니메이션용 SD 모델. 손가락 뼈 20개와 손 모양 7가지(브이·엄지척·가리키기 등), 시선·눈·입·표정 효과 셰이프 키 43개, 시트 표정 12종을 포함한 동작 26개, 게임용 경량판, 서버 없이 열리는 [조작 화면](3d-models/grok-chibi/viewer.html).
 - **클로드짱 치비** ([`3d-models/claude-chibi`](3d-models/claude-chibi/README.md)): 애니메이션용 SD 모델. 손가락 뼈 20개와 손 모양 8가지, 벗길 수 있는 안경, 시선·눈·입·표정 효과 셰이프 키 45개, 시트 표정 12종을 포함한 동작 28개, 게임용 경량판, 서버 없이 열리는 [조작 화면](3d-models/claude-chibi/viewer.html).
@@ -81,6 +82,7 @@ characters/<id>/
   chatjip-chibi/                지피짱 치비(SD) v3.1 Astra Orbit 최종본·원본·모션·검수 자료
   chatjip-chibi-v4/             지피짱 치비(SD) v4 애니메이션용 (GLB · 조작 화면 · 표정 조합 · 미리보기)
   gemhwang/                     젬짱 3D 모델 (원본 PBR·카툰·공용 베이스·모션 7종)
+  deepseek/                     딥시크짱 3D 모델 (원본·게임용 GLB · 조작 화면 · 표정 조합)
   grok-chibi/                   그록짱 치비(SD) 애니메이션용 3D 모델 (원본·게임용 GLB · 조작 화면 · 표정 조합)
   claude-chibi/                 클로드짱 치비(SD) 애니메이션용 3D 모델 (원본·게임용 GLB · 조작 화면 · 표정 조합)
   skills_astra/                 Astra 제작 및 6.3 동영상 검수 스킬·MCP

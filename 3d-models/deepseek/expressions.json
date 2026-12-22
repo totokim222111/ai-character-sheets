@@ -1,0 +1,229 @@
+{
+ "expressions": {
+  "question": {
+   "name": "갸웃",
+   "w": {
+    "smallO": 1,
+    "browUp": 0.45,
+    "wide": 0.15
+   }
+  },
+  "gentle": {
+   "name": "온화",
+   "w": {
+    "smile": 0.95,
+    "browJoy": 0.2
+   }
+  },
+  "smile": {
+   "name": "활짝",
+   "w": {
+    "joyL": 1,
+    "joyR": 1,
+    "laugh": 1,
+    "browJoy": 0.7
+   }
+  },
+  "anger": {
+   "name": "버럭",
+   "w": {
+    "shout": 1,
+    "browAngry": 1,
+    "lidAngry": 0.55
+   }
+  },
+  "resolve": {
+   "name": "단호",
+   "w": {
+    "browAngry": 0.9,
+    "frown": 0.8,
+    "pout": 0.6,
+    "lidAngry": 0.6
+   }
+  },
+  "wince": {
+   "name": "곤란",
+   "w": {
+    "blinkL": 0.2,
+    "joyL": 0.8,
+    "blinkR": 0.2,
+    "joyR": 0.8,
+    "grit": 1,
+    "frown": 0.25,
+    "browSad": 1
+   }
+  },
+  "surprise": {
+   "name": "놀람",
+   "w": {
+    "oh": 1,
+    "browUp": 1,
+    "wide": 1,
+    "irisSmall": 0.6
+   }
+  },
+  "worry": {
+   "name": "걱정",
+   "w": {
+    "browSad": 1,
+    "lidSad": 0.5,
+    "lidDown": 0.85,
+    "frown": 0.9,
+    "pout": 0.55,
+    "lookR": 0.35,
+    "lookDown": 0.3
+   }
+  },
+  "annoyed": {
+   "name": "짜증",
+   "w": {
+    "browAngry": 1,
+    "grit": 1,
+    "frown": 0.3,
+    "lidAngry": 0.65,
+    "lowerUp": 0.25
+   }
+  },
+  "shy": {
+   "name": "수줍음",
+   "w": {
+    "browSad": 0.75,
+    "lidSad": 0.35,
+    "lookR": 0.6,
+    "lookDown": 0.25,
+    "frown": 0.6,
+    "pout": 0.9,
+    "blush": 1
+   }
+  },
+  "idea": {
+   "name": "번뜩",
+   "w": {
+    "oh": 0.95,
+    "aa": 0.2,
+    "browUp": 1,
+    "wide": 0.8,
+    "irisSmall": 0.25
+   }
+  },
+  "sideglance": {
+   "name": "곁눈질",
+   "w": {
+    "lookR": 1,
+    "lookDown": 0.2,
+    "smallO": 0.2,
+    "pout": 0.7,
+    "frown": 0.35,
+    "browUp": 0.35,
+    "lidDown": 0.15
+   }
+  }
+ },
+ "animations": {
+  "curtsy": {
+   "name": "무릎 인사(치마 들기)",
+   "seconds": 4.0,
+   "loop": false
+  },
+  "explain": {
+   "name": "설명",
+   "seconds": 3.2,
+   "loop": false
+  },
+  "glance": {
+   "name": "곁눈질",
+   "seconds": 3.5,
+   "loop": false
+  },
+  "greet": {
+   "name": "공손한 인사",
+   "seconds": 3.5,
+   "loop": false
+  },
+  "happy": {
+   "name": "기쁨(꼬리 흔들기)",
+   "seconds": 1.6,
+   "loop": true
+  },
+  "idea": {
+   "name": "번뜩",
+   "seconds": 2.8,
+   "loop": false
+  },
+  "idle": {
+   "name": "대기",
+   "seconds": 4.0,
+   "loop": true
+  },
+  "stand": {
+   "name": "원화 포즈",
+   "seconds": 4.0,
+   "loop": true
+  },
+  "talk": {
+   "name": "말하기",
+   "seconds": 2.5,
+   "loop": true
+  },
+  "twirl": {
+   "name": "한 바퀴 돌기",
+   "seconds": 3.0,
+   "loop": false
+  },
+  "walk": {
+   "name": "걷기",
+   "seconds": 1.067,
+   "loop": true
+  },
+  "wave": {
+   "name": "손 흔들기",
+   "seconds": 2.8,
+   "loop": false
+  }
+ },
+ "morphs": [
+  "blinkL",
+  "blinkR",
+  "joyL",
+  "joyR",
+  "lidDown",
+  "lidAngry",
+  "lidSad",
+  "wide",
+  "lowerUp",
+  "lookL",
+  "lookR",
+  "lookUp",
+  "lookDown",
+  "irisSmall",
+  "irisBig",
+  "browUp",
+  "browDown",
+  "browSad",
+  "browAngry",
+  "browJoy",
+  "browUpL",
+  "browUpR",
+  "aa",
+  "ih",
+  "ou",
+  "ee",
+  "oh",
+  "smile",
+  "grin",
+  "frown",
+  "pout",
+  "smallO",
+  "grit",
+  "laugh",
+  "shout",
+  "blush"
+ ],
+ "rules": [
+  "L·R은 캐릭터 기준(L=캐릭터의 왼쪽)",
+  "한쪽 눈에서 blink와 joy의 합이 1을 넘지 않게 한다(반반이면 곧은 선으로 감긴다)",
+  "눈을 감을수록 wide·lidDown·lidAngry·lidSad·lowerUp을 0으로 줄인다",
+  "입 열기 키(aa ih ou ee oh grin smallO grit)는 합이 1.4를 넘지 않게 한다. smile·frown은 더해 쓴다",
+  "lookL/R/Up/Down 1은 눈동자가 흰자 안에서 움직이는 끝이다"
+ ]
+}
