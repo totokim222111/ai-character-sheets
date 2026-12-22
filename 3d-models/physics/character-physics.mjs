@@ -204,11 +204,21 @@ export function createCharacterPhysics(T, root, options = {}) {
         if (find(name)) helpers.push({ a: own(name, 'helper'), src, fraction })
       }
     }
+    // Shoulder fans are children of the upper arm. They give back 2/3 and 1/3
+    // of its rotation, so the sleeve bends over three joints at the armpit.
+    const upper = bone('J_Bip_' + side + '_UpperArm')
+    for (const [suffix, fraction] of [['33', 2 / 3], ['67', 1 / 3]]) {
+      const name = 'J_Adj_' + side + '_UpperArmFan' + suffix
+      if (find(name)) helpers.push({ a: own(name, 'helper'), src: upper, fraction, rest: upper.quaternion.clone() })
+    }
   }
   function supportJoints() {
-    for (const { a, src, fraction } of helpers) {
+    for (const { a, src, fraction, rest } of helpers) {
       if (Math.abs(a.b.quaternion.dot(a.q)) > 1 - 1e-8) {
-        a.b.quaternion.copy(a.q).slerp(src.quaternion, fraction).normalize()
+        if (rest) {
+          rot.copy(src.quaternion).invert().multiply(rest)
+          a.b.quaternion.identity().slerp(rot, fraction).multiply(a.q).normalize()
+        } else a.b.quaternion.copy(a.q).slerp(src.quaternion, fraction).normalize()
       }
     }
   }

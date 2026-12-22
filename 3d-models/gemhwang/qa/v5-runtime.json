@@ -1,0 +1,242 @@
+{
+ "original/gemhwang-pbr_v5.glb": {
+  "bones": 189,
+  "clips": 12,
+  "clipDriftMm": 0,
+  "gaze": {
+   "30": {
+    "eyeFirstMs": 0,
+    "headFirstMs": 200,
+    "headPeakDegPerSec": 119
+   },
+   "60": {
+    "eyeFirstMs": 17,
+    "headFirstMs": 200,
+    "headPeakDegPerSec": 119
+   },
+   "120": {
+    "eyeFirstMs": 17,
+    "headFirstMs": 217,
+    "headPeakDegPerSec": 120
+   }
+  },
+  "gazeRateDiffDeg": 0.03,
+  "blinksPerMin": 16.5,
+  "armOpenDeg": {
+   "StandBreathe": [
+    17,
+    22
+   ],
+   "Walk": [
+    14,
+    21
+   ],
+   "Jog": [
+    14,
+    18
+   ],
+   "Sprint": [
+    11,
+    18
+   ]
+  },
+  "fanShare": 0.33,
+  "legFanMaxDiffDeg": 0.03,
+  "runner": {
+   "soleMinMm": 2.4,
+   "jumpM": 0.66
+  }
+ },
+ "original/gemhwang-toon_v5.glb": {
+  "bones": 189,
+  "clips": 12,
+  "clipDriftMm": 0,
+  "gaze": {
+   "30": {
+    "eyeFirstMs": 0,
+    "headFirstMs": 200,
+    "headPeakDegPerSec": 119
+   },
+   "60": {
+    "eyeFirstMs": 17,
+    "headFirstMs": 200,
+    "headPeakDegPerSec": 119
+   },
+   "120": {
+    "eyeFirstMs": 17,
+    "headFirstMs": 217,
+    "headPeakDegPerSec": 120
+   }
+  },
+  "gazeRateDiffDeg": 0.03,
+  "blinksPerMin": 16.5,
+  "armOpenDeg": {
+   "StandBreathe": [
+    17,
+    22
+   ],
+   "Walk": [
+    14,
+    21
+   ],
+   "Jog": [
+    14,
+    18
+   ],
+   "Sprint": [
+    11,
+    18
+   ]
+  },
+  "fanShare": 0.33,
+  "legFanMaxDiffDeg": 0.03,
+  "runner": {
+   "soleMinMm": 2.4,
+   "jumpM": 0.66
+  }
+ },
+ "game/gemhwang-game-high_v5.glb": {
+  "bones": 189,
+  "clips": 12,
+  "clipDriftMm": 1.24,
+  "gaze": {
+   "30": {
+    "eyeFirstMs": 0,
+    "headFirstMs": 200,
+    "headPeakDegPerSec": 119
+   },
+   "60": {
+    "eyeFirstMs": 17,
+    "headFirstMs": 200,
+    "headPeakDegPerSec": 119
+   },
+   "120": {
+    "eyeFirstMs": 17,
+    "headFirstMs": 217,
+    "headPeakDegPerSec": 120
+   }
+  },
+  "gazeRateDiffDeg": 0.03,
+  "blinksPerMin": 16.5,
+  "armOpenDeg": {
+   "StandBreathe": [
+    17,
+    22
+   ],
+   "Walk": [
+    14,
+    21
+   ],
+   "Jog": [
+    14,
+    18
+   ],
+   "Sprint": [
+    11,
+    18
+   ]
+  },
+  "fanShare": 0.33,
+  "legFanMaxDiffDeg": 0.07,
+  "runner": {
+   "soleMinMm": 2.4,
+   "jumpM": 0.66
+  }
+ },
+ "game/gemhwang-game-mid_v5.glb": {
+  "bones": 189,
+  "clips": 12,
+  "clipDriftMm": 1.24,
+  "gaze": {
+   "30": {
+    "eyeFirstMs": 0,
+    "headFirstMs": 200,
+    "headPeakDegPerSec": 119
+   },
+   "60": {
+    "eyeFirstMs": 17,
+    "headFirstMs": 200,
+    "headPeakDegPerSec": 119
+   },
+   "120": {
+    "eyeFirstMs": 17,
+    "headFirstMs": 217,
+    "headPeakDegPerSec": 120
+   }
+  },
+  "gazeRateDiffDeg": 0.03,
+  "blinksPerMin": 16.5,
+  "armOpenDeg": {
+   "StandBreathe": [
+    17,
+    22
+   ],
+   "Walk": [
+    14,
+    21
+   ],
+   "Jog": [
+    14,
+    18
+   ],
+   "Sprint": [
+    11,
+    18
+   ]
+  },
+  "fanShare": 0.33,
+  "legFanMaxDiffDeg": 0.07,
+  "runner": {
+   "soleMinMm": 2.4,
+   "jumpM": 0.66
+  }
+ },
+ "game/gemhwang-game-mid-web_v5.glb": {
+  "bones": 189,
+  "clips": 12,
+  "clipDriftMm": 1.24,
+  "gaze": {
+   "30": {
+    "eyeFirstMs": 0,
+    "headFirstMs": 200,
+    "headPeakDegPerSec": 119
+   },
+   "60": {
+    "eyeFirstMs": 17,
+    "headFirstMs": 200,
+    "headPeakDegPerSec": 119
+   },
+   "120": {
+    "eyeFirstMs": 17,
+    "headFirstMs": 217,
+    "headPeakDegPerSec": 120
+   }
+  },
+  "gazeRateDiffDeg": 0.03,
+  "blinksPerMin": 16.5,
+  "armOpenDeg": {
+   "StandBreathe": [
+    17,
+    22
+   ],
+   "Walk": [
+    14,
+    21
+   ],
+   "Jog": [
+    14,
+    18
+   ],
+   "Sprint": [
+    11,
+    18
+   ]
+  },
+  "fanShare": 0.33,
+  "legFanMaxDiffDeg": 0.07,
+  "runner": {
+   "soleMinMm": 2.4,
+   "jumpM": 0.66
+  }
+ }
+}

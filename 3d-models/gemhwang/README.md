@@ -1,6 +1,107 @@
 # 젬짱 3D 모델
 
-## 현재 권장 파일
+## 최신 수정본 · v5
+
+[3D 뷰어 다운로드](viewer_v5.html)　·　[게임용 고품질](game/gemhwang-game-high_v5.glb)　·　[게임용 중품질](game/gemhwang-game-mid_v5.glb)　·　[고해상도 PBR](original/gemhwang-pbr_v5.glb)　·　[카툰](original/gemhwang-toon_v5.glb)　·　[목록](manifest_v5.json)
+
+![PBR과 카툰 네 방향](previews/v5/turnaround.jpg)
+
+v5는 [v4 기반 최종본](#직전-최종본)의 얼굴, 머리, 옷 디자인과 동작 12개를 바탕으로 움직일 때의 마감을 고친 판입니다. 달리기의 팔, 겨드랑이, 가슴 크기 조절, 옷과 몸 사이의 틈, 시선과 표정을 다뤘습니다.
+
+| 파일 | 쓰는 곳 | 삼각형 | 드로우콜 | 텍스처 | 용량 |
+|---|---|---:|---:|---|---:|
+| [고품질](game/gemhwang-game-high_v5.glb) | PC 게임의 주인공, 대화 장면 | 73,964 | 16 | 최대 2K, 24장 | 15.8 MiB |
+| [중품질](game/gemhwang-game-mid_v5.glb) | 여러 명이 나오는 장면, 중간 거리 | 45,886 | 4 | 최대 2K, 5장으로 합침 | 8.0 MiB |
+| [중품질 웹](game/gemhwang-game-mid-web_v5.glb) | 웹게임. 중품질을 meshopt와 WebP로 압축 | 45,886 | 4 | 중품질과 같음 | 3.4 MiB |
+| [PBR](original/gemhwang-pbr_v5.glb) | 근접 촬영과 편집 | 91,259 | 16 | 최대 4K | 34.6 MiB |
+| [카툰](original/gemhwang-toon_v5.glb) | 언릿 색과 외곽선 | 179,576 | 26 | 최대 4K | 23.8 MiB |
+
+직전 게임용은 30.0 MiB였습니다. 다섯 파일은 관절 189개와 동작 12개가 같아서 코드와 동작을 바꾸지 않고 갈아 끼울 수 있습니다. 중품질 두 파일에는 팔다리 길이와 굵기를 바꾸는 체형 키(`len_*`, `thick_*`)와 잘 쓰지 않는 얼굴 세부 키가 없습니다. 표정 11개, 깜박임, 입 모양, 가슴 크기 키는 모든 파일에 있습니다.
+
+![원본과 게임용 비교](previews/v5/tiers.jpg)
+
+`viewer_v5.html`은 **Download raw file**로 저장한 뒤 Chrome 또는 Edge에서 엽니다. 중품질 웹 모델이 들어 있어 서버와 인터넷 연결이 필요 없습니다. 동작, 시선, 표정, 팔 들기, 가슴 크기, 물리와 바람을 직접 조절할 수 있습니다.
+
+### 직전 최종본에서 달라진 점
+
+![달리기 비교](previews/v5/motion.jpg)
+
+- **달리기 팔**: 조깅과 질주에서 두 팔이 옆으로 벌어진 채 몸 뒤쪽에서만 움직였습니다. 팔을 몸 옆으로 붙이고, 반대쪽 다리에 맞춰 앞뒤로 흔들리게 고쳤습니다. 서 있을 때와 걸을 때의 벌어진 팔도 조금 내렸습니다.
+- **겨드랑이와 어깨**: 팔을 들면 진동 둘레가 접히며 뾰족하게 튀었습니다. 셔츠의 웨이트를 다시 풀고 위팔에 휘는 보조 관절을 한쪽에 두 개씩 넣었습니다.
+- **앉은 자세**: 앉기, 앉은 대기, 일어서기와 서서 하는 동작 네 개에는 허벅지와 무릎 보조 관절의 키가 빠져 있었습니다. 앉으면 스타킹 뒤쪽이 골반에 붙은 채 꺾였습니다. 일어나 걷기는 무릎 보조 관절이 다리와 최대 32° 어긋나 있었습니다. 열두 동작의 키를 모두 새로 굽고 허벅지 뒤의 턱을 폈습니다.
+- **허리와 옷 틈**: 치마 허리띠가 셔츠에서 떠 있던 간격을 평균 16 mm 줄이고, 치마 옆선을 디자인 시트처럼 곧은 A라인으로 폈습니다. 멜빵, 집게, 단추, 소매 끝은 깨끗한 메시로 다시 만들었습니다.
+- **가슴 크기 키**: `bust_large`와 `bust_small`을 0에서 1까지 움직여도 멜빵과 단추가 셔츠 위에 얹혀 따라갑니다.
+- **시선**: 눈이 먼저 움직이고 약 0.2초 뒤에 고개가 따라옵니다. 아래를 보면 눈꺼풀도 함께 내려갑니다.
+- **표정**: 눈웃음, 깜박임, 눈썹, '오' 입 모양을 다시 풀었습니다. 화난 표정에서 눈썹이 사라지던 문제도 고쳤습니다. 얼굴 세부 키의 이름이 `target_5`처럼 깨져 있던 것을 `browAngry`, `eyeJoy`, `mouthFun` 같은 원래 이름으로 되돌렸습니다.
+- **머리와 신발**: 정수리 구멍과 별핀 옆의 구겨진 가닥, 목 앞에 비치던 조각을 정리했습니다. 오른쪽 로퍼의 각진 음영도 왼쪽처럼 매끈하게 맞췄습니다.
+
+![팔을 드는 자세 비교](previews/v5/armpit.jpg)
+
+![시선이 따라오는 순서](previews/v5/gaze.jpg)
+
+![표정 11개와 말하는 입](previews/v5/expressions.jpg)
+
+### 게임에 붙이기
+
+동작만 재생할 때는 GLB 하나면 됩니다. 보조 관절의 움직임이 동작 안에 들어 있습니다. 시선, 표정, IK, 실시간 물리를 쓸 때만 아래 모듈을 더합니다.
+
+| 모듈 | 하는 일 |
+|---|---|
+| [gemhwang-life.mjs](game/gemhwang-life.mjs) | 시선, 고개 따라가기, 깜박임, 표정, 입 모양, 보조 관절, 팔과 치마 사이 여유 |
+| [character-physics.mjs](../physics/character-physics.mjs) | 머리, 치마, 가슴의 실시간 물리 |
+
+```js
+import { createCharacterLife } from './game/gemhwang-life.mjs'
+import { createCharacterPhysics } from '../physics/character-physics.mjs'
+
+const root = gltf.scene
+const mixer = new THREE.AnimationMixer(root)
+const life = createCharacterLife(THREE, root)
+const physics = createCharacterPhysics(THREE, root)
+
+mixer.clipAction(gltf.animations.find(a => a.name === 'GemV4_Walk_Loop')).play()
+life.lookAt(camera)               // Object3D, 월드 좌표 Vector3, null
+life.setExpression('smile', 0.8)
+
+function update(dt) {
+  life.restore(); physics.restore()
+  mixer.update(dt)
+  // IK는 여기서
+  life.update(dt); physics.update(dt)
+}
+```
+
+- 표정 이름은 `neutral`, `smile`, `laugh`, `gentle`, `wink`, `proud`, `aside`, `thinking`, `surprised`, `angry`, `sad`입니다. `life.say({ aa: 0.6 })`로 입 모양을 얹습니다.
+- 중품질 웹 파일은 `MeshoptDecoder`를 넣은 `GLTFLoader`로 엽니다. 나머지는 디코더 없이 열립니다.
+- 동작 이름은 `GemV4_`로 시작하는 기존 이름 그대로입니다. [이동 예제](../physics/README.md#직접-움직이기)의 `locomotion.mjs`에 모델만 바꿔 넣을 수 있습니다.
+- 고품질과 중품질을 거리로 바꿀 때는 두 모델을 같은 시간으로 재생합니다.
+
+### 검수 결과
+
+다섯 GLB 모두 Khronos glTF Validator 오류 0개, 경고 0개입니다.
+
+| 위팔이 흔들리는 범위 (뒤 − / 앞 +) | 직전 왼팔 | 직전 오른팔 | v5 두 팔 |
+|---|---:|---:|---:|
+| 걷기 | −16° ~ 12° | −24° ~ 2° | −21° ~ 13° |
+| 조깅 | −22° ~ 15° | −40° ~ −9° | −37° ~ 15° |
+| 질주 | −22° ~ 15° | −40° ~ −8° | −39° ~ 33° |
+
+| 위팔이 옆으로 벌어진 각도 | 직전 왼팔 | 직전 오른팔 | v5 왼팔 | v5 오른팔 |
+|---|---:|---:|---:|---:|
+| 걷기 | 23° ~ 32° | 17° ~ 21° | 14° ~ 23° | 14° ~ 21° |
+| 조깅 | 38° ~ 47° | 34° ~ 42° | 14° ~ 22° | 14° ~ 22° |
+| 질주 | 25° ~ 47° | 27° ~ 43° | 14° ~ 21° | 13° ~ 21° |
+
+[`test-gemhwang-v5.mjs`](../physics/test-gemhwang-v5.mjs)는 다섯 파일을 모두 열어 관절과 동작이 같은지, 시선이 30·60·120 Hz에서 같은지, 표정 값이 0~1을 지키는지, 보조 관절의 각도가 맞는지, 이동 예제에서 걷기부터 착지까지 값이 튀지 않는지 확인합니다. 결과는 [qa/v5-runtime.json](qa/v5-runtime.json)에 있습니다. `physics` 폴더에서 `npm install` 다음 `node test-gemhwang-v5.mjs`로 다시 돌릴 수 있습니다.
+
+알려진 한계:
+
+- 전력 질주에서 왼쪽 소매가 옆구리에 닿는 순간이 있습니다(약 1 mm).
+- 손과 치마의 여유는 손과 다리가 스치는 걷기에서 가장 좁아 약 9 mm입니다. 다른 동작을 붙이면 `life.settings.armMin`으로 팔을 더 벌릴 수 있습니다.
+- 공용 베이스 소체와 별도 모션 파일은 v5로 다시 만들지 않았습니다.
+- 실제 게임 엔진과 기기에서의 프레임 속도는 재지 않았습니다.
+
+## 직전 최종본
 
 [고해상도 PBR](original/gemhwang-pbr-final.glb)　·　[카툰](original/gemhwang-toon-final.glb)　·　[PC 게임용](game/gemhwang-game-final.glb)　·　[전후 비교와 검수 결과](../compare/README.md)
 
@@ -107,15 +208,26 @@ AI 도구들과 함께 만들었습니다. 캐릭터는 성인으로 설정했�
 
 # Gemhwang 3D model (English)
 
-3D model release for Gemhwang ([`characters/gemhwang`](../../characters/gemhwang)) in four versions. Use the [final files](../compare/README.md) based on v4, including the desktop game build. V1, v2 and v3 are kept for comparison.
+3D model release for Gemhwang ([`characters/gemhwang`](../../characters/gemhwang)) in five versions. The [previous final files](../compare/README.md) based on v4 are still here, and v1, v2 and v3 are kept for comparison.
+
+**Latest revision: v5.** It keeps the design and the 12 clips of the v4-based final release and fixes how the model moves. Files: [high game build](game/gemhwang-game-high_v5.glb) (73,964 triangles, 16 draw calls, 15.8 MiB), [mid game build](game/gemhwang-game-mid_v5.glb) (45,886 triangles, 4 draw calls, 8.0 MiB), a [meshopt/WebP copy of the mid build](game/gemhwang-game-mid-web_v5.glb) (3.4 MiB), [PBR](original/gemhwang-pbr_v5.glb), [toon + outline](original/gemhwang-toon_v5.glb) and an [offline viewer](viewer_v5.html). All five share the same 189 joints and 12 clip names, so they are interchangeable.
+
+- **Arms**: jog and sprint used to hold both arms out to the side and swing them only behind the body. They now swing forward and back against the opposite leg, 13–22° from the torso instead of 25–47°.
+- **Armpits and sitting**: re-solved shirt weights with two bending helper joints per upper arm. Seven clips had no keys for the thigh and knee helpers, which folded the stockings when seated; the stand-up-and-walk clip had knee helpers up to 32° off. All 12 clips are re-baked.
+- **Clothing gaps**: the waistband sits on the shirt, the skirt falls in a straight A-line like the design sheet, and suspenders, clips, buttons and cuffs are rebuilt meshes that follow `bust_large` / `bust_small`.
+- **Gaze and face**: [`gemhwang-life.mjs`](game/gemhwang-life.mjs) moves the eyes first and the head about 0.2 s later, with blinking, lip shapes and 11 expressions. The face shape keys have their proper names back (`browAngry`, `eyeJoy`, …) instead of `target_5` and so on.
+
+All five files pass the Khronos glTF Validator with 0 errors and 0 warnings. The base body and the separate motion file were not rebuilt for v5.
+
+Earlier versions:
 
 - **v4 (`original/`, previous release)**: v3 with slimmer legs. v3's legs were 15–20% thicker than the design sheet below the knee and about 10% thicker at the thigh; the model's own body morphs (`thick_thigh` −0.8, `thick_calf` −1.2) were baked into the rest shape so the leg widths match the sheet within 3–5%. Face, hair and outfit are identical to v3. The morphs are still present, so +0.8 / +1.2 on the base file restores v3's legs.
 - **v3 (`v3/`)**: v1 with only the eye shape taken from v2. The eye opening is taller (22.8 → 27.6 mm, same width), lashes and the eyelid crease use v2's painted texture instead of v1's 3D lash pieces, and the iris keeps v1's artwork scaled to the larger eye. Ragged hair fragments around the ears were cleaned up.
 - **v1 (`v1/`)**: Neon's original build with true 3D eyelashes, crease and eyebrows.
 - **v2 (`v2/`)**: v1 with a full detail pass (face repainted from the design sheet, larger eyes, regraded hair, reworked shirt, skirt, stockings and loafer materials).
 
-Each version has a standalone **PBR** GLB, a **Toon + outline** GLB and a **shared base body**; `original/gemhwang-motions.glb` holds **7 retargeted motions** (`Idle`, `Walk`, `Jog`, `Sprint`, `Crouch`, `Sit`, `Talk`) that work with all four, since they share the same 183-bone rig (96 skirt BoneCloth bones, 20 hair spring bones, bust secondary bones). Faces carry 57 expression morphs; the base bodies add 12 body sliders. Body pieces hidden under worn clothes are stripped from the dressed GLBs so they open cleanly in Blender, three.js, or any glTF 2.0 viewer. Hair, skirt and bust sway is not baked; the files carry the bones and the motion is computed at runtime.
+Each earlier version has a standalone **PBR** GLB, a **Toon + outline** GLB and a **shared base body**; `original/gemhwang-motions.glb` holds **7 retargeted motions** (`Idle`, `Walk`, `Jog`, `Sprint`, `Crouch`, `Sit`, `Talk`) that work with all four, since they share the same 183-bone rig (96 skirt BoneCloth bones, 20 hair spring bones, bust secondary bones). Faces carry 57 expression morphs; the base bodies add 12 body sliders. Body pieces hidden under worn clothes are stripped from the dressed GLBs so they open cleanly in Blender, three.js, or any glTF 2.0 viewer. Hair, skirt and bust sway is not baked; the files carry the bones and the motion is computed at runtime.
 
-Known issues: in v3 and v4 the eyebrows nearly disappear in the angry expression; v1, v3 and v4 keep a crumpled lock between the bangs and the star pin.
+Known issues in the earlier versions: in v3 and v4 the eyebrows nearly disappear in the angry expression; v1, v3 and v4 keep a crumpled lock between the bangs and the star pin.
 
 Released under the [Unlicense](https://unlicense.org). The original character author is unknown; we will follow any request from the original author. Unofficial fan character, not affiliated with or endorsed by any company. Base motions: Quaternius Universal Animation Library (CC0).

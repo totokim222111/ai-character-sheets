@@ -6,7 +6,7 @@
 
 [**지피·젬·클로드 최종본 받기**](compare/README.md)　·　[동작 비교](compare/motion.html)　·　[마감 비교](compare/index.html)　·　[파일·동작 목록](compare/manifest.json)
 
-현재 권장 파일은 이름이 `-final.glb`로 끝납니다. 클로드는 [v4](claude/README.md)가 최신입니다. 자켓을 입은 지피와 벗은 지피를 따로 제공하며, 기존 파일은 비교와 하위 호환을 위해 유지합니다.
+현재 권장 파일은 이름이 `-final.glb`로 끝납니다. 클로드는 [v4](claude/README.md), 젬은 [v5](gemhwang/README.md)가 최신입니다. 자켓을 입은 지피와 벗은 지피를 따로 제공하며, 기존 파일은 비교와 하위 호환을 위해 유지합니다.
 
 [![네 착장의 게임 동작과 얼굴](compare/cast.jpg)](compare/README.md)
 
@@ -20,7 +20,7 @@
 | **지피짱 치비** (`chatjip-chibi`) | [`chatjip-chibi/`](chatjip-chibi/README.md) | **v3.1 Astra Orbit 최종본** | [자켓 PBR](chatjip-chibi/final/chatjip-chibi-jacket_v3.1-astra.glb), [모션 8개 포함](chatjip-chibi/final/chatjip-chibi-review_v3.1-astra.glb), [비교 영상](chatjip-chibi/qa/README.md), 원본과 다른 착장 |
 | **지피짱 치비 v4** (`chatjip-chibi-v4`) | [`chatjip-chibi-v4/`](chatjip-chibi-v4/README.md) | **애니메이션용 완성본** (v3.1과 다른 SD 모델) | [PBR GLB](chatjip-chibi-v4/chatjip-chibi-v4.glb)(시선·눈·입·효과 셰이프 키 47개, 시트 표정 12종 포함 동작 18개), [조작 화면](chatjip-chibi-v4/viewer.html) |
 | **클로드짱** (`claude`) | [파일](claude/README.md) | **v4** | [게임용 고품질](claude/game/claude-game-high_v4.glb), [게임용 중품질](claude/game/claude-game-mid_v4.glb), [PBR](claude/original/claude-pbr_v4.glb). 각각 18동작. [조작 화면](claude/viewer_v4.html). 카툰은 v3 기반 최종본 |
-| **젬짱** (`gemhwang`) | [파일](gemhwang/README.md) | **v4 기반 최종본** | PBR, 카툰과 외곽선, PC 게임용. 각각 12동작 |
+| **젬짱** (`gemhwang`) | [파일](gemhwang/README.md) | **v5** (v4 기반 최종본도 제공) | [게임용 고품질](gemhwang/game/gemhwang-game-high_v5.glb), [게임용 중품질](gemhwang/game/gemhwang-game-mid_v5.glb), [PBR](gemhwang/original/gemhwang-pbr_v5.glb), [카툰](gemhwang/original/gemhwang-toon_v5.glb). 각각 12동작. [조작 화면](gemhwang/viewer_v5.html) |
 | **젬짱 치비** (`gemhwang-chibi`) | [`gemhwang-chibi/`](gemhwang-chibi/README.md) | **애니메이션용 완성본** | [PBR GLB](gemhwang-chibi/gemhwang-chibi.glb)(시선·눈·입·효과 셰이프 키 45개, 시트 표정 12종 포함 동작 18개), [조작 화면](gemhwang-chibi/viewer.html) |
 | **딥시크짱 치비** (`deepseek-chibi`) | [`deepseek-chibi/`](deepseek-chibi/README.md) | **완성본** | [PBR GLB](deepseek-chibi/deepseek-chibi.glb)(뼈 42개, 동작 3개, 눈 깜박임·입 다물기 키), 치마 구멍으로 빼낸 고래 꼬리 |
 | **그록짱 치비** (`grok-chibi`) | [`grok-chibi/`](grok-chibi/README.md) | **애니메이션용 완성본** | [PBR GLB](grok-chibi/grok-chibi.glb)(손가락 뼈 20개, 셰이프 키 43개, 시트 표정 12종·손 모양 7종 포함 동작 26개), [게임용 GLB](grok-chibi/grok-chibi-game.glb), [조작 화면](grok-chibi/viewer.html) |
@@ -28,7 +28,7 @@
 
 | 지피짱 (`chatjip`) | 지피짱 치비 (`chatjip-chibi`) | 젬짱 (`gemhwang`) | 클로드짱 (`claude`) |
 |---|---|---|---|
-| [![지피짱 3D](chatjip/previews/original-turnaround.png)](chatjip/README.md) | [![지피짱 치비 3D](chatjip-chibi/previews/original-turnaround.png)](chatjip-chibi/README.md) | [![젬짱 3D](gemhwang/previews/pbr-turnaround.png)](gemhwang/README.md) | [![클로드짱 3D](claude/previews/v4/pbr-turnaround.jpg)](claude/README.md) |
+| [![지피짱 3D](chatjip/previews/original-turnaround.png)](chatjip/README.md) | [![지피짱 치비 3D](chatjip-chibi/previews/original-turnaround.png)](chatjip-chibi/README.md) | [![젬짱 3D](gemhwang/previews/v5/turnaround.jpg)](gemhwang/README.md) | [![클로드짱 3D](claude/previews/v4/pbr-turnaround.jpg)](claude/README.md) |
 
 ## 3D 제작 스킬
 
@@ -60,8 +60,8 @@
     previews/ · qa/         전신·얼굴·동작 렌더와 관통 검사 결과
     v2/                     비교용 v2: Dots Polished (PBR · 카툰 · 게임용 · 전용 뷰어)
   gemhwang/                 젬짱 3D 모델
-    original/               v4 및 최종본 · 고품질 원본 GLB (PBR · 카툰 · 공용 베이스 · 모션 7종)
-    game/                   젬짱 PC 게임용 GLB
+    original/               v5, v4 및 최종본 · 고품질 원본 GLB (PBR · 카툰 · 공용 베이스 · 모션 7종)
+    game/                   v5 게임용 고품질 · 중품질 · 웹 압축, 시선 · 표정 모듈, 직전 PC 게임용 GLB
     v1/                     비교용 v1: Neon이 만든 원본 (PBR · 카툰 · 공용 베이스)
     v2/                     비교용 v2: v1에 디테일 패스를 건 판 (PBR · 카툰 · 공용 베이스)
     v3/                     비교용 v3: v1에 v2의 눈 모양만 옮긴 판 (PBR · 카툰 · 공용 베이스)
@@ -79,7 +79,7 @@
 
 # 3D Models & Production Skills (English)
 
-[Final models, synchronized HTML comparison and QA](compare/README.md). Choose `-final.glb` for Chatjip and Gemhwang, and [v4](claude/README.md) for Claude.
+[Final models, synchronized HTML comparison and QA](compare/README.md). Choose `-final.glb` for Chatjip. The latest revisions are [v5](gemhwang/README.md) for Gemhwang and [v4](claude/README.md) for Claude.
 
 Character 3D models and the AI agent 3D production skills used to build and polish them under `3d-models/`:
 
@@ -87,7 +87,7 @@ Character 3D models and the AI agent 3D production skills used to build and poli
 - [`chatjip-chibi/`](chatjip-chibi/README.md) — [Final v3.1 Astra Orbit jacket](chatjip-chibi/final/chatjip-chibi-jacket_v3.1-astra.glb), [animated copy](chatjip-chibi/final/chatjip-chibi-review_v3.1-astra.glb), and legacy variants including PBR (jacket on/off), Toon (+ inverted-hull outline), base body, and 7 retargeted CC0 motions (65 bones incl. 6 secondary hair bones, 15 blendshapes).
 - [`chatjip-chibi-v4/`](chatjip-chibi-v4/README.md) — Chatjip chibi v4, a separate SD model built for animation: one PBR GLB with 47 shape keys (gaze with correctives, blinks, lid shapes, brows, visemes, expressive mouths, effect parts) and 18 looping clips including the sheet's 12 expressions, plus a self-contained viewer with gaze and Korean lip sync.
 - [`claude/`](claude/README.md) — Claude **v4** in high (138k) and mid (67k) game builds plus PBR: rebuilt sleeves and shoulders that hold up when the arms are raised, corrected arm swing, gaze that leads the head, and 12 expressions, on the same 18 animations and 29 facial shape keys. The v3-based final revision (including the cel build) stays available. The previous Dots Polished edition is kept in `v2/`. [Motion credits and QA](claude/README.md#sources).
-- [`gemhwang/`](gemhwang/README.md) — Gemhwang in four versions: **the final release builds on v4** (`original/`: v3 with legs slimmed to the design sheet's proportions), with v1 (Neon's original), v2 (detail pass) and v3 (v1 with v2's eye shape) kept for comparison. Each has standalone PBR, Toon (+ inverted-hull outline) and a shared base body, plus 7 retargeted CC0 motions and turnaround/expression/comparison previews.
+- [`gemhwang/`](gemhwang/README.md) — Gemhwang **v5** in high (73,964 triangles) and mid (45,886, 4 draw calls) game builds plus PBR and toon: arms that swing correctly when running, armpits that hold up when raised, gaze that leads the head, 11 expressions and closed clothing gaps, on the same 12 clips. Earlier versions stay available: the final release that builds on v4 (`original/`: v3 with legs slimmed to the design sheet's proportions), with v1 (Neon's original), v2 (detail pass) and v3 (v1 with v2's eye shape) kept for comparison. Each has standalone PBR, Toon (+ inverted-hull outline) and a shared base body, plus 7 retargeted CC0 motions and turnaround/expression/comparison previews.
 - [`gemhwang-chibi/`](gemhwang-chibi/README.md) — Gemhwang chibi built for animation: one PBR GLB with 45 shape keys (gaze with correctives, blinks, brows, visemes, expressive mouths, effect parts) and 18 looping clips including the sheet's 12 expressions, plus a self-contained viewer with cursor gaze and Korean lip sync.
 - [`deepseek-chibi/`](deepseek-chibi/README.md) — DeepSeek chibi: one PBR GLB (42 bones, 3 looping clips — idle, walk, wave — and blink / mouth-close shape keys) with a short whale tail that comes out through a tail hole in the back of the skirt.
 - [`grok-chibi/`](grok-chibi/README.md) — Grok chibi built for animation: 20 finger bones with seven hand poses (V sign, thumbs-up, pointing …), 43 shape keys (gaze with correctives, ^^ eyes, brows, visemes, expressive mouths, effect parts) and 26 clips including the sheet's 12 expressions, a lighter game build, and a self-contained viewer.

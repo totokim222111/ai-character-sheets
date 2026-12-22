@@ -1,0 +1,118 @@
+{
+ "character": "Gemhwang",
+ "edition": "v5",
+ "basedOn": "gemhwang-pbr-final (v4 revision)",
+ "units": "m",
+ "up": "+Y",
+ "forward": "+Z",
+ "models": {
+  "pbr": {
+   "file": "original/gemhwang-pbr_v5.glb",
+   "bytes": 36244236,
+   "sha256": "adb9d3bb2bd2b23dd598350af67518566b7b97b676e061fe84595718b962728d",
+   "triangles": 91259,
+   "vertices": 120843,
+   "primitives": 16,
+   "materials": 16,
+   "joints": 189,
+   "images": 26,
+   "maxTexture": 4096,
+   "clips": 12,
+   "morphs": 67,
+   "extensions": [
+    "KHR_materials_specular"
+   ],
+   "validator": {
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  "toon": {
+   "file": "original/gemhwang-toon_v5.glb",
+   "bytes": 24977308,
+   "sha256": "c54c31ed55ad694c201a9b192db234db98810b394affa5bc149fdb3ddf869dfc",
+   "triangles": 179576,
+   "vertices": 166080,
+   "primitives": 26,
+   "materials": 17,
+   "joints": 189,
+   "images": 10,
+   "maxTexture": 4096,
+   "clips": 12,
+   "morphs": 67,
+   "extensions": [
+    "KHR_materials_unlit"
+   ],
+   "validator": {
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  "high": {
+   "file": "game/gemhwang-game-high_v5.glb",
+   "bytes": 16581820,
+   "sha256": "020619c880a00ddd693c9b9d6476114f772224457670bcd8571d71fea13fd36d",
+   "triangles": 73964,
+   "vertices": 72539,
+   "primitives": 16,
+   "materials": 15,
+   "joints": 189,
+   "images": 24,
+   "maxTexture": 2048,
+   "clips": 12,
+   "morphs": 67,
+   "extensions": [
+    "KHR_materials_specular"
+   ],
+   "validator": {
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  "mid": {
+   "file": "game/gemhwang-game-mid_v5.glb",
+   "bytes": 8421376,
+   "sha256": "8734fe56ca0a6620d22baba8a7e4859f718139b27fb1d61498d9dd3b944ddabf",
+   "triangles": 45886,
+   "vertices": 51984,
+   "primitives": 4,
+   "materials": 3,
+   "joints": 189,
+   "images": 5,
+   "maxTexture": 2048,
+   "clips": 12,
+   "morphs": 44,
+   "extensions": [
+    "KHR_materials_specular"
+   ],
+   "validator": {
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  "midWeb": {
+   "file": "game/gemhwang-game-mid-web_v5.glb",
+   "bytes": 3557632,
+   "sha256": "402997ab7d9bafb9655fdceb37ed0855f0fcd5950e2efcee576dc35012e3565a",
+   "triangles": 45886,
+   "vertices": 51984,
+   "primitives": 4,
+   "materials": 3,
+   "joints": 189,
+   "images": 5,
+   "maxTexture": null,
+   "clips": 12,
+   "morphs": 44,
+   "extensions": [
+    "EXT_meshopt_compression",
+    "EXT_texture_webp",
+    "KHR_materials_specular",
+    "KHR_mesh_quantization"
+   ],
+   "validator": {
+    "errors": 0,
+    "warnings": 0
+   }
+  }
+ }
+}
