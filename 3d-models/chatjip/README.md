@@ -2,10 +2,68 @@
 
 ## 현재 권장 파일
 
+| 등급 | 자켓 ON | 자켓 OFF | 삼각형 ON / OFF | 텍스처 | 동작 |
+|---|---|---|---|---|---|
+| **원본** 렌더링·편집용 | [PBR, 43.8 MiB](original/chatjip-jacket-refined.glb) | [PBR, 35.5 MiB](original/chatjip-no-jacket-refined.glb) | 143,072 / 127,992 | 부위별, 최대 4096 | 3개 |
+| **고품질** PC·콘솔 게임용 | [게임용, 24.0 MiB](game/chatjip-game-jacket-high.glb) | [게임용, 22.0 MiB](game/chatjip-game-no-jacket-high.glb) | 86,059 / 74,145 | 4096 한 장 | 35개 |
+| **중품질** 모바일·다수 배치용 | [게임용, 9.0 MiB](game/chatjip-game-jacket-medium.glb) | [게임용, 8.1 MiB](game/chatjip-game-no-jacket-medium.glb) | 54,350 / 47,419 | 2048 한 장 | 35개 |
+
+삼각형 수에는 게임용 두 등급의 창과 물약병(1,444개)이 들어 있습니다. 더 가벼운 파일이 필요하면 [이전 최종본](#이전-최종본)의 게임용(3 MiB대)을 쓰세요.
+
+![원본, 고품질, 중품질 비교](refined-tiers.jpg)
+
+### 이전 최종본에서 달라진 점
+
+![같은 동작 시점, 카메라, 조명으로 비교한 수정 전과 후](refined-before-after.jpg)
+
+- **어깨와 겨드랑이**: 어깨 보조 본 4개를 더하고 가중치를 다시 계산했습니다. 팔을 들거나 뒤로 저을 때 겨드랑이와 가슴 옆 피부가 찢기듯 접히지 않습니다. 자켓 소매 밑도 여러 자세에서 펴지도록 고쳤습니다.
+- **달리기와 걷기**: 위팔이 몸에서 벌어지는 각도를 평균으로 달리기 40°에서 31°, 걷기 31°에서 17°로 줄였습니다. 팔꿈치가 옆으로 뜨지 않고 앞뒤로 흔들립니다.
+- **옷과 몸 사이**: 상의 가장자리가 가슴 크기 조절과 흔들림을 피부와 똑같이 따라갑니다. 반바지 위로 살이나 상의가 뚫고 나온 면적은 이전의 6%(자켓 ON), 14%(자켓 OFF)로 줄었습니다. 자켓 옆선의 검은 금과 장갑의 흰 얼룩도 없앴습니다.
+- **눈과 표정**: 아래의 시선 모듈을 더하고 표정 10종과 홍조, 눈 깜빡임, 입 모양을 다시 만들었습니다. 동작마다 어울리는 표정과 눈 깜빡임도 넣었습니다.
+
+관통 면적은 바닥에 눕거나 구르는 동작 4개를 뺀 31개 동작을 4방향에서 렌더링해, 옷보다 0.6mm 이상 앞에 나온 안쪽 면의 픽셀 비율로 쟀습니다. 이전 최종본의 원본 메시와 이번 원본 메시를 같은 조건으로 비교한 값입니다. 옷 가장자리처럼 원래 피부가 이어지는 자리도 세므로 0이 되지는 않습니다. 물리와 시선을 함께 켠 재생 검사는 [`physics/test-refined.mjs`](../physics/test-refined.mjs)로 다시 실행할 수 있습니다.
+
+### 시선과 표정
+
+![시선 목표를 옮겼을 때의 눈과 고개, 그리고 표정](refined-gaze.jpg)
+
+[`chatjip-life.mjs`](chatjip-life.mjs)를 연결하면 눈이 먼저 목표를 보고 목과 고개가 뒤따릅니다. 목표를 주지 않으면 가는 방향을 봅니다. 눈 깜빡임, 표정 전환, 말할 때의 입 모양도 맡습니다. 위 세 등급에서 모두 동작하고 three.js 0.187.0에서 검사했습니다.
+
+```js
+import * as THREE from 'three'
+import { createChatjipLife } from './chatjip-life.mjs'
+import { createCharacterPhysics } from '../physics/character-physics.mjs'
+
+// 불러온 직후, 첫 동작을 재생하기 전에 만듭니다.
+const life = createChatjipLife(THREE, gltf.scene)
+const physics = createCharacterPhysics(THREE, gltf.scene)
+
+function frame(dt) {
+  physics.restore()
+  life.restore()
+  mixer.update(dt)
+  life.update(dt, { target })   // target은 월드 좌표나 Object3D. 빼면 진행 방향을 봅니다.
+  physics.update(dt)
+}
+
+life.setMood('joy')              // 'neutral'로 되돌립니다.
+```
+
+- 표정 이름: `joy` `fun` `angry` `sorrow` `surprised` `think` `shy` `effort` `pain` `talk` `blush`
+- 말하기: `life.update(dt, { speech: 0.8 })`처럼 0에서 1 사이의 음량을 넘깁니다.
+- 어깨 보조 본은 내장 동작에 이미 구워져 있습니다. 외부 동작이나 IK를 쓸 때는 이 모듈이 대신 계산하므로 반드시 연결하세요.
+- 체형 슬라이더는 고품질에 7개(`bust_small` `bust_large` `thick_thigh` `thick_calf` `thick_arm` `thick_waist` `thick_hips`), 중품질에 가슴 크기 2개가 있습니다. 원본에는 이 7개와 길이 슬라이더 5개(`len_*`)가 있습니다.
+- 이전 원본에서 `target_5`처럼 번호로만 보이던 얼굴 셰이프 키에 `surprised`, `brow_joy` 같은 이름을 붙였습니다.
+- 게임용은 `MeshoptDecoder`와 `KTX2Loader`가 필요합니다. 동작 이름은 이전 게임용과 같습니다.
+
+## 이전 최종본
+
 | 착장 | 고해상도 원본 · 3동작 | 모바일 게임용 · 35동작 |
 |---|---|---|
 | 자켓 ON | [PBR](original/chatjip-jacket-final.glb) | [게임용](game/chatjip-game-jacket-final.glb) |
 | 자켓 OFF | [PBR](original/chatjip-no-jacket-final.glb) | [게임용](game/chatjip-game-no-jacket-final.glb) |
+
+[비교 뷰어](../compare/README.md)와 [WASD 플레이](../physics/README.md#직접-움직이기)는 이 파일을 불러옵니다. 아래 두 절의 그림과 검사 기록도 이 파일에서 만들었습니다.
 
 ## 맨손 대기와 이동
 
@@ -114,8 +172,10 @@ AI 도구들과 함께 만들었습니다. 캐릭터는 성인으로 설정했�
 
 # Chatjip 3D model (English)
 
-A 3D model based on the v1 Chatjip design, with and without the jacket, as a high-quality **original** and a mobile-optimised **game** build (the asset format used by [gp-sample-game](https://github.com/totokim222111/gp-sample-game); the deployed build is unchanged). The turnaround illustrations use the v2 character design. Original files open directly in glTF tools; the current game files use meshopt + KTX2 compression and start with unarmed idle, walk and run. The 32 spear actions remain available. Use `spear_idle` and `spear_walk` for the old armed poses. Body pieces hidden under worn clothing are not included in any file.
+A 3D model based on the v1 Chatjip design, with and without the jacket, as a high-quality **original** and a mobile-optimised **game** build (the asset format used by [gp-sample-game](https://github.com/totokim222111/gp-sample-game); the deployed build is unchanged). The turnaround illustrations use the v2 character design. Original files open directly in glTF tools; the game files use meshopt + KTX2 compression and start with unarmed idle, walk and run. The 32 spear actions remain available. Use `spear_idle` and `spear_walk` for the old armed poses. Body pieces hidden under worn clothing are not included in any file.
 
-**Versions.** Use the [final builds](../compare/README.md) based on v1. The older files are retained for comparison. `v2/` and `v2r/` are experimental builds kept for comparison and are not recommended. v2 was rebuilt from the v2 design sheet: the drawing is prettier, but in 3D the eyes came out too large, the shoulders too wide and the outfit less detailed. v2r keeps v2's body and face and regenerates only the hair and the outfit. Both follow the same rule as v1: body pieces hidden under worn clothing are not included (the sheer mesh and stockings are alpha-blended, so the body under them is).
+**Current files.** `original/*-refined.glb` (source quality, 3 clips), `game/*-high.glb` (PC and console, about 74–86k triangles, 4096 atlas) and `game/*-medium.glb` (mobile and crowds, about 47–54k triangles, 2048 atlas). The game files carry the same 35 clips as before. This release reworks the shoulders and armpits, arm swing, clothing gaps, expressions and blinking. Add [`chatjip-life.mjs`](chatjip-life.mjs) for eyes that lead and a head that follows; call `physics.restore`, `life.restore`, `mixer.update`, `life.update`, `physics.update` in that order. The previous `*-final.glb` files stay available and are what the viewers load.
+
+**Versions.** All of these builds are based on v1. The older files are retained for comparison. `v2/` and `v2r/` are experimental builds kept for comparison and are not recommended. v2 was rebuilt from the v2 design sheet: the drawing is prettier, but in 3D the eyes came out too large, the shoulders too wide and the outfit less detailed. v2r keeps v2's body and face and regenerates only the hair and the outfit. Both follow the same rule as v1: body pieces hidden under worn clothing are not included (the sheer mesh and stockings are alpha-blended, so the body under them is).
 
 Released under the [Unlicense](https://unlicense.org). The original character author is unknown; we will follow any request from the original author. Unofficial fan character, not affiliated with or endorsed by any company; logos and trademarks belong to their owners. Base motions: Quaternius Universal Animation Library (CC0). Parts were generated with Tripo Studio (paid plan) and TRELLIS.2, then assembled, sculpted and rigged in Blender with AI assistance.

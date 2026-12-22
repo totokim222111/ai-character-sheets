@@ -3,6 +3,7 @@
   "type": "module",
   "scripts": {
     "test": "node test.mjs",
+    "test:refined": "node test-refined.mjs",
     "build": "node build.mjs",
     "offline": "node build.mjs --offline",
     "play": "node build.mjs --play",

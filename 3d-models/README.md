@@ -6,7 +6,7 @@
 
 [**지피·젬·클로드 최종본 받기**](compare/README.md)　·　[동작 비교](compare/motion.html)　·　[마감 비교](compare/index.html)　·　[파일·동작 목록](compare/manifest.json)
 
-현재 권장 파일은 이름이 `-final.glb`로 끝납니다. 클로드는 [v4](claude/README.md), 젬은 [v5](gemhwang/README.md)가 최신입니다. 자켓을 입은 지피와 벗은 지피를 따로 제공하며, 기존 파일은 비교와 하위 호환을 위해 유지합니다.
+지피는 [원본·고품질·중품질](chatjip/README.md#현재-권장-파일), 클로드는 [v4](claude/README.md), 젬은 [v5](gemhwang/README.md)가 최신입니다. 자켓을 입은 지피와 벗은 지피를 따로 제공합니다. 이름이 `-final.glb`로 끝나는 직전 최종본은 비교 뷰어와 WASD 플레이에서 쓰므로 그대로 둡니다.
 
 [![네 착장의 게임 동작과 얼굴](compare/cast.jpg)](compare/README.md)
 
@@ -16,7 +16,7 @@
 
 | 캐릭터 | 폴더 | 상태 | 포함 파일 |
 |---|---|---|---|
-| **지피짱** (`chatjip`) | [파일](chatjip/README.md) | **v1 기반 최종본** | 자켓 ON·OFF 각각 고해상도 PBR 3동작, 모바일 게임용 맨손 3동작과 창 32동작 |
+| **지피짱** (`chatjip`) | [파일](chatjip/README.md) | **v1 기반 최종본** | 자켓 ON·OFF 각각 원본 PBR 3동작, 게임용 고품질·중품질·경량 35동작, [시선·표정 모듈](chatjip/chatjip-life.mjs) |
 | **지피짱 치비** (`chatjip-chibi`) | [`chatjip-chibi/`](chatjip-chibi/README.md) | **v3.1 Astra Orbit 최종본** | [자켓 PBR](chatjip-chibi/final/chatjip-chibi-jacket_v3.1-astra.glb), [모션 8개 포함](chatjip-chibi/final/chatjip-chibi-review_v3.1-astra.glb), [비교 영상](chatjip-chibi/qa/README.md), 원본과 다른 착장 |
 | **지피짱 치비 v4** (`chatjip-chibi-v4`) | [`chatjip-chibi-v4/`](chatjip-chibi-v4/README.md) | **애니메이션용 완성본** (v3.1과 다른 SD 모델) | [PBR GLB](chatjip-chibi-v4/chatjip-chibi-v4.glb)(시선·눈·입·효과 셰이프 키 47개, 시트 표정 12종 포함 동작 18개), [조작 화면](chatjip-chibi-v4/viewer.html) |
 | **클로드짱** (`claude`) | [파일](claude/README.md) | **v4** | [게임용 고품질](claude/game/claude-game-high_v4.glb), [게임용 중품질](claude/game/claude-game-mid_v4.glb), [PBR](claude/original/claude-pbr_v4.glb). 각각 18동작. [조작 화면](claude/viewer_v4.html). 카툰은 v3 기반 최종본 |
@@ -47,7 +47,8 @@
   compare/                  최종본 목록, HTML 비교 뷰어 및 검수 결과
   chatjip/                  지피짱 3D 모델
     original/               고품질 원본 GLB (자켓 입음/벗음)
-    game/                   휴대폰 웹게임용 경량 GLB (meshopt + KTX2)
+    game/                   게임용 GLB 고품질·중품질·경량 (meshopt + KTX2)
+    chatjip-life.mjs        시선·눈 깜빡임·표정 모듈
     previews/               턴어라운드 미리보기
     v2/ · v2r/              실험판 GLB (비교용. 권장은 v1)
   chatjip-chibi/            지피짱 치비(SD) 3D 모델 (v3.1)
@@ -79,11 +80,11 @@
 
 # 3D Models & Production Skills (English)
 
-[Final models, synchronized HTML comparison and QA](compare/README.md). Choose `-final.glb` for Chatjip. The latest revisions are [v5](gemhwang/README.md) for Gemhwang and [v4](claude/README.md) for Claude.
+[Final models, synchronized HTML comparison and QA](compare/README.md). The latest revisions are the [refined original, high and medium builds](chatjip/README.md) for Chatjip, [v5](gemhwang/README.md) for Gemhwang and [v4](claude/README.md) for Claude. The compare viewer and WASD demo still load the previous `-final.glb` files.
 
 Character 3D models and the AI agent 3D production skills used to build and polish them under `3d-models/`:
 
-- [`chatjip/`](chatjip/README.md) — Chatjip high-quality original GLBs (jacket on/off) and mobile-optimized game GLBs (meshopt + KTX2, 3 unarmed and 32 spear actions). The final files use the v1 design. Experimental `v2/` and `v2r/` builds are included for comparison only.
+- [`chatjip/`](chatjip/README.md) — Chatjip original GLBs (jacket on/off) and high, medium and light game GLBs (meshopt + KTX2, 3 unarmed and 32 spear actions), plus a gaze and expression module. The final files use the v1 design. Experimental `v2/` and `v2r/` builds are included for comparison only.
 - [`chatjip-chibi/`](chatjip-chibi/README.md) — [Final v3.1 Astra Orbit jacket](chatjip-chibi/final/chatjip-chibi-jacket_v3.1-astra.glb), [animated copy](chatjip-chibi/final/chatjip-chibi-review_v3.1-astra.glb), and legacy variants including PBR (jacket on/off), Toon (+ inverted-hull outline), base body, and 7 retargeted CC0 motions (65 bones incl. 6 secondary hair bones, 15 blendshapes).
 - [`chatjip-chibi-v4/`](chatjip-chibi-v4/README.md) — Chatjip chibi v4, a separate SD model built for animation: one PBR GLB with 47 shape keys (gaze with correctives, blinks, lid shapes, brows, visemes, expressive mouths, effect parts) and 18 looping clips including the sheet's 12 expressions, plus a self-contained viewer with gaze and Korean lip sync.
 - [`claude/`](claude/README.md) — Claude **v4** in high (138k) and mid (67k) game builds plus PBR: rebuilt sleeves and shoulders that hold up when the arms are raised, corrected arm swing, gaze that leads the head, and 12 expressions, on the same 18 animations and 29 facial shape keys. The v3-based final revision (including the cel build) stays available. The previous Dots Polished edition is kept in `v2/`. [Motion credits and QA](claude/README.md#sources).
