@@ -10,11 +10,11 @@ v5는 [v4 기반 최종본](#직전-최종본)의 얼굴, 머리, 옷 디자인�
 
 | 파일 | 쓰는 곳 | 삼각형 | 드로우콜 | 텍스처 | 용량 |
 |---|---|---:|---:|---|---:|
-| [고품질](game/gemhwang-game-high_v5.glb) | PC 게임의 주인공, 대화 장면 | 74,016 | 16 | 최대 2K, 24장 | 16.5 MiB |
-| [중품질](game/gemhwang-game-mid_v5.glb) | 여러 명이 나오는 장면, 중간 거리 | 45,921 | 4 | 최대 2K, 5장으로 합침 | 8.2 MiB |
-| [중품질 웹](game/gemhwang-game-mid-web_v5.glb) | 웹게임. 중품질을 meshopt와 WebP로 압축 | 45,921 | 4 | 중품질과 같음 | 3.5 MiB |
-| [PBR](original/gemhwang-pbr_v5.glb) | 근접 촬영과 편집 | 91,311 | 16 | 최대 4K | 41.3 MiB |
-| [카툰](original/gemhwang-toon_v5.glb) | 언릿 색과 외곽선 | 179,680 | 26 | 최대 4K | 27.7 MiB |
+| [고품질](game/gemhwang-game-high_v5.glb) | PC 게임의 주인공, 대화 장면 | 74,016 | 16 | 최대 2K, 27장 | 17.4 MiB |
+| [중품질](game/gemhwang-game-mid_v5.glb) | 여러 명이 나오는 장면, 중간 거리 | 45,921 | 4 | 최대 2K, 6장으로 합침 | 8.3 MiB |
+| [중품질 웹](game/gemhwang-game-mid-web_v5.glb) | 웹게임. 중품질을 meshopt와 WebP로 압축 | 45,921 | 4 | 중품질과 같음 | 3.6 MiB |
+| [PBR](original/gemhwang-pbr_v5.glb) | 근접 촬영과 편집 | 91,311 | 16 | 최대 4K | 48.0 MiB |
+| [카툰](original/gemhwang-toon_v5.glb) | 언릿 색과 외곽선 | 179,680 | 26 | 최대 4K | 30.4 MiB |
 
 직전 게임용은 30.0 MiB였습니다. 다섯 파일은 관절 189개와 동작 12개가 같아서 코드와 동작을 바꾸지 않고 갈아 끼울 수 있습니다. 중품질 두 파일에는 팔다리 길이와 굵기를 바꾸는 체형 키(`len_*`, `thick_*`)와 잘 쓰지 않는 얼굴 세부 키가 없습니다. 표정 11개, 깜박임, 입 모양, 가슴 크기 키는 모든 파일에 있습니다.
 
@@ -28,7 +28,11 @@ v5는 [v4 기반 최종본](#직전-최종본)의 얼굴, 머리, 옷 디자인�
 
 ![마감 전과 후](previews/v5/finish.jpg)
 
-- **2026-12-23 마감**: 기본 원화에서 색을 재서 맞췄습니다. 주황에 가깝던 머리를 밝은 금발로, 다홍이던 머리 끝을 분홍으로, 보랏빛이 돌던 치마를 남색으로 바꾸고 피부를 밝게 했습니다. 홍채 위쪽을 덮던 검은 부분을 걷어 동공이 또렷하게 보입니다. 머리 가닥과 윤기, 소매와 등의 주름, 치마의 능직 결을 그려 넣고, 목 뒤에 뚫려 있던 구멍과 귀 둘레의 끊긴 헤어라인을 메웠습니다. 열두 동작에서 양 갈래와 앞머리, 옆머리가 몸을 따라 흔들립니다. 관절, 모프와 동작 이름은 그대로입니다.
+- **2026-12-23 마감**: 기본 원화에서 색을 재서 맞췄습니다. 주황에 가깝던 머리를 밝은 금발로, 다홍이던 머리 끝을 분홍으로, 보랏빛이 돌던 치마를 남색으로 바꿨습니다. 홍채 위쪽을 덮던 검은 부분을 걷어 동공이 또렷하게 보입니다. 머리 가닥과 윤기, 소매와 등의 주름, 치마의 능직 결을 그려 넣고, 목 뒤에 뚫려 있던 구멍과 귀 둘레의 끊긴 헤어라인을 메웠습니다. 열두 동작에서 양 갈래와 앞머리, 옆머리가 몸을 따라 흔들립니다. 관절, 모프와 동작 이름은 그대로입니다.
+
+![v4, 피부 보정 전, 보정 후](previews/v5/skin.jpg)
+
+- **피부**: 한 톤으로 밝고 매끈해 도자기처럼 보이던 살에 혈색을 되돌렸습니다. 볼, 코끝, 귀, 입술, 손가락 마디에 붉은기를 넣고, 턱 밑의 회색 그늘을 따뜻한 살색으로 바꿨습니다. 가까이서 보이는 모공, 잔결, 손마디 주름과 이마, 코, 입술의 옅은 윤기도 더했습니다. 중품질 얼굴에는 모공 없이 색과 윤기 차이만 들어 있습니다.
 
 ![달리기 비교](previews/v5/motion.jpg)
 
@@ -217,9 +221,10 @@ AI 도구들과 함께 만들었습니다. 캐릭터는 성인으로 설정했�
 
 3D model release for Gemhwang ([`characters/gemhwang`](../../characters/gemhwang)) in five versions. The [previous final files](../compare/README.md) based on v4 are still here, and v1, v2 and v3 are kept for comparison.
 
-**Recommended: v5.** It keeps the design and the 12 clips of the v4-based final release and fixes how the model moves. Files: [high game build](game/gemhwang-game-high_v5.glb) (74,016 triangles, 16 draw calls, 16.5 MiB), [mid game build](game/gemhwang-game-mid_v5.glb) (45,921 triangles, 4 draw calls, 8.2 MiB), a [meshopt/WebP copy of the mid build](game/gemhwang-game-mid-web_v5.glb) (3.5 MiB), [PBR](original/gemhwang-pbr_v5.glb), [toon + outline](original/gemhwang-toon_v5.glb) and an [offline viewer](viewer_v5.html). All five share the same 189 joints and 12 clip names, so they are interchangeable. The [comparison viewer](../compare/README.md) shows v5 next to the previous final release, and the [WASD demo](../physics/README.md) loads v5.
+**Recommended: v5.** It keeps the design and the 12 clips of the v4-based final release and fixes how the model moves. Files: [high game build](game/gemhwang-game-high_v5.glb) (74,016 triangles, 16 draw calls, 17.4 MiB), [mid game build](game/gemhwang-game-mid_v5.glb) (45,921 triangles, 4 draw calls, 8.3 MiB), a [meshopt/WebP copy of the mid build](game/gemhwang-game-mid-web_v5.glb) (3.6 MiB), [PBR](original/gemhwang-pbr_v5.glb), [toon + outline](original/gemhwang-toon_v5.glb) and an [offline viewer](viewer_v5.html). All five share the same 189 joints and 12 clip names, so they are interchangeable. The [comparison viewer](../compare/README.md) shows v5 next to the previous final release, and the [WASD demo](../physics/README.md) loads v5.
 
-- **Finish pass, 2026-12-23**: colours are matched to the main illustration (lighter blond hair with pink ends, navy skirt, brighter skin), and the dark area over the upper iris is gone so the pupils read clearly. Hair strands and sheen, sleeve and back folds and a skirt twill are painted in, and the hole at the back of the neck and the broken hairline around the ears are closed. The twin tails, fringe and side locks now sway in all 12 clips. Joints, morphs and clip names are unchanged.
+- **Finish pass, 2026-12-23**: colours are matched to the main illustration (lighter blond hair with pink ends, navy skirt), and the dark area over the upper iris is gone so the pupils read clearly. Hair strands and sheen, sleeve and back folds and a skirt twill are painted in, and the hole at the back of the neck and the broken hairline around the ears are closed. The twin tails, fringe and side locks now sway in all 12 clips. Joints, morphs and clip names are unchanged.
+- **Skin**: the flat, pale, porcelain-like skin has its colour back, with redness on the cheeks, nose tip, ears, lips and knuckles and warm instead of grey shading under the chin. Fine pores, knuckle creases and a slight sheen on the forehead, nose and lips show up close. The mid build carries the colour and sheen but not the pores.
 - **Arms**: jog and sprint used to hold both arms out to the side and swing them only behind the body. They now swing forward and back against the opposite leg, 13–22° from the torso instead of 25–47°.
 - **Armpits and sitting**: re-solved shirt weights with two bending helper joints per upper arm. Seven clips had no keys for the thigh and knee helpers, which folded the stockings when seated; the stand-up-and-walk clip had knee helpers up to 32° off. All 12 clips are re-baked.
 - **Clothing gaps**: the waistband sits on the shirt, the skirt falls in a straight A-line like the design sheet, and suspenders, clips, buttons and cuffs are rebuilt meshes that follow `bust_large` / `bust_small`.

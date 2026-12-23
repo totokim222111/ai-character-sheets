@@ -87,7 +87,7 @@
     },
     "g": {
       "file": "gemhwang/game/gemhwang-game-high_v5.glb",
-      "sha256": "548ffe082270699274a1941e7033cdea079becc47aca3641c5256fb95f0f0fd0",
+      "sha256": "68ace87439b1eb77442f50d280fda41f5579198eb957745669e39716b21e8efc",
       "liveRigCounts": {
         "hair": 7,
         "skirt": 96,
@@ -136,7 +136,7 @@
     },
     "g-medium": {
       "file": "gemhwang/game/gemhwang-game-mid_v5.glb",
-      "sha256": "bb2eabab630ab77a33f6d1b8beba89ac29c83622869c527707b552eb99f59386",
+      "sha256": "db75a1a456e7f97811d735e8fc5ef981450a5ca49bfb5199bf9e0bc5c1249cc4",
       "liveRigCounts": {
         "hair": 7,
         "skirt": 96,
