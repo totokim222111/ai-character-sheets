@@ -1,0 +1,124 @@
+{
+ "before": "claude v4",
+ "hairPenetration": {
+  "method": "High tier. Points deeper than 3 mm, summed over the worst sampled moment of each of the 18 clips. Sampled vertices and times, not an every-frame guarantee. Only the pairs touched by the new side locks were measured again.",
+  "pairs": {
+   "lock>vest": {
+    "v4": {
+     "points": 0,
+     "maxMm": 0
+    },
+    "v5": {
+     "points": 0,
+     "maxMm": 0
+    }
+   },
+   "lock>sleeve": {
+    "v4": {
+     "points": 0,
+     "maxMm": 0
+    },
+    "v5": {
+     "points": 0,
+     "maxMm": 0
+    }
+   },
+   "lock>torso": {
+    "v4": {
+     "points": 0,
+     "maxMm": 0
+    },
+    "v5": {
+     "points": 0,
+     "maxMm": 0
+    }
+   },
+   "hand>lock": {
+    "v4": {
+     "points": 0,
+     "maxMm": 0
+    },
+    "v5": {
+     "points": 0,
+     "maxMm": 0
+    }
+   },
+   "back>sleeve": {
+    "v4": {
+     "points": 6,
+     "maxMm": 14.1,
+     "at": "sprint@0.222"
+    },
+    "v5": {
+     "points": 6,
+     "maxMm": 14.1,
+     "at": "sprint@0.222"
+    }
+   }
+  }
+ },
+ "eyeLayers": {
+  "method": "Front view on a 0.4 mm grid, 17 lid and gaze cases.",
+  "pbr": {
+   "whiteOverIris": 0,
+   "closedLidLeakCells": 2,
+   "cases": 17
+  },
+  "high": {
+   "whiteOverIris": 0,
+   "closedLidLeakCells": 2,
+   "cases": 17
+  },
+  "mid": {
+   "whiteOverIris": 0,
+   "closedLidLeakCells": 2,
+   "cases": 17
+  }
+ },
+ "lashVsSkin": {
+  "method": "Share of upper-lash and brow area behind the skin seen from the front, over 26 expression mixes and half-closed steps.",
+  "pbr": {
+   "cases": 26,
+   "upperLashBuriedPctMax": 0.0,
+   "browBuriedPctMax": 1.3
+  },
+  "high": {
+   "cases": 26,
+   "upperLashBuriedPctMax": 0.0,
+   "browBuriedPctMax": 1.3
+  },
+  "mid": {
+   "cases": 26,
+   "upperLashBuriedPctMax": 0.0,
+   "browBuriedPctMax": 1.3
+  }
+ },
+ "modules": {
+  "solverVsBakedMm": {
+   "high": 0.182,
+   "mid": 0.22
+  },
+  "restoreErrorMm": {
+   "high": 0.0,
+   "mid": 0.0
+  },
+  "nonFiniteVertices": {
+   "high": 0.0,
+   "mid": 0.0
+  }
+ },
+ "validator": {
+  "pbr": {
+   "errors": 0,
+   "warnings": 0
+  },
+  "high": {
+   "errors": 0,
+   "warnings": 0
+  },
+  "mid": {
+   "errors": 0,
+   "warnings": 0
+  }
+ }
+}
