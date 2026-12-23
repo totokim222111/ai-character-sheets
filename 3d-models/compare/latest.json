@@ -222,10 +222,10 @@
     "G": {
       "baseline": "gemhwang/original/gemhwang-pbr-final.glb",
       "file": "gemhwang/original/gemhwang-pbr_v5.glb",
-      "bytes": 36244236,
-      "sha256": "adb9d3bb2bd2b23dd598350af67518566b7b97b676e061fe84595718b962728d",
+      "bytes": 43347604,
+      "sha256": "32115a0f7e430ac9ffa6ac1bb40003c05179d46772a2affa102c20db9a8a89ce",
       "beforeSha256": "25eac69442a0e4407b141f02b7d97e1072d8bdcafbc59291d1d5689d59f635d9",
-      "triangles": 91259,
+      "triangles": 91311,
       "primitives": 16,
       "joints": 189,
       "clips": [
@@ -246,10 +246,10 @@
     "T": {
       "baseline": "gemhwang/original/gemhwang-toon-final.glb",
       "file": "gemhwang/original/gemhwang-toon_v5.glb",
-      "bytes": 24977308,
-      "sha256": "c54c31ed55ad694c201a9b192db234db98810b394affa5bc149fdb3ddf869dfc",
+      "bytes": 29039588,
+      "sha256": "b95acd7fc6925aec015021784c87f57cf9e98bbd59e37dddbaa400e87a23ccdc",
       "beforeSha256": "3381d07b3cdb5cf4cf56954e4a0dac60d8fa66e59ee3786854438536748abc54",
-      "triangles": 179576,
+      "triangles": 179680,
       "primitives": 26,
       "joints": 189,
       "clips": [
@@ -270,10 +270,10 @@
     "g": {
       "baseline": "gemhwang/game/gemhwang-game-final.glb",
       "file": "gemhwang/game/gemhwang-game-high_v5.glb",
-      "bytes": 16581820,
-      "sha256": "020619c880a00ddd693c9b9d6476114f772224457670bcd8571d71fea13fd36d",
+      "bytes": 17286604,
+      "sha256": "548ffe082270699274a1941e7033cdea079becc47aca3641c5256fb95f0f0fd0",
       "beforeSha256": "f9cad87b1056187a9ee46da35fad3209bb1314a2a3e797b715ca84ac2a0167f9",
-      "triangles": 73964,
+      "triangles": 74016,
       "primitives": 16,
       "joints": 189,
       "clips": [
@@ -294,10 +294,10 @@
     "g-medium": {
       "baseline": "gemhwang/game/gemhwang-game-final.glb",
       "file": "gemhwang/game/gemhwang-game-mid_v5.glb",
-      "bytes": 8421376,
-      "sha256": "8734fe56ca0a6620d22baba8a7e4859f718139b27fb1d61498d9dd3b944ddabf",
+      "bytes": 8633444,
+      "sha256": "bb2eabab630ab77a33f6d1b8beba89ac29c83622869c527707b552eb99f59386",
       "beforeSha256": "f9cad87b1056187a9ee46da35fad3209bb1314a2a3e797b715ca84ac2a0167f9",
-      "triangles": 45886,
+      "triangles": 45921,
       "primitives": 4,
       "joints": 189,
       "clips": [

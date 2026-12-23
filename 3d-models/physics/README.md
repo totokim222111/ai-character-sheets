@@ -32,7 +32,7 @@
 
 [**모션 플레이 HTML 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/physics/play.html)　·　[같은 키 입력으로 네 착장 보기 · 0.5배속 영상](playcheck.mp4)
 
-`play.html`을 저장하고 Chrome이나 Edge에서 여세요. 웹 버전은 캐릭터를 처음 고를 때 GitHub에서 게임용 모델을 받아 옵니다. 지피는 [새 고품질 파일](../chatjip/README.md#현재-권장-파일)(22~24 MiB), 젬은 [v5 고품질](../gemhwang/README.md#현재-권장-파일--v5)(15.8 MiB)을 씁니다. 손가락으로 조작하는 휴대폰과 태블릿에서는 두 캐릭터 모두 중품질(8~9 MiB)을 받습니다. 클로드는 직전 최종본(32.8 MiB)입니다. 웹 서버로 열었다면 주소 뒤에 `?quality=high`나 `?quality=medium`을 붙여 직접 고를 수 있습니다. 인터넷 없이 쓸 수 있는 단일 파일은 이 폴더에서 `npm install` 후 `npm run play:offline`으로 만듭니다. 생성된 `offline/play/play.html`만 옮기면 됩니다.
+`play.html`을 저장하고 Chrome이나 Edge에서 여세요. 웹 버전은 캐릭터를 처음 고를 때 GitHub에서 게임용 모델을 받아 옵니다. 지피는 [새 고품질 파일](../chatjip/README.md#현재-권장-파일)(22~24 MiB), 젬은 [v5 고품질](../gemhwang/README.md#현재-권장-파일--v5)(16.5 MiB)을 씁니다. 손가락으로 조작하는 휴대폰과 태블릿에서는 두 캐릭터 모두 중품질(8~9 MiB)을 받습니다. 클로드는 직전 최종본(32.8 MiB)입니다. 웹 서버로 열었다면 주소 뒤에 `?quality=high`나 `?quality=medium`을 붙여 직접 고를 수 있습니다. 인터넷 없이 쓸 수 있는 단일 파일은 이 폴더에서 `npm install` 후 `npm run play:offline`으로 만듭니다. 생성된 `offline/play/play.html`만 옮기면 됩니다.
 
 지피 자켓 ON과 OFF는 [맨손 대기·걷기·달리기](../chatjip/README.md#맨손-대기와-이동)로 시작합니다. 최신 게임용 GLB는 `createRunner(T, id, gltf)`로 바로 사용합니다. `id`는 자켓 ON이 `j`, OFF가 `n`입니다. 이전 게임용 모델에 별도의 이동 GLB를 넘기는 네 번째 인자도 지원합니다.
 

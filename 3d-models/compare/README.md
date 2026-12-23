@@ -96,7 +96,7 @@
 | **지피 자켓 OFF 최신판** | [PBR](../chatjip/original/chatjip-no-jacket-refined.glb) | [고품질 22.0 MiB](../chatjip/game/chatjip-game-no-jacket-high.glb) · [중품질 8.1 MiB](../chatjip/game/chatjip-game-no-jacket-medium.glb) | 74,145 / 47,419 | 원본 3개, 게임 35개 |
 | 지피 자켓 ON 직전 최종본 | [PBR](../chatjip/original/chatjip-jacket-final.glb) | [모바일 3.23 MiB](../chatjip/game/chatjip-game-jacket-final.glb) | 25,933 | 원본 3개, 게임 35개 |
 | 지피 자켓 OFF 직전 최종본 | [PBR](../chatjip/original/chatjip-no-jacket-final.glb) | [모바일 3.05 MiB](../chatjip/game/chatjip-game-no-jacket-final.glb) | 31,445 | 원본 3개, 게임 35개 |
-| **젬 최신판 (v5)** | [PBR](../gemhwang/original/gemhwang-pbr_v5.glb) · [카툰](../gemhwang/original/gemhwang-toon_v5.glb) | [고품질 15.8 MiB](../gemhwang/game/gemhwang-game-high_v5.glb) · [중품질 8.0 MiB](../gemhwang/game/gemhwang-game-mid_v5.glb) | 73,964 / 45,886 | 각 12개 |
+| **젬 최신판 (v5)** | [PBR](../gemhwang/original/gemhwang-pbr_v5.glb) · [카툰](../gemhwang/original/gemhwang-toon_v5.glb) | [고품질 16.5 MiB](../gemhwang/game/gemhwang-game-high_v5.glb) · [중품질 8.2 MiB](../gemhwang/game/gemhwang-game-mid_v5.glb) | 74,016 / 45,921 | 각 12개 |
 | 젬 직전 최종본 | [PBR](../gemhwang/original/gemhwang-pbr-final.glb) · [카툰](../gemhwang/original/gemhwang-toon-final.glb) | [PC 30.05 MiB](../gemhwang/game/gemhwang-game-final.glb) | 93,663 | 각 12개 |
 | 클로드 | [PBR](../claude/original/claude-pbr-final.glb) · [카툰](../claude/original/claude-toon-final.glb) | [PC 32.84 MiB](../claude/game/claude-game-final.glb) | 132,521 | 각 18개 |
 
