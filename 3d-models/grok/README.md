@@ -4,11 +4,11 @@
 
 | 용도 | 받을 파일 | 내용 |
 |---|---|---|
-| 편집·영상 | [`grok.glb`](grok.glb) | 1,221,342 삼각형, 메시 13개, 뼈 146개, 동작 7개, 재킷·드레스 텍스처 4K, 85.0 MiB |
-| 게임 고화질 | [`grok-game-high.glb`](grok-game-high.glb) | 626,398 삼각형, 텍스처 최대 2K. 뼈·표정·동작은 같음, 26.4 MiB |
-| 게임 중화질 | [`grok-game-mid.glb`](grok-game-mid.glb) | 322,560 삼각형, 텍스처 최대 1K. 뼈·표정·동작은 같음, 14.6 MiB |
-| 바로 보기 | [`viewer.html`](viewer.html) | **Download raw file**로 내려받아 더블클릭하면 서버 없이 열리는 조작 화면(게임 고화질 내장), 35.9 MiB |
-| 피부 셰이더 | [`grok-skin.mjs`](grok-skin.mjs) | 빛이 살 속에서 번지는 느낌을 더하는 three.js 모듈. 뷰어와 미리보기에 쓴 것 |
+| 편집·영상 | [`grok.glb`](grok.glb) | 1,220,838 삼각형, 메시 13개, 뼈 146개, 동작 7개, 재킷·드레스 텍스처 4K, 87.6 MiB |
+| 게임 고화질 | [`grok-game-high.glb`](grok-game-high.glb) | 625,894 삼각형, 텍스처 최대 2K. 뼈·표정·동작은 같음, 27.3 MiB |
+| 게임 중화질 | [`grok-game-mid.glb`](grok-game-mid.glb) | 322,053 삼각형, 텍스처 최대 1K. 뼈·표정·동작은 같음, 14.9 MiB |
+| 바로 보기 | [`viewer.html`](viewer.html) | **Download raw file**로 내려받아 더블클릭하면 서버 없이 열리는 조작 화면(게임 고화질 내장), 37.0 MiB |
+| 피부 셰이더 | [`grok-skin.mjs`](grok-skin.mjs) | 빛이 살 속에서 번지는 느낌과 스타킹의 비침을 더하는 three.js 모듈. 뷰어와 미리보기에 쓴 것 |
 
 ![앞, 45도, 옆, 뒤](previews/turnaround.jpg)
 
@@ -34,7 +34,7 @@
 
 ![머리카락, 옷감, 부츠 확대](previews/materials.jpg)
 
-- 드레스와 재킷은 직조 결과 봉제선, 벨트와 부츠는 서로 다른 가죽 결을 씁니다.
+- 드레스는 니트 코, 재킷은 빗금 능직과 실이 섞인 얼룩, 벨트와 부츠는 서로 다른 가죽 결을 씁니다. 봉제선과 스티치는 텍스처에 구웠습니다.
 - 스타킹은 비친 살색을 미리 섞은 불투명 재질이라 반투명 정렬 문제가 없습니다.
 
 ![원본, 고화질, 중화질 비교](previews/tiers.jpg)
@@ -68,6 +68,7 @@
 - Khronos glTF 검사기: 세 GLB 모두 오류 0(경고 19: 탄젠트 자동 계산, 뒤에 쓰이지 않는 UV)
 - 동작 7종을 여러 방향에서 찍어 확인했고, 드레스에 가려진 살을 덜어낸 전후 36장을 픽셀로 비교해 구멍이 없음을 확인
 - 게임용 두 파일은 같은 자세에서 원본 표면과 최대 5.2mm 이내
+- 얼굴 윤곽은 새로 그린 얼굴 4면 도면을 높이별로 재서 맞췄고, 달릴 때 옆머리가 볼을 파고들지 않게 동작을 보정(최대 5.7mm → 볼은 0.3mm 이하, 앞머리에 가려진 관자놀이만 2.4mm)
 - 걷기와 달리기의 머리카락 흔들림을 시간축으로 다시 다듬어 잔떨림을 줄임(달리기 머리 다발 최대 269mm → 99mm)
 - 뷰어: 버튼과 동작을 모두 눌러 오류 0, 휴대폰 폭에서 가로 넘침 없음. Chrome에서 확인했고 Unity·Unreal 등 다른 엔진에서는 열어 보지 않았습니다
 
@@ -82,4 +83,4 @@
 
 # Grok 3D Model (English)
 
-A full-proportion Grok (1.72 m barefoot, +6.6 cm in platform boots) built from the illustration design sheet. Everything was modelled procedurally in Python, part by part; no image-to-3D generator output is included. `grok.glb` (1,221,342 triangles, up to 4K textures), `grok-game-high.glb` (626,398, up to 2K) and `grok-game-mid.glb` (322,560, up to 1K) share the same 146 bones, facial shape keys and 7 in-place looping clips with hair and jacket motion baked in. The jacket, belt, choker, stockings, hair accessories and boots can be toggled by mesh name; the dress is fixed, and skin covered by it is not included. `viewer.html` is a self-contained page: download it and open it to try the clips, expressions, gaze and outfit toggles. `grok-skin.mjs` is the optional three.js skin shader used in the viewer and previews.
+A full-proportion Grok (1.72 m barefoot, +6.6 cm in platform boots) built from the illustration design sheet. Everything was modelled procedurally in Python, part by part; no image-to-3D generator output is included. `grok.glb` (1,220,838 triangles, up to 4K textures), `grok-game-high.glb` (625,894, up to 2K) and `grok-game-mid.glb` (322,053, up to 1K) share the same 146 bones, facial shape keys and 7 in-place looping clips with hair and jacket motion baked in. The jacket, belt, choker, stockings, hair accessories and boots can be toggled by mesh name; the dress is fixed, and skin covered by it is not included. `viewer.html` is a self-contained page: download it and open it to try the clips, expressions, gaze and outfit toggles. `grok-skin.mjs` is the optional three.js skin shader used in the viewer and previews.
