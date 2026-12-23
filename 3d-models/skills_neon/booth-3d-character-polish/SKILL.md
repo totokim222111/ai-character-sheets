@@ -5,7 +5,7 @@ description: S0~S7 규격 3D 애니메이션 캐릭터(VRoid 템플릿 감싸기
 
 # Booth-Grade 3D Anime Character Polish (`booth-3d-character-polish` — Neon v2)
 
-Fable의 `S0~S7` 3D 캐릭터 파이프라인 결과물(`body_base.blend`, `s6_outfit/*`, `dist/<id>/`)을 **근접 클로즈업과 실시간 모션에서도 흠잡을 데 없는 VRChat Booth / 고급 VRoid / 미소녀 액션 RPG 수준**으로 마감하는 Neon 실전 폴리싱 스킬이다. 젬짱(`gemhwang`) v2 전 공정에서 직접 계측·검증된 기법과 실패 방지 철칙만 수록했다.
+Fable의 `S0~S7` 3D 캐릭터 파이프라인 결과물(`body_base.blend`, `s6_outfit/*`, `dist/<id>/`)을 **근접 클로즈업과 실시간 모션에서도 흠잡을 데 없는 VRChat Booth / 고급 VRoid / 애니메이션풍 액션 RPG 수준**으로 마감하는 Neon 실전 폴리싱 스킬이다. 젬짱(`gemhwang`) v2 전 공정에서 직접 계측·검증된 기법과 실패 방지 철칙만 수록했다.
 
 ---
 
