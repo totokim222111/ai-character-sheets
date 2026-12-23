@@ -50,7 +50,7 @@ AI 서비스를 애니메이션풍으로 의인화한 캐릭터 25명의 디자�
 - **지피짱 치비** ([`3d-models/chatjip-chibi`](3d-models/chatjip-chibi/README.md)): [v3.1 Astra Orbit 최종 자켓 PBR](3d-models/chatjip-chibi/final/chatjip-chibi-jacket_v3.1-astra.glb) · [모션 8개 포함](3d-models/chatjip-chibi/final/chatjip-chibi-review_v3.1-astra.glb) · [눈가 전후 검수](3d-models/chatjip-chibi/qa/README.md)
 - **지피짱 치비 v4** ([`3d-models/chatjip-chibi-v4`](3d-models/chatjip-chibi-v4/README.md)): 애니메이션용 SD 모델(위 v3.1과 다른 모델). 시선·눈·입·표정 효과 셰이프 키 47개, 시트 표정 12종을 포함한 동작 18개, 서버 없이 열리는 [조작 화면](3d-models/chatjip-chibi-v4/viewer.html).
 - [**젬짱**](3d-models/gemhwang/README.md) **v5**의 PBR·카툰과 게임용 고품질·중품질에 동작 12개를 담았습니다. 서버 없이 열리는 [조작 화면](3d-models/gemhwang/viewer_v5.html)이 있고, 직전 최종본과 이전 버전도 유지했습니다.
-- [**클로드짱**](3d-models/claude/README.md) **v5**의 PBR과 게임용 고품질·중품질에 동작 18개와 표정 12개를 담았습니다. 서버 없이 열리는 [조작 화면](3d-models/claude/viewer_v5.html)이 있고, 카툰판과 이전 버전도 유지했습니다.
+- [**클로드짱**](3d-models/claude/README.md) **v6**의 PBR과 게임용 고품질·중품질에 동작 18개와 표정 12개를 담았습니다. 서버 없이 열리는 [조작 화면](3d-models/claude/viewer_v6.html)이 있고, 카툰판과 이전 버전도 유지했습니다.
 - [**딥시크짱**](3d-models/deepseek/README.md) PBR 원본과 게임용 고화질·중화질 파일에 동작 15개, 시트 표정 12종, 셰이프 키 36개를 담았습니다. 겉치마·속치마·블루머와 꼬리 구멍까지 겹마다 따로 만들었고, 서버 없이 열리는 [조작 화면](3d-models/deepseek/viewer.html)이 있습니다.
 - [**그록짱**](3d-models/grok/README.md) PBR 원본과 게임용 고화질·중화질 파일에 동작 7개와 얼굴 셰이프 키 29개를 담았습니다. 머리카락과 재킷의 흔들림을 동작에 구워 넣었고, 서버 없이 열리는 [조작 화면](3d-models/grok/viewer.html)이 있습니다.
 - **젬짱 치비** ([`3d-models/gemhwang-chibi`](3d-models/gemhwang-chibi/README.md)): 애니메이션용 SD 모델. 시선·눈·입·표정 효과 셰이프 키 45개, 시트 표정 12종을 포함한 동작 18개, 서버 없이 열리는 [조작 화면](3d-models/gemhwang-chibi/viewer.html).
