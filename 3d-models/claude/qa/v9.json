@@ -1,0 +1,140 @@
+{
+ "before": "claude v8",
+ "comparedWithPrevious": {
+  "method": "Faces, UVs, weights, materials, images, expression keys, clip rotations and all meshes outside the neck, collar and shoulders match v8. Head, hair, glasses and earrings move up by exactly 12 mm. Arm corrective keys follow the lowered shoulder within 1.2 mm.",
+  "pbr": {
+   "compared": 834,
+   "different": 0
+  },
+  "high": {
+   "compared": 834,
+   "different": 0
+  },
+  "mid": {
+   "compared": 783,
+   "different": 0
+  }
+ },
+ "eyeLayers": {
+  "method": "Front view on a 0.4 mm grid, 17 lid and gaze cases.",
+  "pbr": {
+   "whiteOverIris": 0,
+   "closedLidLeakCells": 3,
+   "cases": 17
+  },
+  "high": {
+   "whiteOverIris": 0,
+   "closedLidLeakCells": 3,
+   "cases": 17
+  },
+  "mid": {
+   "whiteOverIris": 0,
+   "closedLidLeakCells": 3,
+   "cases": 17
+  }
+ },
+ "lashVsSkin": {
+  "method": "Share of upper-lash and brow area behind the skin seen from the front, over 26 expression mixes and half-closed steps.",
+  "pbr": {
+   "cases": 26,
+   "upperLashBuriedPctMax": 0.0,
+   "browBuriedPctMax": 1.8
+  },
+  "high": {
+   "cases": 26,
+   "upperLashBuriedPctMax": 0.0,
+   "browBuriedPctMax": 1.8
+  },
+  "mid": {
+   "cases": 26,
+   "upperLashBuriedPctMax": 0.0,
+   "browBuriedPctMax": 1.8
+  }
+ },
+ "modules": {
+  "solverVsBakedMm": {
+   "high": 0.182,
+   "mid": 0.22
+  },
+  "restoreErrorMm": {
+   "high": 0.0,
+   "mid": 0.0
+  },
+  "nonFiniteVertices": {
+   "high": 0.0,
+   "mid": 0.0
+  }
+ },
+ "validator": {
+  "pbr": {
+   "errors": 0,
+   "warnings": 0
+  },
+  "high": {
+   "errors": 0,
+   "warnings": 0
+  },
+  "mid": {
+   "errors": 0,
+   "warnings": 0
+  }
+ },
+ "hairPenetration": {
+  "method": "High tier against v6. Points deeper than 3 mm, summed over the worst sampled moment of each of the 18 clips. Sampled vertices and times, not an every-frame guarantee.",
+  "pairs": {
+   "lock>vest": {
+    "v6": {
+     "points": 2,
+     "maxMm": 4.1,
+     "at": "talk@1.63"
+    },
+    "v9": {
+     "points": 0,
+     "maxMm": 0
+    }
+   },
+   "lock>sleeve": {
+    "v6": {
+     "points": 0,
+     "maxMm": 0
+    },
+    "v9": {
+     "points": 0,
+     "maxMm": 0
+    }
+   },
+   "lock>torso": {
+    "v6": {
+     "points": 0,
+     "maxMm": 0
+    },
+    "v9": {
+     "points": 0,
+     "maxMm": 0
+    }
+   },
+   "hand>lock": {
+    "v6": {
+     "points": 0,
+     "maxMm": 0
+    },
+    "v9": {
+     "points": 0,
+     "maxMm": 0
+    }
+   },
+   "back>sleeve": {
+    "v6": {
+     "points": 8,
+     "maxMm": 9.6,
+     "at": "leap@1.793"
+    },
+    "v9": {
+     "points": 9,
+     "maxMm": 15.6,
+     "at": "leap@1.793"
+    }
+   }
+  }
+ }
+}

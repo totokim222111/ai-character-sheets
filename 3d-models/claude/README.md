@@ -1,6 +1,112 @@
 # 클로드짱 · Claude
 
-## 현재 권장 파일 · v6
+## 현재 권장 파일 · v9
+
+[3D 뷰어 다운로드](viewer_v9.html)　·　[게임용 고품질](game/claude-game-high_v9.glb)　·　[게임용 중품질](game/claude-game-mid_v9.glb)　·　[고해상도 PBR](original/claude-pbr_v9.glb)　·　[목록](manifest_v9.json)
+
+![앞, 사선, 옆, 뒤](previews/v9/pbr-turnaround.jpg)
+
+v9는 v6의 몸과 옷, 동작 18개를 바탕으로 얼굴을 3D에 맞게 다시 잡고, 머리카락이 얼굴과 만나는 경계를 다듬고, 목선을 길게 고친 판입니다. 중간 판인 v7과 v8은 따로 올리지 않았습니다.
+
+| 파일 | 쓰는 곳 | 삼각형 | 텍스처 | 용량 |
+|---|---|---:|---|---:|
+| [고품질](game/claude-game-high_v9.glb) | PC 게임의 주인공, 대화 장면 | 147,762 | 최대 2K | 32.8 MiB |
+| [중품질](game/claude-game-mid_v9.glb) | 여러 명이 나오는 장면, 웹게임, 중간 거리 | 71,500 | 최대 1K | 15.9 MiB |
+| [PBR](original/claude-pbr_v9.glb) | 근접 촬영과 편집 | 341,366 | 최대 4K | 68.9 MiB |
+
+세 파일은 관절 261개, 동작 18개, 얼굴 키 29개, 팔 보정 키 6개가 같아서 코드와 동작을 바꾸지 않고 갈아 끼울 수 있습니다. v6를 쓰던 코드에도 파일 이름만 바꾸면 됩니다. 다만 머리뼈와 긴 머리의 뿌리 뼈가 v6보다 12mm 높으므로, 동작은 이전 판에서 옮겨 오지 말고 v9 파일에 든 것을 쓰세요. 중품질에는 체형 키(`waistIn`, `hipWidth` 등)가 없습니다. 재질 조각은 모두 37개입니다.
+
+![PBR, 고품질, 중품질](previews/v9/tiers.jpg)
+
+`viewer_v9.html`은 **Download raw file**로 저장한 뒤 Chrome 또는 Edge에서 엽니다. 중품질 모델이 들어 있어 서버와 인터넷 연결이 필요 없습니다.
+
+### v6에서 달라진 점
+
+![v6와 v9의 얼굴과 목](previews/v9/face-v6-v9.jpg)
+
+- **얼굴**: 원화의 선을 그대로 그려 넣는 대신, 코와 입술과 쌍꺼풀을 굴곡과 번지는 색으로 만들었습니다. 홍채를 키우고 색을 진하게 했습니다. 나른한 눈매와 뾰족한 턱은 그대로입니다.
+- **머리 경계**: 이마의 갈라진 틈에 잔머리를 심고, 귀를 덮던 찢어진 조각을 걷어 내고, 뒷목의 이음새를 가닥으로 덮었습니다. 팔을 뻗거나 춤출 때 옆 가닥이 계단처럼 꺾이던 것도 매끈하게 고쳤습니다.
+- **목선**: 목을 12mm 늘리고, 어깨 위로 떠 있던 목깃과 조끼 어깨를 최대 18mm 낮췄습니다. 턱 밑에 옅은 그늘을 넣어 턱선이 또렷합니다.
+
+![v8과 v9의 목과 목깃](previews/v9/neck-v8-v9.jpg)
+
+![이마, 귀, 뒷머리의 경계](previews/v9/hairline-v7-v8.jpg)
+
+![팔과 고개를 크게 움직인 자세](previews/v9/poses-v8-v9.jpg)
+
+![표정 12개와 웃음의 세기](previews/v9/moods.jpg)
+
+![눈 감기](previews/v9/blink.jpg)
+
+![얼굴 네 방향](previews/v9/portrait.jpg)
+
+![동작 1](previews/v9/motions-1.jpg)
+
+![동작 2](previews/v9/motions-2.jpg)
+
+### 게임에 붙이기
+
+동작만 재생할 때는 GLB 하나면 됩니다. 보조 관절, 팔 보정, 머리의 흔들림이 동작 안에 들어 있습니다. 시선, 표정, IK, 실시간 물리를 쓸 때만 아래 모듈을 더합니다. 모듈은 v6와 같습니다.
+
+| 모듈 | 하는 일 |
+|---|---|
+| [claude-face.mjs](game/claude-face.mjs) | 시선, 고개 따라가기, 깜박임, 표정, 입 모양 |
+| [claude-body.mjs](game/claude-body.mjs) | IK나 다른 동작으로 팔을 움직일 때 어깨 관절과 옷 보정을 다시 계산 |
+| [character-physics.mjs](../physics/character-physics.mjs) | 머리와 치마의 실시간 물리 |
+
+```js
+import { createFace } from './game/claude-face.mjs'
+import { createBody } from './game/claude-body.mjs'
+import { createCharacterPhysics } from '../physics/character-physics.mjs'
+
+const root = gltf.scene
+const mixer = new THREE.AnimationMixer(root)
+const face = createFace(THREE, root)
+const body = createBody(THREE, root)
+const physics = createCharacterPhysics(THREE, root, { bust: false })
+
+// 코와 입 안쪽이 볼에 딱딱한 그림자를 떨어뜨리지 않게 합니다
+root.traverse(o => { if (o.isMesh && /^Face(Mouth)?$/.test(o.material.name)) o.castShadow = false })
+
+mixer.clipAction(gltf.animations.find(a => a.name === 'idle')).play()
+face.lookAt(camera)                     // Object3D, 월드 좌표 Vector3, null
+face.setMood('smile', { amount: 0.8 })  // null이면 동작의 표정으로 돌아갑니다
+
+function update(dt) {
+  physics.restore(); body.restore(); face.restore()
+  mixer.update(dt)
+  // IK는 여기서
+  face.update(dt); body.update(); physics.update(dt)
+}
+```
+
+- 표정 이름은 `neutral`, `smile`, `laugh`, `scold`, `stern`, `wince`, `surprise`, `worry`, `annoyed`, `shy`, `sleepy`, `explain`입니다. `face.speak({ aa: 0.6 })`로 입 모양을 얹습니다.
+- 동작에 없는 팔 들기를 IK로 만들면 `body.settings.clavicle = 1`로 쇄골이 따라 올라가게 합니다. 내장 동작은 0으로 둡니다.
+- 고품질과 중품질을 거리로 바꿀 때는 두 모델을 같은 시간으로 재생합니다.
+
+### v9 검수 결과
+
+세 GLB 모두 Khronos glTF Validator 오류 0개, 경고 0개입니다.
+
+| 항목 | v6 | v9 |
+|---|---:|---:|
+| 흰자가 눈동자를 덮는 칸 (시선과 눈꺼풀 17가지, 0.4mm 격자) | 0 | 0 |
+| 감은 눈에서 눈알이 비치는 칸 | 최대 3 | 최대 3 |
+| 위 속눈썹이 피부에 묻힌 넓이 (표정 조합과 중간값 26가지) | 0% | 0% |
+| 옆 가닥 → 조끼 (점 / 깊이) | 2 / 4.1mm | 0 |
+| 옆 가닥 → 소매, 몸, 손 | 0 | 0 |
+| 뒷머리 → 소매 (점 / 깊이) | 8 / 9.6mm | 9 / 15.6mm |
+
+관통은 고품질 파일의 동작 18개에서 몇 시점을 뽑아 3mm 넘게 들어간 점을 센 값이라 모든 프레임을 보장하지 않습니다. 전체 값은 [qa/v9.json](qa/v9.json)에 있습니다.
+
+알려진 한계:
+
+- 크게 뛰거나 전력으로 달릴 때 뒷머리 몇 가닥이 소매에 닿습니다. 뛰는 동작의 한 순간은 v6보다 깊게 닿습니다.
+- 웅크릴 때 오른쪽 뒷목에 작은 가닥 끝이 보입니다.
+- 피부에 옅은 온기를 내는 발광값이 있습니다. 어두운 장면에서 얼굴이 떠 보이면 `emissiveFactor`를 낮추거나 0으로 바꾸세요.
+- 카툰판은 v9로 만들지 않았습니다. 카툰은 [이전 최종본](original/claude-toon-final.glb)을 쓰세요.
+
+## v6 제작 기록
 
 [3D 뷰어 다운로드](viewer_v6.html)　·　[게임용 고품질](game/claude-game-high_v6.glb)　·　[게임용 중품질](game/claude-game-mid_v6.glb)　·　[고해상도 PBR](original/claude-pbr_v6.glb)　·　[목록](manifest_v6.json)
 
@@ -368,7 +474,7 @@ function update(dt) {
 
 ## Sources
 
-Use v6: [high](game/claude-game-high_v6.glb), [mid](game/claude-game-mid_v6.glb) or [PBR](original/claude-pbr_v6.glb). It repaints the face and hair closer to the original art, rebakes the hair motion, cleans up the cloth and puts plain opaque shorts under the skirt, on the same rig and clip names as v5. v5 keeps the rig, clips and outfit of v4 and retouches the face, hair and colours toward the original art. v4 keeps the design and clips of [the final edition based on v3](../compare/README.md) and rebuilds the sleeves and shoulders, arm swing, gaze and expressions. The earlier v2 (Dots Polished) is kept in [`v2/`](v2/README.md) for comparison. The dressed character uses the Claude v1 facial reference and v2 wardrobe. v3 replaces the crown, fringe, braids and ribbons, reseats the eyes, lashes and glasses, adds `lookUp` / `lookDown` lid shapes, and slims the sleeves and waist. The skeleton, 18 embedded animations and body shape keys are carried over from v2.
+Use v9: [high](game/claude-game-high_v9.glb), [mid](game/claude-game-mid_v9.glb) or [PBR](original/claude-pbr_v9.glb). It reshapes the face for 3D, finishes the hairline around the forehead, ears and nape, and gives the character a longer neck with a lower collar and shoulder line, on the same body, outfit and clip names as v6. The head and long-hair root joints sit 12 mm higher than in v6, so use the clips inside the v9 files. v6 repaints the face and hair closer to the original art, rebakes the hair motion, cleans up the cloth and puts plain opaque shorts under the skirt, on the same rig and clip names as v5. v5 keeps the rig, clips and outfit of v4 and retouches the face, hair and colours toward the original art. v4 keeps the design and clips of [the final edition based on v3](../compare/README.md) and rebuilds the sleeves and shoulders, arm swing, gaze and expressions. The earlier v2 (Dots Polished) is kept in [`v2/`](v2/README.md) for comparison. The dressed character uses the Claude v1 facial reference and v2 wardrobe. v3 replaces the crown, fringe, braids and ribbons, reseats the eyes, lashes and glasses, adds `lookUp` / `lookDown` lid shapes, and slims the sleeves and waist. The skeleton, 18 embedded animations and body shape keys are carried over from v2.
 
 Motion sources include original acting, [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html), [Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html) and [Carnegie Mellon Graphics Lab Motion Capture Database](https://mocap.cs.cmu.edu/). Individual clip sources are listed in the manifest. Only retargeted character animation is included.
 
