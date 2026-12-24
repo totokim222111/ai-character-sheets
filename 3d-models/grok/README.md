@@ -1,13 +1,13 @@
 # 그록짱 3D 모델
 
-[`characters/grok`](../../characters/grok)의 등신대 디자인 시트(`sheet-illustration.png`)를 3D로 만든 그록짱입니다. 맨발 키는 1.72m이고 통굽 부츠를 신으면 6.6cm 높아집니다. 얼굴, 머리카락, 드레스, 재킷, 부츠를 부위마다 따로 모델링했습니다.
+[`characters/grok`](../../characters/grok)의 등신대 디자인 시트(`sheet-illustration.png`)를 3D로 만든 그록짱입니다. 맨발 키는 1.72m이고 통굽 부츠를 신으면 6.6cm 높아집니다. 얼굴, 머리카락, 드레스, 재킷, 부츠를 부위마다 따로 모델링했습니다. 머리(두상, 얼굴, 머리카락)는 시트의 선을 그대로 옮기지 않았습니다. 시트를 참고해 3D 모델링용 4면 도면을 이미지 AI로 한 장 그리고, 그 치수에 맞춰 만들었습니다. 나른한 눈매와 회청색 눈동자, 옅은 미소, 살구빛 금발은 시트의 특징을 지켰습니다.
 
 | 용도 | 받을 파일 | 내용 |
 |---|---|---|
-| 편집·영상 | [`grok.glb`](grok.glb) | 1,220,838 삼각형, 메시 13개, 뼈 146개, 동작 7개, 재킷·드레스 텍스처 4K, 87.6 MiB |
-| 게임 고화질 | [`grok-game-high.glb`](grok-game-high.glb) | 625,894 삼각형, 텍스처 최대 2K. 뼈·표정·동작은 같음, 27.3 MiB |
-| 게임 중화질 | [`grok-game-mid.glb`](grok-game-mid.glb) | 322,053 삼각형, 텍스처 최대 1K. 뼈·표정·동작은 같음, 14.9 MiB |
-| 바로 보기 | [`viewer.html`](viewer.html) | **Download raw file**로 내려받아 더블클릭하면 서버 없이 열리는 조작 화면(게임 고화질 내장), 37.0 MiB |
+| 편집·영상 | [`grok.glb`](grok.glb) | 1,050,497 삼각형, 메시 13개, 뼈 146개, 동작 7개, 재킷·드레스 텍스처 4K, 83.1 MiB |
+| 게임 고화질 | [`grok-game-high.glb`](grok-game-high.glb) | 628,090 삼각형, 텍스처 최대 2K. 뼈·표정·동작은 같음, 28.2 MiB |
+| 게임 중화질 | [`grok-game-mid.glb`](grok-game-mid.glb) | 326,645 삼각형, 텍스처 최대 1K. 뼈·표정·동작은 같음, 15.4 MiB |
+| 바로 보기 | [`viewer.html`](viewer.html) | **Download raw file**로 내려받아 더블클릭하면 서버 없이 열리는 조작 화면(게임 고화질 내장), 38.2 MiB |
 | 피부 셰이더 | [`grok-skin.mjs`](grok-skin.mjs) | 빛이 살 속에서 번지는 느낌과 스타킹의 비침을 더하는 three.js 모듈. 뷰어와 미리보기에 쓴 것 |
 
 ![앞, 45도, 옆, 뒤](previews/turnaround.jpg)
@@ -65,11 +65,11 @@
 
 ## 검사
 
-- Khronos glTF 검사기: 세 GLB 모두 오류 0(경고 19: 탄젠트 자동 계산, 뒤에 쓰이지 않는 UV)
-- 동작 7종을 여러 방향에서 찍어 확인했고, 드레스에 가려진 살을 덜어낸 전후 36장을 픽셀로 비교해 구멍이 없음을 확인
+- Khronos glTF 검사기: 세 GLB 모두 오류 0(경고 17: 탄젠트 자동 계산, 뒤에 쓰이지 않는 UV)
+- 얼굴은 정지 자세 12방향과 표정·입 모양 조각 29개를 하나씩 찍어 확인
+- 동작 7종 모두에서 옆머리가 볼에 닿지 않음(0.0mm). 머리카락 가운데 옷이나 몸에 3mm 넘게 파묻힌 점은 게임 고화질 기준 트윈테일 평균 0.03%, 옆머리 0.0%
 - 게임용 두 파일은 같은 자세에서 원본 표면과 최대 5.2mm 이내
-- 얼굴 윤곽은 새로 그린 얼굴 4면 도면을 높이별로 재서 맞췄고, 달릴 때 옆머리가 볼을 파고들지 않게 동작을 보정(최대 5.7mm → 볼은 0.3mm 이하, 앞머리에 가려진 관자놀이만 2.4mm)
-- 걷기와 달리기의 머리카락 흔들림을 시간축으로 다시 다듬어 잔떨림을 줄임(달리기 머리 다발 최대 269mm → 99mm)
+- 드레스에 가려진 살을 덜어낸 전후 36장을 픽셀로 비교해 구멍이 없음을 확인
 - 뷰어: 버튼과 동작을 모두 눌러 오류 0, 휴대폰 폭에서 가로 넘침 없음. Chrome에서 확인했고 Unity·Unreal 등 다른 엔진에서는 열어 보지 않았습니다
 
 ## 한계
@@ -77,10 +77,10 @@
 - 깊게 웅크리거나 앉으면 치마가 허벅지와 겹치는 자리가 있습니다(최대 30mm). 달릴 때 머리 다발 끝이 재킷과 겹치는 순간도 있습니다.
 - 들어 있지 않은 새 동작에는 머리카락과 재킷의 흔들림이 없습니다. 엔진의 스프링으로 더하세요.
 - 피부가 디자인 시트처럼 보이려면 `grok-skin.mjs`나 엔진의 피부 재질이 필요합니다. 기본 PBR로 열면 얼굴 그림자가 조금 더 진합니다.
-- 게임용 고화질도 62만 삼각형입니다. 긴 머리카락을 가닥 형상으로 만들었기 때문이며, 여러 명을 함께 띄우거나 휴대폰에서 쓸 때는 중화질을 권합니다.
+- 게임용 고화질도 63만 삼각형입니다. 긴 머리카락을 가닥 형상으로 만들었기 때문이며, 여러 명을 함께 띄우거나 휴대폰에서 쓸 때는 중화질을 권합니다.
 
 ---
 
 # Grok 3D Model (English)
 
-A full-proportion Grok (1.72 m barefoot, +6.6 cm in platform boots) built from the illustration design sheet. Everything was modelled procedurally in Python, part by part; no image-to-3D generator output is included. `grok.glb` (1,220,838 triangles, up to 4K textures), `grok-game-high.glb` (625,894, up to 2K) and `grok-game-mid.glb` (322,053, up to 1K) share the same 146 bones, facial shape keys and 7 in-place looping clips with hair and jacket motion baked in. The jacket, belt, choker, stockings, hair accessories and boots can be toggled by mesh name; the dress is fixed, and skin covered by it is not included. `viewer.html` is a self-contained page: download it and open it to try the clips, expressions, gaze and outfit toggles. `grok-skin.mjs` is the optional three.js skin shader used in the viewer and previews.
+A full-proportion Grok (1.72 m barefoot, +6.6 cm in platform boots) built from the illustration design sheet. The head keeps the character (languid eyes, blue-grey irises, faint smile, apricot-blonde low twin tails) but is not traced from the drawing: it was modelled to the measurements of a separate AI-drawn four-view head reference. Everything was modelled procedurally in Python, part by part; no image-to-3D generator output is included. `grok.glb` (1,050,497 triangles, up to 4K textures), `grok-game-high.glb` (628,090, up to 2K) and `grok-game-mid.glb` (326,645, up to 1K) share the same 146 bones, facial shape keys and 7 in-place looping clips with hair and jacket motion baked in. The jacket, belt, choker, stockings, hair accessories and boots can be toggled by mesh name; the dress is fixed, and skin covered by it is not included. `viewer.html` is a self-contained page: download it and open it to try the clips, expressions, gaze and outfit toggles. `grok-skin.mjs` is the optional three.js skin shader used in the viewer and previews.
