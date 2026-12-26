@@ -2,16 +2,26 @@
 
 [클로드짱 3D 모델](../README.md) v9에 와인색 집업 트랙 재킷, 긴 레깅스, 양말, 러닝화를 입힌 판입니다. 만 20세 이상의 성인 캐릭터이며, 얼굴과 머리카락은 기본복 최종본을 기준으로 맞췄습니다.
 
-![앞, 45도, 옆, 뒤](previews/turnaround.jpg)
+상의 기장은 기본 크롭과 숏 크롭 중에서 고를 수 있습니다.
 
-| 용도 | 받을 파일 | 삼각형 | 용량 |
-|---|---|---:|---:|
-| 편집·영상 | [`claude-workout.glb`](claude-workout.glb) | 369,015 | 48.5 MiB |
-| 게임 중화질 | [`claude-workout-game-mid.glb`](claude-workout-game-mid.glb) | 228,545 | 22.4 MiB |
+![정면, 사선, 측면, 후면](previews/turnaround.jpg)
 
-두 파일의 뼈(261개), 셰이프 키(31개), 동작(17개)은 같습니다. 크기와 SHA-256은 [`manifest.json`](manifest.json)에 있습니다.
+| 용도 | 파일 | 삼각형 | 용량 | 뼈 | 동작 |
+|---|---|---:|---:|---:|---:|
+| 편집·영상 | [claude-workout.glb](claude-workout.glb) | 377,895 | 51.1 MiB | 261 | 18 |
+| 게임 중화질 | [claude-workout-game-mid.glb](claude-workout-game-mid.glb) | 237,425 | 25.0 MiB | 261 | 18 |
+| 숏 크롭 · 편집·영상 | [claude-workout-short.glb](claude-workout-short.glb) | 377,895 | 51.1 MiB | 261 | 18 |
+| 숏 크롭 · 게임 중화질 | [claude-workout-short-game-mid.glb](claude-workout-short-game-mid.glb) | 237,425 | 25.0 MiB | 261 | 18 |
 
-![게임 중화질로 본 동작](previews/motions.jpg)
+[비교 뷰어](../../compare/README.md)　·　[동작 목록과 SHA-256](manifest.json)
+
+![달리기, 스쿼트, 복싱, 착지](previews/motions.jpg)
+
+## 숏 크롭
+
+![숏 크롭 전신](previews/short-turnaround.jpg)
+
+![숏 크롭 동작](previews/short-motions.jpg)
 
 ## 쓰는 법
 
@@ -19,7 +29,7 @@
 - 옷은 `WorkoutTop` `WorkoutLeggings` `WorkoutSocks` `Sneakers` 메시로 나뉘어 있습니다.
 - 뼈 261개와 동작은 v9와 같습니다. 책을 빼 두었기 때문에 책을 펴는 `folio` 동작만 없습니다.
 - `claude-body.mjs`가 쓰는 어깨 보조 뼈(`Fan_Arm_*`)도 그대로 들어 있습니다.
-- 동작: `idle` `walk` `run` `sprint` `leap` `crouch` `low` `sit` `sitdown` `standup` `seattalk` `talk` `dance` `interact` `cast` `nod` `distance`
+- 내장 동작은 `idle`, `walk`, `run`, `sprint`, `leap`, `crouch`, `low`, `sit`, `sitdown`, `standup`, `seattalk`, `talk`, `dance`, `interact`, `cast`, `nod`, `distance`, `squat`입니다.
 
 ## 한계
 
@@ -31,4 +41,4 @@ The data used in this project was obtained from mocap.cs.cmu.edu. The database w
 
 ---
 
-**English.** Claude in a wine zip-up track jacket, full-length leggings, socks and running shoes, based on the [original model](../README.md). Use `claude-workout.glb` for editing and rendering (369,015 triangles) and `claude-workout-game-mid.glb` for games (228,545 triangles). Skin hidden by the clothes is not included, so the outfit cannot be removed. The character is an adult (20+). Released under the Unlicense; unofficial fan work.
+**English.** Claude in a wine zip-up track jacket, full-length leggings, socks and running shoes, based on the [original model](../README.md). Use `claude-workout.glb` for editing and rendering (377,895 triangles) and `claude-workout-game-mid.glb` for games (237,425 triangles). Skin hidden by the clothes is not included, so the outfit cannot be removed. The character is an adult (20+). Released under the Unlicense; unofficial fan work.

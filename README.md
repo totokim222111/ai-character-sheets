@@ -50,7 +50,7 @@ AI 서비스를 애니메이션풍으로 의인화한 캐릭터 25명의 디자�
 
 [`3d-models/`](3d-models/README.md) 폴더에 캐릭터별 3D 모델과 제작에 사용한 AI 에이전트 스킬을 정리했습니다. 모델과 제작 스킬의 이용 조건은 Unlicense입니다.
 
-[지피·젬·클로드 원본 및 게임용 최종본과 HTML 비교 뷰어](3d-models/compare/README.md)에서 네 착장의 전후 모습을 같은 각도와 시간으로 볼 수 있습니다.
+[5인 12착장의 원본과 게임용 모델](3d-models/compare/README.md)을 [3D 비교 뷰어](https://github.com/totokim222111/ai-character-sheets/releases/download/cast-3d-20261226/final.html)에서 돌려 보고 직접 움직일 수 있습니다.
 
 - [**지피짱**](3d-models/chatjip/README.md) 자켓 착용·미착용 각각 고해상도 원본과 모바일 게임용 파일을 제공합니다. v1 기반 최종본에 게임 동작 32개를 담았습니다.
 - **지피짱 치비** ([`3d-models/chatjip-chibi`](3d-models/chatjip-chibi/README.md)): [v3.1 Astra Orbit 최종 자켓 PBR](3d-models/chatjip-chibi/final/chatjip-chibi-jacket_v3.1-astra.glb) · [모션 8개 포함](3d-models/chatjip-chibi/final/chatjip-chibi-review_v3.1-astra.glb) · [눈가 전후 검수](3d-models/chatjip-chibi/qa/README.md)

@@ -8,17 +8,17 @@
  "models": {
   "pbr": {
    "file": "original/gemhwang-pbr_v5.glb",
-   "bytes": 51339484,
-   "sha256": "8e6daf4b26c01c79f7ae5c52d388c9f85c9c8d893a371120e1c96c312691cf73",
+   "bytes": 51374312,
+   "sha256": "19f2a5b5487b9d75e1bd8063df676c8604e574df77fab8c71f9865a1b5a18236",
    "triangles": 91311,
    "vertices": 120900,
    "primitives": 16,
-   "materials": 16,
+   "materials": 17,
    "joints": 189,
    "images": 29,
    "maxTexture": 4096,
-   "clips": 12,
-   "morphs": 67,
+   "clips": 13,
+   "morphs": 108,
    "extensions": [
     "KHR_materials_specular"
    ],
@@ -50,17 +50,17 @@
   },
   "high": {
    "file": "game/gemhwang-game-high_v5.glb",
-   "bytes": 19249684,
-   "sha256": "247f0ae50bd731e92c542a9394de489fe4c8197b041ed5d4589af058ec025542",
+   "bytes": 19824920,
+   "sha256": "12aebcdf3e001d43f4a507c8ac1f4168772b191afdee70286e60bf39859e8c75",
    "triangles": 74016,
    "vertices": 72596,
    "primitives": 16,
-   "materials": 15,
+   "materials": 16,
    "joints": 189,
    "images": 27,
    "maxTexture": 2048,
-   "clips": 12,
-   "morphs": 67,
+   "clips": 13,
+   "morphs": 108,
    "extensions": [
     "KHR_materials_specular"
    ],

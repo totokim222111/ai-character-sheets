@@ -5,12 +5,12 @@
   "license": "Unlicense",
   "files": {
     "gemhwang-workout.glb": {
-      "bytes": 53500732,
-      "sha256": "7ee03c51ca709034883626dd4b46604459d717720cf771bbb456f08c42d4c3de",
-      "triangles": 187631,
-      "meshes": 8,
+      "bytes": 56014348,
+      "sha256": "c0a7f67d80268aa7ba0e24c93c60d1cd169bddb213534943b18fcaac5af06de9",
+      "triangles": 189753,
+      "meshes": 9,
       "bones": 189,
-      "morphs": 59,
+      "morphs": 67,
       "clips": [
         "Sitting_Idle_Loop",
         "UAL1_Sitting_Enter",
@@ -23,16 +23,17 @@
         "GemV4_StandBreathe_Loop",
         "GemV4_Disagree_Loop",
         "GemV4_PhoneTalk_Loop",
-        "GemV4_SpellFocus_Loop"
+        "GemV4_SpellFocus_Loop",
+        "squat"
       ]
     },
     "gemhwang-workout-game-mid.glb": {
-      "bytes": 21032600,
-      "sha256": "2783de0740d0df8a3b9404c31209a8adc50521d7fbc70d2c2e6bf86d54a5e61b",
-      "triangles": 179399,
-      "meshes": 8,
+      "bytes": 23546572,
+      "sha256": "f148030304c764a11fa002c694608f84911a2333df42ff702094eaeb066e9fbf",
+      "triangles": 181521,
+      "meshes": 9,
       "bones": 189,
-      "morphs": 59,
+      "morphs": 67,
       "clips": [
         "Sitting_Idle_Loop",
         "UAL1_Sitting_Enter",
@@ -45,7 +46,8 @@
         "GemV4_StandBreathe_Loop",
         "GemV4_Disagree_Loop",
         "GemV4_PhoneTalk_Loop",
-        "GemV4_SpellFocus_Loop"
+        "GemV4_SpellFocus_Loop",
+        "squat"
       ]
     }
   }

@@ -1,13 +1,13 @@
 # 지피짱 3D 모델
 
-[최종본 비교 · 직접 조작](../compare/README.md)
+[최종본 비교 · 직접 조작](../compare/README.md)　·　[운동복](workout/README.md)
 
 ## 현재 권장 파일
 
 | 등급 | 자켓 ON | 자켓 OFF | 삼각형 ON / OFF | 텍스처 | 동작 |
 |---|---|---|---|---|---|
-| **원본** 렌더링·편집용 | [PBR, 44.0 MiB](original/chatjip-jacket-refined.glb) | [PBR, 35.6 MiB](original/chatjip-no-jacket-refined.glb) | 143,072 / 127,992 | 부위별, 최대 4096 | 3개 |
-| **고품질** PC·콘솔 게임용 | [게임용, 24.5 MiB](game/chatjip-game-jacket-high.glb) | [게임용, 22.3 MiB](game/chatjip-game-no-jacket-high.glb) | 86,059 / 74,145 | 4096 한 장 | 35개 |
+| **원본** 렌더링·편집용 | [PBR, 45.2 MiB](original/chatjip-jacket-refined.glb) | [PBR, 36.5 MiB](original/chatjip-no-jacket-refined.glb) | 143,072 / 127,992 | 부위별, 최대 4096 | 4개 |
+| **고품질** PC·콘솔 게임용 | [게임용, 30.5 MiB](game/chatjip-game-jacket-high.glb) | [게임용, 27.9 MiB](game/chatjip-game-no-jacket-high.glb) | 86,059 / 74,145 | 4096 한 장 | 36개 |
 | **중품질** 모바일·다수 배치용 | [게임용, 9.0 MiB](game/chatjip-game-jacket-medium.glb) | [게임용, 8.1 MiB](game/chatjip-game-no-jacket-medium.glb) | 54,350 / 47,419 | 2048 한 장 | 35개 |
 
 삼각형 수에는 게임용 두 등급의 창과 물약병(1,444개)이 들어 있습니다. 더 가벼운 파일이 필요하면 [이전 최종본](#이전-최종본)의 게임용(3 MiB대)을 쓰세요.
@@ -178,7 +178,7 @@ AI 도구들과 함께 만들었습니다. 캐릭터는 성인으로 설정했�
 
 A 3D model based on the v1 Chatjip design, with and without the jacket, as a high-quality **original** and a mobile-optimised **game** build (the asset format used by [gp-sample-game](https://github.com/totokim222111/gp-sample-game); the deployed build is unchanged). The turnaround illustrations use the v2 character design. Original files open directly in glTF tools; the game files use meshopt + KTX2 compression and start with unarmed idle, walk and run. The 32 spear actions remain available. Use `spear_idle` and `spear_walk` for the old armed poses. Body pieces hidden under worn clothing are not included in any file.
 
-**Current files.** `original/*-refined.glb` (source quality, 3 clips), `game/*-high.glb` (PC and console, about 74–86k triangles, 4096 atlas) and `game/*-medium.glb` (mobile and crowds, about 47–54k triangles, 2048 atlas). The game files carry the same 35 clips as before. This release reworks the shoulders and armpits, arm swing, clothing gaps, expressions and blinking. Add [`chatjip-life.mjs`](chatjip-life.mjs) for eyes that lead and a head that follows; call `physics.restore`, `life.restore`, `mixer.update`, `life.update`, `physics.update` in that order. The [comparison viewer](../compare/README.md) and the [WASD demo](../physics/README.md) load these files; the previous `*-final.glb` files stay available as the "before" side.
+**Current files.** `original/*-refined.glb` (source quality, 4 clips), `game/*-high.glb` (PC and console, about 74–86k triangles, 4096 atlas) and `game/*-medium.glb` (mobile and crowds, about 47–54k triangles, 2048 atlas). The game files carry the same 35 clips as before. This release reworks the shoulders and armpits, arm swing, clothing gaps, expressions and blinking. Add [`chatjip-life.mjs`](chatjip-life.mjs) for eyes that lead and a head that follows; call `physics.restore`, `life.restore`, `mixer.update`, `life.update`, `physics.update` in that order. The [comparison viewer](../compare/README.md) and the [WASD demo](../physics/README.md) load these files; the comparison uses the preceding release.
 
 **Versions.** All of these builds are based on v1. The older files are retained for comparison. `v2/` and `v2r/` are experimental builds kept for comparison and are not recommended. v2 was rebuilt from the v2 design sheet: the drawing is prettier, but in 3D the eyes came out too large, the shoulders too wide and the outfit less detailed. v2r keeps v2's body and face and regenerates only the hair and the outfit. Both follow the same rule as v1: body pieces hidden under worn clothing are not included (the sheer mesh and stockings are alpha-blended, so the body under them is).
 

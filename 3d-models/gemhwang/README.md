@@ -1,6 +1,6 @@
 # 젬짱 3D 모델
 
-[최종본 비교 · 직접 조작](../compare/README.md)
+[최종본 비교 · 직접 조작](../compare/README.md)　·　[운동복](workout/README.md)
 
 ## 현재 권장 파일 · v5
 
@@ -14,7 +14,7 @@ v5는 [v4 기반 최종본](#직전-최종본)의 얼굴, 머리, 옷 디자인�
 
 | 파일 | 쓰는 곳 | 삼각형 | 드로우콜 | 텍스처 | 용량 |
 |---|---|---:|---:|---|---:|
-| [고품질](game/gemhwang-game-high_v5.glb) | PC 게임의 주인공, 대화 장면 | 74,016 | 16 | 최대 2K, 27장 | 18.4 MiB |
+| [고품질](game/gemhwang-game-high_v5.glb) | PC 게임의 주인공, 대화 장면 | 74,016 | 16 | 최대 2K, 27장 | 18.9 MiB |
 | [중품질](game/gemhwang-game-mid_v5.glb) | 여러 명이 나오는 장면, 중간 거리 | 45,921 | 4 | 최대 2K, 6장으로 합침 | 8.3 MiB |
 | [중품질 웹](game/gemhwang-game-mid-web_v5.glb) | 웹게임. 중품질을 meshopt와 WebP로 압축 | 45,921 | 4 | 중품질과 같음 | 3.6 MiB |
 | [PBR](original/gemhwang-pbr_v5.glb) | 근접 촬영과 편집 | 91,311 | 16 | 최대 4K | 49.0 MiB |

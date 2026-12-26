@@ -2,6 +2,8 @@
 
 ## 최종본 연결
 
+[cast-3d-20261226](../compare/README.md)의 원본과 게임용 GLB를 지원합니다. 스쿼트는 이번에 갱신한 10개 착장에 포함됩니다. 복싱은 뷰어에서 실시간으로 생성합니다.
+
 [비교 뷰어](../compare/README.md)와 [최종 모델 목록](../compare/final-models.json)에 맞춘 모듈은 [motion.mjs](motion.mjs)입니다. 기본복과 운동복의 `rig` 값은 같습니다. 외부 모션에 보조 동작이 없으면 생성할 때 네 번째 인자로 `{ external: true }`를 전달하세요.
 
 ```js

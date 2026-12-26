@@ -4,8 +4,8 @@
     "J": {
       "baseline": "chatjip/original/chatjip-jacket-final.glb",
       "file": "chatjip/original/chatjip-jacket-refined.glb",
-      "bytes": 45972296,
-      "sha256": "cfe3079e7de324c5465dbcc8181f92b32f32ffee80ad166d937d6a956a41198d",
+      "bytes": 47369444,
+      "sha256": "91ecbbf257892e767e6ee2dd55f300dca54daff9fa1e8f637039937760f8b929",
       "beforeSha256": "0ed87dfb3d1dbd7d6a247845de5f4fc4d587ab84e1fbafcd85e49fcb03451a24",
       "triangles": 143072,
       "primitives": 20,
@@ -13,14 +13,15 @@
       "clips": [
         "ChatjipV1_Idle_Loop",
         "ChatjipV1_Walk_Loop",
-        "ChatjipV1_Run_Loop"
+        "ChatjipV1_Run_Loop",
+        "squat"
       ]
     },
     "N": {
       "baseline": "chatjip/original/chatjip-no-jacket-final.glb",
       "file": "chatjip/original/chatjip-no-jacket-refined.glb",
-      "bytes": 37242996,
-      "sha256": "0fac8c807aec563d48198d8d4f4064e69351c135c3d2935f2d0cb21f17ed409d",
+      "bytes": 38238204,
+      "sha256": "31050f0bebbf095d1a1722bb07549f2f0b9f009f2f704ebd451bcc51925fe05b",
       "beforeSha256": "b6faf9e6b198f284165ff13276c175121717c4a6a8e34db440d7faba01196bd8",
       "triangles": 127992,
       "primitives": 18,
@@ -28,14 +29,15 @@
       "clips": [
         "ChatjipV1_Idle_Loop",
         "ChatjipV1_Walk_Loop",
-        "ChatjipV1_Run_Loop"
+        "ChatjipV1_Run_Loop",
+        "squat"
       ]
     },
     "j": {
       "baseline": "chatjip/game/chatjip-game-jacket-final.glb",
       "file": "chatjip/game/chatjip-game-jacket-high.glb",
-      "bytes": 25216356,
-      "sha256": "218036dec8e1f431648b28d8e72af8c182d041a85b49a0920e3c7d735d61d6b0",
+      "bytes": 32010580,
+      "sha256": "ad9490e85fd28e29c169e730760f0e12d808fae5839c27ace9407b259094bb28",
       "beforeSha256": "387ef84149003800007e38efa2a853ac3c27cf6d3b7d2ebca3202795ad228d59",
       "triangles": 86059,
       "primitives": 7,
@@ -75,14 +77,15 @@
         "slam",
         "spinFinish",
         "toss",
-        "spear_walk"
+        "spear_walk",
+        "squat"
       ]
     },
     "n": {
       "baseline": "chatjip/game/chatjip-game-no-jacket-final.glb",
       "file": "chatjip/game/chatjip-game-no-jacket-high.glb",
-      "bytes": 23045652,
-      "sha256": "ae64f72b06351e19f72b6579403ccebe8cd41deafee032804af28905b619c0df",
+      "bytes": 29290156,
+      "sha256": "5daaf005d84af054da3a1970bd2f7446b1b7c1da400911c067286df0cf34115b",
       "beforeSha256": "55287ee778408a5e18fa14a6055ae68de741ef06647739d3f6dcf1384155d8e4",
       "triangles": 74145,
       "primitives": 7,
@@ -122,7 +125,8 @@
         "slam",
         "spinFinish",
         "toss",
-        "spear_walk"
+        "spear_walk",
+        "squat"
       ]
     },
     "j-medium": {
@@ -222,8 +226,8 @@
     "G": {
       "baseline": "gemhwang/original/gemhwang-pbr-final.glb",
       "file": "gemhwang/original/gemhwang-pbr_v5.glb",
-      "bytes": 50350120,
-      "sha256": "ffdd08fd31895fe7798a6a904bbddbb66b636d8154f51d7bf3b9337c5504d4e2",
+      "bytes": 51374312,
+      "sha256": "19f2a5b5487b9d75e1bd8063df676c8604e574df77fab8c71f9865a1b5a18236",
       "beforeSha256": "25eac69442a0e4407b141f02b7d97e1072d8bdcafbc59291d1d5689d59f635d9",
       "triangles": 91311,
       "primitives": 16,
@@ -240,7 +244,8 @@
         "GemV4_StandBreathe_Loop",
         "GemV4_Disagree_Loop",
         "GemV4_PhoneTalk_Loop",
-        "GemV4_SpellFocus_Loop"
+        "GemV4_SpellFocus_Loop",
+        "squat"
       ]
     },
     "T": {
@@ -270,8 +275,8 @@
     "g": {
       "baseline": "gemhwang/game/gemhwang-game-final.glb",
       "file": "gemhwang/game/gemhwang-game-high_v5.glb",
-      "bytes": 18260216,
-      "sha256": "68ace87439b1eb77442f50d280fda41f5579198eb957745669e39716b21e8efc",
+      "bytes": 19824920,
+      "sha256": "12aebcdf3e001d43f4a507c8ac1f4168772b191afdee70286e60bf39859e8c75",
       "beforeSha256": "f9cad87b1056187a9ee46da35fad3209bb1314a2a3e797b715ca84ac2a0167f9",
       "triangles": 74016,
       "primitives": 16,
@@ -288,7 +293,8 @@
         "GemV4_StandBreathe_Loop",
         "GemV4_Disagree_Loop",
         "GemV4_PhoneTalk_Loop",
-        "GemV4_SpellFocus_Loop"
+        "GemV4_SpellFocus_Loop",
+        "squat"
       ]
     },
     "g-medium": {
@@ -315,5 +321,7 @@
         "GemV4_SpellFocus_Loop"
       ]
     }
-  }
+  },
+  "tag": "cast-3d-20261226",
+  "manifest": "final-models.json"
 }

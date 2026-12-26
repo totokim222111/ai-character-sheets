@@ -1,10 +1,16 @@
-# 최종본 비교
+# 3D 모델 비교
 
-[**최종본 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/final.html)　·　[모델 목록과 SHA-256](final-models.json)　·　[Three.js 연동](../physics/README.md)
+[**3D 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/releases/download/cast-3d-20261226/final.html)　·　[모델 목록과 SHA-256](final-models.json)　·　[Three.js 연동](../physics/README.md)
 
-HTML을 내려받아 열면 선택한 모델을 GitHub에서 불러옵니다. 왼쪽은 수정 전, 오른쪽은 최종본입니다. 기본복 6종과 운동복 4종을 비교할 수 있습니다. 지피는 자켓 ON과 OFF를 각각 선택하세요.
+지피·젬·클로드·그록의 기본복과 운동복 10종을 갱신했습니다. 지피는 자켓 ON·OFF와 운동복, 클로드는 기본복과 두 기장의 운동복을 고를 수 있습니다. 딥시크 2종은 기존 공개본을 유지합니다.
 
-**직접 조작**을 누르고 WASD로 이동합니다. Shift로 달리고 키를 놓으면 급정지합니다. Space로 점프하고 드래그와 휠로 시점을 조절합니다.
+![업데이트한 10개 착장](previews/full.jpg)
+
+[사선](previews/angle.jpg)　·　[측면](previews/side.jpg)　·　[후면](previews/back.jpg)
+
+HTML을 내려받아 열면 인터넷으로 선택한 모델을 불러옵니다. **나란히**를 누르면 왼쪽에 직전 공개본, 오른쪽에 최신본이 표시됩니다. 새로 추가한 지피 운동복은 자켓 OFF와, 클로드 숏 크롭은 기본 크롭과 비교합니다. 딥시크는 기존 두 공개 버전을 비교합니다.
+
+**직접 조작**에서 WASD로 이동하고 Shift로 달립니다. 키를 놓으면 급정지하고 Space로 점프합니다. 드래그로 시점을 돌리고 휠로 확대합니다. P로 멈추고 화살표로 한 프레임씩 확인합니다.
 
 ## 이전 비교 자료
 

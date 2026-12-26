@@ -5,12 +5,12 @@
   "license": "Unlicense",
   "files": {
     "grok-workout.glb": {
-      "bytes": 65947976,
-      "sha256": "6e5cd81380bc6616c0bb64dfe6bb3f1213b2abf728ba62b9388236274b9de958",
+      "bytes": 66937004,
+      "sha256": "649ff225defd2cf9f01e4d0638843d7159ebfd6fd24cd707961cedfc9b9899ab",
       "triangles": 739002,
       "meshes": 10,
       "bones": 150,
-      "morphs": 31,
+      "morphs": 39,
       "clips": [
         "Idle_Loop",
         "Walk_Loop",
@@ -18,16 +18,17 @@
         "Sprint_Loop",
         "Crouch_Idle_Loop",
         "Sitting_Idle_Loop",
-        "Idle_Talking_Loop"
+        "Idle_Talking_Loop",
+        "squat"
       ]
     },
     "grok-workout-game-mid.glb": {
-      "bytes": 32826100,
-      "sha256": "a822a57a60fbfe4605316c65ec9727793086d9c2cf363bb122927c4f4307f860",
+      "bytes": 33815248,
+      "sha256": "d2497429932ddfcd9b62f897faaaadd7636e6c024c533e54c1f95f2d7cfbb1f3",
       "triangles": 466384,
       "meshes": 10,
       "bones": 150,
-      "morphs": 31,
+      "morphs": 39,
       "clips": [
         "Idle_Loop",
         "Walk_Loop",
@@ -35,7 +36,8 @@
         "Sprint_Loop",
         "Crouch_Idle_Loop",
         "Sitting_Idle_Loop",
-        "Idle_Talking_Loop"
+        "Idle_Talking_Loop",
+        "squat"
       ]
     }
   }

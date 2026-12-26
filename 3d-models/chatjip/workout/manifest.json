@@ -1,0 +1,68 @@
+{
+  "character": "chatjip",
+  "outfit": "workout",
+  "adult": true,
+  "license": "Unlicense",
+  "files": {
+    "chatjip-workout.glb": {
+      "bytes": 40811396,
+      "sha256": "c1fce33c72f3b1bc00cc3f8f4e55bc835d66e0b5cfc51389a5908794d511b25f",
+      "triangles": 431283,
+      "meshes": 7,
+      "bones": 93,
+      "morphs": 64,
+      "clips": [
+        "ChatjipV1_Idle_Loop",
+        "ChatjipV1_Walk_Loop",
+        "ChatjipV1_Run_Loop",
+        "squat"
+      ]
+    },
+    "chatjip-workout-game-high.glb": {
+      "bytes": 49008064,
+      "sha256": "d3b7919d363c327e16083f4ae88e185398d3164d7231bca560cb60193104b232",
+      "triangles": 229567,
+      "meshes": 9,
+      "bones": 93,
+      "morphs": 64,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "airborne",
+        "awaken",
+        "blood",
+        "carry",
+        "carryIdle",
+        "dash",
+        "dashSmash",
+        "death",
+        "down",
+        "drink",
+        "exhaust",
+        "flinch",
+        "fury",
+        "getUp",
+        "heavy1",
+        "heavy2",
+        "heavy2_2",
+        "heavy2_3",
+        "heavy3",
+        "heavy4",
+        "spear_idle",
+        "lift",
+        "light1",
+        "light2",
+        "light3",
+        "light4",
+        "recover",
+        "roll",
+        "slam",
+        "spinFinish",
+        "toss",
+        "spear_walk",
+        "squat"
+      ]
+    }
+  }
+}

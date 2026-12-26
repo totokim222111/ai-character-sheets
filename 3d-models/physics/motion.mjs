@@ -1,6 +1,208 @@
+// viewer/sleeve.mjs
+function sleeveDriver(T, root, id) {
+  if (id !== "claude" || root.getObjectByName("WorkoutTop")) return null;
+  const get = (k) => root.getObjectByName(k), arms = [], saved = [];
+  for (const side of ["L", "R"]) {
+    const upper = get("J_Bip_" + side + "_UpperArm"), lower = get("J_Bip_" + side + "_LowerArm");
+    const elbow = get("Finish_Elbow_" + side), fans = [1, 2, 3].map((i) => get("Fan_Arm_" + side + "_" + i));
+    if (!upper || !lower || !fans.every((b) => b && b.parent === upper.parent)) continue;
+    const inverse = upper.quaternion.clone().invert();
+    const outward = new T.Vector3(side === "L" ? 1 : -1, 0, 0).applyQuaternion(root.getWorldQuaternion(new T.Quaternion())).applyQuaternion(upper.parent.getWorldQuaternion(new T.Quaternion()).invert());
+    const guides = fans.map((b, i) => {
+      saved.push([b.position, b.position.clone()], [b.quaternion, b.quaternion.clone()]);
+      return { b, fraction: [0.81, 0.96, 1][i], clearance: [0.042, 0.022, 6e-3][i], offset: b.position.clone().sub(upper.position).applyQuaternion(inverse), rotation: inverse.clone().multiply(b.quaternion) };
+    });
+    if (elbow) saved.push([elbow.quaternion, elbow.quaternion.clone()]);
+    arms.push({ upper, lower, elbow, guides, outward, bind: upper.quaternion.clone(), rot: new T.Quaternion(), rest: lower.quaternion.clone() });
+  }
+  if (!arms.length) return null;
+  let active = false;
+  function restore() {
+    if (!active) return;
+    for (const [slot, copy] of saved) slot.copy(copy);
+    active = false;
+  }
+  function apply() {
+    if (!active) for (const [slot, copy] of saved) copy.copy(slot);
+    active = true;
+    for (const { upper, lower, elbow, guides, outward, bind, rot, rest } of arms) {
+      const spread = Math.min(1, bind.angleTo(upper.quaternion) / 0.68);
+      for (const { b, offset, rotation, clearance, fraction } of guides) {
+        rot.copy(bind).slerp(upper.quaternion, fraction);
+        b.position.copy(offset).applyQuaternion(rot).add(upper.position).addScaledVector(outward, spread * clearance);
+        b.quaternion.copy(rot).multiply(rotation);
+      }
+      if (elbow) elbow.quaternion.copy(rest).slerp(lower.quaternion, 0.5);
+    }
+  }
+  return { apply, restore };
+}
+
+// viewer/arm-contact.mjs
+var clamp = (x) => Math.min(1, Math.max(0, x));
+function armContact(T, root, chest, lookup, sides) {
+  const fit = chest.userData.armFit;
+  if (!fit) return null;
+  const surfaces = [], points = fit.surface, rad = fit.radii, origin = fit.origin;
+  root.traverse((o) => {
+    const i = o.morphTargetDictionary?.ArmPress_L;
+    if (i != null) surfaces.push({ o, i, old: new Float32Array(4) });
+  });
+  if (!surfaces.length) return null;
+  const pose = [0, 1].map((i) => {
+    const side = i ? "R" : "L";
+    return {
+      arm: lookup("UpperArm", side),
+      elbow: lookup("LowerArm", side),
+      hand: lookup("Hand", side),
+      a: new T.Vector3(),
+      b: new T.Vector3(),
+      c: new T.Vector3(),
+      side: 0,
+      front: 0,
+      s: 0,
+      f: 0
+    };
+  });
+  const base = new T.Vector3();
+  const offset = (v, b, q, s) => v.setFromMatrixPosition(b.matrixWorld).sub(base).applyQuaternion(q).multiplyScalar(s);
+  let checks = 0;
+  function segment(k, a, b, r0, r1, sign, dy, dz) {
+    const minZ = Math.min(a.z, b.z), maxZ = Math.max(a.z, b.z);
+    const R = Math.max(r0, r1) + 4;
+    if (maxZ + R < -10 || minZ - R > origin[2] + 127 || Math.min(a.x * sign, b.x * sign) > origin[0] + 93 + R || Math.max(a.y, b.y) < origin[1] - 80 - R || Math.min(a.y, b.y) > origin[1] + 80 + R) return;
+    const x = a.x * sign, y = a.y, z = a.z, vx = (b.x - a.x) * sign, vy = b.y - a.y, vz = b.z - a.z;
+    const invLength = 1 / (vx * vx + vy * vy + vz * vz + 1e-8);
+    for (let i = 0; i < points.length; i++) {
+      const sample = points[i], sx = sample[0], sy = sample[1] + dy, sz = sample[2] + dz;
+      const t = clamp(((sx - x) * vx + (sy - y) * vy + (sz - z) * vz) * invLength);
+      const dx = x + t * vx - sx, ey = y + t * vy - sy, ez = z + t * vz - sz;
+      const d2 = dx * dx + ey * ey + ez * ez, r = r0 + (r1 - r0) * t + 3.3;
+      if (d2 > r * r) continue;
+      checks++;
+      const gap = Math.sqrt(d2), overlap = r - gap;
+      const ax = Math.max(0, dx), az = Math.max(0, ez);
+      const dot = Math.sqrt(ax * ax + az * az);
+      if (dot < 1.5) continue;
+      const nx = ax / dot, nz = az / dot;
+      const depth = overlap * overlap / (overlap + 1.3);
+      const side = sample[3] * nx, front = sample[4] * nz;
+      const denom = side * side + front * front + 9;
+      k.s = Math.max(k.s, depth * side / denom);
+      k.f = Math.max(k.f, depth * front / denom);
+    }
+  }
+  function update(dt, scale, snap, gain) {
+    base.setFromMatrixPosition(chest.matrixWorld);
+    const inv = sides[0].probe.inv;
+    const release = snap ? 0 : Math.exp(-dt * 21.5);
+    checks = 0;
+    for (let i = 0; i < 2; i++) {
+      const k = pose[i], sign = i ? -1 : 1, factor = 1e3 / scale;
+      offset(k.a, k.arm, inv, factor);
+      offset(k.b, k.elbow, inv, factor);
+      offset(k.c, k.hand, inv, factor);
+      const dy = sides[i].low.y * 735, dz = sides[i].low.z * 740;
+      k.s = 0;
+      k.f = 0;
+      segment(k, k.a, k.b, rad[0], rad[1], sign, dy, dz);
+      segment(k, k.b, k.c, rad[1], rad[2], sign, dy, dz);
+      const ns = clamp(k.s * gain), nf = clamp(k.f * gain);
+      k.side = ns + Math.max(0, k.side - ns) * release;
+      k.front = nf + Math.max(0, k.front - nf) * release;
+      if (k.side < 1e-4) k.side = 0;
+      if (k.front < 1e-4) k.front = 0;
+    }
+    for (let j = 0; j < surfaces.length; j++) {
+      const e = surfaces[j], i = e.i, w = e.o.morphTargetInfluences;
+      for (let a = 0; a < 4; a++) e.old[a] = w[i + a];
+      w[i] = pose[0].side;
+      w[i + 1] = pose[1].side;
+      w[i + 2] = pose[0].front;
+      w[i + 3] = pose[1].front;
+    }
+  }
+  function restore() {
+    for (let j = 0; j < surfaces.length; j++) {
+      const e = surfaces[j], w = e.o.morphTargetInfluences;
+      for (let k = 0; k < 4; k++) w[e.i + k] = e.old[k];
+    }
+  }
+  function reset() {
+    for (const k of pose) {
+      k.side = k.front = k.s = k.f = 0;
+    }
+  }
+  return { restore, reset, update, pose, count: points.length, checks: () => checks };
+}
+
+// viewer/long-dress.mjs
+function longDress(T, root, hips) {
+  const v = () => new T.Vector3(), q = () => new T.Quaternion(), find = (n) => root.getObjectByName(n);
+  const feet = ["leftFoot", "rightFoot"].map(find), knees = ["leftLowerLeg", "rightLowerLeg"].map(find);
+  const rows = [];
+  for (let i = 0; i < 16; i++) {
+    const name = i.toString().padStart(2, "0"), j = Math.min(i, 16 - i), a = i * Math.PI / 8;
+    const bones = ["skirt" + name + "_1", "skirt" + name + "_2", "skirt" + name + "_3", "apron" + name, "petti" + name].map(find);
+    if (!bones[0]) continue;
+    const save = bones.map((b) => b && [b.position.clone(), b.quaternion.clone()]);
+    rows.push({ j, a, bones, save });
+  }
+  const x = v().set(1, 0, 0), d = v(), u = v(), temp = q(), dir = v();
+  let active = false;
+  const clamp4 = (a) => Math.min(1, Math.max(0, a));
+  return {
+    restore() {
+      if (active) for (const { bones, save } of rows) for (let k = 0; k < bones.length; k++) {
+        const b = bones[k];
+        if (b) {
+          b.position.copy(save[k][0]);
+          b.quaternion.copy(save[k][1]);
+        }
+      }
+      active = false;
+    },
+    update() {
+      if (!rows.length) return;
+      const inv = root.matrixWorld.clone().invert(), at = (b) => v().setFromMatrixPosition(b.matrixWorld).applyMatrix4(inv);
+      const hip = at(hips), K = knees.map(at), F = feet.map(at);
+      const t = clamp4((0.785 - hip.y + Math.min(...F.map((o) => o.y))) / 0.374);
+      const bend = clamp4((Math.min(...K.map((o) => o.z)) - hip.z - 0.075) / 0.117);
+      if (t * bend < 1e-5) return;
+      active = true;
+      for (const { j, a, bones, save } of rows) {
+        const p = t ** 0.74 * bend;
+        const delta = clamp4((K[a > Math.PI ? 1 : 0].z - hip.z - 0.19) * 4);
+        const front = [1, 1, 1, 0.74, 0.065, 0, 0, 0, 0][j];
+        const contact = clamp4((t - 0.29) / 0.71) * bend;
+        const tilt = [91, 94, 93, 71, 8, 2, 0, 0, 0][j] * p;
+        const drop = [19, 22, 24, 20, 8, 0, 0, 0, 0][j] * p;
+        const base = [3, 4, 7, 8, 2, 0, 0, 0, 0][j] * p;
+        const fan = [0, 0, 2, 8, 24, 31, 32, 31, 29][j] * contact;
+        dir.set(-Math.cos(a), 0, Math.sin(a));
+        const rad = Math.PI / 180;
+        for (let k = 0; k < bones.length; k++) {
+          const b = bones[k];
+          if (!b) continue;
+          save[k][0].copy(b.position);
+          save[k][1].copy(b.quaternion);
+          const first = k === 0, upper = k === 1 || k === 3;
+          const rot = first ? -tilt : upper ? tilt - drop : drop - base;
+          const spread = fan * (first ? 0.62 : upper ? 0.46 : 0.21);
+          b.quaternion.premultiply(temp.setFromAxisAngle(x, rot * rad)).premultiply(temp.setFromAxisAngle(dir, spread * rad));
+          if (first) {
+            b.position.y += 0.031 * front * p;
+            b.position.z += 0.025 * front * p * (0.68 + delta * 0.48);
+          }
+        }
+      }
+    }
+  };
+}
+
 // viewer/character-physics.mjs
-var clamp = (x, a, b) => Math.max(a, Math.min(x, b));
-var sat = (x) => clamp(x, 0, 1);
+var clamp2 = (x, a, b) => Math.max(a, Math.min(x, b));
+var sat = (x) => clamp2(x, 0, 1);
 var smooth = (a, b, x) => {
   const t = sat((x - a) / (b - a));
   return t * t * (3 - 2 * t);
@@ -277,7 +479,7 @@ function createCharacterPhysics(T, root, options = {}) {
   const euler = new T.Euler();
   const lower = V(), upper = V();
   function writeTorso() {
-    const gain = clamp(settings.bustGain, 0, 1.6);
+    const gain = clamp2(settings.bustGain, 0, 1.6);
     for (const b of torso) {
       const a = b.main;
       const y = b.tip.x * gain;
@@ -416,7 +618,7 @@ function createCharacterPhysics(T, root, options = {}) {
         if (j) {
           const force = b.travel.copy(s.local).multiplyScalar(-(0.38 + 0.44 * r));
           force.addScaledVector(g.gravity, 0.78).addScaledVector(g.air, (g.short ? 0.42 : 1.8) * r);
-          force.multiplyScalar(clamp(settings.hairGain, 0, 1.8));
+          force.multiplyScalar(clamp2(settings.hairGain, 0, 1.8));
           force.addScaledVector(b.offset, -stiff * stiff).addScaledVector(prev.offset, stiff * stiff * 0.48);
           b.vel.addScaledVector(force, dt).multiplyScalar(1 / (1 + dt * stiff * (g.short ? 1.45 : 1.03)));
           b.offset.addScaledVector(b.vel, dt).clampLength(0, g.range * (0.14 + 0.86 * r));
@@ -460,7 +662,7 @@ function createCharacterPhysics(T, root, options = {}) {
           current.subVectors(child.p, b.p).normalize();
           swing.setFromUnitVectors(temp, current);
           const mx = g.short ? 0.135 : g.bob ? 0.21 : g.front ? 0.36 : 0.65;
-          const angle = 2 * Math.acos(clamp(swing.w, -1, 1));
+          const angle = 2 * Math.acos(clamp2(swing.w, -1, 1));
           if (angle > mx) swing.slerp(turn.identity(), 1 - mx / angle);
         }
         rot.copy(swing).multiply(f.q).multiply(b.a.bind);
@@ -517,7 +719,7 @@ function createCharacterPhysics(T, root, options = {}) {
     const along = x * l.x + z * l.z;
     const axial = l.h * along - l.c * y;
     const lateral = x * l.z - z * l.x;
-    const radius = (gem ? 0.119 : 0.132) - (gem ? 0.029 : 0.023) * sat(axial / l.len) + clamp(settings.clearance, -8e-3, 0.025);
+    const radius = (gem ? 0.119 : 0.132) - (gem ? 0.029 : 0.023) * sat(axial / l.len) + clamp2(settings.clearance, -8e-3, 0.025);
     const height = l.h * y + l.c * along;
     const edge = Math.max(0, -axial, axial - l.len);
     const d = Math.hypot(lateral, edge);
@@ -564,7 +766,7 @@ function createCharacterPhysics(T, root, options = {}) {
     }
   }
   function solveSkirt(dt, snap) {
-    const softness = gem ? 1.09 : 0.95, gain = clamp(settings.hemGain, 0, 1.75);
+    const softness = gem ? 1.09 : 0.95, gain = clamp2(settings.hemGain, 0, 1.75);
     for (const col of panels) {
       const i = col.i;
       if (snap) col.twist.x = col.twist.v = 0;
@@ -596,7 +798,7 @@ function createCharacterPhysics(T, root, options = {}) {
           b.s.x = b.floor;
         }
         constrain(b.s, b.floor > 0 ? b.floor : -0.047 * r, 1.74);
-        b.s.v = clamp(b.s.v, -9, 9);
+        b.s.v = clamp2(b.s.v, -9, 9);
         b.angle = b.s.x;
       }
     for (let i = 0; i < 4; i++) {
@@ -933,12 +1135,19 @@ var deep_default = { expressions: { question: { name: "\uAC38\uC6C3", w: { small
 var TAU = 2 * Math.PI;
 var sat2 = (x, cap) => cap * Math.tanh(x / cap);
 var profile = {
-  jipi: [4.68, 3.39, 0.43, 0.95, 0.019],
-  jacket: [5.18, 3.81, 0.51, 0.82, 0.016],
-  gem: [4.92, 3.64, 0.47, 0.91, 0.017],
-  claude: [5.2, 3.86, 0.51, 0.83, 0.016],
-  grok: [4.74, 3.49, 0.455, 0.94, 0.018],
-  deepseek: [4.92, 3.57, 0.48, 0.89, 0.017]
+  jipi: [6.48, 4.17, 0.42, 0.865, 0.0145],
+  jacket: [6.64, 4.28, 0.5, 0.885, 0.0147],
+  gem: [6.65, 4.35, 0.56, 0.91, 0.0135],
+  claude: [5.96, 3.5, 0.49, 0.96, 0.018],
+  grok: [5.45, 2.86, 0.4, 1.04, 0.0235],
+  deepseek: [5.74, 3.21, 0.455, 0.96, 0.019]
+};
+var sportProfile = {
+  jipi: [6.77, 4.46, 0.48, 0.905, 0.0136],
+  gem: [6.91, 4.6, 0.59, 0.97, 0.014],
+  claude: [6.1, 3.65, 0.5, 0.99, 0.0175],
+  grok: [5.74, 3.02, 0.45, 1.07, 0.0225],
+  deepseek: [6, 3.49, 0.494, 0.99, 0.0185]
 };
 function joint(root, id, part, side = "C") {
   let name = "J_Bip_" + side + "_" + part;
@@ -987,16 +1196,21 @@ function createMotion(T, root, id, options = {}) {
   id = id.replace(/sport$/, "");
   if (!profile[id]) throw Error("Unknown rig " + id);
   const V = (...a) => new T.Vector3(...a), Q = () => new T.Quaternion(), by = (k) => root.getObjectByName(k);
-  const [support, lag, zeta, drive, limit2] = profile[id];
+  const reactive = !!joint(root, id, "UpperChest").userData.armFit && !!by("WorkoutTop") && (id === "gem" || id === "jipi");
+  const [support, lag, zeta, drive, limit2] = reactive ? id === "jipi" ? [7.08, 3.82, 0.415, 0.955, 0.0152] : [7.12, 4.04, 0.475, 0.992, 0.0148] : by("WorkoutTop") && sportProfile[id] || profile[id];
   const c = joint(root, id, "UpperChest"), head = joint(root, id, "Head"), hips = joint(root, id, "Hips");
   const bake = !!options.bake, ext = !!options.external, live = !ext && !bake;
+  const sleeve = ext ? sleeveDriver(T, root, id) : null;
   const deep = id === "deepseek", grok = id === "grok", basic = !deep && !grok;
   root.updateWorldMatrix(true, true);
   const bindRoot = root.getWorldQuaternion(Q()), Cinv = c.getWorldQuaternion(Q()).invert().multiply(bindRoot);
   const settings = { hair: 1, cloth: 1, bust: 1, ...options };
   const sport = !!by("WorkoutTop");
+  const coupled = deep && sport && !!by("upperChest")?.userData.linkedPanel;
+  const common = V();
   const pleats = live && (id === "gem" || id === "claude" && !sport);
-  const aux = pleats ? createCharacterPhysics(T, root, { bust: false, hair: false, jacket: false, jointFallback: false, authoredSeat: true, hemGain: 1.16, air: 1.24 }) : ext && basic ? createCharacterPhysics(T, root, { bust: false, hairGain: 1.08, hemGain: 1.12, air: 1.1 }) : null;
+  const aux = pleats ? createCharacterPhysics(T, root, { bust: false, hair: false, jacket: false, jointFallback: false, authoredSeat: true, clearance: id === "claude" ? 0.012 : 0, hemGain: 1.16, air: 1.24 }) : ext && basic ? createCharacterPhysics(T, root, { bust: false, hairGain: 1.08, clearance: id === "claude" ? 0.012 : 0, hemGain: 1.12, air: 1.1 }) : null;
+  const drape = deep && ext && !sport ? longDress(T, root, hips) : null;
   const tide = deep && !bake ? createDeepseekPhysics(T, root, deep_default.physics) : null;
   const lookup = /* @__PURE__ */ new Map(), joints = [], shapes = [], hems = [];
   function own(b, path, kind) {
@@ -1012,11 +1226,29 @@ function createMotion(T, root, id, options = {}) {
     const i = o.morphTargetDictionary?.DrapeLift_L;
     if (i != null) shapes.push({ o, i, old: Array(o.morphTargetDictionary.DrapeSupport != null ? 5 : 4).fill(0) });
   });
+  const rib = joint(root, id, "Chest") || c, baseOrigin = c.getWorldPosition(V()), baseScale = root.getWorldScale(V()).x;
+  const [height, reach, clearance] = {
+    grok: sport ? [-0.142, 0.11, 37e-4] : [-0.108, 0.113, 31e-4],
+    gem: sport ? [-0.104, 0.084, 46e-4] : [-0.111, 0.087, 49e-4],
+    jipi: [sport ? -0.07 : -0.065, sport ? 0.082 : 0.077, sport ? 44e-4 : 49e-4],
+    jacket: [-0.068, 0.082, 56e-4],
+    claude: [-0.082, 0.078, sport ? 4e-3 : 43e-4],
+    deepseek: [-0.066, sport ? 0.086 : 0.091, sport ? 4e-3 : 36e-4]
+  }[id];
+  const origin = V(), relative = V();
+  const patch = (sign, lateral, rise, slope) => {
+    const off = V(sign * lateral, height + rise, reach - rise * 0.56);
+    const bind = rib.worldToLocal(off.clone().multiplyScalar(baseScale).applyQuaternion(bindRoot).add(baseOrigin));
+    const normal = V(sign * (lateral - 0.035) * 4, slope, 1).normalize();
+    return { off, bind, normal, shift: 0 };
+  };
   const sides = [1, -1].map((sign) => {
     const k = "J_Sec_" + (sign === 1 ? "L" : "R") + "_Bust", p = by(k + "1"), f = by(k + "2");
     return {
       sign,
-      probe: sensor(T, root, c, V(0.061 * sign, -0.023, grok ? 0.115 : 0.108)),
+      contact: 0,
+      pads: [patch(sign, 0.036, 3e-3, 0.83), patch(sign, 0.061, 0, 1.16), patch(sign, 0.088, 6e-3, 0.91)],
+      probe: sensor(T, root, c, V(0.061 * sign, id === "jipi" ? sport ? -7e-3 : -3e-3 : id === "jacket" ? -6e-3 : -0.023, grok ? 0.119 : 0.105)),
       base: own(p, "position", "bust"),
       rotation: own(p, "quaternion", "bust"),
       tip: own(f, "position", "bust"),
@@ -1030,6 +1262,15 @@ function createMotion(T, root, id, options = {}) {
       up: V()
     };
   });
+  const contact = armContact(T, root, c, (part, side) => joint(root, id, part, side), sides);
+  const kneeFans = [];
+  if (deep) for (const s of ["L", "R"]) {
+    const shin = joint(root, id, "LowerLeg", s);
+    for (const pct of [50, 75]) {
+      const fan = by("J_Adj_" + s + "_LowerLegFan" + pct);
+      if (shin && fan) kneeFans.push({ shin, inv: shin.quaternion.clone().invert(), j: own(fan, "quaternion", "leg"), t: pct / 100 });
+    }
+  }
   const rows = [], anchors = /* @__PURE__ */ new Map();
   function chain(b, domain, index, count, amplitude, freq, damp, side = 0, hem = false, bob = false) {
     if (pleats && hem) return;
@@ -1037,8 +1278,8 @@ function createMotion(T, root, id, options = {}) {
     const key = domain + ":" + side;
     if (!anchors.has(key)) {
       const start = live ? root : pivot;
-      const height = live ? domain === "hair" ? 1.49 : 0.94 : 0;
-      anchors.set(key, sensor(T, root, start, V(side * (domain === "hair" ? 0.076 : 0.105), height, domain === "hair" ? -0.059 : 0.038)));
+      const height2 = live ? domain === "hair" ? 1.49 : 0.94 : 0;
+      anchors.set(key, sensor(T, root, start, V(side * (domain === "hair" ? 0.076 : 0.105), height2, domain === "hair" ? -0.059 : 0.038)));
     }
     const cell = own(b, bob ? "position" : "quaternion", domain);
     const d = index / count;
@@ -1085,6 +1326,9 @@ function createMotion(T, root, id, options = {}) {
       o.morphTargetInfluences[j] = old[0];
       o.morphTargetInfluences[j + 1] = old[1];
     }
+    sleeve?.restore();
+    contact?.restore();
+    drape?.restore();
     aux?.restore();
     tide?.restore();
     held = false;
@@ -1092,11 +1336,13 @@ function createMotion(T, root, id, options = {}) {
   function reset() {
     restore();
     fresh = true;
+    contact?.reset();
     aux?.reset();
     tide?.reset();
   }
   function update(dt, air) {
     if (held) throw Error("Call restore() before updating animation.");
+    sleeve?.apply();
     root.updateWorldMatrix(true, true);
     const scale = root.getWorldScale(tmp).x;
     pos.setFromMatrixPosition(root.matrixWorld);
@@ -1122,34 +1368,65 @@ function createMotion(T, root, id, options = {}) {
       tide.update(dt);
       for (const r2 of tide.rows) if (!(r2.kind === "hair" || r2.kind === "side" ? settings.hair : settings.cloth)) r2.b.quaternion.copy(r2.q);
     }
+    drape?.update();
     for (const k of joints) k.old.copy(k.b[k.path]);
     for (const { o, i, old } of shapes) for (let j = 0; j < old.length; j++) old[j] = o.morphTargetInfluences[i + j];
+    for (const { shin, inv, j, t } of kneeFans) {
+      rot.copy(shin.quaternion).multiply(inv);
+      j.b.quaternion.identity().slerp(rot, t).multiply(j.initial).normalize();
+    }
     held = true;
+    origin.setFromMatrixPosition(c.matrixWorld);
+    const sharedDrop = (sides[0].down.x + sides[1].down.x) * 0.5;
+    for (const s of sides) s.probe.read(dt, snap, scale);
+    if (coupled) common.addVectors(sides[0].probe.local, sides[1].probe.local).multiplyScalar(0.5);
     for (const s of sides) {
       const { x, y, z, down, slide, depth, probe: p, up, low } = s;
-      p.read(dt, snap, scale);
       if (snap) for (const t of [x, y, z, down, slide, depth]) t.reset();
       acc.copy(p.grav).sub(p.local);
+      if (coupled) acc.addScaledVector(p.local, 0.78).addScaledVector(common, -0.78);
+      for (const pad of s.pads) {
+        relative.copy(pad.bind).applyMatrix4(rib.matrixWorld).sub(origin).multiplyScalar(1 / scale).applyQuaternion(p.inv).sub(pad.off);
+        pad.shift = sat2(relative.dot(pad.normal), 0.012);
+      }
       for (let i = 0; i < steps; i++) {
-        y.advance(drive * (acc.y + 0.09 * acc.z), support, 0.74, h);
+        y.advance(drive * (acc.y + 0.055 * acc.z), support, 0.82, h);
         x.advance(0.41 * acc.x, support + 0.68, 0.77, h);
         z.advance(0.46 * acc.z - 0.084 * acc.y, support + 0.56, 0.79, h);
-        down.advance(drive * (0.37 * acc.y + 0.06 * acc.z), lag, zeta, h, 1.36 * y.x);
-        slide.advance(0.14 * acc.x, lag + 0.71, 0.63, h, 1.27 * x.x);
-        depth.advance(0.18 * acc.z, lag + 0.54, 0.6, h, 1.28 * z.x - 0.165 * down.x);
+        const slack = Math.min(1, Math.abs(down.x) / limit2);
+        const tension = (sport ? 0.16 : 0.11) * slack ** 2;
+        let fy = 0, fz = 0, fx = 0;
+        s.contact = 0;
+        for (const pad of s.pads) {
+          const n = pad.normal;
+          const overlap = pad.shift - clearance - (n.y * down.x + n.z * depth.x + n.x * slide.x);
+          if (overlap <= 0) continue;
+          const speed = n.y * down.v + n.z * depth.v + n.x * slide.v;
+          const area = overlap / (overlap + 28e-4);
+          const response = area * (overlap * (sport ? 985 : 820) - Math.min(speed, 0) * 12) / s.pads.length;
+          s.contact += area / s.pads.length;
+          fy += n.y * response;
+          fz += n.z * response;
+          fx += n.x * response;
+        }
+        down.advance(fy + drive * ((grok ? 0.558 : reactive ? 0.575 : 0.49) * acc.y + 0.048 * acc.z), lag * (1 + tension), zeta + 0.056 * slack, h, 1.12 * y.x + 0.12 * sharedDrop);
+        slide.advance(fx + (reactive ? 0.258 : 0.21) * acc.x, lag + 0.66, 0.56, h, 1.2 * x.x);
+        depth.advance(fz + 0.215 * acc.z, lag + 0.56, 0.56, h, 1.22 * z.x - 0.164 * down.x);
       }
       let gain = settings.bust;
-      low.set(sat2(slide.x, 78e-4), sat2(down.x, down.x < 0 ? limit2 : 0.888 * limit2), sat2(depth.x, 87e-4)).multiplyScalar(gain);
-      up.set(sat2(x.x, 36e-4), sat2(y.x, limit2 * 0.43), sat2(z.x, 4e-3)).multiplyScalar(gain * 0.83);
+      low.set(sat2(slide.x, 88e-4), sat2(down.x, down.x < 0 ? limit2 : 0.84 * limit2), sat2(depth.x, 72e-4)).multiplyScalar(gain);
+      up.set(sat2(x.x, 36e-4), sat2(y.x, limit2 * 0.43), sat2(z.x, 4e-3)).multiplyScalar(gain * (reactive ? 0.56 : 0.68));
       if (s.base) {
         s.base.b.position.copy(s.base.initial).add(v.copy(up).applyQuaternion(Cinv));
-        rot.setFromEuler(new T.Euler(-low.y * 2.1, up.x * 1.9, s.sign * up.y * 0.64));
+        rot.setFromEuler(new T.Euler(-low.y * 1.28, up.x * 1.2, s.sign * up.y * 0.54));
         q.copy(Cinv).multiply(rot).multiply(parent.copy(Cinv).invert());
         s.rotation.b.quaternion.copy(q).multiply(s.rotation.initial);
         s.base.b.updateWorldMatrix(false, false);
         if (s.tip) {
           s.base.b.getWorldQuaternion(parent).invert();
-          v.subVectors(low, up).applyQuaternion(p.orient).applyQuaternion(parent);
+          v.subVectors(low, up);
+          v.x += s.sign * sat2(-low.y * 0.082, 18e-4);
+          v.applyQuaternion(p.orient).applyQuaternion(parent);
           s.tip.b.position.copy(s.tip.initial).add(v);
         }
       }
@@ -1182,7 +1459,7 @@ function createMotion(T, root, id, options = {}) {
     }
     for (const a of anchors.values()) a.read(dt, snap, scale);
     for (const row of rows) {
-      const { b, probe: p, cell, x, z, hz, damp, reach, depth: d, hem, bob, side } = row;
+      const { b, probe: p, cell, x, z, hz, damp, reach: reach2, depth: d, hem, bob, side } = row;
       if (snap) {
         x.reset();
         z.reset();
@@ -1201,7 +1478,7 @@ function createMotion(T, root, id, options = {}) {
         tmp.set(sat2(x.x, 0.012), sat2(-0.3 * z.x, 4e-3), sat2(z.x, 0.012)).multiplyScalar(mul);
         b.position.copy(cell.old).add(tmp.applyQuaternion(p.orient).applyQuaternion(parent));
       } else {
-        const angleX = sat2(-z.x * 3.9, reach) * mul, angleZ = sat2(x.x * 3.9, reach) * mul;
+        const angleX = sat2(-z.x * 3.9, reach2) * mul, angleZ = sat2(x.x * 3.9, reach2) * mul;
         rot.setFromEuler(new T.Euler(angleX, hem ? angleZ * 0.33 : 0, angleZ));
         parent.multiply(p.orient);
         q.copy(parent).multiply(rot).multiply(parent.invert());
@@ -1209,8 +1486,169 @@ function createMotion(T, root, id, options = {}) {
       }
     }
     root.updateMatrixWorld(true);
+    contact?.update(dt, scale, snap, settings.pressure ?? 1);
   }
-  return { restore, reset, update, settings, joints, shapes, hems, sides, rows, dispose: reset };
+  return { contact, restore, reset, update, settings, joints, shapes, hems, sides, rows, dispose: reset };
+}
+
+// viewer/leg.mjs
+var clamp3 = (x, l = 0, h = 1) => Math.min(h, Math.max(l, x));
+function legSolver(T) {
+  const V = () => new T.Vector3(), Q = () => new T.Quaternion();
+  const a = V(), b = V(), c = V(), to = V(), axis = V(), pole = V(), knee = V(), v = V(), w = V();
+  const footQ = Q(), rot = Q(), parent = Q(), local = Q();
+  function aim(bone, from, goal) {
+    bone.parent.getWorldQuaternion(parent);
+    rot.setFromUnitVectors(from.normalize(), goal.normalize());
+    bone.quaternion.premultiply(local.copy(parent).invert().multiply(rot).multiply(parent));
+    bone.updateMatrixWorld(true);
+  }
+  return ({ top, mid, foot }, offset) => {
+    if (offset.lengthSq() < 1e-10) return;
+    a.setFromMatrixPosition(top.matrixWorld);
+    b.setFromMatrixPosition(mid.matrixWorld);
+    c.setFromMatrixPosition(foot.matrixWorld);
+    foot.getWorldQuaternion(footQ);
+    axis.subVectors(c, a).normalize();
+    pole.subVectors(b, a);
+    pole.addScaledVector(axis, -pole.dot(axis));
+    const bend = pole.length();
+    const forward = new T.Vector3(0, 0, 1);
+    let hip = top;
+    while (hip.parent && !hip.parent.isScene) hip = hip.parent;
+    forward.applyQuaternion(hip.quaternion);
+    forward.addScaledVector(axis, -forward.dot(axis)).normalize();
+    if (bend < 0.012 || pole.dot(forward) < 0) pole.copy(forward);
+    else pole.normalize().lerp(forward, 0.33).normalize();
+    const u = b.distanceTo(a), l = c.distanceTo(b);
+    to.copy(c).addScaledVector(offset, 1);
+    axis.subVectors(to, a);
+    const d = clamp3(axis.length(), Math.abs(l - u) + 5e-3, u + l - 2e-4);
+    axis.normalize();
+    pole.addScaledVector(axis, -pole.dot(axis)).normalize();
+    const h = (u * u - l * l + d * d) / (2 * d);
+    knee.copy(a).addScaledVector(axis, h).addScaledVector(pole, Math.sqrt(Math.max(0, u * u - h * h)));
+    to.copy(a).addScaledVector(axis, d);
+    aim(top, v.subVectors(b, a), w.subVectors(knee, a));
+    b.setFromMatrixPosition(mid.matrixWorld);
+    c.setFromMatrixPosition(foot.matrixWorld);
+    aim(mid, v.subVectors(c, b), w.subVectors(to, b));
+    foot.quaternion.copy(mid.getWorldQuaternion(parent).invert()).multiply(footQ);
+    foot.updateMatrixWorld(true);
+  };
+}
+
+// viewer/boxing.mjs
+function createBoxer(T, root, id, { previous = false } = {}) {
+  const v = (...p) => new T.Vector3(...p), q = () => new T.Quaternion(), pos = (b) => v().setFromMatrixPosition(b.matrixWorld);
+  const get = (n, s) => joint(root, id, n, s), mat = () => new T.Matrix4();
+  const sat3 = (x) => Math.max(0, Math.min(1, x)), smooth2 = (x) => sat3(x) ** 2 * (3 - 2 * sat3(x));
+  const hips = get("Hips"), chest = get("UpperChest"), spine = get("Spine"), ribs = get("Chest"), neck = get("Neck"), ik = legSolver(T);
+  const sport = !!root.getObjectByName("WorkoutTop");
+  const clearance = { jacket: 0.52, gem: sport ? 0.44 : 0, jipi: sport ? 0.052 : 0, claude: sport ? previous ? 0.62 : 0.72 : previous ? 0.02 : 0.21, deepseek: sport ? 0.27 : 0.5, grok: sport || previous ? 0 : 0.7 }[id];
+  const sleeve = previous ? null : sleeveDriver(T, root, id);
+  const bones = /* @__PURE__ */ new Set([hips, spine, ribs, chest, neck]);
+  root.updateMatrixWorld(true);
+  const define = (d, up) => {
+    const z = d.clone().normalize(), x = v().crossVectors(up, z).normalize(), y = v().crossVectors(z, x);
+    return q().setFromRotationMatrix(mat().makeBasis(x, y, z));
+  };
+  const arms = ["L", "R"].map((s, i) => {
+    const sign = i ? -1 : 1, upper = get("UpperArm", s), lower = get("LowerArm", s), hand = get("Hand", s), shoulder = get("Shoulder", s);
+    const leg = { top: get("UpperLeg", s), mid: get("LowerLeg", s), foot: get("Foot", s) };
+    for (const b of [upper, lower, hand, shoulder, ...Object.values(leg)]) bones.add(b);
+    const finger = (key, j) => get(key + (id === "deepseek" ? (key === "Thumb" ? ["Metacarpal", "Proximal", "Distal"] : ["Proximal", "Intermediate", "Distal"])[j] : j + 1), s);
+    const radial = pos(finger("Index", 0)).sub(pos(finger("Little", 0))).normalize();
+    const d = pos(finger("Middle", 0)).sub(pos(hand)).normalize();
+    const palm = define(d, radial).invert().multiply(hand.getWorldQuaternion(q()));
+    const curl = [];
+    for (const [index, key] of ["Index", "Middle", "Ring", "Little", "Thumb"].entries()) {
+      for (let j = 0; j < 3; j++) {
+        const b = finger(key, j);
+        if (!b) continue;
+        bones.add(b);
+        const axis = (index === 4 ? radial.clone().multiplyScalar(0.72).addScaledVector(d, -0.7).normalize() : radial.clone()).applyQuaternion(b.getWorldQuaternion(q()).invert());
+        const theta = index === 4 ? [0.32, 0.6, 0.62][j] : [1.14 + index * 0.043, 1.43, 1.04][j];
+        curl.push([b, b.quaternion.clone().multiply(q().setFromAxisAngle(axis, -sign * theta))]);
+      }
+    }
+    return { thumb: [0, 1, 2].map((j) => finger("Thumb", j)), index: finger("Index", 1), sign, upper, lower, hand, shoulder, palm, curl, leg, plant: pos(leg.foot).sub(pos(hips)), footRot: leg.foot.getWorldQuaternion(q()) };
+  });
+  const keep = [hips.position, ...Array.from(bones, (b) => b.quaternion)].map((x) => [x, x.clone()]);
+  const saved = keep.map(([x]) => [x, x.clone()]);
+  let active = false;
+  function restore() {
+    if (active) {
+      sleeve?.restore();
+      for (const [x, y] of saved) x.copy(y);
+      active = false;
+    }
+  }
+  function globalRotation(b, turn) {
+    const parent = b.parent.getWorldQuaternion(q());
+    b.quaternion.premultiply(parent.clone().invert().multiply(turn).multiply(parent));
+    b.updateMatrixWorld(true);
+  }
+  const rotate = (bone, pitch, yaw, roll) => globalRotation(bone, q().setFromEuler(new T.Euler(pitch, yaw, roll, "YXZ")));
+  const align = (bone, child, target) => globalRotation(bone, q().setFromUnitVectors(pos(child).sub(pos(bone)).normalize(), target.normalize()));
+  const pulse = (t, peak, a, b) => smooth2((t - peak + a) / a) * smooth2((peak + b - t) / b);
+  function apply(seconds) {
+    restore();
+    for (const [x, y] of saved) y.copy(x);
+    active = true;
+    for (const [x, y] of keep) x.copy(y);
+    root.updateMatrixWorld(true);
+    const t = seconds % 4;
+    const L = (dt) => pulse(t + dt, 0.62, 0.22, 0.265) + pulse(t + dt, 2.28, 0.185, 0.22) + pulse(t + dt, 2.71, 0.19, 0.215);
+    const R = (dt) => pulse(t + dt, 1.065, 0.25, 0.31) + pulse(t + dt, 3.14, 0.23, 0.325);
+    const slip = pulse(t, 1.69, 0.39, 0.41) + 0.66 * pulse(t, 3.64, 0.3, 0.32);
+    const bob = Math.cos(4 * Math.PI * (t - 0.036)), rock = Math.sin(2 * Math.PI * t);
+    const shift = v(0.013 * rock - 0.036 * slip + 0.036 * R(0.083) - 0.023 * L(0.084), -0.067 + 0.013 * bob - 0.049 * slip + 0.012 * R(0.042), 6e-3 + 0.012 * rock + 0.017 * L(0.08) + 0.023 * R(0.08));
+    const zero = pos(hips);
+    const twist = -0.27 - 0.21 * L(0.052) + 0.66 * R(0.05) + 0.066 * slip;
+    const pelvis = -0.16 - 0.09 * L(0.094) + 0.32 * R(0.096);
+    hips.position.copy(hips.parent.worldToLocal(zero.clone().add(shift)));
+    rotate(hips, 0, pelvis, 0);
+    const upright = id === "claude" && sport && !previous;
+    rotate(spine, (upright ? 0.014 : 0.068) + slip * 0.072, (twist - pelvis) * 0.54, 0.07 * slip);
+    rotate(ribs, (upright ? 4e-3 : 0.024) + slip * 0.055, (twist - pelvis) * 0.46, -0.028 * L(0) + 0.044 * R(0) + 0.076 * slip);
+    rotate(neck, upright ? -0.023 : 0.025, -twist * 0.86, -slip * 0.096);
+    for (const [i, a] of arms.entries()) {
+      const { sign, upper, lower, shoulder, leg, hand, curl, palm } = a;
+      const j = i ? R(0) : L(0), advance = i ? R(0.03) : L(0.03), opp = i ? L(0) : R(0);
+      const plant = zero.clone().add(a.plant);
+      plant.x = zero.x + sign * Math.max(0.148, Math.abs(a.plant.x));
+      plant.z += i ? -0.161 : 0.163;
+      ik(leg, plant.sub(pos(leg.foot)));
+      leg.foot.quaternion.copy(leg.mid.getWorldQuaternion(q()).invert()).multiply(q().setFromAxisAngle(v(0, 1, 0), i ? -0.29 : 0.075)).multiply(a.footRot);
+      rotate(shoulder, 0, -sign * (0.085 + 0.21 * advance), sign * (0.035 + 0.116 * advance));
+      const A = pos(upper), u = A.distanceTo(pos(lower)), l = pos(lower).distanceTo(pos(hand)), span = l + u;
+      const guard = pos(chest).add(v(sign * ((i ? 0.139 : 0.144) + 0.012 * clearance + 0.018 * opp), 0.15 + 0.022 * opp + (i ? 0.011 : 0), (i ? 0.17 : 0.211) + 0.065 * clearance + 0.025 * opp));
+      const target = A.clone().addScaledVector(v(-sign * (i ? 0.21 : 0.17), id === "deepseek" ? 0.216 : 0.16, 0.977).normalize(), span * (id === "deepseek" ? 0.968 : 0.988));
+      const axis = guard.lerp(target, j).sub(A);
+      const distance = Math.min(span * 0.988, Math.max(span * 0.355, axis.length()));
+      axis.normalize();
+      const pole = v(sign * (0.52 + clearance * (1 + 0.36 * opp + 1.2 * j * (1 - j)) + (upright ? 0.46 : 0.28) * opp + 0.24 * j), -1, -0.17);
+      pole.addScaledVector(axis, -pole.dot(axis)).normalize();
+      const h = (u * u - l * l + distance * distance) / (2 * distance);
+      const bend = axis.clone().multiplyScalar(h).addScaledVector(pole, Math.sqrt(Math.max(0, u * u - h * h)));
+      align(upper, lower, bend.clone());
+      const fore = axis.clone().multiplyScalar(distance).sub(bend).normalize();
+      align(lower, hand, fore.clone());
+      const fingers = fore.clone().lerp(v(0, 0.96, 0.3), 0.25 * (1 - j)).normalize();
+      const thumbEdge = v(-sign * (0.32 + j * 0.73), 0.17 + 0.38 * j, -0.96 * (1 - j));
+      hand.quaternion.copy(lower.getWorldQuaternion(q()).invert()).multiply(define(fingers, thumbEdge)).multiply(palm);
+      for (const [b, rotation] of curl) b.quaternion.copy(rotation);
+      hand.updateMatrixWorld(true);
+      const inward = v(-sign, 0, 0).applyQuaternion(define(fingers, thumbEdge));
+      const tip = pos(a.index).addScaledVector(inward, 0.013).addScaledVector(fingers, -0.015);
+      align(a.thumb[0], a.thumb[1], tip.clone().sub(pos(a.thumb[0])));
+      align(a.thumb[1], a.thumb[2], tip.sub(pos(a.thumb[1])));
+    }
+    sleeve?.apply();
+    root.updateMatrixWorld(true);
+  }
+  return { apply, restore, duration: 4 };
 }
 
 // viewer/jipi-motion.mjs
@@ -1266,6 +1704,7 @@ var THREE_CHUNK = () => CH.lights_physical_pars_fragment.replace("vec3 specularB
 	vec3 irradiance = sc_ * mix( vec3( 1. ), tn_, uSss ) * mix( mix( .10, 1., smoothstep( .12, .80, dot( geometryNormal, geometryViewDir ) ) ), 1., bk_ ) * directLight.color;`);
 export {
   applySkin,
+  createBoxer,
   createMotion,
   joint,
   setChunk,

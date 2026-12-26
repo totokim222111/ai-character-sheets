@@ -2,24 +2,24 @@
 
 [젬짱 3D 모델](../README.md) v5에 흰색·남색 테니스 셔츠, 주름치마와 불투명한 속바지, 양말, 러닝화를 입힌 판입니다. 만 20세 이상의 성인 캐릭터이며, 얼굴과 머리카락은 기본복 최종본을 기준으로 맞췄습니다.
 
-![앞, 45도, 옆, 뒤](previews/turnaround.jpg)
+![정면, 사선, 측면, 후면](previews/turnaround.jpg)
 
-| 용도 | 받을 파일 | 삼각형 | 용량 |
-|---|---|---:|---:|
-| 편집·영상 | [`gemhwang-workout.glb`](gemhwang-workout.glb) | 187,631 | 51.0 MiB |
-| 게임 중화질 | [`gemhwang-workout-game-mid.glb`](gemhwang-workout-game-mid.glb) | 179,399 | 20.1 MiB |
+| 용도 | 파일 | 삼각형 | 용량 | 뼈 | 동작 |
+|---|---|---:|---:|---:|---:|
+| 편집·영상 | [gemhwang-workout.glb](gemhwang-workout.glb) | 189,753 | 53.4 MiB | 189 | 13 |
+| 게임 중화질 | [gemhwang-workout-game-mid.glb](gemhwang-workout-game-mid.glb) | 181,521 | 22.5 MiB | 189 | 13 |
 
-두 파일의 뼈(189개), 셰이프 키(59개), 동작(12개)은 같습니다. 크기와 SHA-256은 [`manifest.json`](manifest.json)에 있습니다.
+[비교 뷰어](../../compare/README.md)　·　[동작 목록과 SHA-256](manifest.json)
 
-![게임 중화질로 본 동작](previews/motions.jpg)
+![달리기, 스쿼트, 복싱, 착지](previews/motions.jpg)
 
 ## 쓰는 법
 
 - 단위는 미터, 위는 +Y, 정면은 +Z입니다.
 - 옷은 `WorkoutTop` `skirt` `WorkoutShorts` `WorkoutSocks` `Sneakers` 메시로 나뉘어 있습니다.
-- 뼈 189개와 동작 12개는 v5와 같습니다. 치마는 원래 주름과 흔들림 뼈를 그대로 쓰고 허리 위치와 색만 바꿨습니다.
+- 뼈 189개와 동작 13개는 v5와 같습니다. 치마는 원래 주름과 흔들림 뼈를 그대로 쓰고 허리 위치와 색만 바꿨습니다.
 - 멜빵·체형 조절용 셰이프 키는 옷이 달라 넣지 않았습니다. 표정 키는 그대로입니다.
-- 동작: `Sitting_Idle_Loop` `UAL1_Sitting_Enter` `UAL1_Sitting_Idle_Loop` `UAL1_Sitting_Exit` `GemV4_Walk_Loop` `GemV4_Jog_Loop` `GemV4_Sprint_Loop` `GemV4_ExitToWalk` `GemV4_StandBreathe_Loop` `GemV4_Disagree_Loop` `GemV4_PhoneTalk_Loop` `GemV4_SpellFocus_Loop`
+- 내장 동작은 `Sitting_Idle_Loop`, `UAL1_Sitting_Enter`, `UAL1_Sitting_Idle_Loop`, `UAL1_Sitting_Exit`, `GemV4_Walk_Loop`, `GemV4_Jog_Loop`, `GemV4_Sprint_Loop`, `GemV4_ExitToWalk`, `GemV4_StandBreathe_Loop`, `GemV4_Disagree_Loop`, `GemV4_PhoneTalk_Loop`, `GemV4_SpellFocus_Loop`, `squat`입니다.
 
 ## 한계
 
@@ -31,4 +31,4 @@
 
 ---
 
-**English.** Gemhwang in a tennis polo, a pleated skirt over opaque shorts, socks and running shoes, based on the [original model](../README.md). Use `gemhwang-workout.glb` for editing and rendering (187,631 triangles) and `gemhwang-workout-game-mid.glb` for games (179,399 triangles). Skin hidden by the clothes is not included, so the outfit cannot be removed. The character is an adult (20+). Released under the Unlicense; unofficial fan work.
+**English.** Gemhwang in a tennis polo, a pleated skirt over opaque shorts, socks and running shoes, based on the [original model](../README.md). Use `gemhwang-workout.glb` for editing and rendering (189,753 triangles) and `gemhwang-workout-game-mid.glb` for games (181,521 triangles). Skin hidden by the clothes is not included, so the outfit cannot be removed. The character is an adult (20+). Released under the Unlicense; unofficial fan work.
