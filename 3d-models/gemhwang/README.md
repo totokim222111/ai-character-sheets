@@ -4,6 +4,8 @@
 
 [3D 뷰어 다운로드](viewer_v5.html)　·　[게임용 고품질](game/gemhwang-game-high_v5.glb)　·　[게임용 중품질](game/gemhwang-game-mid_v5.glb)　·　[고해상도 PBR](original/gemhwang-pbr_v5.glb)　·　[카툰](original/gemhwang-toon_v5.glb)　·　[목록](manifest_v5.json)
 
+[**운동복 판 받기**](workout/README.md)　·　같은 얼굴과 뼈대에 흰색·남색 테니스 셔츠, 주름치마와 불투명한 속바지, 양말, 러닝화를 입힌 모델입니다.
+
 ![PBR과 카툰 네 방향](previews/v5/turnaround.jpg)
 
 v5는 [v4 기반 최종본](#직전-최종본)의 얼굴, 머리, 옷 디자인과 동작 12개를 바탕으로 움직일 때의 마감을 고친 판입니다. 달리기의 팔, 겨드랑이, 가슴 크기 조절, 옷과 몸 사이의 틈, 시선과 표정을 다뤘습니다.

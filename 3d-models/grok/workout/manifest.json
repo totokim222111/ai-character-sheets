@@ -1,0 +1,42 @@
+{
+  "character": "grok",
+  "outfit": "workout",
+  "adult": true,
+  "license": "Unlicense",
+  "files": {
+    "grok-workout.glb": {
+      "bytes": 62407880,
+      "sha256": "e67618d98f687f04c928dc5d1094b4889eb2c8a9af02d67338bf223396e00ef9",
+      "triangles": 733434,
+      "meshes": 10,
+      "bones": 148,
+      "morphs": 29,
+      "clips": [
+        "Idle_Loop",
+        "Walk_Loop",
+        "Jog_Fwd_Loop",
+        "Sprint_Loop",
+        "Crouch_Idle_Loop",
+        "Sitting_Idle_Loop",
+        "Idle_Talking_Loop"
+      ]
+    },
+    "grok-workout-game-mid.glb": {
+      "bytes": 24805712,
+      "sha256": "e0c80d8962b8ae1bd23f74f9036d9b79c14be9999ae12f85068f287f28d1080b",
+      "triangles": 407966,
+      "meshes": 10,
+      "bones": 148,
+      "morphs": 29,
+      "clips": [
+        "Idle_Loop",
+        "Walk_Loop",
+        "Jog_Fwd_Loop",
+        "Sprint_Loop",
+        "Crouch_Idle_Loop",
+        "Sitting_Idle_Loop",
+        "Idle_Talking_Loop"
+      ]
+    }
+  }
+}

@@ -10,6 +10,8 @@
 | 바로 보기 | [`viewer.html`](viewer.html) | **Download raw file**로 내려받아 더블클릭하면 서버 없이 열리는 조작 화면(게임 고화질 내장), 38.2 MiB |
 | 피부 셰이더 | [`grok-skin.mjs`](grok-skin.mjs) | 빛이 살 속에서 번지는 느낌과 스타킹의 비침을 더하는 three.js 모듈. 뷰어와 미리보기에 쓴 것 |
 
+[**운동복 판 받기**](workout/README.md)　·　같은 얼굴과 뼈대에 검정 하이넥 민소매, 하이웨이스트 반바지, 양말, 러닝화를 입힌 모델입니다.
+
 ![앞, 45도, 옆, 뒤](previews/turnaround.jpg)
 
 ## 디자인 시트와 비교 (위: 시트, 아래: 3D)

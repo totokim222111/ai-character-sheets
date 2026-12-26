@@ -11,6 +11,8 @@
 | 표정·흔들림 값 | [`expressions.json`](expressions.json) | 표정 12종의 키 값, 동작 길이와 반복 여부, 키를 섞는 규칙, 뼈마다의 흔들림 값 |
 | 실시간 흔들림 | [`deepseek-physics.mjs`](deepseek-physics.mjs) | 캐릭터를 옮기거나 돌릴 때 머리카락·치마·꼬리가 물결치며 따라오게 하는 three.js 모듈 |
 
+[**운동복 판 받기**](workout/README.md)　·　같은 얼굴과 뼈대에 고래 그림 반집업 셔츠, 반바지와 속바지, 양말, 러닝화를 입힌 모델입니다.
+
 ![앞, 45도, 옆, 뒤와 확대](previews/turnaround.jpg)
 
 ## 디자인 시트와 비교 (위: 시트, 아래: 3D)

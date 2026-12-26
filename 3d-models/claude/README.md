@@ -4,6 +4,8 @@
 
 [3D 뷰어 다운로드](viewer_v9.html)　·　[게임용 고품질](game/claude-game-high_v9.glb)　·　[게임용 중품질](game/claude-game-mid_v9.glb)　·　[고해상도 PBR](original/claude-pbr_v9.glb)　·　[목록](manifest_v9.json)
 
+[**운동복 판 받기**](workout/README.md)　·　같은 얼굴과 뼈대에 와인색 집업 트랙 재킷, 긴 레깅스, 양말, 러닝화를 입힌 모델입니다.
+
 ![앞, 사선, 옆, 뒤](previews/v9/pbr-turnaround.jpg)
 
 v9는 v6의 몸과 옷, 동작 18개를 바탕으로 얼굴을 3D에 맞게 다시 잡고, 머리카락이 얼굴과 만나는 경계를 다듬고, 목선을 길게 고친 판입니다. 중간 판인 v7과 v8은 따로 올리지 않았습니다.

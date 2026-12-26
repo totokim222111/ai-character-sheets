@@ -1,0 +1,52 @@
+{
+  "character": "gemhwang",
+  "outfit": "workout",
+  "adult": true,
+  "license": "Unlicense",
+  "files": {
+    "gemhwang-workout.glb": {
+      "bytes": 53038968,
+      "sha256": "271e9ac08d0a68c31dac2cd2cfc8c51e18444aece39273a2a357a7733e229b76",
+      "triangles": 187631,
+      "meshes": 8,
+      "bones": 189,
+      "morphs": 57,
+      "clips": [
+        "Sitting_Idle_Loop",
+        "UAL1_Sitting_Enter",
+        "UAL1_Sitting_Idle_Loop",
+        "UAL1_Sitting_Exit",
+        "GemV4_Walk_Loop",
+        "GemV4_Jog_Loop",
+        "GemV4_Sprint_Loop",
+        "GemV4_ExitToWalk",
+        "GemV4_StandBreathe_Loop",
+        "GemV4_Disagree_Loop",
+        "GemV4_PhoneTalk_Loop",
+        "GemV4_SpellFocus_Loop"
+      ]
+    },
+    "gemhwang-workout-game-mid.glb": {
+      "bytes": 20012608,
+      "sha256": "3c18d73848d85bc7a404a2035e76ac8403b073db41957dd9c23579b8b7c8a364",
+      "triangles": 179399,
+      "meshes": 8,
+      "bones": 189,
+      "morphs": 57,
+      "clips": [
+        "Sitting_Idle_Loop",
+        "UAL1_Sitting_Enter",
+        "UAL1_Sitting_Idle_Loop",
+        "UAL1_Sitting_Exit",
+        "GemV4_Walk_Loop",
+        "GemV4_Jog_Loop",
+        "GemV4_Sprint_Loop",
+        "GemV4_ExitToWalk",
+        "GemV4_StandBreathe_Loop",
+        "GemV4_Disagree_Loop",
+        "GemV4_PhoneTalk_Loop",
+        "GemV4_SpellFocus_Loop"
+      ]
+    }
+  }
+}

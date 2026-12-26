@@ -1,0 +1,62 @@
+{
+  "character": "claude",
+  "outfit": "workout",
+  "adult": true,
+  "license": "Unlicense",
+  "files": {
+    "claude-workout.glb": {
+      "bytes": 49950924,
+      "sha256": "f589c2839471f0b0674f2edb00aac67080d397a8a713a6d8f495caad9831e991",
+      "triangles": 369015,
+      "meshes": 9,
+      "bones": 261,
+      "morphs": 29,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "sprint",
+        "leap",
+        "crouch",
+        "low",
+        "sit",
+        "sitdown",
+        "standup",
+        "seattalk",
+        "talk",
+        "dance",
+        "interact",
+        "cast",
+        "nod",
+        "distance"
+      ]
+    },
+    "claude-workout-game-mid.glb": {
+      "bytes": 19297580,
+      "sha256": "90cf9a2ddf87c94735db4920008407356a52f12b3505c861d5c04097bd4e81b6",
+      "triangles": 176977,
+      "meshes": 9,
+      "bones": 261,
+      "morphs": 29,
+      "clips": [
+        "idle",
+        "walk",
+        "run",
+        "sprint",
+        "leap",
+        "crouch",
+        "low",
+        "sit",
+        "sitdown",
+        "standup",
+        "seattalk",
+        "talk",
+        "dance",
+        "interact",
+        "cast",
+        "nod",
+        "distance"
+      ]
+    }
+  }
+}

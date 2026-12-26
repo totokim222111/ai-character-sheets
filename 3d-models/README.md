@@ -21,10 +21,10 @@
 | **지피짱** (`chatjip`) | [파일](chatjip/README.md) | **v1 기반 최종본** | 자켓 ON·OFF 각각 원본 PBR 3동작, 게임용 고품질·중품질·경량 35동작, [시선·표정 모듈](chatjip/chatjip-life.mjs) |
 | **지피짱 치비** (`chatjip-chibi`) | [`chatjip-chibi/`](chatjip-chibi/README.md) | **v3.1 Astra Orbit 최종본** | [자켓 PBR](chatjip-chibi/final/chatjip-chibi-jacket_v3.1-astra.glb), [모션 8개 포함](chatjip-chibi/final/chatjip-chibi-review_v3.1-astra.glb), [비교 영상](chatjip-chibi/qa/README.md), 원본과 다른 착장 |
 | **지피짱 치비 v4** (`chatjip-chibi-v4`) | [`chatjip-chibi-v4/`](chatjip-chibi-v4/README.md) | **애니메이션용 완성본** (v3.1과 다른 SD 모델) | [PBR GLB](chatjip-chibi-v4/chatjip-chibi-v4.glb)(시선·눈·입·효과 셰이프 키 47개, 시트 표정 12종 포함 동작 18개), [조작 화면](chatjip-chibi-v4/viewer.html) |
-| **클로드짱** (`claude`) | [파일](claude/README.md) | **v9** | [게임용 고품질](claude/game/claude-game-high_v9.glb), [게임용 중품질](claude/game/claude-game-mid_v9.glb), [PBR](claude/original/claude-pbr_v9.glb). 각각 18동작. [조작 화면](claude/viewer_v9.html). 카툰은 v3 기반 최종본 |
-| **젬짱** (`gemhwang`) | [파일](gemhwang/README.md) | **v5** (권장. 직전 최종본도 제공) | [게임용 고품질](gemhwang/game/gemhwang-game-high_v5.glb), [게임용 중품질](gemhwang/game/gemhwang-game-mid_v5.glb), [PBR](gemhwang/original/gemhwang-pbr_v5.glb), [카툰](gemhwang/original/gemhwang-toon_v5.glb). 각각 12동작. [조작 화면](gemhwang/viewer_v5.html) |
-| **딥시크짱** (`deepseek`) | [파일](deepseek/README.md) | **완성본** | [게임용 고화질](deepseek/deepseek-game-high.glb), [게임용 중화질](deepseek/deepseek-game-mid.glb), [PBR](deepseek/deepseek.glb). 각각 뼈 248개, 셰이프 키 36개, 15동작, 시트 표정 12종. 겉치마·속치마·블루머와 꼬리 구멍까지 겹마다 따로 제작. [조작 화면](deepseek/viewer.html) |
-| **그록짱** (`grok`) | [파일](grok/README.md) | **완성본** | [게임용 고화질](grok/grok-game-high.glb), [게임용 중화질](grok/grok-game-mid.glb), [PBR](grok/grok.glb). 각각 뼈 146개, 얼굴 셰이프 키 29개, 7동작. 머리카락·재킷 흔들림을 동작에 구워 넣음. [조작 화면](grok/viewer.html) |
+| **클로드짱** (`claude`) | [파일](claude/README.md) | **v9** | [게임용 고품질](claude/game/claude-game-high_v9.glb), [게임용 중품질](claude/game/claude-game-mid_v9.glb), [PBR](claude/original/claude-pbr_v9.glb). 각각 18동작. [조작 화면](claude/viewer_v9.html). 카툰은 v3 기반 최종본 [운동복](claude/workout/README.md) |
+| **젬짱** (`gemhwang`) | [파일](gemhwang/README.md) | **v5** (권장. 직전 최종본도 제공) | [게임용 고품질](gemhwang/game/gemhwang-game-high_v5.glb), [게임용 중품질](gemhwang/game/gemhwang-game-mid_v5.glb), [PBR](gemhwang/original/gemhwang-pbr_v5.glb), [카툰](gemhwang/original/gemhwang-toon_v5.glb). 각각 12동작. [조작 화면](gemhwang/viewer_v5.html) [운동복](gemhwang/workout/README.md) |
+| **딥시크짱** (`deepseek`) | [파일](deepseek/README.md) | **완성본** | [게임용 고화질](deepseek/deepseek-game-high.glb), [게임용 중화질](deepseek/deepseek-game-mid.glb), [PBR](deepseek/deepseek.glb). 각각 뼈 248개, 셰이프 키 36개, 15동작, 시트 표정 12종. 겉치마·속치마·블루머와 꼬리 구멍까지 겹마다 따로 제작. [조작 화면](deepseek/viewer.html) [운동복](deepseek/workout/README.md) |
+| **그록짱** (`grok`) | [파일](grok/README.md) | **완성본** | [게임용 고화질](grok/grok-game-high.glb), [게임용 중화질](grok/grok-game-mid.glb), [PBR](grok/grok.glb). 각각 뼈 146개, 얼굴 셰이프 키 29개, 7동작. 머리카락·재킷 흔들림을 동작에 구워 넣음. [조작 화면](grok/viewer.html) [운동복](grok/workout/README.md) |
 | **젬짱 치비** (`gemhwang-chibi`) | [`gemhwang-chibi/`](gemhwang-chibi/README.md) | **애니메이션용 완성본** | [PBR GLB](gemhwang-chibi/gemhwang-chibi.glb)(시선·눈·입·효과 셰이프 키 45개, 시트 표정 12종 포함 동작 18개), [조작 화면](gemhwang-chibi/viewer.html) |
 | **딥시크짱 치비** (`deepseek-chibi`) | [`deepseek-chibi/`](deepseek-chibi/README.md) | **완성본** | [PBR GLB](deepseek-chibi/deepseek-chibi.glb)(뼈 42개, 동작 3개, 눈 깜박임·입 다물기 키), 치마 구멍으로 빼낸 고래 꼬리 |
 | **그록짱 치비** (`grok-chibi`) | [`grok-chibi/`](grok-chibi/README.md) | **애니메이션용 완성본** | [PBR GLB](grok-chibi/grok-chibi.glb)(손가락 뼈 20개, 셰이프 키 43개, 시트 표정 12종·손 모양 7종 포함 동작 26개), [게임용 GLB](grok-chibi/grok-chibi-game.glb), [조작 화면](grok-chibi/viewer.html) |
@@ -63,6 +63,7 @@
     original/               v4 PBR, v3 및 최종본 · 고해상도 PBR · 카툰+외곽선
     game/                   v4 게임용 고품질 · 중품질, v3 및 최종본, 이동 궤적, 시선 · 표정 · 어깨 제어 모듈
     previews/ · qa/         전신·얼굴·동작 렌더와 관통 검사 결과
+    workout/                운동복 판 (원본 · 게임 중화질)
     v2/                     비교용 v2: Dots Polished (PBR · 카툰 · 게임용 · 전용 뷰어)
   gemhwang/                 젬짱 3D 모델
     original/               v5, v4 및 최종본 · 고품질 원본 GLB (PBR · 카툰 · 공용 베이스 · 모션 7종)
@@ -70,11 +71,14 @@
     v1/                     비교용 v1: Neon이 만든 원본 (PBR · 카툰 · 공용 베이스)
     v2/                     비교용 v2: v1에 디테일 패스를 건 판 (PBR · 카툰 · 공용 베이스)
     v3/                     비교용 v3: v1에 v2의 눈 모양만 옮긴 판 (PBR · 카툰 · 공용 베이스)
+    workout/                운동복 판 (원본 · 게임 중화질)
     previews/               턴어라운드 · 표정 클로즈업 · 판 비교 · 달리기 10초 WebP
   gemhwang-chibi/           젬짱 치비(SD) 애니메이션용 3D 모델 (GLB · 조작 화면 · 표정 조합 · 미리보기)
   deepseek/                 딥시크짱 3D 모델 (원본·게임용 GLB · 조작 화면 · 표정 조합 · 미리보기)
+    workout/                운동복 판 (원본 · 게임 중화질)
   deepseek-chibi/           딥시크짱 치비(SD) 3D 모델 (GLB · 미리보기)
   grok/                     그록짱 3D 모델 (원본·게임용 GLB · 조작 화면 · 피부 셰이더 · 미리보기)
+    workout/                운동복 판 (원본 · 게임 중화질)
   grok-chibi/               그록짱 치비(SD) 애니메이션용 3D 모델 (원본·게임용 GLB · 조작 화면 · 표정 조합 · 미리보기)
   claude-chibi/             클로드짱 치비(SD) 애니메이션용 3D 모델 (원본·게임용 GLB · 조작 화면 · 표정 조합 · 미리보기)
   skills_astra/             클로드짱 제작 스킬, 인체 영상 검수 스킬과 MCP
