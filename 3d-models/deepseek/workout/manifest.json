@@ -5,12 +5,12 @@
   "license": "Unlicense",
   "files": {
     "deepseek-workout.glb": {
-      "bytes": 77513328,
-      "sha256": "2942b21d25e82c2f832144821268684975644f090407cea832a684051ac88383",
+      "bytes": 79834052,
+      "sha256": "3971813f3cc332e84010ddd1dd50ea64dd45d23934b475c17f53192fd72eadd9",
       "triangles": 427921,
       "meshes": 18,
-      "bones": 252,
-      "morphs": 38,
+      "bones": 256,
+      "morphs": 42,
       "clips": [
         "stand",
         "idle",
@@ -26,16 +26,17 @@
         "glance",
         "surprise",
         "shy",
-        "twirl"
+        "twirl",
+        "squat"
       ]
     },
     "deepseek-workout-game-mid.glb": {
-      "bytes": 34891808,
-      "sha256": "f35d4c988ab419d1a05450393cdd64d66c60becb7771d37c97d3ef3a83034779",
+      "bytes": 37191352,
+      "sha256": "41b8f4d2a96797386b7d7b9957c42ff1653c077cf40602d22072f12fc240c983",
       "triangles": 276622,
       "meshes": 10,
-      "bones": 252,
-      "morphs": 38,
+      "bones": 256,
+      "morphs": 42,
       "clips": [
         "stand",
         "idle",
@@ -51,7 +52,8 @@
         "glance",
         "surprise",
         "shy",
-        "twirl"
+        "twirl",
+        "squat"
       ]
     }
   }

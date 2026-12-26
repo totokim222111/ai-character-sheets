@@ -6,18 +6,20 @@
 
 | 용도 | 받을 파일 | 내용 |
 |---|---|---|
-| 편집·영상 | [`deepseek.glb`](deepseek.glb) | 573,935 삼각형, 메시 39개, 뼈 248개, 얼굴 셰이프 키 36개, 동작 15개, 텍스처 최대 4K, 90.6 MiB |
-| 게임 고화질 | [`deepseek-game-high.glb`](deepseek-game-high.glb) | 267,408 삼각형, 메시 5개(그리기 9번), 텍스처 최대 2K. 뼈·키·동작은 같음, 39.6 MiB |
-| 게임 중화질 | [`deepseek-game-mid.glb`](deepseek-game-mid.glb) | 202,577 삼각형, 메시 5개(그리기 9번), 텍스처 최대 1K. 뼈·키·동작은 같음, 20.8 MiB |
-| 바로 보기 | [`viewer.html`](viewer.html) | **Download raw file**로 내려받아 더블클릭하면 서버 없이 열리는 조작 화면, 47.4 MiB |
+| 편집·영상 | [`deepseek.glb`](deepseek.glb) | 577,736 삼각형, 메시 40개, 뼈 252개, 얼굴 셰이프 키 36개, 동작 16개, 텍스처 최대 4K, 90.6 MiB |
+| 게임 고화질 | [`deepseek-game-high.glb`](deepseek-game-high.glb) | 268,579 삼각형, 메시 6개, 뼈 252개, 동작 16개, 텍스처 최대 2K, 38.6 MiB |
+| 게임 중화질 | [`deepseek-game-mid.glb`](deepseek-game-mid.glb) | 202,577 삼각형, 메시 5개(그리기 9번), 텍스처 최대 1K. 기존 뼈 248개, 동작 15개, 20.8 MiB |
+| 이전판 보기 | [`viewer.html`](viewer.html) | **Download raw file**로 내려받아 더블클릭하면 서버 없이 열리는 조작 화면, 47.4 MiB |
 | 표정·흔들림 값 | [`expressions.json`](expressions.json) | 표정 12종의 키 값, 동작 길이와 반복 여부, 키를 섞는 규칙, 뼈마다의 흔들림 값 |
 | 실시간 흔들림 | [`deepseek-physics.mjs`](deepseek-physics.mjs) | 캐릭터를 옮기거나 돌릴 때 머리카락·치마·꼬리가 물결치며 따라오게 하는 three.js 모듈 |
 
 [**운동복 판 받기**](workout/README.md)　·　같은 얼굴과 뼈대에 고래 그림 반집업 셔츠, 반바지와 속바지, 양말, 러닝화를 입힌 모델입니다.
 
-![앞, 45도, 옆, 뒤와 확대](previews/turnaround.jpg)
+![정면, 사선, 옆과 뒤](previews/turnaround.jpg)
 
-## 디자인 시트와 비교 (위: 시트, 아래: 3D)
+[딥시크 얼굴 수정 전후](previews/face-review.jpg)
+
+## 기존 모델과 디자인 시트 비교
 
 ![디자인 시트 4면과 3D 비교](previews/vs-sheet.jpg)
 
@@ -53,7 +55,7 @@
 
 ## 동작 (30fps)
 
-![동작 15종](previews/motions.jpg)
+![기존 동작 15종](previews/motions.jpg)
 
 | 클립 | 길이 | 내용 |
 |---|---:|---|
@@ -72,12 +74,13 @@
 | `surprise` | 2.6초 | 놀람 (한 번) |
 | `shy` | 4.0초 | 수줍음 (한 번) |
 | `twirl` | 3.0초 | 한 바퀴 돌기 (한 번) |
+| `squat` | 3.6초 | 스쿼트 (원본·고화질) |
 
 ![달리기](previews/run.jpg)
 
-머리카락, 치마, 앞치마, 꼬리, 귀지느러미, 리본의 흔들림은 재질마다 다른 무게와 감쇠로 계산해 동작 안에 구워 넣었습니다. 치마 자락과 머리 다발은 이웃끼리 여유 구간이 있는 연결로 묶여 한 가닥만 튀지 않고 함께 흐릅니다. 연결 방식은 [SPCRJointDynamics](https://github.com/SPARK-inc/SPCRJointDynamics)(SPARK-inc, MIT)를 참고해 새로 짰고, 그 저장소의 코드는 들어 있지 않습니다. 캐릭터를 직접 움직일 때 생기는 흔들림은 `deepseek-physics.mjs`가 더합니다. `createDeepseekPhysics(THREE, gltf.scene, expressions.physics)`로 만들고 매 프레임 `restore()`, `mixer.update(dt)`, `update(dt)` 순서로 부르세요. 가슴에는 따로 흔들리는 뼈나 모프를 넣지 않았습니다.
+머리카락, 치마, 앞치마, 꼬리, 귀지느러미, 리본의 흔들림은 재질마다 다른 무게와 감쇠로 계산해 동작 안에 구워 넣었습니다. 치마 자락과 머리 다발은 이웃끼리 여유 구간이 있는 연결로 묶여 한 가닥만 튀지 않고 함께 흐릅니다. 연결 방식은 [SPCRJointDynamics](https://github.com/SPARK-inc/SPCRJointDynamics)(SPARK-inc, MIT)를 참고해 새로 짰고, 그 저장소의 코드는 들어 있지 않습니다. 캐릭터를 직접 움직일 때 생기는 흔들림은 `deepseek-physics.mjs`가 더합니다. `createDeepseekPhysics(THREE, gltf.scene, expressions.physics)`로 만들고 매 프레임 `restore()`, `mixer.update(dt)`, `update(dt)` 순서로 부르세요. 최신 원본과 고화질은 [공통 Three.js 모듈](../physics/README.md)을 사용하세요. 같은 부위에 두 물리 모듈을 동시에 적용하지 마세요.
 
-## 셰이프 키 36개
+## 얼굴 셰이프 키 36개
 
 | 묶음 | 키 |
 |---|---|
@@ -99,6 +102,10 @@ L과 R은 캐릭터 기준입니다. 키를 섞는 규칙은 `expressions.json`�
 
 ## 검사
 
+기본복과 운동복의 최신 원본·게임용 네 파일 모두 glTF 검사 오류가 0개입니다. 각 파일에 기존 얼굴 키 36개가 들어 있습니다.
+
+### 기존 버전 검사 기록
+
 - Khronos glTF 검사기: 세 GLB 모두 오류 0
 - 동작 15종: 반복 동작의 이음새 0mm, 한 번 재생하는 동작의 처음과 끝 차이는 놀람 4.2mm, 나머지 1.5mm 이하. 바닥을 뚫는 곳 없음. 디딘 발 미끄러짐은 최대 3.0mm(달리기)
 - 관절을 끝까지 꺾은 자세의 늘어남과 관통을 재고, 24가지는 그림으로도 확인
@@ -116,4 +123,4 @@ L과 R은 캐릭터 기준입니다. 키를 섞는 규칙은 `expressions.json`�
 
 # DeepSeek 3D Model (English)
 
-A full-proportion (1.66 m) DeepSeek built from the illustration design sheet. Face, hair, every garment layer and the whale tail are separate pieces: apron, lined pleated skirt, three-tier petticoat, bloomers and tights, with the tail passing through a trimmed opening in each layer. `deepseek.glb` (574k triangles, up to 4K textures), `deepseek-game-high.glb` (267k, up to 2K) and `deepseek-game-mid.glb` (203k, up to 1K) share the same 248 bones, 36 shape keys and 15 clips. `deepseek-physics.mjs` adds live hair, skirt and tail motion in three.js. `viewer.html` is a self-contained page: download it and open it to try the clips, the sheet's 12 expressions, layer toggles, gaze and Korean lip sync. The cel look in the previews is applied by the viewer; the GLBs carry standard PBR materials. Skin covered by clothing is not included. The model was made with procedural modelling in Python; the visible skin, tights base and human skeleton were reshaped from the base body used for Claude, which had been fitted to an earlier Tripo body.
+A full-proportion (1.66 m) DeepSeek built from the illustration design sheet. Face, hair, every garment layer and the whale tail are separate pieces: apron, lined pleated skirt, three-tier petticoat, bloomers and tights, with the tail passing through a trimmed opening in each layer. `deepseek.glb` (578k triangles, up to 4K textures), `deepseek-game-high.glb` (269k, up to 2K) have 252 bones, 36 facial shape keys and 16 clips. The earlier mid tier retains 248 bones and 15 clips. `deepseek-physics.mjs` adds live hair, skirt and tail motion in three.js. `viewer.html` is a self-contained page: download it and open it to try the clips, the sheet's 12 expressions, layer toggles, gaze and Korean lip sync. The cel look in the previews is applied by the viewer; the GLBs carry standard PBR materials. Skin covered by clothing is not included. The model was made with procedural modelling in Python; the visible skin, tights base and human skeleton were reshaped from the base body used for Claude, which had been fitted to an earlier Tripo body.

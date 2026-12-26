@@ -1,5 +1,5 @@
 {
-  "tag": "cast-3d-20261226",
+  "tag": "cast-3d-20261226.2",
   "baseline": "29dbfaed8d539673eddca1915636ff0462ab874c",
   "runtime": "physics/motion.mjs",
   "runtimeSha256": "37e7271d596ee861feb0dc9c7ebe0046060bfb150597782577994fa8df7946c9",
@@ -15,7 +15,7 @@
       "triangles": 127992,
       "bones": 93,
       "clips": 4,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "chatjip/original/chatjip-no-jacket-refined.glb",
@@ -33,7 +33,7 @@
       "triangles": 74145,
       "bones": 93,
       "clips": 36,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "chatjip/game/chatjip-game-no-jacket-high.glb",
@@ -51,7 +51,7 @@
       "triangles": 143072,
       "bones": 93,
       "clips": 4,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "chatjip/original/chatjip-jacket-refined.glb",
@@ -69,7 +69,7 @@
       "triangles": 86059,
       "bones": 93,
       "clips": 36,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "chatjip/game/chatjip-game-jacket-high.glb",
@@ -87,7 +87,7 @@
       "triangles": 91311,
       "bones": 189,
       "clips": 13,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "gemhwang/original/gemhwang-pbr_v5.glb",
@@ -105,7 +105,7 @@
       "triangles": 74016,
       "bones": 189,
       "clips": 13,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "gemhwang/game/gemhwang-game-high_v5.glb",
@@ -123,7 +123,7 @@
       "triangles": 341138,
       "bones": 261,
       "clips": 19,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "claude/original/claude-pbr_v9.glb",
@@ -141,7 +141,7 @@
       "triangles": 147534,
       "bones": 261,
       "clips": 19,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "claude/game/claude-game-high_v9.glb",
@@ -159,7 +159,7 @@
       "triangles": 1056065,
       "bones": 146,
       "clips": 8,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "grok/grok.glb",
@@ -177,7 +177,7 @@
       "triangles": 630714,
       "bones": 146,
       "clips": 8,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "grok/grok-game-high.glb",
@@ -190,16 +190,16 @@
       "outfit": "standard",
       "quality": "pbr",
       "viewer": "deepseek-master",
-      "bytes": 95029516,
-      "sha256": "617802de33fbdcc3d0877766c113b6bcf9581b0bba434036900caaa21d53086d",
-      "triangles": 573935,
-      "bones": 248,
-      "clips": 15,
-      "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
+      "bytes": 94957664,
+      "sha256": "b06462d7c1b4e107ad1b3795ef3e1c0ffa6e271e07f754c1ea175697a9f0450b",
+      "triangles": 577736,
+      "bones": 252,
+      "clips": 16,
+      "revision": "cast-3d-20261226.2",
       "compare": {
-        "revision": "be8d9cf122d5dcc278e3402e887d6448aa63c436",
+        "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "deepseek/deepseek.glb",
-        "sha256": "a948f5ec99e56fb3d8165de0adbaea6c057b26c18e15f49e5c5f02d9b0534f0e"
+        "sha256": "617802de33fbdcc3d0877766c113b6bcf9581b0bba434036900caaa21d53086d"
       }
     },
     {
@@ -208,16 +208,16 @@
       "outfit": "standard",
       "quality": "high",
       "viewer": "deepseek-high",
-      "bytes": 41522696,
-      "sha256": "6866f34ebac35eb5119f7d849be12542bfc4f9c985d05ad2e607674ed7ddf870",
-      "triangles": 267408,
-      "bones": 248,
-      "clips": 15,
-      "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
+      "bytes": 40467428,
+      "sha256": "24c78342d470a9be4c227336c5bc5b1d4fd8ca132e4241d28b739341c724b381",
+      "triangles": 268579,
+      "bones": 252,
+      "clips": 16,
+      "revision": "cast-3d-20261226.2",
       "compare": {
-        "revision": "be8d9cf122d5dcc278e3402e887d6448aa63c436",
+        "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "deepseek/deepseek-game-high.glb",
-        "sha256": "38ba439debbd9e4120454f75ac93b73afe1549c62f2b077b8d41b452d60bac9a"
+        "sha256": "6866f34ebac35eb5119f7d849be12542bfc4f9c985d05ad2e607674ed7ddf870"
       }
     },
     {
@@ -231,7 +231,7 @@
       "triangles": 189753,
       "bones": 189,
       "clips": 13,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "gemhwang/workout/gemhwang-workout.glb",
@@ -249,7 +249,7 @@
       "triangles": 181521,
       "bones": 189,
       "clips": 13,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "gemhwang/workout/gemhwang-workout-game-mid.glb",
@@ -267,7 +267,7 @@
       "triangles": 377895,
       "bones": 261,
       "clips": 18,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "claude/workout/claude-workout.glb",
@@ -285,7 +285,7 @@
       "triangles": 237425,
       "bones": 261,
       "clips": 18,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "claude/workout/claude-workout-game-mid.glb",
@@ -303,7 +303,7 @@
       "triangles": 739002,
       "bones": 150,
       "clips": 8,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "grok/workout/grok-workout.glb",
@@ -321,7 +321,7 @@
       "triangles": 466384,
       "bones": 150,
       "clips": 8,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "grok/workout/grok-workout-game-mid.glb",
@@ -334,16 +334,16 @@
       "outfit": "workout",
       "quality": "pbr",
       "viewer": "deepseeksport-master",
-      "bytes": 77513328,
-      "sha256": "2942b21d25e82c2f832144821268684975644f090407cea832a684051ac88383",
+      "bytes": 79834052,
+      "sha256": "3971813f3cc332e84010ddd1dd50ea64dd45d23934b475c17f53192fd72eadd9",
       "triangles": 427921,
-      "bones": 252,
-      "clips": 15,
-      "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
+      "bones": 256,
+      "clips": 16,
+      "revision": "cast-3d-20261226.2",
       "compare": {
-        "revision": "be8d9cf122d5dcc278e3402e887d6448aa63c436",
+        "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "deepseek/workout/deepseek-workout.glb",
-        "sha256": "4edc10fb459fdd64617efe5ec332b207c1cbbf810db29c95330826341a70c78b"
+        "sha256": "2942b21d25e82c2f832144821268684975644f090407cea832a684051ac88383"
       }
     },
     {
@@ -352,16 +352,16 @@
       "outfit": "workout",
       "quality": "mid",
       "viewer": "deepseeksport-high",
-      "bytes": 34891808,
-      "sha256": "f35d4c988ab419d1a05450393cdd64d66c60becb7771d37c97d3ef3a83034779",
+      "bytes": 37191352,
+      "sha256": "41b8f4d2a96797386b7d7b9957c42ff1653c077cf40602d22072f12fc240c983",
       "triangles": 276622,
-      "bones": 252,
-      "clips": 15,
-      "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
+      "bones": 256,
+      "clips": 16,
+      "revision": "cast-3d-20261226.2",
       "compare": {
-        "revision": "be8d9cf122d5dcc278e3402e887d6448aa63c436",
+        "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "deepseek/workout/deepseek-workout-game-mid.glb",
-        "sha256": "8723626cb36fe9818ee65ab025f69c13a832c5b02f1ce97d877cc58225f7cf25"
+        "sha256": "f35d4c988ab419d1a05450393cdd64d66c60becb7771d37c97d3ef3a83034779"
       }
     },
     {
@@ -375,7 +375,7 @@
       "triangles": 431283,
       "bones": 93,
       "clips": 4,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "chatjip/original/chatjip-no-jacket-refined.glb",
@@ -393,7 +393,7 @@
       "triangles": 229567,
       "bones": 93,
       "clips": 36,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
         "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "chatjip/game/chatjip-game-no-jacket-high.glb",
@@ -411,9 +411,9 @@
       "triangles": 237425,
       "bones": 261,
       "clips": 18,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
-        "revision": "cast-3d-20261226",
+        "revision": "cast-3d-20261226.2",
         "path": "claude/workout/claude-workout-game-mid.glb",
         "sha256": "081a90b73360db85d63c077716df7e66658760eaece9b721c7555ebe659a2d20"
       }
@@ -429,9 +429,9 @@
       "triangles": 377895,
       "bones": 261,
       "clips": 18,
-      "revision": "cast-3d-20261226",
+      "revision": "cast-3d-20261226.2",
       "compare": {
-        "revision": "cast-3d-20261226",
+        "revision": "cast-3d-20261226.2",
         "path": "claude/workout/claude-workout.glb",
         "sha256": "408526bbe4427ee5f9f22bacbf10f66ef7e041314d08e262381c60b10e7b5bb3"
       }

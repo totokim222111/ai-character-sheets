@@ -1,14 +1,14 @@
 # 3D 모델 비교
 
-[**3D 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/releases/download/cast-3d-20261226/final.html)　·　[모델 목록과 SHA-256](final-models.json)　·　[Three.js 연동](../physics/README.md)
+[**3D 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/releases/download/cast-3d-20261226.2/final.html)　·　[모델 목록과 SHA-256](final-models.json)　·　[Three.js 연동](../physics/README.md)
 
-지피·젬·클로드·그록의 기본복과 운동복 10종을 갱신했습니다. 지피는 자켓 ON·OFF와 운동복, 클로드는 기본복과 두 기장의 운동복을 고를 수 있습니다. 딥시크 2종은 기존 공개본을 유지합니다.
+지피·젬·클로드·그록·딥시크의 기본복과 운동복 12종을 원본과 게임용으로 제공합니다. 지피는 자켓 ON·OFF와 운동복, 클로드는 기본복과 두 기장의 운동복을 고를 수 있습니다.
 
-![업데이트한 10개 착장](previews/full.jpg)
+![5인 12착장](previews/full.jpg)
 
 [사선](previews/angle.jpg)　·　[측면](previews/side.jpg)　·　[후면](previews/back.jpg)
 
-HTML을 내려받아 열면 인터넷으로 선택한 모델을 불러옵니다. **나란히**를 누르면 왼쪽에 직전 공개본, 오른쪽에 최신본이 표시됩니다. 새로 추가한 지피 운동복은 자켓 OFF와, 클로드 숏 크롭은 기본 크롭과 비교합니다. 딥시크는 기존 두 공개 버전을 비교합니다.
+HTML을 내려받아 열면 인터넷으로 선택한 모델을 불러옵니다. **나란히**를 누르면 왼쪽에 직전 공개본, 오른쪽에 최신본이 표시됩니다. 새로 추가한 지피 운동복은 자켓 OFF와, 클로드 숏 크롭은 기본 크롭과 비교합니다. 딥시크는 **얼굴 위에서**와 **얼굴 아래에서**로 볼과 턱선을 확인할 수 있습니다. [얼굴 비교 사진](../deepseek/previews/face-review.jpg)
 
 **직접 조작**에서 WASD로 이동하고 Shift로 달립니다. 키를 놓으면 급정지하고 Space로 점프합니다. 드래그로 시점을 돌리고 휠로 확대합니다. P로 멈추고 화살표로 한 프레임씩 확인합니다.
 

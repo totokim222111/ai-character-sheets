@@ -6,20 +6,20 @@
 
 | 용도 | 받을 파일 | 삼각형 | 용량 |
 |---|---|---:|---:|
-| 편집·영상 | [`deepseek-workout.glb`](deepseek-workout.glb) | 427,921 | 73.9 MiB |
-| 게임 중화질 | [`deepseek-workout-game-mid.glb`](deepseek-workout-game-mid.glb) | 276,622 | 33.3 MiB |
+| 편집·영상 | [`deepseek-workout.glb`](deepseek-workout.glb) | 427,921 | 76.1 MiB |
+| 게임 중화질 | [`deepseek-workout-game-mid.glb`](deepseek-workout-game-mid.glb) | 276,622 | 35.5 MiB |
 
-두 파일의 뼈(252개), 셰이프 키(38개), 동작(15개)은 같습니다. 크기와 SHA-256은 [`manifest.json`](manifest.json)에 있습니다.
+두 파일 모두 뼈 256개, 얼굴 키 36개, 스쿼트를 포함한 동작 16개가 있습니다. 크기와 SHA-256은 [`manifest.json`](manifest.json)에 있습니다.
 
-![게임 중화질로 본 동작](previews/motions.jpg)
+![달리기, 스쿼트, 복싱, 착지](previews/motions.jpg)
 
 ## 쓰는 법
 
 - 단위는 미터, 위는 +Y, 정면은 +Z입니다.
 - 옷은 `WorkoutTop` `WorkoutShorts` `WorkoutInner` `WorkoutSocks` `Sneakers` 메시로 나뉘어 있습니다.
-- 원래 뼈 248개, 얼굴 셰이프 키 36개, 동작 15개를 모두 유지했습니다. 머리띠와 꼬리도 그대로이고, 반바지 뒤에 꼬리 구멍이 있습니다.
+- 머리띠와 꼬리도 그대로이고, 반바지 뒤에 꼬리 구멍이 있습니다.
 - 상체 보조 뼈 4개의 움직임이 내장 동작에 포함됩니다.
-- 동작: `stand` `idle` `walk` `run` `greet` `curtsy` `wave` `talk` `explain` `happy` `idea` `glance` `surprise` `shy` `twirl`
+- 내장 동작　`stand` `idle` `walk` `run` `greet` `curtsy` `wave` `talk` `explain` `happy` `idea` `glance` `surprise` `shy` `twirl` `squat`
 
 ## 한계
 
