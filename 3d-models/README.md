@@ -1,5 +1,7 @@
 # 3D 모델 & 제작 스킬 모음
 
+모든 캐릭터는 만 20세 이상의 성인입니다. 원본과 게임용 모델, 치비(SD) 모델에 같은 연령 설정을 적용합니다.
+
 [**WASD로 직접 플레이하기 · HTML 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/physics/play.html)　·　[조작법과 오프라인 실행](physics/README.md#직접-움직이기)　·　[네 착장 동시 재생](physics/playcheck.mp4)
 
 [**Three.js 실시간 물리와 게임 연결 예제**](physics/README.md)　·　[외부 모션 비교 영상](physics/physics.mp4)
