@@ -8,8 +8,8 @@
  "models": {
   "pbr": {
    "file": "original/gemhwang-pbr_v5.glb",
-   "bytes": 50350120,
-   "sha256": "ffdd08fd31895fe7798a6a904bbddbb66b636d8154f51d7bf3b9337c5504d4e2",
+   "bytes": 51339484,
+   "sha256": "8e6daf4b26c01c79f7ae5c52d388c9f85c9c8d893a371120e1c96c312691cf73",
    "triangles": 91311,
    "vertices": 120900,
    "primitives": 16,
@@ -50,8 +50,8 @@
   },
   "high": {
    "file": "game/gemhwang-game-high_v5.glb",
-   "bytes": 18260216,
-   "sha256": "68ace87439b1eb77442f50d280fda41f5579198eb957745669e39716b21e8efc",
+   "bytes": 19249684,
+   "sha256": "247f0ae50bd731e92c542a9394de489fe4c8197b041ed5d4589af058ec025542",
    "triangles": 74016,
    "vertices": 72596,
    "primitives": 16,

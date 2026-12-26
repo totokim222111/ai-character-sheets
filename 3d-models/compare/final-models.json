@@ -1,0 +1,225 @@
+{
+  "baseline": "be8d9cf122d5dcc278e3402e887d6448aa63c436",
+  "models": [
+    {
+      "path": "chatjip/original/chatjip-no-jacket-refined.glb",
+      "rig": "jipi",
+      "outfit": "standard",
+      "quality": "pbr",
+      "bytes": 37357428,
+      "sha256": "6139299fdc1dca5f9486a74226158fe36e11ec7c8eea22f127c1e1636b047f2c",
+      "triangles": 127992,
+      "bones": 93,
+      "clips": 3
+    },
+    {
+      "path": "chatjip/game/chatjip-game-no-jacket-high.glb",
+      "rig": "jipi",
+      "outfit": "standard",
+      "quality": "high",
+      "bytes": 23352276,
+      "sha256": "8d81e6bc67ae557abb74d90e8e8cce8e256a4f9196c928187ea6f664494361f7",
+      "triangles": 74145,
+      "bones": 93,
+      "clips": 35
+    },
+    {
+      "path": "chatjip/original/chatjip-jacket-refined.glb",
+      "rig": "jacket",
+      "outfit": "standard",
+      "quality": "pbr",
+      "bytes": 46110908,
+      "sha256": "21dc2bd7a80df5c78fd3d41862a79a06943f8fbc82ca1f1889bfe9425282b4c2",
+      "triangles": 143072,
+      "bones": 93,
+      "clips": 3
+    },
+    {
+      "path": "chatjip/game/chatjip-game-jacket-high.glb",
+      "rig": "jacket",
+      "outfit": "standard",
+      "quality": "high",
+      "bytes": 25694640,
+      "sha256": "f3d4cb4c3c254c5a24d92ea99b18929f42c71ab247e7c2aac42b94c297a8d0dc",
+      "triangles": 86059,
+      "bones": 93,
+      "clips": 35
+    },
+    {
+      "path": "gemhwang/original/gemhwang-pbr_v5.glb",
+      "rig": "gem",
+      "outfit": "standard",
+      "quality": "pbr",
+      "bytes": 51339484,
+      "sha256": "8e6daf4b26c01c79f7ae5c52d388c9f85c9c8d893a371120e1c96c312691cf73",
+      "triangles": 91311,
+      "bones": 189,
+      "clips": 12
+    },
+    {
+      "path": "gemhwang/game/gemhwang-game-high_v5.glb",
+      "rig": "gem",
+      "outfit": "standard",
+      "quality": "high",
+      "bytes": 19249684,
+      "sha256": "247f0ae50bd731e92c542a9394de489fe4c8197b041ed5d4589af058ec025542",
+      "triangles": 74016,
+      "bones": 189,
+      "clips": 12
+    },
+    {
+      "path": "claude/original/claude-pbr_v9.glb",
+      "rig": "claude",
+      "outfit": "standard",
+      "quality": "pbr",
+      "bytes": 74896000,
+      "sha256": "a513e643b4e4f3742d1f836c431b983825d212dd82d5bb67405b0cec8f0b1f75",
+      "triangles": 341366,
+      "bones": 261,
+      "clips": 18
+    },
+    {
+      "path": "claude/game/claude-game-high_v9.glb",
+      "rig": "claude",
+      "outfit": "standard",
+      "quality": "high",
+      "bytes": 37099516,
+      "sha256": "3bb0e6eeff1b585efffdc11eabf2ef0388c976f3bc5eda7fae5b8b70aa335b07",
+      "triangles": 147762,
+      "bones": 261,
+      "clips": 18
+    },
+    {
+      "path": "grok/grok.glb",
+      "rig": "grok",
+      "outfit": "standard",
+      "quality": "pbr",
+      "bytes": 98256260,
+      "sha256": "348d9093d25f1941ab107c4c139c1b28d901369da18526c3a2d3adb8141f7ced",
+      "triangles": 1056065,
+      "bones": 146,
+      "clips": 7
+    },
+    {
+      "path": "grok/grok-game-high.glb",
+      "rig": "grok",
+      "outfit": "standard",
+      "quality": "high",
+      "bytes": 34870900,
+      "sha256": "22415cca09eea91f50ccf296b19fa82c732f52f1646f0701d725786bd6d19179",
+      "triangles": 630714,
+      "bones": 146,
+      "clips": 7
+    },
+    {
+      "path": "deepseek/deepseek.glb",
+      "rig": "deepseek",
+      "outfit": "standard",
+      "quality": "pbr",
+      "bytes": 95029516,
+      "sha256": "617802de33fbdcc3d0877766c113b6bcf9581b0bba434036900caaa21d53086d",
+      "triangles": 573935,
+      "bones": 248,
+      "clips": 15
+    },
+    {
+      "path": "deepseek/deepseek-game-high.glb",
+      "rig": "deepseek",
+      "outfit": "standard",
+      "quality": "high",
+      "bytes": 41522696,
+      "sha256": "6866f34ebac35eb5119f7d849be12542bfc4f9c985d05ad2e607674ed7ddf870",
+      "triangles": 267408,
+      "bones": 248,
+      "clips": 15
+    },
+    {
+      "path": "gemhwang/workout/gemhwang-workout.glb",
+      "rig": "gem",
+      "outfit": "workout",
+      "quality": "pbr",
+      "bytes": 53500732,
+      "sha256": "7ee03c51ca709034883626dd4b46604459d717720cf771bbb456f08c42d4c3de",
+      "triangles": 187631,
+      "bones": 189,
+      "clips": 12
+    },
+    {
+      "path": "gemhwang/workout/gemhwang-workout-game-mid.glb",
+      "rig": "gem",
+      "outfit": "workout",
+      "quality": "mid",
+      "bytes": 21032600,
+      "sha256": "2783de0740d0df8a3b9404c31209a8adc50521d7fbc70d2c2e6bf86d54a5e61b",
+      "triangles": 179399,
+      "bones": 189,
+      "clips": 12
+    },
+    {
+      "path": "claude/workout/claude-workout.glb",
+      "rig": "claude",
+      "outfit": "workout",
+      "quality": "pbr",
+      "bytes": 50863940,
+      "sha256": "e7b6012cb5235f85732c412c8b4b8adee04098dda87d2a22bff6152f75799f82",
+      "triangles": 369015,
+      "bones": 261,
+      "clips": 17
+    },
+    {
+      "path": "claude/workout/claude-workout-game-mid.glb",
+      "rig": "claude",
+      "outfit": "workout",
+      "quality": "mid",
+      "bytes": 23520540,
+      "sha256": "785e34d140a9a7a897651c526953e1dc6798dfc17f494944d64d10697022beff",
+      "triangles": 228545,
+      "bones": 261,
+      "clips": 17
+    },
+    {
+      "path": "grok/workout/grok-workout.glb",
+      "rig": "grok",
+      "outfit": "workout",
+      "quality": "pbr",
+      "bytes": 65947976,
+      "sha256": "6e5cd81380bc6616c0bb64dfe6bb3f1213b2abf728ba62b9388236274b9de958",
+      "triangles": 739002,
+      "bones": 150,
+      "clips": 7
+    },
+    {
+      "path": "grok/workout/grok-workout-game-mid.glb",
+      "rig": "grok",
+      "outfit": "workout",
+      "quality": "mid",
+      "bytes": 32826100,
+      "sha256": "a822a57a60fbfe4605316c65ec9727793086d9c2cf363bb122927c4f4307f860",
+      "triangles": 466384,
+      "bones": 150,
+      "clips": 7
+    },
+    {
+      "path": "deepseek/workout/deepseek-workout.glb",
+      "rig": "deepseek",
+      "outfit": "workout",
+      "quality": "pbr",
+      "bytes": 77513328,
+      "sha256": "2942b21d25e82c2f832144821268684975644f090407cea832a684051ac88383",
+      "triangles": 427921,
+      "bones": 252,
+      "clips": 15
+    },
+    {
+      "path": "deepseek/workout/deepseek-workout-game-mid.glb",
+      "rig": "deepseek",
+      "outfit": "workout",
+      "quality": "mid",
+      "bytes": 34891808,
+      "sha256": "f35d4c988ab419d1a05450393cdd64d66c60becb7771d37c97d3ef3a83034779",
+      "triangles": 276622,
+      "bones": 252,
+      "clips": 15
+    }
+  ]
+}

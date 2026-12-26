@@ -1,4 +1,12 @@
-# 지피 · 젬 · 클로드 최종본
+# 최종본 비교
+
+[**최종본 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/final.html)　·　[모델 목록과 SHA-256](final-models.json)　·　[Three.js 연동](../physics/README.md)
+
+HTML을 내려받아 열면 선택한 모델을 GitHub에서 불러옵니다. 왼쪽은 수정 전, 오른쪽은 최종본입니다. 기본복 6종과 운동복 4종을 비교할 수 있습니다. 지피는 자켓 ON과 OFF를 각각 선택하세요.
+
+**직접 조작**을 누르고 WASD로 이동합니다. Shift로 달리고 키를 놓으면 급정지합니다. Space로 점프하고 드래그와 휠로 시점을 조절합니다.
+
+## 이전 비교 자료
 
 [**반동 비교 HTML 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/rebound.html)　·　[WASD로 직접 움직이기](../physics/README.md#직접-움직이기)　·　[점프와 착지 영상 · 0.25배속](rebound.mp4)　·　[모델별 측정값](rebound-checks.json)
 

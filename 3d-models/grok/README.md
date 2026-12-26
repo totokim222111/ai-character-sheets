@@ -1,11 +1,13 @@
 # 그록짱 3D 모델
 
+[최종본 비교 · 직접 조작](../compare/README.md)
+
 [`characters/grok`](../../characters/grok)의 등신대 디자인 시트(`sheet-illustration.png`)를 3D로 만든 그록짱입니다. 맨발 키는 1.72m이고 통굽 부츠를 신으면 6.6cm 높아집니다. 얼굴, 머리카락, 드레스, 재킷, 부츠를 부위마다 따로 모델링했습니다. 머리(두상, 얼굴, 머리카락)는 시트의 선을 그대로 옮기지 않았습니다. 시트를 참고해 3D 모델링용 4면 도면을 이미지 AI로 한 장 그리고, 그 치수에 맞춰 만들었습니다. 나른한 눈매와 회청색 눈동자, 옅은 미소, 살구빛 금발은 시트의 특징을 지켰습니다.
 
 | 용도 | 받을 파일 | 내용 |
 |---|---|---|
-| 편집·영상 | [`grok.glb`](grok.glb) | 1,050,497 삼각형, 메시 13개, 뼈 146개, 동작 7개, 재킷·드레스 텍스처 4K, 83.1 MiB |
-| 게임 고화질 | [`grok-game-high.glb`](grok-game-high.glb) | 628,090 삼각형, 텍스처 최대 2K. 뼈·표정·동작은 같음, 28.2 MiB |
+| 편집·영상 | [`grok.glb`](grok.glb) | 1,056,065 삼각형, 메시 13개, 뼈 146개, 동작 7개, 재킷·드레스 텍스처 4K, 93.7 MiB |
+| 게임 고화질 | [`grok-game-high.glb`](grok-game-high.glb) | 630,714 삼각형, 텍스처 최대 2K. 뼈·표정·동작은 같음, 33.3 MiB |
 | 게임 중화질 | [`grok-game-mid.glb`](grok-game-mid.glb) | 326,645 삼각형, 텍스처 최대 1K. 뼈·표정·동작은 같음, 15.4 MiB |
 | 바로 보기 | [`viewer.html`](viewer.html) | **Download raw file**로 내려받아 더블클릭하면 서버 없이 열리는 조작 화면(게임 고화질 내장), 38.2 MiB |
 | 피부 셰이더 | [`grok-skin.mjs`](grok-skin.mjs) | 빛이 살 속에서 번지는 느낌과 스타킹의 비침을 더하는 three.js 모듈. 뷰어와 미리보기에 쓴 것 |
@@ -85,4 +87,4 @@
 
 # Grok 3D Model (English)
 
-A full-proportion Grok (1.72 m barefoot, +6.6 cm in platform boots) built from the illustration design sheet. The head keeps the character (languid eyes, blue-grey irises, faint smile, apricot-blonde low twin tails) but is not traced from the drawing: it was modelled to the measurements of a separate AI-drawn four-view head reference. Everything was modelled procedurally in Python, part by part; no image-to-3D generator output is included. `grok.glb` (1,050,497 triangles, up to 4K textures), `grok-game-high.glb` (628,090, up to 2K) and `grok-game-mid.glb` (326,645, up to 1K) share the same 146 bones, facial shape keys and 7 in-place looping clips with hair and jacket motion baked in. The jacket, belt, choker, stockings, hair accessories and boots can be toggled by mesh name; the dress is fixed, and skin covered by it is not included. `viewer.html` is a self-contained page: download it and open it to try the clips, expressions, gaze and outfit toggles. `grok-skin.mjs` is the optional three.js skin shader used in the viewer and previews.
+A full-proportion Grok (1.72 m barefoot, +6.6 cm in platform boots) built from the illustration design sheet. The head keeps the character (languid eyes, blue-grey irises, faint smile, apricot-blonde low twin tails) but is not traced from the drawing: it was modelled to the measurements of a separate AI-drawn four-view head reference. Everything was modelled procedurally in Python, part by part; no image-to-3D generator output is included. `grok.glb` (1,056,065 triangles, up to 4K textures), `grok-game-high.glb` (630,714, up to 2K) and `grok-game-mid.glb` (326,645, up to 1K) share the same 146 bones, facial shape keys and 7 in-place looping clips with hair and jacket motion baked in. The jacket, belt, choker, stockings, hair accessories and boots can be toggled by mesh name; the dress is fixed, and skin covered by it is not included. `viewer.html` is a self-contained page: download it and open it to try the clips, expressions, gaze and outfit toggles. `grok-skin.mjs` is the optional three.js skin shader used in the viewer and previews.

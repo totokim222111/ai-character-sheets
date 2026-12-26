@@ -5,12 +5,12 @@
   "license": "Unlicense",
   "files": {
     "gemhwang-workout.glb": {
-      "bytes": 53038968,
-      "sha256": "271e9ac08d0a68c31dac2cd2cfc8c51e18444aece39273a2a357a7733e229b76",
+      "bytes": 53500732,
+      "sha256": "7ee03c51ca709034883626dd4b46604459d717720cf771bbb456f08c42d4c3de",
       "triangles": 187631,
       "meshes": 8,
       "bones": 189,
-      "morphs": 57,
+      "morphs": 59,
       "clips": [
         "Sitting_Idle_Loop",
         "UAL1_Sitting_Enter",
@@ -27,12 +27,12 @@
       ]
     },
     "gemhwang-workout-game-mid.glb": {
-      "bytes": 20012608,
-      "sha256": "3c18d73848d85bc7a404a2035e76ac8403b073db41957dd9c23579b8b7c8a364",
+      "bytes": 21032600,
+      "sha256": "2783de0740d0df8a3b9404c31209a8adc50521d7fbc70d2c2e6bf86d54a5e61b",
       "triangles": 179399,
       "meshes": 8,
       "bones": 189,
-      "morphs": 57,
+      "morphs": 59,
       "clips": [
         "Sitting_Idle_Loop",
         "UAL1_Sitting_Enter",

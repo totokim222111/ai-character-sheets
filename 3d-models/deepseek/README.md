@@ -1,11 +1,13 @@
 # 딥시크짱 3D 모델
 
+[최종본 비교 · 직접 조작](../compare/README.md)
+
 [`characters/deepseek`](../../characters/deepseek)의 등신대 디자인 시트(`sheet-illustration.png`)를 3D로 만든 딥시크짱입니다. 키는 1.66m입니다. 통짜 메시가 아니라 얼굴, 머리카락, 옷 겹, 꼬리를 부위마다 따로 만들어 입혔고, 치마 안쪽과 꼬리가 지나는 구멍까지 실제 형상으로 있습니다.
 
 | 용도 | 받을 파일 | 내용 |
 |---|---|---|
-| 편집·영상 | [`deepseek.glb`](deepseek.glb) | 573,935 삼각형, 메시 39개, 뼈 248개, 셰이프 키 36개, 동작 15개, 텍스처 최대 4K, 84.3 MiB |
-| 게임 고화질 | [`deepseek-game-high.glb`](deepseek-game-high.glb) | 267,408 삼각형, 메시 5개(그리기 9번), 텍스처 최대 2K. 뼈·키·동작은 같음, 35.0 MiB |
+| 편집·영상 | [`deepseek.glb`](deepseek.glb) | 573,935 삼각형, 메시 39개, 뼈 248개, 얼굴 셰이프 키 36개, 동작 15개, 텍스처 최대 4K, 90.6 MiB |
+| 게임 고화질 | [`deepseek-game-high.glb`](deepseek-game-high.glb) | 267,408 삼각형, 메시 5개(그리기 9번), 텍스처 최대 2K. 뼈·키·동작은 같음, 39.6 MiB |
 | 게임 중화질 | [`deepseek-game-mid.glb`](deepseek-game-mid.glb) | 202,577 삼각형, 메시 5개(그리기 9번), 텍스처 최대 1K. 뼈·키·동작은 같음, 20.8 MiB |
 | 바로 보기 | [`viewer.html`](viewer.html) | **Download raw file**로 내려받아 더블클릭하면 서버 없이 열리는 조작 화면, 47.4 MiB |
 | 표정·흔들림 값 | [`expressions.json`](expressions.json) | 표정 12종의 키 값, 동작 길이와 반복 여부, 키를 섞는 규칙, 뼈마다의 흔들림 값 |

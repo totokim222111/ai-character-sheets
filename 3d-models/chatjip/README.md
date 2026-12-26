@@ -1,11 +1,13 @@
 # 지피짱 3D 모델
 
+[최종본 비교 · 직접 조작](../compare/README.md)
+
 ## 현재 권장 파일
 
 | 등급 | 자켓 ON | 자켓 OFF | 삼각형 ON / OFF | 텍스처 | 동작 |
 |---|---|---|---|---|---|
-| **원본** 렌더링·편집용 | [PBR, 43.8 MiB](original/chatjip-jacket-refined.glb) | [PBR, 35.5 MiB](original/chatjip-no-jacket-refined.glb) | 143,072 / 127,992 | 부위별, 최대 4096 | 3개 |
-| **고품질** PC·콘솔 게임용 | [게임용, 24.0 MiB](game/chatjip-game-jacket-high.glb) | [게임용, 22.0 MiB](game/chatjip-game-no-jacket-high.glb) | 86,059 / 74,145 | 4096 한 장 | 35개 |
+| **원본** 렌더링·편집용 | [PBR, 44.0 MiB](original/chatjip-jacket-refined.glb) | [PBR, 35.6 MiB](original/chatjip-no-jacket-refined.glb) | 143,072 / 127,992 | 부위별, 최대 4096 | 3개 |
+| **고품질** PC·콘솔 게임용 | [게임용, 24.5 MiB](game/chatjip-game-jacket-high.glb) | [게임용, 22.3 MiB](game/chatjip-game-no-jacket-high.glb) | 86,059 / 74,145 | 4096 한 장 | 35개 |
 | **중품질** 모바일·다수 배치용 | [게임용, 9.0 MiB](game/chatjip-game-jacket-medium.glb) | [게임용, 8.1 MiB](game/chatjip-game-no-jacket-medium.glb) | 54,350 / 47,419 | 2048 한 장 | 35개 |
 
 삼각형 수에는 게임용 두 등급의 창과 물약병(1,444개)이 들어 있습니다. 더 가벼운 파일이 필요하면 [이전 최종본](#이전-최종본)의 게임용(3 MiB대)을 쓰세요.

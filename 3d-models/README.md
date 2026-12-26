@@ -2,13 +2,19 @@
 
 모든 캐릭터는 만 20세 이상의 성인입니다. 원본과 게임용 모델, 치비(SD) 모델에 같은 연령 설정을 적용합니다.
 
+[**최종본 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/final.html)　·　[파일 목록](compare/final-models.json)　·　[Three.js 연동](physics/README.md)
+
+기본복 6종과 운동복 4종을 비교할 수 있습니다. 지피는 자켓 ON과 OFF를 각각 선택하세요.
+
+## 이전 뷰어
+
 [**WASD로 직접 플레이하기 · HTML 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/physics/play.html)　·　[조작법과 오프라인 실행](physics/README.md#직접-움직이기)　·　[네 착장 동시 재생](physics/playcheck.mp4)
 
 [**Three.js 실시간 물리와 게임 연결 예제**](physics/README.md)　·　[외부 모션 비교 영상](physics/physics.mp4)
 
 [**지피·젬·클로드 최종본 받기**](compare/README.md)　·　[동작 비교](compare/motion.html)　·　[마감 비교](compare/index.html)　·　[파일·동작 목록](compare/manifest.json)
 
-지피는 [원본·고품질·중품질](chatjip/README.md#현재-권장-파일), 클로드는 [v9](claude/README.md), 젬은 [v5](gemhwang/README.md)가 최신입니다. 자켓을 입은 지피와 벗은 지피를 따로 제공합니다. 비교 뷰어와 WASD 플레이에서 지피와 젬은 최신판을, 클로드는 이름이 `-final.glb`로 끝나는 이전 최종본을 불러옵니다.
+지피는 [원본·고품질·중품질](chatjip/README.md#현재-권장-파일), 클로드는 [v9](claude/README.md), 젬은 [v5](gemhwang/README.md)가 최신입니다. 자켓을 입은 지피와 벗은 지피를 따로 제공합니다. 위의 이전 뷰어에는 과거 모델이 포함되어 있습니다.
 
 [![네 착장의 게임 동작과 얼굴](compare/cast.jpg)](compare/README.md)
 
@@ -23,7 +29,7 @@
 | **지피짱 치비 v4** (`chatjip-chibi-v4`) | [`chatjip-chibi-v4/`](chatjip-chibi-v4/README.md) | **애니메이션용 완성본** (v3.1과 다른 SD 모델) | [PBR GLB](chatjip-chibi-v4/chatjip-chibi-v4.glb)(시선·눈·입·효과 셰이프 키 47개, 시트 표정 12종 포함 동작 18개), [조작 화면](chatjip-chibi-v4/viewer.html) |
 | **클로드짱** (`claude`) | [파일](claude/README.md) | **v9** | [게임용 고품질](claude/game/claude-game-high_v9.glb), [게임용 중품질](claude/game/claude-game-mid_v9.glb), [PBR](claude/original/claude-pbr_v9.glb). 각각 18동작. [조작 화면](claude/viewer_v9.html). 카툰은 v3 기반 최종본 [운동복](claude/workout/README.md) |
 | **젬짱** (`gemhwang`) | [파일](gemhwang/README.md) | **v5** (권장. 직전 최종본도 제공) | [게임용 고품질](gemhwang/game/gemhwang-game-high_v5.glb), [게임용 중품질](gemhwang/game/gemhwang-game-mid_v5.glb), [PBR](gemhwang/original/gemhwang-pbr_v5.glb), [카툰](gemhwang/original/gemhwang-toon_v5.glb). 각각 12동작. [조작 화면](gemhwang/viewer_v5.html) [운동복](gemhwang/workout/README.md) |
-| **딥시크짱** (`deepseek`) | [파일](deepseek/README.md) | **완성본** | [게임용 고화질](deepseek/deepseek-game-high.glb), [게임용 중화질](deepseek/deepseek-game-mid.glb), [PBR](deepseek/deepseek.glb). 각각 뼈 248개, 셰이프 키 36개, 15동작, 시트 표정 12종. 겉치마·속치마·블루머와 꼬리 구멍까지 겹마다 따로 제작. [조작 화면](deepseek/viewer.html) [운동복](deepseek/workout/README.md) |
+| **딥시크짱** (`deepseek`) | [파일](deepseek/README.md) | **완성본** | [게임용 고화질](deepseek/deepseek-game-high.glb), [게임용 중화질](deepseek/deepseek-game-mid.glb), [PBR](deepseek/deepseek.glb). 각각 뼈 248개, 얼굴 셰이프 키 36개, 15동작, 시트 표정 12종. 겉치마·속치마·블루머와 꼬리 구멍까지 겹마다 따로 제작. [조작 화면](deepseek/viewer.html) [운동복](deepseek/workout/README.md) |
 | **그록짱** (`grok`) | [파일](grok/README.md) | **완성본** | [게임용 고화질](grok/grok-game-high.glb), [게임용 중화질](grok/grok-game-mid.glb), [PBR](grok/grok.glb). 각각 뼈 146개, 얼굴 셰이프 키 29개, 7동작. 머리카락·재킷 흔들림을 동작에 구워 넣음. [조작 화면](grok/viewer.html) [운동복](grok/workout/README.md) |
 | **젬짱 치비** (`gemhwang-chibi`) | [`gemhwang-chibi/`](gemhwang-chibi/README.md) | **애니메이션용 완성본** | [PBR GLB](gemhwang-chibi/gemhwang-chibi.glb)(시선·눈·입·효과 셰이프 키 45개, 시트 표정 12종 포함 동작 18개), [조작 화면](gemhwang-chibi/viewer.html) |
 | **딥시크짱 치비** (`deepseek-chibi`) | [`deepseek-chibi/`](deepseek-chibi/README.md) | **완성본** | [PBR GLB](deepseek-chibi/deepseek-chibi.glb)(뼈 42개, 동작 3개, 눈 깜박임·입 다물기 키), 치마 구멍으로 빼낸 고래 꼬리 |

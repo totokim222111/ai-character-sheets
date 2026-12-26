@@ -1,16 +1,16 @@
 {
  "character": "Claude",
  "edition": "v9",
- "basedOn": "claude v8 (longer neck, lower collar and shoulder line; face shape, expressions, textures, clothing below the chest and clip rotations are identical)",
+ "basedOn": "claude v8",
  "units": "m",
  "up": "+Y",
  "forward": "+Z",
- "heightM": 1.7998,
+ "heightM": 1.7821,
  "models": {
   "pbr": {
    "file": "original/claude-pbr_v9.glb",
-   "bytes": 72202220,
-   "sha256": "d21d5b4828b0588d45cfc68c3aec2c1ec70186e798fbcc0ef7ac64a4cbfea1a8",
+   "bytes": 74896000,
+   "sha256": "a513e643b4e4f3742d1f836c431b983825d212dd82d5bb67405b0cec8f0b1f75",
    "triangles": 341366,
    "vertices": 204862,
    "primitives": 37,
@@ -24,8 +24,8 @@
   },
   "high": {
    "file": "game/claude-game-high_v9.glb",
-   "bytes": 34406588,
-   "sha256": "057dabdc59a3b819fe80f9ddec493bf988ea2f97830d98bc3dc4235a6d353bfa",
+   "bytes": 37099516,
+   "sha256": "3bb0e6eeff1b585efffdc11eabf2ef0388c976f3bc5eda7fae5b8b70aa335b07",
    "triangles": 147762,
    "vertices": 100671,
    "primitives": 37,
@@ -623,9 +623,9 @@
  "skinWarmth": {
   "materials": "Face and exposed-skin materials",
   "emissiveFactor": [
-   0.27,
-   0.172,
-   0.172
+   0.225,
+   0.146,
+   0.137
   ],
   "note": "Set to [0, 0, 0] for very dark scenes."
  },

@@ -1,5 +1,26 @@
 # Three.js 캐릭터 실시간 물리
 
+## 최종본 연결
+
+[비교 뷰어](../compare/README.md)와 [최종 모델 목록](../compare/final-models.json)에 맞춘 모듈은 [motion.mjs](motion.mjs)입니다. 기본복과 운동복의 `rig` 값은 같습니다. 외부 모션에 보조 동작이 없으면 생성할 때 네 번째 인자로 `{ external: true }`를 전달하세요.
+
+```js
+import { createMotion, showEquipment } from './motion.mjs'
+
+const motion = createMotion(THREE, gltf.scene, rig)
+showEquipment(gltf.scene, clip)
+
+function update(dt) {
+  motion.restore()
+  mixer.update(dt)
+  motion.update(dt)
+}
+```
+
+`dt`는 초 단위입니다. 지피는 동작 전환 시 `showEquipment`를 다시 호출하세요. 순간 이동 시 `motion.reset()`을 호출하고, 같은 부위에 이전 물리 모듈을 중복 적용하지 마세요.
+
+## 이전 버전
+
 [**반동 비교 HTML 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/rebound.html)　·　[점프와 착지 비교](../compare/rebound.mp4)　·　[수직 급정지 측정값](../compare/README.md)　·　[실시간·내장 동작 검사](../compare/rebound-checks.json)
 
 ## 쇄골 고정과 하단 반동
