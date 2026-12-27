@@ -6,8 +6,8 @@
 
 | 용도 | 파일 | 삼각형 | 용량 | 뼈 | 동작 |
 |---|---|---:|---:|---:|---:|
-| 편집·영상 | [gemhwang-workout.glb](gemhwang-workout.glb) | 189,753 | 53.4 MiB | 189 | 13 |
-| 게임 중화질 | [gemhwang-workout-game-mid.glb](gemhwang-workout-game-mid.glb) | 181,521 | 22.5 MiB | 189 | 13 |
+| 편집·영상 | [gemhwang-workout.glb](gemhwang-workout.glb) | 194,228 | 53.5 MiB | 189 | 13 |
+| 게임 중화질 | [gemhwang-workout-game-mid.glb](gemhwang-workout-game-mid.glb) | 113,629 | 48.3 MiB | 189 | 13 |
 
 [비교 뷰어](../../compare/README.md)　·　[동작 목록과 SHA-256](manifest.json)
 
@@ -31,4 +31,4 @@
 
 ---
 
-**English.** Gemhwang in a tennis polo, a pleated skirt over opaque shorts, socks and running shoes, based on the [original model](../README.md). Use `gemhwang-workout.glb` for editing and rendering (189,753 triangles) and `gemhwang-workout-game-mid.glb` for games (181,521 triangles). Skin hidden by the clothes is not included, so the outfit cannot be removed. The character is an adult (20+). Released under the Unlicense; unofficial fan work.
+**English.** Gemhwang in a tennis polo, a pleated skirt over opaque shorts, socks and running shoes, based on the [original model](../README.md). Use `gemhwang-workout.glb` for editing and rendering (194,228 triangles) and `gemhwang-workout-game-mid.glb` for games (113,629 triangles). Skin hidden by the clothes is not included, so the outfit cannot be removed. The character is an adult (20+). Released under the Unlicense; unofficial fan work.

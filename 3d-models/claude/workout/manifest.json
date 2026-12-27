@@ -5,8 +5,8 @@
   "license": "Unlicense",
   "files": {
     "claude-workout.glb": {
-      "bytes": 53583888,
-      "sha256": "408526bbe4427ee5f9f22bacbf10f66ef7e041314d08e262381c60b10e7b5bb3",
+      "bytes": 53584144,
+      "sha256": "19a2a022c92433ed7175e13d74c21e1966109394ceb1060f189d9d5626abe4f4",
       "triangles": 377895,
       "meshes": 10,
       "bones": 261,
@@ -33,9 +33,9 @@
       ]
     },
     "claude-workout-game-mid.glb": {
-      "bytes": 26240928,
-      "sha256": "081a90b73360db85d63c077716df7e66658760eaece9b721c7555ebe659a2d20",
-      "triangles": 237425,
+      "bytes": 41077972,
+      "sha256": "cb40d6a7ce7a7d326909235a1f86999a2a2c53837a5e80312b9625cfe1a1e455",
+      "triangles": 157321,
       "meshes": 10,
       "bones": 261,
       "morphs": 35,

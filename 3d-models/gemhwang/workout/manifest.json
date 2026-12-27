@@ -5,9 +5,9 @@
   "license": "Unlicense",
   "files": {
     "gemhwang-workout.glb": {
-      "bytes": 56014348,
-      "sha256": "c0a7f67d80268aa7ba0e24c93c60d1cd169bddb213534943b18fcaac5af06de9",
-      "triangles": 189753,
+      "bytes": 56116416,
+      "sha256": "add9651764dd0de87390f9fb110143bcfc4e20ebe2a44ea6be84825200d7c23c",
+      "triangles": 194228,
       "meshes": 9,
       "bones": 189,
       "morphs": 67,
@@ -28,9 +28,9 @@
       ]
     },
     "gemhwang-workout-game-mid.glb": {
-      "bytes": 23546572,
-      "sha256": "f148030304c764a11fa002c694608f84911a2333df42ff702094eaeb066e9fbf",
-      "triangles": 181521,
+      "bytes": 50664024,
+      "sha256": "4dd17610d71963f4839783fc0250ebf5953778d326dfa403200d70ac3b347cca",
+      "triangles": 113629,
       "meshes": 9,
       "bones": 189,
       "morphs": 67,

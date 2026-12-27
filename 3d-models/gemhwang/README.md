@@ -14,13 +14,13 @@ v5는 [v4 기반 최종본](#직전-최종본)의 얼굴, 머리, 옷 디자인�
 
 | 파일 | 쓰는 곳 | 삼각형 | 드로우콜 | 텍스처 | 용량 |
 |---|---|---:|---:|---|---:|
-| [고품질](game/gemhwang-game-high_v5.glb) | PC 게임의 주인공, 대화 장면 | 74,016 | 16 | 최대 2K, 27장 | 18.9 MiB |
+| [고품질](game/gemhwang-game-high_v5.glb) | PC 게임의 주인공, 대화 장면 | 81,891 | 17 | 최대 4K, 28장 | 47.7 MiB |
 | [중품질](game/gemhwang-game-mid_v5.glb) | 여러 명이 나오는 장면, 중간 거리 | 45,921 | 4 | 최대 2K, 6장으로 합침 | 8.3 MiB |
 | [중품질 웹](game/gemhwang-game-mid-web_v5.glb) | 웹게임. 중품질을 meshopt와 WebP로 압축 | 45,921 | 4 | 중품질과 같음 | 3.6 MiB |
-| [PBR](original/gemhwang-pbr_v5.glb) | 근접 촬영과 편집 | 91,311 | 16 | 최대 4K | 49.0 MiB |
+| [PBR](original/gemhwang-pbr_v5.glb) | 근접 촬영과 편집 | 91,447 | 17 | 최대 4K | 49.0 MiB |
 | [카툰](original/gemhwang-toon_v5.glb) | 언릿 색과 외곽선 | 179,680 | 26 | 최대 4K | 30.4 MiB |
 
-직전 게임용은 30.0 MiB였습니다. 다섯 파일은 관절 189개와 동작 12개가 같아서 코드와 동작을 바꾸지 않고 갈아 끼울 수 있습니다. 중품질 두 파일에는 팔다리 길이와 굵기를 바꾸는 체형 키(`len_*`, `thick_*`)와 잘 쓰지 않는 얼굴 세부 키가 없습니다. 표정 11개, 깜박임, 입 모양, 가슴 크기 키는 모든 파일에 있습니다.
+PBR과 고품질에는 스쿼트가 추가되어 동작이 13개입니다. 다섯 파일은 관절 189개와 기존 동작 12개를 공유하므로 코드와 동작을 바꾸지 않고 갈아 끼울 수 있습니다. 중품질 두 파일에는 팔다리 길이와 굵기를 바꾸는 체형 키(`len_*`, `thick_*`)와 잘 쓰지 않는 얼굴 세부 키가 없습니다. 표정 11개, 깜박임, 입 모양, 가슴 크기 키는 모든 파일에 있습니다.
 
 ![원본과 게임용 비교](previews/v5/tiers.jpg)
 
@@ -225,7 +225,7 @@ AI 도구들과 함께 만들었습니다. 캐릭터는 성인으로 설정했�
 
 3D model release for Gemhwang ([`characters/gemhwang`](../../characters/gemhwang)) in five versions. The [previous final files](../compare/README.md) based on v4 are still here, and v1, v2 and v3 are kept for comparison.
 
-**Recommended: v5.** It keeps the design and the 12 clips of the v4-based final release and fixes how the model moves. Files: [high game build](game/gemhwang-game-high_v5.glb) (74,016 triangles, 16 draw calls, 18.4 MiB), [mid game build](game/gemhwang-game-mid_v5.glb) (45,921 triangles, 4 draw calls, 8.3 MiB), a [meshopt/WebP copy of the mid build](game/gemhwang-game-mid-web_v5.glb) (3.6 MiB), [PBR](original/gemhwang-pbr_v5.glb), [toon + outline](original/gemhwang-toon_v5.glb) and an [offline viewer](viewer_v5.html). All five share the same 189 joints and 12 clip names, so they are interchangeable. The [comparison viewer](../compare/README.md) shows v5 next to the previous final release, and the [WASD demo](../physics/README.md) loads v5.
+**Recommended: v5.** It keeps the design and the 12 clips of the v4-based final release and fixes how the model moves. Files: [high game build](game/gemhwang-game-high_v5.glb) (81,891 triangles, 17 draw calls, 47.7 MiB), [mid game build](game/gemhwang-game-mid_v5.glb) (45,921 triangles, 4 draw calls, 8.3 MiB), a [meshopt/WebP copy of the mid build](game/gemhwang-game-mid-web_v5.glb) (3.6 MiB), [PBR](original/gemhwang-pbr_v5.glb), [toon + outline](original/gemhwang-toon_v5.glb) and an [offline viewer](viewer_v5.html). All five share the same 189 joints and 12 common clip names (PBR and high also include squat), so they are interchangeable. The [comparison viewer](../compare/README.md) shows v5 next to the previous final release, and the [WASD demo](../physics/README.md) loads v5.
 
 - **Finish pass, 2026-12-23**: colours are matched to the main illustration (lighter blond hair with pink ends, navy skirt), and the dark area over the upper iris is gone so the pupils read clearly. Hair strands and sheen, sleeve and back folds and a skirt twill are painted in, and the hole at the back of the neck and the broken hairline around the ears are closed. The twin tails, fringe and side locks now sway in all 12 clips. Joints, morphs and clip names are unchanged.
 - **Skin**: the flat, pale, porcelain-like skin has its colour back, with redness on the cheeks, nose tip, ears, lips and knuckles and warm instead of grey shading under the chin. Fine pores, knuckle creases and a slight sheen on the forehead, nose and lips show up close. The mid build carries the colour and sheen but not the pores.

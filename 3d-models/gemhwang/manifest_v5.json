@@ -8,19 +8,20 @@
  "models": {
   "pbr": {
    "file": "original/gemhwang-pbr_v5.glb",
-   "bytes": 51374312,
-   "sha256": "19f2a5b5487b9d75e1bd8063df676c8604e574df77fab8c71f9865a1b5a18236",
-   "triangles": 91311,
-   "vertices": 120900,
-   "primitives": 16,
+   "bytes": 51396976,
+   "sha256": "c40579560ae80c26671ef0ed9bb335fcda0212a839cd851a850191ffe24c9363",
+   "triangles": 91447,
+   "vertices": 121308,
+   "primitives": 17,
    "materials": 17,
    "joints": 189,
-   "images": 29,
+   "images": 28,
    "maxTexture": 4096,
    "clips": 13,
    "morphs": 108,
    "extensions": [
-    "KHR_materials_specular"
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
    ],
    "validator": {
     "errors": 0,
@@ -50,18 +51,19 @@
   },
   "high": {
    "file": "game/gemhwang-game-high_v5.glb",
-   "bytes": 19824920,
-   "sha256": "12aebcdf3e001d43f4a507c8ac1f4168772b191afdee70286e60bf39859e8c75",
-   "triangles": 74016,
-   "vertices": 72596,
-   "primitives": 16,
-   "materials": 16,
+   "bytes": 50039744,
+   "sha256": "da6f76491b2817150f76af78ebf74ba093088b933ca43c7e0c7b97127afd4ebf",
+   "triangles": 81891,
+   "vertices": 112783,
+   "primitives": 17,
+   "materials": 17,
    "joints": 189,
-   "images": 27,
-   "maxTexture": 2048,
+   "images": 28,
+   "maxTexture": 4096,
    "clips": 13,
    "morphs": 108,
    "extensions": [
+    "KHR_materials_sheen",
     "KHR_materials_specular"
    ],
    "validator": {

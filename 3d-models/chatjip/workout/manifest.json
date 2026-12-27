@@ -5,9 +5,9 @@
   "license": "Unlicense",
   "files": {
     "chatjip-workout.glb": {
-      "bytes": 40811396,
-      "sha256": "c1fce33c72f3b1bc00cc3f8f4e55bc835d66e0b5cfc51389a5908794d511b25f",
-      "triangles": 431283,
+      "bytes": 27097924,
+      "sha256": "37f9828cffc05a64070d581d017c03fbe2ab40b8b0b362acf07b881e7ff6fb0d",
+      "triangles": 256187,
       "meshes": 7,
       "bones": 93,
       "morphs": 64,
@@ -19,9 +19,9 @@
       ]
     },
     "chatjip-workout-game-high.glb": {
-      "bytes": 49008064,
-      "sha256": "d3b7919d363c327e16083f4ae88e185398d3164d7231bca560cb60193104b232",
-      "triangles": 229567,
+      "bytes": 24259504,
+      "sha256": "7052ba7a59200bf7d59b8cc97733d0943927a426985895747fcb6e35f9de4f1c",
+      "triangles": 173378,
       "meshes": 9,
       "bones": 93,
       "morphs": 64,

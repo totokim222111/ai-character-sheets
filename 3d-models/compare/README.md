@@ -1,6 +1,6 @@
 # 3D 모델 비교
 
-[**3D 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/releases/download/cast-3d-20261227/final.html)　·　[모델 목록과 SHA-256](final-models.json)　·　[Three.js 연동](../physics/README.md)
+[**3D 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/releases/download/cast-3d-20261227.2/final.html)　·　[모델 목록과 SHA-256](final-models.json)　·　[Three.js 연동](../physics/README.md)
 
 지피·젬·클로드·그록·딥시크의 기본복과 운동복 12종을 원본과 게임용으로 제공합니다. 지피는 자켓 ON·OFF와 운동복, 클로드는 기본복과 두 기장의 운동복을 고를 수 있습니다.
 
@@ -8,7 +8,7 @@
 
 [사선](previews/angle.jpg)　·　[측면](previews/side.jpg)　·　[후면](previews/back.jpg)
 
-HTML을 내려받아 열면 인터넷으로 선택한 모델을 불러옵니다. **나란히**를 누르면 왼쪽에 직전 공개본, 오른쪽에 최신본이 표시됩니다. 새로 추가한 지피 운동복은 자켓 OFF와, 클로드 숏 크롭은 기본 크롭과 비교합니다. 딥시크는 **얼굴 위에서**와 **얼굴 아래에서**로 볼과 턱선을 확인할 수 있습니다. [얼굴 비교 사진](../deepseek/previews/face-review.jpg)
+HTML을 내려받아 열면 인터넷으로 선택한 모델을 불러옵니다. **나란히**를 누르면 왼쪽에 직전 공개본, 오른쪽에 최신본이 표시됩니다. 지피 운동복은 직전 운동복과, 클로드 숏 크롭은 이전 기본 크롭과 비교합니다. 딥시크는 **얼굴 위에서**와 **얼굴 아래에서**로 볼과 턱선을 확인할 수 있습니다. [얼굴 비교 사진](../deepseek/previews/face-review.jpg)
 
 **직접 조작**에서 WASD로 이동하고 Shift로 달립니다. 키를 놓으면 급정지하고 Space로 점프합니다. 드래그로 시점을 돌리고 휠로 확대합니다. P로 멈추고 화살표로 한 프레임씩 확인합니다.
 
@@ -110,7 +110,7 @@ HTML을 내려받아 열면 인터넷으로 선택한 모델을 불러옵니다.
 | **지피 자켓 OFF 최신판** | [PBR](../chatjip/original/chatjip-no-jacket-refined.glb) | [고품질 29.2 MiB](../chatjip/game/chatjip-game-no-jacket-high.glb) · [이전 중품질 8.1 MiB](../chatjip/game/chatjip-game-no-jacket-medium.glb) | 76,436 / 47,419 | 원본 4개, 고품질 36개 |
 | 지피 자켓 ON 직전 최종본 | [PBR](../chatjip/original/chatjip-jacket-final.glb) | [모바일 3.23 MiB](../chatjip/game/chatjip-game-jacket-final.glb) | 25,933 | 원본 3개, 게임 35개 |
 | 지피 자켓 OFF 직전 최종본 | [PBR](../chatjip/original/chatjip-no-jacket-final.glb) | [모바일 3.05 MiB](../chatjip/game/chatjip-game-no-jacket-final.glb) | 31,445 | 원본 3개, 게임 35개 |
-| **젬 최신판 (v5)** | [PBR](../gemhwang/original/gemhwang-pbr_v5.glb) · [카툰](../gemhwang/original/gemhwang-toon_v5.glb) | [고품질 17.4 MiB](../gemhwang/game/gemhwang-game-high_v5.glb) · [중품질 8.3 MiB](../gemhwang/game/gemhwang-game-mid_v5.glb) | 74,016 / 45,921 | 각 12개 |
+| **젬 최신판 (v5)** | [PBR](../gemhwang/original/gemhwang-pbr_v5.glb) · [카툰](../gemhwang/original/gemhwang-toon_v5.glb) | [고품질 47.7 MiB](../gemhwang/game/gemhwang-game-high_v5.glb) · [중품질 8.3 MiB](../gemhwang/game/gemhwang-game-mid_v5.glb) | 81,891 / 45,921 | 원본·고품질 13개 |
 | 젬 직전 최종본 | [PBR](../gemhwang/original/gemhwang-pbr-final.glb) · [카툰](../gemhwang/original/gemhwang-toon-final.glb) | [PC 30.05 MiB](../gemhwang/game/gemhwang-game-final.glb) | 93,663 | 각 12개 |
 | 클로드 | [PBR](../claude/original/claude-pbr-final.glb) · [카툰](../claude/original/claude-toon-final.glb) | [PC 32.84 MiB](../claude/game/claude-game-final.glb) | 132,521 | 각 18개 |
 

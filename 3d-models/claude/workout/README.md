@@ -9,7 +9,7 @@
 | 용도 | 파일 | 삼각형 | 용량 | 뼈 | 동작 |
 |---|---|---:|---:|---:|---:|
 | 편집·영상 | [claude-workout.glb](claude-workout.glb) | 377,895 | 51.1 MiB | 261 | 18 |
-| 게임 중화질 | [claude-workout-game-mid.glb](claude-workout-game-mid.glb) | 237,425 | 25.0 MiB | 261 | 18 |
+| 게임 중화질 | [claude-workout-game-mid.glb](claude-workout-game-mid.glb) | 157,321 | 39.2 MiB | 261 | 18 |
 | 숏 크롭 · 편집·영상 | [claude-workout-short.glb](claude-workout-short.glb) | 377,895 | 51.1 MiB | 261 | 18 |
 | 숏 크롭 · 게임 중화질 | [claude-workout-short-game-mid.glb](claude-workout-short-game-mid.glb) | 237,425 | 25.0 MiB | 261 | 18 |
 
@@ -41,4 +41,4 @@ The data used in this project was obtained from mocap.cs.cmu.edu. The database w
 
 ---
 
-**English.** Claude in a wine zip-up track jacket, full-length leggings, socks and running shoes, based on the [original model](../README.md). Use `claude-workout.glb` for editing and rendering (377,895 triangles) and `claude-workout-game-mid.glb` for games (237,425 triangles). Skin hidden by the clothes is not included, so the outfit cannot be removed. The character is an adult (20+). Released under the Unlicense; unofficial fan work.
+**English.** Claude in a wine zip-up track jacket, full-length leggings, socks and running shoes, based on the [original model](../README.md). Use `claude-workout.glb` for editing and rendering (377,895 triangles) and `claude-workout-game-mid.glb` for games (157,321 triangles). Skin hidden by the clothes is not included, so the outfit cannot be removed. The character is an adult (20+). Released under the Unlicense; unofficial fan work.

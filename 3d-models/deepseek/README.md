@@ -6,8 +6,8 @@
 
 | 용도 | 받을 파일 | 내용 |
 |---|---|---|
-| 편집·영상 | [`deepseek.glb`](deepseek.glb) | 577,736 삼각형, 메시 40개, 뼈 252개, 얼굴 셰이프 키 36개, 동작 16개, 텍스처 최대 4K, 90.6 MiB |
-| 게임 고화질 | [`deepseek-game-high.glb`](deepseek-game-high.glb) | 268,579 삼각형, 메시 6개, 뼈 252개, 동작 16개, 텍스처 최대 2K, 38.6 MiB |
+| 편집·영상 | [`deepseek.glb`](deepseek.glb) | 594,324 삼각형, 메시 40개, 뼈 252개, 얼굴 셰이프 키 36개, 동작 16개, 텍스처 최대 4K, 92.2 MiB |
+| 게임 고화질 | [`deepseek-game-high.glb`](deepseek-game-high.glb) | 269,509 삼각형, 메시 40개, 뼈 252개, 동작 16개, 텍스처 최대 4K, 75.8 MiB |
 | 게임 중화질 | [`deepseek-game-mid.glb`](deepseek-game-mid.glb) | 202,577 삼각형, 메시 5개(그리기 9번), 텍스처 최대 1K. 기존 뼈 248개, 동작 15개, 20.8 MiB |
 | 이전판 보기 | [`viewer.html`](viewer.html) | **Download raw file**로 내려받아 더블클릭하면 서버 없이 열리는 조작 화면, 47.4 MiB |
 | 표정·흔들림 값 | [`expressions.json`](expressions.json) | 표정 12종의 키 값, 동작 길이와 반복 여부, 키를 섞는 규칙, 뼈마다의 흔들림 값 |

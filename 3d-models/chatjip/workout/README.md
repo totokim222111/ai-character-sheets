@@ -6,8 +6,8 @@
 
 | 용도 | 파일 | 삼각형 | 용량 | 뼈 | 동작 |
 |---|---|---:|---:|---:|---:|
-| 편집·영상 | [chatjip-workout.glb](chatjip-workout.glb) | 431,283 | 38.9 MiB | 93 | 4 |
-| 게임 고화질 | [chatjip-workout-game-high.glb](chatjip-workout-game-high.glb) | 229,567 | 46.7 MiB | 93 | 36 |
+| 편집·영상 | [chatjip-workout.glb](chatjip-workout.glb) | 256,187 | 25.8 MiB | 93 | 4 |
+| 게임 고화질 | [chatjip-workout-game-high.glb](chatjip-workout-game-high.glb) | 173,378 | 23.1 MiB | 93 | 36 |
 
 [비교 뷰어](../../compare/README.md)　·　[동작 목록과 SHA-256](manifest.json)
 
