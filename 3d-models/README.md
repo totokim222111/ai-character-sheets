@@ -2,7 +2,7 @@
 
 모든 캐릭터는 만 20세 이상의 성인입니다. 원본과 게임용 모델, 치비(SD) 모델에 같은 연령 설정을 적용합니다.
 
-[**3D 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/releases/download/cast-3d-20261226.2/final.html)　·　[모델 목록과 SHA-256](compare/final-models.json)　·　[Three.js 연동](physics/README.md)
+[**3D 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/releases/download/cast-3d-20261227/final.html)　·　[모델 목록과 SHA-256](compare/final-models.json)　·　[Three.js 연동](physics/README.md)
 
 지피·젬·클로드·그록·딥시크의 기본복과 운동복 12종을 원본과 게임용으로 제공합니다. 지피는 자켓 ON·OFF와 운동복, 클로드는 기본복과 두 기장의 운동복을 고를 수 있습니다.
 

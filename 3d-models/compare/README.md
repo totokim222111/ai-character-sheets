@@ -1,6 +1,6 @@
 # 3D 모델 비교
 
-[**3D 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/releases/download/cast-3d-20261226.2/final.html)　·　[모델 목록과 SHA-256](final-models.json)　·　[Three.js 연동](../physics/README.md)
+[**3D 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/releases/download/cast-3d-20261227/final.html)　·　[모델 목록과 SHA-256](final-models.json)　·　[Three.js 연동](../physics/README.md)
 
 지피·젬·클로드·그록·딥시크의 기본복과 운동복 12종을 원본과 게임용으로 제공합니다. 지피는 자켓 ON·OFF와 운동복, 클로드는 기본복과 두 기장의 운동복을 고를 수 있습니다.
 
@@ -107,7 +107,7 @@ HTML을 내려받아 열면 인터넷으로 선택한 모델을 불러옵니다.
 | 모델 | 편집·근접 촬영용 원본 | 게임용 | 게임용 삼각형 | 내장 동작 |
 |---|---|---|---:|---|
 | **지피 자켓 ON 최신판** | [PBR](../chatjip/original/chatjip-jacket-refined.glb) | [고품질 24.0 MiB](../chatjip/game/chatjip-game-jacket-high.glb) · [중품질 9.0 MiB](../chatjip/game/chatjip-game-jacket-medium.glb) | 86,059 / 54,350 | 원본 3개, 게임 35개 |
-| **지피 자켓 OFF 최신판** | [PBR](../chatjip/original/chatjip-no-jacket-refined.glb) | [고품질 22.0 MiB](../chatjip/game/chatjip-game-no-jacket-high.glb) · [중품질 8.1 MiB](../chatjip/game/chatjip-game-no-jacket-medium.glb) | 74,145 / 47,419 | 원본 3개, 게임 35개 |
+| **지피 자켓 OFF 최신판** | [PBR](../chatjip/original/chatjip-no-jacket-refined.glb) | [고품질 29.2 MiB](../chatjip/game/chatjip-game-no-jacket-high.glb) · [이전 중품질 8.1 MiB](../chatjip/game/chatjip-game-no-jacket-medium.glb) | 76,436 / 47,419 | 원본 4개, 고품질 36개 |
 | 지피 자켓 ON 직전 최종본 | [PBR](../chatjip/original/chatjip-jacket-final.glb) | [모바일 3.23 MiB](../chatjip/game/chatjip-game-jacket-final.glb) | 25,933 | 원본 3개, 게임 35개 |
 | 지피 자켓 OFF 직전 최종본 | [PBR](../chatjip/original/chatjip-no-jacket-final.glb) | [모바일 3.05 MiB](../chatjip/game/chatjip-game-no-jacket-final.glb) | 31,445 | 원본 3개, 게임 35개 |
 | **젬 최신판 (v5)** | [PBR](../gemhwang/original/gemhwang-pbr_v5.glb) · [카툰](../gemhwang/original/gemhwang-toon_v5.glb) | [고품질 17.4 MiB](../gemhwang/game/gemhwang-game-high_v5.glb) · [중품질 8.3 MiB](../gemhwang/game/gemhwang-game-mid_v5.glb) | 74,016 / 45,921 | 각 12개 |

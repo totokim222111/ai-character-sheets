@@ -20,11 +20,11 @@
     "N": {
       "baseline": "chatjip/original/chatjip-no-jacket-final.glb",
       "file": "chatjip/original/chatjip-no-jacket-refined.glb",
-      "bytes": 38238204,
-      "sha256": "31050f0bebbf095d1a1722bb07549f2f0b9f009f2f704ebd451bcc51925fe05b",
+      "bytes": 34819284,
+      "sha256": "0ac142ff5f4578802937df5830f031669e8b9e22c21b1a8d5eef4cbaf4ffdeea",
       "beforeSha256": "b6faf9e6b198f284165ff13276c175121717c4a6a8e34db440d7faba01196bd8",
-      "triangles": 127992,
-      "primitives": 18,
+      "triangles": 93998,
+      "primitives": 21,
       "joints": 93,
       "clips": [
         "ChatjipV1_Idle_Loop",
@@ -84,11 +84,11 @@
     "n": {
       "baseline": "chatjip/game/chatjip-game-no-jacket-final.glb",
       "file": "chatjip/game/chatjip-game-no-jacket-high.glb",
-      "bytes": 29290156,
-      "sha256": "5daaf005d84af054da3a1970bd2f7446b1b7c1da400911c067286df0cf34115b",
+      "bytes": 30579284,
+      "sha256": "d08a11c060ec900a955e681c0bdcc739ee183e1e33d468f19a730f72a41a8557",
       "beforeSha256": "55287ee778408a5e18fa14a6055ae68de741ef06647739d3f6dcf1384155d8e4",
-      "triangles": 74145,
-      "primitives": 7,
+      "triangles": 76436,
+      "primitives": 11,
       "joints": 93,
       "clips": [
         "idle",
@@ -322,6 +322,6 @@
       ]
     }
   },
-  "tag": "cast-3d-20261226.2",
+  "tag": "cast-3d-20261227",
   "manifest": "final-models.json"
 }

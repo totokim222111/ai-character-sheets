@@ -6,15 +6,17 @@
 
 | 등급 | 자켓 ON | 자켓 OFF | 삼각형 ON / OFF | 텍스처 | 동작 |
 |---|---|---|---|---|---|
-| **원본** 렌더링·편집용 | [PBR, 45.2 MiB](original/chatjip-jacket-refined.glb) | [PBR, 36.5 MiB](original/chatjip-no-jacket-refined.glb) | 143,072 / 127,992 | 부위별, 최대 4096 | 4개 |
-| **고품질** PC·콘솔 게임용 | [게임용, 30.5 MiB](game/chatjip-game-jacket-high.glb) | [게임용, 27.9 MiB](game/chatjip-game-no-jacket-high.glb) | 86,059 / 74,145 | 4096 한 장 | 36개 |
-| **중품질** 모바일·다수 배치용 | [게임용, 9.0 MiB](game/chatjip-game-jacket-medium.glb) | [게임용, 8.1 MiB](game/chatjip-game-no-jacket-medium.glb) | 54,350 / 47,419 | 2048 한 장 | 35개 |
+| **원본** 렌더링·편집용 | [PBR, 45.2 MiB](original/chatjip-jacket-refined.glb) | [PBR, 33.2 MiB](original/chatjip-no-jacket-refined.glb) | 143,072 / 93,998 | 부위별, 최대 4096 | 4개 |
+| **고품질** PC·콘솔 게임용 | [게임용, 30.5 MiB](game/chatjip-game-jacket-high.glb) | [게임용, 29.2 MiB](game/chatjip-game-no-jacket-high.glb) | 86,059 / 76,436 | 4096 아틀라스, OFF 상의 별도 | 36개 |
+| **중품질** 이전판 | [게임용, 9.0 MiB](game/chatjip-game-jacket-medium.glb) | [게임용, 8.1 MiB](game/chatjip-game-no-jacket-medium.glb) | 54,350 / 47,419 | 2048 한 장 | 35개 |
+
+자켓 OFF 원본과 고품질 게임용은 [Google GNM](https://github.com/google/GNM)의 상체 메시를 체형에 맞게 편집해 의상과 리그를 다시 연결했습니다. [GNM 라이선스](GNM-LICENSE.txt)　·　[최신 비교 뷰어](../compare/README.md)
 
 삼각형 수에는 게임용 두 등급의 창과 물약병(1,444개)이 들어 있습니다. 더 가벼운 파일이 필요하면 [이전 최종본](#이전-최종본)의 게임용(3 MiB대)을 쓰세요.
 
 ![원본, 고품질, 중품질 비교](refined-tiers.jpg)
 
-### 이전 최종본에서 달라진 점
+### 이전판 작업 기록
 
 ![같은 동작 시점, 카메라, 조명으로 비교한 수정 전과 후](refined-before-after.jpg)
 
