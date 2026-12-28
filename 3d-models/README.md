@@ -2,7 +2,7 @@
 
 모든 캐릭터는 만 20세 이상의 성인입니다. 원본과 게임용 모델, 치비(SD) 모델에 같은 연령 설정을 적용합니다.
 
-[**3D 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/releases/download/cast-3d-20261227.2/final.html)　·　[모델 목록과 SHA-256](compare/final-models.json)　·　[Three.js 연동](physics/README.md)
+[**3D 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/final.html)　·　[모델 목록과 SHA-256](compare/final-models.json)　·　[Three.js 연동](physics/README.md)
 
 젬·클로드의 기본복과 운동복, 지피 운동복, 딥시크 기본복은 [Google GNM](https://github.com/google/GNM)의 체형을 바탕으로 상체와 의상을 캐릭터별로 편집했습니다. [GNM 라이선스](chatjip/GNM-LICENSE.txt)
 
@@ -33,7 +33,7 @@
 | **지피짱 치비 v4** (`chatjip-chibi-v4`) | [`chatjip-chibi-v4/`](chatjip-chibi-v4/README.md) | **애니메이션용 완성본** (v3.1과 다른 SD 모델) | [PBR GLB](chatjip-chibi-v4/chatjip-chibi-v4.glb)(시선·눈·입·효과 셰이프 키 47개, 시트 표정 12종 포함 동작 18개), [조작 화면](chatjip-chibi-v4/viewer.html) |
 | **클로드짱** (`claude`) | [파일](claude/README.md) | **v9** | [게임용 고품질](claude/game/claude-game-high_v9.glb), [게임용 중품질](claude/game/claude-game-mid_v9.glb), [PBR](claude/original/claude-pbr_v9.glb). PBR·고품질 19동작, 중품질 18동작. [조작 화면](claude/viewer_v9.html). 카툰은 v3 기반 최종본 [운동복](claude/workout/README.md) |
 | **젬짱** (`gemhwang`) | [파일](gemhwang/README.md) | **v5** (권장. 직전 최종본도 제공) | [게임용 고품질](gemhwang/game/gemhwang-game-high_v5.glb), [게임용 중품질](gemhwang/game/gemhwang-game-mid_v5.glb), [PBR](gemhwang/original/gemhwang-pbr_v5.glb), [카툰](gemhwang/original/gemhwang-toon_v5.glb). PBR·고품질 13동작, 나머지 12동작. [조작 화면](gemhwang/viewer_v5.html) [운동복](gemhwang/workout/README.md) |
-| **딥시크짱** (`deepseek`) | [파일](deepseek/README.md) | **완성본** | [게임용 고화질](deepseek/deepseek-game-high.glb), [게임용 중화질](deepseek/deepseek-game-mid.glb), [PBR](deepseek/deepseek.glb). PBR·고화질은 뼈 252개와 동작 16개, 중화질은 뼈 248개와 동작 15개입니다. 얼굴 키 36개와 시트 표정 12종을 지원합니다. 겉치마·속치마·블루머와 꼬리 구멍까지 겹마다 따로 제작. [이전 조작 화면](deepseek/viewer.html) [운동복](deepseek/workout/README.md) |
+| **딥시크짱** (`deepseek`) | [메이드복](deepseek/README.md) | **Tide 9 정식** | [원본](deepseek/deepseek.glb) · [PC용](deepseek/deepseek-game-high.glb) · [운동복](deepseek/workout/README.md). 메이드복은 두 사양 모두 본 252개, 표정 키 36개, 동작 16개입니다. |
 | **그록짱** (`grok`) | [파일](grok/README.md) | **완성본** | [게임용 고화질](grok/grok-game-high.glb), [게임용 중화질](grok/grok-game-mid.glb), [PBR](grok/grok.glb). 각각 뼈 146개, 얼굴 셰이프 키 29개. PBR·고화질 8동작, 중화질 7동작. 머리카락·재킷 흔들림을 동작에 구워 넣음. [조작 화면](grok/viewer.html) [운동복](grok/workout/README.md) |
 | **젬짱 치비** (`gemhwang-chibi`) | [`gemhwang-chibi/`](gemhwang-chibi/README.md) | **애니메이션용 완성본** | [PBR GLB](gemhwang-chibi/gemhwang-chibi.glb)(시선·눈·입·효과 셰이프 키 45개, 시트 표정 12종 포함 동작 18개), [조작 화면](gemhwang-chibi/viewer.html) |
 | **딥시크짱 치비** (`deepseek-chibi`) | [`deepseek-chibi/`](deepseek-chibi/README.md) | **완성본** | [PBR GLB](deepseek-chibi/deepseek-chibi.glb)(뼈 42개, 동작 3개, 눈 깜박임·입 다물기 키), 치마 구멍으로 빼낸 고래 꼬리 |
@@ -42,7 +42,7 @@
 
 | 지피짱 (`chatjip`) | 지피짱 치비 (`chatjip-chibi`) | 젬짱 (`gemhwang`) | 클로드짱 (`claude`) | 딥시크짱 (`deepseek`) | 그록짱 (`grok`) |
 |---|---|---|---|---|---|
-| [![지피짱 3D](chatjip/previews/original-turnaround.png)](chatjip/README.md) | [![지피짱 치비 3D](chatjip-chibi/previews/original-turnaround.png)](chatjip-chibi/README.md) | [![젬짱 3D](gemhwang/previews/v5/turnaround.jpg)](gemhwang/README.md) | [![클로드짱 3D](claude/previews/v9/pbr-turnaround.jpg)](claude/README.md) | [![딥시크짱 3D](deepseek/previews/turnaround.jpg)](deepseek/README.md) | [![그록짱 3D](grok/previews/turnaround.jpg)](grok/README.md) |
+| [![지피짱 3D](chatjip/previews/original-turnaround.png)](chatjip/README.md) | [![지피짱 치비 3D](chatjip-chibi/previews/original-turnaround.png)](chatjip-chibi/README.md) | [![젬짱 3D](gemhwang/previews/v5/turnaround.jpg)](gemhwang/README.md) | [![클로드짱 3D](claude/previews/v9/pbr-turnaround.jpg)](claude/README.md) | [![딥시크짱 3D](deepseek/previews/turnaround-tide9.png)](deepseek/README.md) | [![그록짱 3D](grok/previews/turnaround.jpg)](grok/README.md) |
 
 ## 3D 제작 스킬
 
@@ -110,7 +110,7 @@ Character 3D models and the AI agent 3D production skills used to build and poli
 - [`claude/`](claude/README.md) — Claude **v9** in high (148k) and mid (72k) game builds plus PBR: face reshaped for 3D, finished hairline, longer neck with a lower collar, and v6's cloth and hair motion on top of v4's rebuilt sleeves and shoulders that hold up when the arms are raised, corrected arm swing, gaze that leads the head, and 12 expressions, on the same 18 animations and 29 facial shape keys. v6, v5, v4 and the v3-based final revision (including the cel build) stay available. The previous Dots Polished edition is kept in `v2/`. [Motion credits and QA](claude/README.md#sources).
 - [`gemhwang/`](gemhwang/README.md) — Gemhwang **v5** in high (81,891 triangles) and mid (45,921, 4 draw calls) game builds plus PBR and toon: arms that swing correctly when running, armpits that hold up when raised, gaze that leads the head, 11 expressions and closed clothing gaps, on 12 common clips, plus a squat in the high and PBR builds. Earlier versions stay available: the final release that builds on v4 (`original/`: v3 with legs slimmed to the design sheet's proportions), with v1 (Neon's original), v2 (detail pass) and v3 (v1 with v2's eye shape) kept for comparison. Each has standalone PBR, Toon (+ inverted-hull outline) and a shared base body, plus 7 retargeted CC0 motions and turnaround/expression/comparison previews.
 - [`gemhwang-chibi/`](gemhwang-chibi/README.md) — Gemhwang chibi built for animation: one PBR GLB with 45 shape keys (gaze with correctives, blinks, brows, visemes, expressive mouths, effect parts) and 18 looping clips including the sheet's 12 expressions, plus a self-contained viewer with cursor gaze and Korean lip sync.
-- [`deepseek/`](deepseek/README.md) — DeepSeek at full proportions: PBR (574k triangles) and game GLBs in high (267k) and mid (203k) quality with 248 bones, 36 shape keys, 15 clips and the sheet's 12 expressions. The apron, lined skirt, petticoat, bloomers and tights are separate layers, and the whale tail passes through a trimmed opening in each. Comes with a self-contained viewer.
+- [`deepseek/`](deepseek/README.md) — DeepSeek Tide 9, the approved 3D maid outfit in master and PC editions. Both include 252 bones, 36 facial keys and 16 clips. The workout outfit has its own release.
 - [`grok/`](grok/README.md) — Grok at full proportions: PBR (1.05M triangles) and game GLBs in high (628k) and mid (327k) quality with 146 bones, 29 facial shape keys and 7 looping clips with baked hair and jacket motion. Modelled procedurally part by part, with a self-contained viewer.
 - [`deepseek-chibi/`](deepseek-chibi/README.md) — DeepSeek chibi: one PBR GLB (42 bones, 3 looping clips — idle, walk, wave — and blink / mouth-close shape keys) with a short whale tail that comes out through a tail hole in the back of the skirt.
 - [`grok-chibi/`](grok-chibi/README.md) — Grok chibi built for animation: 20 finger bones with seven hand poses (V sign, thumbs-up, pointing …), 43 shape keys (gaze with correctives, ^^ eyes, brows, visemes, expressive mouths, effect parts) and 26 clips including the sheet's 12 expressions, a lighter game build, and a self-contained viewer.

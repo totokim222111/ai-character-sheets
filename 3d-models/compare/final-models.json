@@ -1,8 +1,8 @@
 {
-  "tag": "cast-3d-20261227.2",
-  "baseline": "29dbfaed8d539673eddca1915636ff0462ab874c",
+  "tag": "b7d1fe58cf623cbd86f559bdcaf187f480d063b9",
+  "baseline": "c415bb12c1a4bfbdc16365cffc7690f87b664782",
   "runtime": "physics/motion.mjs",
-  "runtimeSha256": "37e7271d596ee861feb0dc9c7ebe0046060bfb150597782577994fa8df7946c9",
+  "runtimeSha256": "dfaf30ef4b5e8c7692459f6a0ff994ec28d230f46b5052e07ff2554e861b0eb2",
   "models": [
     {
       "path": "chatjip/original/chatjip-no-jacket-refined.glb",
@@ -190,16 +190,16 @@
       "outfit": "standard",
       "quality": "pbr",
       "viewer": "deepseek-master",
-      "bytes": 96679624,
-      "sha256": "3e2755fe57caa9e284fcfa6b60edfa3dbe383e8793ed9528834816fca5c525af",
-      "triangles": 594324,
+      "bytes": 79651396,
+      "sha256": "57a40db0af6207cdbc9cce060f28bfe365e758e125aff69cc1c99949ed1acd6a",
+      "triangles": 735567,
       "bones": 252,
       "clips": 16,
-      "revision": "cast-3d-20261227.2",
+      "revision": "b7d1fe58cf623cbd86f559bdcaf187f480d063b9",
       "compare": {
         "path": "deepseek/deepseek.glb",
-        "sha256": "b06462d7c1b4e107ad1b3795ef3e1c0ffa6e271e07f754c1ea175697a9f0450b",
-        "revision": "45715c42aafe10b209a95bc898b47f9a1559d477"
+        "sha256": "3e2755fe57caa9e284fcfa6b60edfa3dbe383e8793ed9528834816fca5c525af",
+        "revision": "c415bb12c1a4bfbdc16365cffc7690f87b664782"
       }
     },
     {
@@ -208,16 +208,16 @@
       "outfit": "standard",
       "quality": "high",
       "viewer": "deepseek-high",
-      "bytes": 79464644,
-      "sha256": "93122338b8c83616cdd879c6bac22671d62a1f649fd9fd40c1830fe4bbdfd4e9",
-      "triangles": 269509,
+      "bytes": 49391096,
+      "sha256": "e53695a1b4ecdb143b9e9f23f2ea38bf61c61c7ffcd7fee7eefba8c8534eaabc",
+      "triangles": 457738,
       "bones": 252,
       "clips": 16,
-      "revision": "cast-3d-20261227.2",
+      "revision": "b7d1fe58cf623cbd86f559bdcaf187f480d063b9",
       "compare": {
         "path": "deepseek/deepseek-game-high.glb",
-        "sha256": "24c78342d470a9be4c227336c5bc5b1d4fd8ca132e4241d28b739341c724b381",
-        "revision": "45715c42aafe10b209a95bc898b47f9a1559d477"
+        "sha256": "93122338b8c83616cdd879c6bac22671d62a1f649fd9fd40c1830fe4bbdfd4e9",
+        "revision": "c415bb12c1a4bfbdc16365cffc7690f87b664782"
       }
     },
     {

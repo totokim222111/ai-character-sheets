@@ -2,7 +2,9 @@
 
 ## 최종본 연결
 
-[cast-3d-20261227.2](../compare/README.md)의 원본과 게임용 GLB를 지원합니다. 스쿼트는 12개 착장 모두에 포함됩니다. 복싱은 뷰어에서 실시간으로 생성합니다.
+딥시크 메이드복 Tide 9는 `createMotion(THREE, root, "deepseek")`가 머리카락·옷자락·꼬리의 반응을 자동으로 연결합니다. 운동복과 이전 모델은 각자의 동작 설정을 유지합니다.
+
+[정식 3D 모델](../compare/README.md)의 원본과 게임용 GLB를 지원합니다. 스쿼트는 12개 착장 모두에 포함됩니다. 복싱은 뷰어에서 실시간으로 생성합니다.
 
 [비교 뷰어](../compare/README.md)와 [최종 모델 목록](../compare/final-models.json)에 맞춘 모듈은 [motion.mjs](motion.mjs)입니다. 기본복과 운동복의 `rig` 값은 같습니다. 외부 모션에 보조 동작이 없으면 생성할 때 네 번째 인자로 `{ external: true }`를 전달하세요.
 
