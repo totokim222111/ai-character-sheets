@@ -1,0 +1,356 @@
+{
+  "source": "deepseek-tide-azure-1228",
+  "desktop": {
+    "sha256": "e53695a1b4ecdb143b9e9f23f2ea38bf61c61c7ffcd7fee7eefba8c8534eaabc",
+    "reference": "93c4cb0886e41a723b0d5dc1290a708fac87c60f1277583e4866a374f10c1147",
+    "solverSha256": "e1559c0640c250a0f887907a959ae2f13c5da03b63c5f8f964a4e32048f57585",
+    "viewerSha256": "a9a937f27557168a87195d87669785357e91dcfba66bfb52dc82962cbadc399e",
+    "triangles": 457738,
+    "skeleton": 252,
+    "clips": 16,
+    "expressionKeys": 36,
+    "unchangedMeshes": 36,
+    "seam": {
+      "ringVertices": 96,
+      "maxDifferenceMM": 1.5359765386647212e-05,
+      "largestJointChange": 0.0,
+      "largestWeightChange": 5.960464477539063e-08
+    },
+    "validation": {
+      "errors": 0,
+      "warnings": 39
+    },
+    "brakeMetresPerSec": 2,
+    "brakeMotionRMSmm": {
+      "nape": {
+        "vertices": 763,
+        "beforeBrake": 0.158,
+        "peakAfterBrake": 0.755,
+        "timeMS": 83.333,
+        "peakForward": 0.044,
+        "peakBack": -0.193,
+        "residual": 0
+      },
+      "mid": {
+        "vertices": 458,
+        "beforeBrake": 8.765,
+        "peakAfterBrake": 26.594,
+        "timeMS": 100,
+        "peakForward": 18.807,
+        "peakBack": -4.917,
+        "residual": 0.001
+      },
+      "tips": {
+        "vertices": 171,
+        "beforeBrake": 14.996,
+        "peakAfterBrake": 51.186,
+        "timeMS": 116.667,
+        "peakForward": 46.914,
+        "peakBack": -11.846,
+        "residual": 0.001
+      }
+    },
+    "innerLocks": {
+      "verticesPerPose": 15220,
+      "clear": [
+        "idle",
+        "run",
+        "squat",
+        "boxing",
+        "twirl",
+        "walk"
+      ]
+    },
+    "skinnedEdgeChecks": {
+      "silk": {
+        "tests": [
+          "Apron",
+          "BackBow",
+          "Bodice",
+          "Petticoat",
+          "PetticoatRuffle",
+          "Skirt"
+        ],
+        "frames": 224,
+        "crossings": 0
+      },
+      "lace": {
+        "tests": [
+          "Apron",
+          "BackBow",
+          "Bodice",
+          "Petticoat",
+          "PetticoatRuffle",
+          "Skirt"
+        ],
+        "frames": 224,
+        "crossings": 0
+      },
+      "speed": {
+        "tests": [
+          "Apron",
+          "BackBow",
+          "Bodice",
+          "Collar",
+          "Petticoat",
+          "PetticoatRuffle",
+          "ShoulderFrill",
+          "Skin",
+          "Skirt",
+          "SkirtGold",
+          "Sleeves",
+          "Tail",
+          "TailPlacket"
+        ],
+        "frames": 46,
+        "crossings": 0
+      },
+      "gloves": {
+        "tests": [
+          "Apron",
+          "BackBow",
+          "Bodice",
+          "Collar",
+          "Petticoat",
+          "PetticoatRuffle",
+          "ShoulderFrill",
+          "Skin",
+          "Skirt",
+          "SkirtGold",
+          "Sleeves",
+          "Tail",
+          "TailPlacket"
+        ],
+        "frames": 61,
+        "crossings": 0
+      },
+      "rear": {
+        "tests": [
+          "Apron",
+          "BackBow",
+          "Bodice",
+          "Collar",
+          "Petticoat",
+          "PetticoatRuffle",
+          "ShoulderFrill",
+          "Skin",
+          "Skirt",
+          "SkirtGold",
+          "Sleeves",
+          "Tail",
+          "TailPlacket"
+        ],
+        "frames": 503,
+        "crossings": 0
+      },
+      "native": {
+        "tests": [
+          "Collar"
+        ],
+        "frames": 568,
+        "crossings": 0
+      }
+    },
+    "viewer": {
+      "environment": "JSDOM and offscreen WebGL",
+      "vertexChecks": 19219728,
+      "samplingHz": 60,
+      "input": {
+        "walk": 1.34,
+        "run": 3.85,
+        "turn": -2.024581932313423,
+        "jump": 0.327566574839302,
+        "stop": 0
+      },
+      "samplesByMotion": {
+        "idle": 241,
+        "walk": 66,
+        "run": 46,
+        "squat": 217,
+        "boxing": 241,
+        "armTest": 277,
+        "brakeTest": 241,
+        "turnTest": 241,
+        "jumpTest": 169
+      },
+      "proxyHits": 0
+    }
+  },
+  "models": {
+    "sha256": "57a40db0af6207cdbc9cce060f28bfe365e758e125aff69cc1c99949ed1acd6a",
+    "reference": "dee59b5f0291a801a94656b32c49ba1f51cca93b24d1416f2aad419db26140e4",
+    "solverSha256": "e1559c0640c250a0f887907a959ae2f13c5da03b63c5f8f964a4e32048f57585",
+    "viewerSha256": "a9a937f27557168a87195d87669785357e91dcfba66bfb52dc82962cbadc399e",
+    "triangles": 735567,
+    "skeleton": 252,
+    "clips": 16,
+    "expressionKeys": 36,
+    "unchangedMeshes": 36,
+    "seam": {
+      "ringVertices": 96,
+      "maxDifferenceMM": 1.5359765386647212e-05,
+      "largestJointChange": 0.0,
+      "largestWeightChange": 5.960464477539063e-08
+    },
+    "validation": {
+      "errors": 0,
+      "warnings": 39
+    },
+    "brakeMetresPerSec": 2,
+    "brakeMotionRMSmm": {
+      "nape": {
+        "vertices": 1675,
+        "beforeBrake": 0.154,
+        "peakAfterBrake": 0.743,
+        "timeMS": 83.333,
+        "peakForward": 0.043,
+        "peakBack": -0.189,
+        "residual": 0
+      },
+      "mid": {
+        "vertices": 984,
+        "beforeBrake": 8.559,
+        "peakAfterBrake": 26.272,
+        "timeMS": 100,
+        "peakForward": 18.548,
+        "peakBack": -4.746,
+        "residual": 0.001
+      },
+      "tips": {
+        "vertices": 351,
+        "beforeBrake": 15.005,
+        "peakAfterBrake": 51.328,
+        "timeMS": 116.667,
+        "peakForward": 47.082,
+        "peakBack": -11.896,
+        "residual": 0.001
+      }
+    },
+    "innerLocks": {
+      "verticesPerPose": 32967,
+      "clear": [
+        "idle",
+        "run",
+        "squat",
+        "boxing",
+        "twirl",
+        "walk"
+      ]
+    },
+    "skinnedEdgeChecks": {
+      "silk": {
+        "tests": [
+          "Apron",
+          "BackBow",
+          "Bodice",
+          "Petticoat",
+          "PetticoatRuffle",
+          "Skirt"
+        ],
+        "frames": 224,
+        "crossings": 0
+      },
+      "lace": {
+        "tests": [
+          "Apron",
+          "BackBow",
+          "Bodice",
+          "Petticoat",
+          "PetticoatRuffle",
+          "Skirt"
+        ],
+        "frames": 224,
+        "crossings": 0
+      },
+      "speed": {
+        "tests": [
+          "Apron",
+          "BackBow",
+          "Bodice",
+          "Collar",
+          "Petticoat",
+          "PetticoatRuffle",
+          "ShoulderFrill",
+          "Skin",
+          "Skirt",
+          "SkirtGold",
+          "Sleeves",
+          "Tail",
+          "TailPlacket"
+        ],
+        "frames": 46,
+        "crossings": 0
+      },
+      "gloves": {
+        "tests": [
+          "Apron",
+          "BackBow",
+          "Bodice",
+          "Collar",
+          "Petticoat",
+          "PetticoatRuffle",
+          "ShoulderFrill",
+          "Skin",
+          "Skirt",
+          "SkirtGold",
+          "Sleeves",
+          "Tail",
+          "TailPlacket"
+        ],
+        "frames": 61,
+        "crossings": 0
+      },
+      "rear": {
+        "tests": [
+          "Apron",
+          "BackBow",
+          "Bodice",
+          "Collar",
+          "Petticoat",
+          "PetticoatRuffle",
+          "ShoulderFrill",
+          "Skin",
+          "Skirt",
+          "SkirtGold",
+          "Sleeves",
+          "Tail",
+          "TailPlacket"
+        ],
+        "frames": 503,
+        "crossings": 0
+      },
+      "native": {
+        "tests": [
+          "Collar"
+        ],
+        "frames": 568,
+        "crossings": 0
+      }
+    },
+    "viewer": {
+      "environment": "JSDOM and offscreen WebGL",
+      "vertexChecks": 31895820,
+      "samplingHz": 60,
+      "input": {
+        "walk": 1.34,
+        "run": 3.85,
+        "turn": -2.024581932313423,
+        "jump": 0.327566574839302,
+        "stop": 0
+      },
+      "samplesByMotion": {
+        "idle": 241,
+        "walk": 66,
+        "run": 46,
+        "squat": 217,
+        "boxing": 241,
+        "armTest": 277,
+        "brakeTest": 241,
+        "turnTest": 241,
+        "jumpTest": 169
+      },
+      "proxyHits": 0
+    }
+  },
+  "note": "Finite motion samples and approximate colliders. Does not cover all transitions or third-party clips."
+}
