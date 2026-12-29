@@ -1,0 +1,112 @@
+{
+  "character": "deepseek",
+  "outfit": "standard",
+  "adult": true,
+  "license": "Unlicense",
+  "files": {
+    "deepseek.glb": {
+      "bytes": 79722160,
+      "sha256": "a4c0a27d889d24bd2c526ba60faa0e1a71875e49c71b16cdd1a62e299923aae2",
+      "triangles": 735567,
+      "meshes": 40,
+      "bones": 252,
+      "morphs": 111,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat"
+      ]
+    },
+    "deepseek-game-high.glb": {
+      "bytes": 23598392,
+      "sha256": "958f8f79a857156a81600491805b6fa97d7db3162120e44f89f40f0d235935ba",
+      "triangles": 117199,
+      "meshes": 24,
+      "bones": 252,
+      "morphs": 75,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat"
+      ]
+    },
+    "deepseek-game-mid.glb": {
+      "bytes": 13576236,
+      "sha256": "a730842b089e163f5fd5971f545f9cf39d6e88a688d329daecf5ab4d44c8a860",
+      "triangles": 71620,
+      "meshes": 24,
+      "bones": 252,
+      "morphs": 75,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat"
+      ]
+    },
+    "deepseek-game-low.glb": {
+      "bytes": 10058860,
+      "sha256": "d707d81ab14a28951d52a0ef2e276fe6c00c76bd5822f93278dc231acbc623f1",
+      "triangles": 40484,
+      "meshes": 24,
+      "bones": 252,
+      "morphs": 75,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat"
+      ]
+    }
+  }
+}

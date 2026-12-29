@@ -1,137 +1,5 @@
 {
   "models": {
-    "sport": {
-      "sha256": "44d06684a5b8014a8806d7cc91f9c9c0a41f75dfd405664c0a8fc575e12d4e6a",
-      "bytes": 49426836,
-      "triangles": 584271,
-      "bones": 256,
-      "expressions": 36,
-      "clips": [
-        "stand",
-        "idle",
-        "walk",
-        "run",
-        "greet",
-        "curtsy",
-        "wave",
-        "talk",
-        "explain",
-        "happy",
-        "idea",
-        "glance",
-        "surprise",
-        "shy",
-        "twirl",
-        "squat"
-      ],
-      "meshes": 17,
-      "morphs": 45,
-      "validation": {
-        "errors": 0,
-        "warnings": 12,
-        "codes": [
-          "NODE_SKINNED_MESH_NON_ROOT"
-        ]
-      },
-      "peakAfterStopFrames": 3,
-      "rateHz": 60,
-      "skinnedSamples": {
-        "legsHi": {
-          "frames": 3239,
-          "edgeIntersections": 0,
-          "source": "WorkoutSocks",
-          "targets": [
-            "WorkoutShorts"
-          ]
-        },
-        "hairHi": {
-          "frames": 413,
-          "edgeIntersections": 0,
-          "source": "HairBack",
-          "targets": [
-            "Body",
-            "Tail",
-            "WorkoutShorts",
-            "WorkoutSocks",
-            "WorkoutTop"
-          ]
-        },
-        "arcSportHi": {
-          "frames": 479,
-          "edgeIntersections": 0,
-          "source": "HairBack",
-          "targets": [
-            "Tail"
-          ]
-        }
-      }
-    },
-    "sport-pc": {
-      "sha256": "b87c4ecd1e21e56a013881b0e94959e327c8bc979c6004590f1e57cb51738566",
-      "bytes": 37311728,
-      "triangles": 347537,
-      "bones": 256,
-      "expressions": 36,
-      "clips": [
-        "stand",
-        "idle",
-        "walk",
-        "run",
-        "greet",
-        "curtsy",
-        "wave",
-        "talk",
-        "explain",
-        "happy",
-        "idea",
-        "glance",
-        "surprise",
-        "shy",
-        "twirl",
-        "squat"
-      ],
-      "meshes": 17,
-      "morphs": 45,
-      "validation": {
-        "errors": 0,
-        "warnings": 12,
-        "codes": [
-          "NODE_SKINNED_MESH_NON_ROOT"
-        ]
-      },
-      "peakAfterStopFrames": 3,
-      "rateHz": 60,
-      "skinnedSamples": {
-        "legsPC": {
-          "frames": 3239,
-          "edgeIntersections": 0,
-          "source": "WorkoutSocks",
-          "targets": [
-            "WorkoutShorts"
-          ]
-        },
-        "hairPC": {
-          "frames": 413,
-          "edgeIntersections": 0,
-          "source": "HairBack",
-          "targets": [
-            "Body",
-            "Tail",
-            "WorkoutShorts",
-            "WorkoutSocks",
-            "WorkoutTop"
-          ]
-        },
-        "arcSport": {
-          "frames": 479,
-          "edgeIntersections": 0,
-          "source": "HairBack",
-          "targets": [
-            "Tail"
-          ]
-        }
-      }
-    },
     "maid": {
       "sha256": "a4c0a27d889d24bd2c526ba60faa0e1a71875e49c71b16cdd1a62e299923aae2",
       "bytes": 79722160,
@@ -198,12 +66,13 @@
             "Tail"
           ]
         }
-      }
+      },
+      "file": "deepseek.glb"
     },
-    "maid-pc": {
-      "sha256": "f683b26d9b2e0d01bdc55c262138980572294723f9deaf41dea83c8552234396",
-      "bytes": 49893524,
-      "triangles": 468381,
+    "maid-high": {
+      "sha256": "958f8f79a857156a81600491805b6fa97d7db3162120e44f89f40f0d235935ba",
+      "bytes": 23598392,
+      "triangles": 117199,
       "bones": 252,
       "expressions": 36,
       "clips": [
@@ -224,29 +93,25 @@
         "twirl",
         "squat"
       ],
-      "meshes": 40,
-      "morphs": 111,
+      "meshes": 24,
+      "morphs": 75,
       "validation": {
         "errors": 0,
-        "warnings": 39,
-        "codes": [
-          "NODE_SKINNED_MESH_NON_ROOT"
-        ]
+        "warnings": 0,
+        "codes": []
       },
       "peakAfterStopFrames": 3,
       "rateHz": 60,
       "skinnedSamples": {
-        "finalPC": {
+        "hair": {
           "frames": 413,
           "edgeIntersections": 0,
           "source": "HairBack",
           "targets": [
             "Apron",
-            "ApronFrill",
             "BackBow",
             "Bodice",
             "Collar",
-            "Cuffs",
             "Petticoat",
             "PetticoatRuffle",
             "ShoulderFrill",
@@ -254,20 +119,385 @@
             "Skirt",
             "SkirtGold",
             "Sleeves",
-            "Tail",
-            "TailPlacket"
-          ]
-        },
-        "sweepPC": {
-          "frames": 838,
-          "edgeIntersections": 0,
-          "source": "HairBack",
-          "targets": [
             "Tail"
           ]
         }
-      }
+      },
+      "primitives": 47,
+      "maxTextureDimension": 2048,
+      "file": "deepseek-game-high.glb"
+    },
+    "maid-medium": {
+      "sha256": "a730842b089e163f5fd5971f545f9cf39d6e88a688d329daecf5ab4d44c8a860",
+      "bytes": 13576236,
+      "triangles": 71620,
+      "bones": 252,
+      "expressions": 36,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat"
+      ],
+      "meshes": 24,
+      "morphs": 75,
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "codes": []
+      },
+      "peakAfterStopFrames": 3,
+      "rateHz": 60,
+      "skinnedSamples": {
+        "hair": {
+          "frames": 413,
+          "edgeIntersections": 0,
+          "source": "HairBack",
+          "targets": [
+            "Apron",
+            "BackBow",
+            "Bodice",
+            "Collar",
+            "Petticoat",
+            "PetticoatRuffle",
+            "ShoulderFrill",
+            "Skin",
+            "Skirt",
+            "SkirtGold",
+            "Sleeves",
+            "Tail"
+          ]
+        }
+      },
+      "primitives": 47,
+      "maxTextureDimension": 1024,
+      "file": "deepseek-game-mid.glb"
+    },
+    "maid-low": {
+      "sha256": "d707d81ab14a28951d52a0ef2e276fe6c00c76bd5822f93278dc231acbc623f1",
+      "bytes": 10058860,
+      "triangles": 40484,
+      "bones": 252,
+      "expressions": 36,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat"
+      ],
+      "meshes": 24,
+      "morphs": 75,
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "codes": []
+      },
+      "peakAfterStopFrames": 3,
+      "rateHz": 60,
+      "skinnedSamples": {
+        "hair": {
+          "frames": 413,
+          "edgeIntersections": 0,
+          "source": "HairBack",
+          "targets": [
+            "Apron",
+            "BackBow",
+            "Bodice",
+            "Collar",
+            "Petticoat",
+            "PetticoatRuffle",
+            "ShoulderFrill",
+            "Skin",
+            "Skirt",
+            "SkirtGold",
+            "Sleeves",
+            "Tail"
+          ]
+        }
+      },
+      "primitives": 47,
+      "maxTextureDimension": 512,
+      "file": "deepseek-game-low.glb"
+    },
+    "sport": {
+      "sha256": "52a03c38fb159b032520bca8c5e1f3a19770baec3776ce02237fd7ad211f3ebd",
+      "bytes": 49426892,
+      "triangles": 584271,
+      "bones": 256,
+      "expressions": 36,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat"
+      ],
+      "meshes": 17,
+      "morphs": 45,
+      "validation": {
+        "errors": 0,
+        "warnings": 12,
+        "codes": [
+          "NODE_SKINNED_MESH_NON_ROOT"
+        ]
+      },
+      "peakAfterStopFrames": 3,
+      "rateHz": 60,
+      "skinnedSamples": {
+        "legs": {
+          "frames": 413,
+          "edgeIntersections": 0,
+          "source": "WorkoutSocks",
+          "targets": [
+            "WorkoutShorts"
+          ],
+          "bidirectional": true
+        },
+        "squat": {
+          "frames": 217,
+          "edgeIntersections": 0,
+          "source": "WorkoutSocks",
+          "targets": [
+            "WorkoutShorts"
+          ],
+          "bidirectional": true
+        },
+        "hair": {
+          "frames": 275,
+          "edgeIntersections": 0,
+          "source": "HairBack",
+          "targets": [
+            "Body",
+            "Tail",
+            "WorkoutShorts",
+            "WorkoutSocks",
+            "WorkoutTop"
+          ]
+        }
+      },
+      "file": "workout/deepseek-workout.glb"
+    },
+    "sport-high": {
+      "sha256": "668aeb2bc0f72d90126b48a4569b4150f19a71694b1fc0cc66f3b1ffa6d78fb0",
+      "bytes": 20813464,
+      "triangles": 112434,
+      "bones": 256,
+      "expressions": 36,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat"
+      ],
+      "meshes": 14,
+      "morphs": 45,
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "codes": []
+      },
+      "peakAfterStopFrames": 3,
+      "rateHz": 60,
+      "skinnedSamples": {
+        "legs": {
+          "frames": 3239,
+          "edgeIntersections": 0,
+          "source": "WorkoutSocks",
+          "targets": [
+            "WorkoutShorts"
+          ],
+          "bidirectional": true
+        },
+        "hair": {
+          "frames": 413,
+          "edgeIntersections": 0,
+          "source": "HairBack",
+          "targets": [
+            "Body",
+            "Tail",
+            "WorkoutShorts",
+            "WorkoutSocks",
+            "WorkoutTop"
+          ]
+        }
+      },
+      "primitives": 24,
+      "maxTextureDimension": 2048,
+      "file": "workout/deepseek-workout-game-high.glb"
+    },
+    "sport-medium": {
+      "sha256": "ead872e2d583d489e03f3dad069c84548dad02a5c02d575ea55fc645b183d0dc",
+      "bytes": 11565640,
+      "triangles": 67245,
+      "bones": 256,
+      "expressions": 36,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat"
+      ],
+      "meshes": 14,
+      "morphs": 45,
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "codes": []
+      },
+      "peakAfterStopFrames": 3,
+      "rateHz": 60,
+      "skinnedSamples": {
+        "legs": {
+          "frames": 3239,
+          "edgeIntersections": 0,
+          "source": "WorkoutSocks",
+          "targets": [
+            "WorkoutShorts"
+          ],
+          "bidirectional": true
+        },
+        "hair": {
+          "frames": 413,
+          "edgeIntersections": 0,
+          "source": "HairBack",
+          "targets": [
+            "Body",
+            "Tail",
+            "WorkoutShorts",
+            "WorkoutSocks",
+            "WorkoutTop"
+          ]
+        }
+      },
+      "primitives": 24,
+      "maxTextureDimension": 1024,
+      "file": "workout/deepseek-workout-game-mid.glb"
+    },
+    "sport-low": {
+      "sha256": "cf9bb81a2f6ef2f5d5db88e037d0eef4a6a99458f097444e547201c29da4cb1d",
+      "bytes": 8810288,
+      "triangles": 35151,
+      "bones": 256,
+      "expressions": 36,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat"
+      ],
+      "meshes": 14,
+      "morphs": 45,
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "codes": []
+      },
+      "peakAfterStopFrames": 3,
+      "rateHz": 60,
+      "skinnedSamples": {
+        "legs": {
+          "frames": 3239,
+          "edgeIntersections": 0,
+          "source": "WorkoutSocks",
+          "targets": [
+            "WorkoutShorts"
+          ],
+          "bidirectional": true
+        },
+        "hair": {
+          "frames": 413,
+          "edgeIntersections": 0,
+          "source": "HairBack",
+          "targets": [
+            "Body",
+            "Tail",
+            "WorkoutShorts",
+            "WorkoutSocks",
+            "WorkoutTop"
+          ]
+        }
+      },
+      "primitives": 24,
+      "maxTextureDimension": 512,
+      "file": "workout/deepseek-workout-game-low.glb"
     }
   },
+  "aliases": {
+    "sport-pc": "sport-high",
+    "maid-pc": "maid-high"
+  },
+  "runtime": "../physics/motion.mjs",
+  "runtimeSha256": "a108805dca596f08fc00ddb12cb540cf46ee5c3919851d58d86613620630e285",
   "note": "Finite motion samples. Frame sets overlap. External animations and transitions can produce different results."
 }
