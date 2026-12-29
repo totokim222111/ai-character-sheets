@@ -1,6 +1,6 @@
 {
-  "tag": "b938ba33c779ff23fd2ccfef8b5c2f9f63653742",
-  "baseline": "30e673c76f0915f2c4f3ed80d054ae2b0d8d80ff",
+  "tag": "99fbba53b77ec8c92ab392cc7bd771c894677c96",
+  "baseline": "c4a60b1cb0324c408fb25f815bc00ca499ae88e9",
   "runtime": "physics/motion.mjs",
   "runtimeSha256": "a108805dca596f08fc00ddb12cb540cf46ee5c3919851d58d86613620630e285",
   "models": [
@@ -195,11 +195,11 @@
       "triangles": 735567,
       "bones": 252,
       "clips": 16,
-      "revision": "b938ba33c779ff23fd2ccfef8b5c2f9f63653742",
+      "revision": "99fbba53b77ec8c92ab392cc7bd771c894677c96",
       "compare": {
         "path": "deepseek/deepseek.glb",
-        "sha256": "57a40db0af6207cdbc9cce060f28bfe365e758e125aff69cc1c99949ed1acd6a",
-        "revision": "30e673c76f0915f2c4f3ed80d054ae2b0d8d80ff"
+        "sha256": "a4c0a27d889d24bd2c526ba60faa0e1a71875e49c71b16cdd1a62e299923aae2",
+        "revision": "c4a60b1cb0324c408fb25f815bc00ca499ae88e9"
       }
     },
     {
@@ -208,16 +208,52 @@
       "outfit": "standard",
       "quality": "high",
       "viewer": "deepseek-high",
-      "bytes": 49893524,
-      "sha256": "f683b26d9b2e0d01bdc55c262138980572294723f9deaf41dea83c8552234396",
-      "triangles": 468381,
+      "bytes": 23598392,
+      "sha256": "958f8f79a857156a81600491805b6fa97d7db3162120e44f89f40f0d235935ba",
+      "triangles": 117199,
       "bones": 252,
       "clips": 16,
-      "revision": "b938ba33c779ff23fd2ccfef8b5c2f9f63653742",
+      "revision": "99fbba53b77ec8c92ab392cc7bd771c894677c96",
       "compare": {
         "path": "deepseek/deepseek-game-high.glb",
-        "sha256": "e53695a1b4ecdb143b9e9f23f2ea38bf61c61c7ffcd7fee7eefba8c8534eaabc",
-        "revision": "30e673c76f0915f2c4f3ed80d054ae2b0d8d80ff"
+        "sha256": "f683b26d9b2e0d01bdc55c262138980572294723f9deaf41dea83c8552234396",
+        "revision": "c4a60b1cb0324c408fb25f815bc00ca499ae88e9"
+      }
+    },
+    {
+      "path": "deepseek/deepseek-game-mid.glb",
+      "rig": "deepseek",
+      "outfit": "standard",
+      "quality": "mid",
+      "viewer": "deepseek-mid",
+      "bytes": 13576236,
+      "sha256": "a730842b089e163f5fd5971f545f9cf39d6e88a688d329daecf5ab4d44c8a860",
+      "triangles": 71620,
+      "bones": 252,
+      "clips": 16,
+      "revision": "99fbba53b77ec8c92ab392cc7bd771c894677c96",
+      "compare": {
+        "path": "deepseek/deepseek-game-high.glb",
+        "sha256": "f683b26d9b2e0d01bdc55c262138980572294723f9deaf41dea83c8552234396",
+        "revision": "c4a60b1cb0324c408fb25f815bc00ca499ae88e9"
+      }
+    },
+    {
+      "path": "deepseek/deepseek-game-low.glb",
+      "rig": "deepseek",
+      "outfit": "standard",
+      "quality": "low",
+      "viewer": "deepseek-low",
+      "bytes": 10058860,
+      "sha256": "d707d81ab14a28951d52a0ef2e276fe6c00c76bd5822f93278dc231acbc623f1",
+      "triangles": 40484,
+      "bones": 252,
+      "clips": 16,
+      "revision": "99fbba53b77ec8c92ab392cc7bd771c894677c96",
+      "compare": {
+        "path": "deepseek/deepseek-game-high.glb",
+        "sha256": "f683b26d9b2e0d01bdc55c262138980572294723f9deaf41dea83c8552234396",
+        "revision": "c4a60b1cb0324c408fb25f815bc00ca499ae88e9"
       }
     },
     {
@@ -334,16 +370,34 @@
       "outfit": "workout",
       "quality": "pbr",
       "viewer": "deepseeksport-master",
-      "bytes": 49426836,
-      "sha256": "44d06684a5b8014a8806d7cc91f9c9c0a41f75dfd405664c0a8fc575e12d4e6a",
+      "bytes": 49426892,
+      "sha256": "52a03c38fb159b032520bca8c5e1f3a19770baec3776ce02237fd7ad211f3ebd",
       "triangles": 584271,
       "bones": 256,
       "clips": 16,
-      "revision": "b938ba33c779ff23fd2ccfef8b5c2f9f63653742",
+      "revision": "99fbba53b77ec8c92ab392cc7bd771c894677c96",
       "compare": {
         "path": "deepseek/workout/deepseek-workout.glb",
-        "sha256": "3971813f3cc332e84010ddd1dd50ea64dd45d23934b475c17f53192fd72eadd9",
-        "revision": "30e673c76f0915f2c4f3ed80d054ae2b0d8d80ff"
+        "sha256": "44d06684a5b8014a8806d7cc91f9c9c0a41f75dfd405664c0a8fc575e12d4e6a",
+        "revision": "c4a60b1cb0324c408fb25f815bc00ca499ae88e9"
+      }
+    },
+    {
+      "path": "deepseek/workout/deepseek-workout-game-high.glb",
+      "rig": "deepseek",
+      "outfit": "workout",
+      "quality": "high",
+      "viewer": "deepseeksport-high",
+      "bytes": 20813464,
+      "sha256": "668aeb2bc0f72d90126b48a4569b4150f19a71694b1fc0cc66f3b1ffa6d78fb0",
+      "triangles": 112434,
+      "bones": 256,
+      "clips": 16,
+      "revision": "99fbba53b77ec8c92ab392cc7bd771c894677c96",
+      "compare": {
+        "path": "deepseek/workout/deepseek-workout-game-mid.glb",
+        "sha256": "b87c4ecd1e21e56a013881b0e94959e327c8bc979c6004590f1e57cb51738566",
+        "revision": "c4a60b1cb0324c408fb25f815bc00ca499ae88e9"
       }
     },
     {
@@ -351,17 +405,35 @@
       "rig": "deepseek",
       "outfit": "workout",
       "quality": "mid",
-      "viewer": "deepseeksport-high",
-      "bytes": 37311728,
-      "sha256": "b87c4ecd1e21e56a013881b0e94959e327c8bc979c6004590f1e57cb51738566",
-      "triangles": 347537,
+      "viewer": "deepseeksport-mid",
+      "bytes": 11565640,
+      "sha256": "ead872e2d583d489e03f3dad069c84548dad02a5c02d575ea55fc645b183d0dc",
+      "triangles": 67245,
       "bones": 256,
       "clips": 16,
-      "revision": "b938ba33c779ff23fd2ccfef8b5c2f9f63653742",
+      "revision": "99fbba53b77ec8c92ab392cc7bd771c894677c96",
       "compare": {
         "path": "deepseek/workout/deepseek-workout-game-mid.glb",
-        "sha256": "41b8f4d2a96797386b7d7b9957c42ff1653c077cf40602d22072f12fc240c983",
-        "revision": "30e673c76f0915f2c4f3ed80d054ae2b0d8d80ff"
+        "sha256": "b87c4ecd1e21e56a013881b0e94959e327c8bc979c6004590f1e57cb51738566",
+        "revision": "c4a60b1cb0324c408fb25f815bc00ca499ae88e9"
+      }
+    },
+    {
+      "path": "deepseek/workout/deepseek-workout-game-low.glb",
+      "rig": "deepseek",
+      "outfit": "workout",
+      "quality": "low",
+      "viewer": "deepseeksport-low",
+      "bytes": 8810288,
+      "sha256": "cf9bb81a2f6ef2f5d5db88e037d0eef4a6a99458f097444e547201c29da4cb1d",
+      "triangles": 35151,
+      "bones": 256,
+      "clips": 16,
+      "revision": "99fbba53b77ec8c92ab392cc7bd771c894677c96",
+      "compare": {
+        "path": "deepseek/workout/deepseek-workout-game-mid.glb",
+        "sha256": "b87c4ecd1e21e56a013881b0e94959e327c8bc979c6004590f1e57cb51738566",
+        "revision": "c4a60b1cb0324c408fb25f815bc00ca499ae88e9"
       }
     },
     {

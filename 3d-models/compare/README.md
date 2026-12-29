@@ -1,6 +1,6 @@
 # 3D 모델 비교
 
-딥시크 [메이드복](../deepseek/README.md)과 [운동복](../deepseek/workout/README.md)의 정식 3D 모델은 Wave입니다. 아래 단체 사진은 이전 버전입니다.
+딥시크 [메이드복](../deepseek/README.md)과 [블루머 운동복](../deepseek/workout/README.md)은 원본과 게임용 저·중·고를 선택할 수 있습니다. **나란히**에서 왼쪽을 직전 공개본이나 다른 등급으로 설정하세요. 아래 단체 사진은 이전 버전입니다.
 
 [**3D 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/final.html)　·　[모델 목록과 SHA-256](final-models.json)　·　[Three.js 연동](../physics/README.md)
 
