@@ -1,0 +1,273 @@
+{
+  "models": {
+    "sport": {
+      "sha256": "44d06684a5b8014a8806d7cc91f9c9c0a41f75dfd405664c0a8fc575e12d4e6a",
+      "bytes": 49426836,
+      "triangles": 584271,
+      "bones": 256,
+      "expressions": 36,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat"
+      ],
+      "meshes": 17,
+      "morphs": 45,
+      "validation": {
+        "errors": 0,
+        "warnings": 12,
+        "codes": [
+          "NODE_SKINNED_MESH_NON_ROOT"
+        ]
+      },
+      "peakAfterStopFrames": 3,
+      "rateHz": 60,
+      "skinnedSamples": {
+        "legsHi": {
+          "frames": 3239,
+          "edgeIntersections": 0,
+          "source": "WorkoutSocks",
+          "targets": [
+            "WorkoutShorts"
+          ]
+        },
+        "hairHi": {
+          "frames": 413,
+          "edgeIntersections": 0,
+          "source": "HairBack",
+          "targets": [
+            "Body",
+            "Tail",
+            "WorkoutShorts",
+            "WorkoutSocks",
+            "WorkoutTop"
+          ]
+        },
+        "arcSportHi": {
+          "frames": 479,
+          "edgeIntersections": 0,
+          "source": "HairBack",
+          "targets": [
+            "Tail"
+          ]
+        }
+      }
+    },
+    "sport-pc": {
+      "sha256": "b87c4ecd1e21e56a013881b0e94959e327c8bc979c6004590f1e57cb51738566",
+      "bytes": 37311728,
+      "triangles": 347537,
+      "bones": 256,
+      "expressions": 36,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat"
+      ],
+      "meshes": 17,
+      "morphs": 45,
+      "validation": {
+        "errors": 0,
+        "warnings": 12,
+        "codes": [
+          "NODE_SKINNED_MESH_NON_ROOT"
+        ]
+      },
+      "peakAfterStopFrames": 3,
+      "rateHz": 60,
+      "skinnedSamples": {
+        "legsPC": {
+          "frames": 3239,
+          "edgeIntersections": 0,
+          "source": "WorkoutSocks",
+          "targets": [
+            "WorkoutShorts"
+          ]
+        },
+        "hairPC": {
+          "frames": 413,
+          "edgeIntersections": 0,
+          "source": "HairBack",
+          "targets": [
+            "Body",
+            "Tail",
+            "WorkoutShorts",
+            "WorkoutSocks",
+            "WorkoutTop"
+          ]
+        },
+        "arcSport": {
+          "frames": 479,
+          "edgeIntersections": 0,
+          "source": "HairBack",
+          "targets": [
+            "Tail"
+          ]
+        }
+      }
+    },
+    "maid": {
+      "sha256": "a4c0a27d889d24bd2c526ba60faa0e1a71875e49c71b16cdd1a62e299923aae2",
+      "bytes": 79722160,
+      "triangles": 735567,
+      "bones": 252,
+      "expressions": 36,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat"
+      ],
+      "meshes": 40,
+      "morphs": 111,
+      "validation": {
+        "errors": 0,
+        "warnings": 39,
+        "codes": [
+          "NODE_SKINNED_MESH_NON_ROOT"
+        ]
+      },
+      "peakAfterStopFrames": 3,
+      "rateHz": 60,
+      "skinnedSamples": {
+        "finalHi": {
+          "frames": 413,
+          "edgeIntersections": 0,
+          "source": "HairBack",
+          "targets": [
+            "Apron",
+            "ApronFrill",
+            "BackBow",
+            "Bodice",
+            "Collar",
+            "Cuffs",
+            "Petticoat",
+            "PetticoatRuffle",
+            "ShoulderFrill",
+            "Skin",
+            "Skirt",
+            "SkirtGold",
+            "Sleeves",
+            "Tail",
+            "TailPlacket"
+          ]
+        },
+        "sweepHi": {
+          "frames": 838,
+          "edgeIntersections": 0,
+          "source": "HairBack",
+          "targets": [
+            "Tail"
+          ]
+        }
+      }
+    },
+    "maid-pc": {
+      "sha256": "f683b26d9b2e0d01bdc55c262138980572294723f9deaf41dea83c8552234396",
+      "bytes": 49893524,
+      "triangles": 468381,
+      "bones": 252,
+      "expressions": 36,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat"
+      ],
+      "meshes": 40,
+      "morphs": 111,
+      "validation": {
+        "errors": 0,
+        "warnings": 39,
+        "codes": [
+          "NODE_SKINNED_MESH_NON_ROOT"
+        ]
+      },
+      "peakAfterStopFrames": 3,
+      "rateHz": 60,
+      "skinnedSamples": {
+        "finalPC": {
+          "frames": 413,
+          "edgeIntersections": 0,
+          "source": "HairBack",
+          "targets": [
+            "Apron",
+            "ApronFrill",
+            "BackBow",
+            "Bodice",
+            "Collar",
+            "Cuffs",
+            "Petticoat",
+            "PetticoatRuffle",
+            "ShoulderFrill",
+            "Skin",
+            "Skirt",
+            "SkirtGold",
+            "Sleeves",
+            "Tail",
+            "TailPlacket"
+          ]
+        },
+        "sweepPC": {
+          "frames": 838,
+          "edgeIntersections": 0,
+          "source": "HairBack",
+          "targets": [
+            "Tail"
+          ]
+        }
+      }
+    }
+  },
+  "note": "Finite motion samples. Frame sets overlap. External animations and transitions can produce different results."
+}
