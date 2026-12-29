@@ -1,34 +1,20 @@
-# 딥시크짱 운동복
+# 딥시크 운동복 · Wave
 
-[딥시크짱 3D 모델](../README.md) 완성본에 고래 그림 반집업 셔츠, 반바지와 속바지, 양말, 러닝화를 입힌 판입니다. 만 20세 이상의 성인 캐릭터이며, 얼굴과 머리카락은 기본복 최종본을 기준으로 맞췄습니다.
+운동복 정식 3D 모델입니다. [메이드복](../README.md)과 얼굴, 머릿결과 꼬리 색을 맞췄습니다. 반집업 셔츠, 속바지가 없는 반바지, 프릴 하이니삭스와 러닝화로 구성했습니다.
 
-![앞, 45도, 옆, 뒤](previews/turnaround.jpg)
+| 용도 | 모델 | 삼각형 |
+|---|---|---:|
+| 편집·렌더링 | [원본 GLB](deepseek-workout.glb) | 584,271 |
+| PC 게임 | [게임용 GLB](deepseek-workout-game-mid.glb) | 347,537 |
 
-| 용도 | 받을 파일 | 삼각형 | 용량 |
-|---|---|---:|---:|
-| 편집·영상 | [`deepseek-workout.glb`](deepseek-workout.glb) | 427,921 | 76.1 MiB |
-| 게임 중화질 | [`deepseek-workout-game-mid.glb`](deepseek-workout-game-mid.glb) | 276,622 | 35.5 MiB |
+두 파일 모두 본 256개, 얼굴 표정 36개, 동작 16개를 담았습니다. 단위는 미터이며 위는 +Y, 정면은 +Z입니다.
 
-두 파일 모두 뼈 256개, 얼굴 키 36개, 스쿼트를 포함한 동작 16개가 있습니다. 크기와 SHA-256은 [`manifest.json`](manifest.json)에 있습니다.
+![왼쪽은 직전 작업본, 오른쪽은 Wave](previews/wave-cover.png)
 
-![달리기, 스쿼트, 복싱, 착지](previews/motions.jpg)
+## 움직임 확인
 
-## 쓰는 법
+[비교 뷰어](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/final.html)를 내려받아 열고 딥시크 운동복을 선택하세요. 모델을 불러올 때 인터넷 연결이 필요합니다. **나란히**를 누르면 직전 공개본과 비교할 수 있습니다.
 
-- 단위는 미터, 위는 +Y, 정면은 +Z입니다.
-- 옷은 `WorkoutTop` `WorkoutShorts` `WorkoutInner` `WorkoutSocks` `Sneakers` 메시로 나뉘어 있습니다.
-- 머리띠와 꼬리도 그대로이고, 반바지 뒤에 꼬리 구멍이 있습니다.
-- 상체 보조 뼈 4개의 움직임이 내장 동작에 포함됩니다.
-- 내장 동작　`stand` `idle` `walk` `run` `greet` `curtsy` `wave` `talk` `explain` `happy` `idea` `glance` `surprise` `shy` `twirl` `squat`
+게임에서는 [Three.js 모듈](../../physics/motion.mjs)의 `createMotion(THREE, root, 'deepseek')`를 연결하세요. GLB에는 내장 동작이 들어 있고 이동에 따른 관성과 접촉은 게임에서 계산합니다. [연동 예제](../../physics/README.md) · [검수 기록](../wave-checks.json)
 
-## 한계
-
-- 옷에 덮이는 부분의 살은 들어 있지 않아 옷을 벗기거나 다른 옷으로 갈아입힐 수 없습니다. 평상복은 원래 모델을 쓰세요.
-- 뒷머리와 소매처럼 서로 가까운 부분은 동작에 따라 겹치는 순간이 있습니다.
-- [비교 뷰어와 조작법](../../compare/README.md)에서 운동복을 선택하세요.
-
-동작의 출처는 [딥시크짱 안내](../README.md)에 있습니다. [Unlicense](https://unlicense.org)로 공개합니다. 비공식 팬 캐릭터이며 어떤 회사와도 관련이 없습니다.
-
----
-
-**English.** DeepSeek in a half-zip whale-print top, shorts over liner shorts, socks and running shoes, based on the [original model](../README.md). Use `deepseek-workout.glb` for editing and rendering (427,921 triangles) and `deepseek-workout-game-mid.glb` for games (276,622 triangles). Skin hidden by the clothes is not included, so the outfit cannot be removed. The character is an adult (20+). Released under the Unlicense; unofficial fan work.
+[얼굴 비교](previews/wave-close.png) · [반바지 비교](previews/wave-hem.png) · [GNM 라이선스](../../chatjip/GNM-LICENSE.txt) · [파일 정보](manifest.json) · [이전판](https://github.com/totokim222111/ai-character-sheets/tree/30e673c76f0915f2c4f3ed80d054ae2b0d8d80ff/3d-models/deepseek/workout)

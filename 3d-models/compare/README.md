@@ -1,6 +1,6 @@
 # 3D 모델 비교
 
-딥시크 메이드복은 [Tide 9](../deepseek/README.md)가 정식 3D 모델입니다. 아래 단체 사진은 이전 버전입니다.
+딥시크 [메이드복](../deepseek/README.md)과 [운동복](../deepseek/workout/README.md)의 정식 3D 모델은 Wave입니다. 아래 단체 사진은 이전 버전입니다.
 
 [**3D 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/final.html)　·　[모델 목록과 SHA-256](final-models.json)　·　[Three.js 연동](../physics/README.md)
 
@@ -10,7 +10,7 @@
 
 [사선](previews/angle.jpg)　·　[측면](previews/side.jpg)　·　[후면](previews/back.jpg)
 
-HTML을 내려받아 열면 인터넷으로 선택한 모델을 불러옵니다. **나란히**를 누르면 왼쪽에 직전 공개본, 오른쪽에 최신본이 표시됩니다. 지피 운동복은 직전 운동복과, 클로드 숏 크롭은 이전 기본 크롭과 비교합니다. 딥시크는 **얼굴 위에서**와 **얼굴 아래에서**로 볼과 턱선을 확인할 수 있습니다. [얼굴 비교 사진](../deepseek/previews/face-review.jpg)
+HTML을 내려받아 열면 인터넷으로 선택한 모델을 불러옵니다. **나란히**를 누르면 왼쪽에 직전 공개본, 오른쪽에 최신본이 표시됩니다. 지피 운동복은 직전 운동복과, 클로드 숏 크롭은 이전 기본 크롭과 비교합니다. 딥시크는 **얼굴 위에서**와 **얼굴 아래에서**로 볼과 턱선을 확인할 수 있습니다. [얼굴 비교 사진](../deepseek/previews/wave-close.png)
 
 **직접 조작**에서 WASD로 이동하고 Shift로 달립니다. 키를 놓으면 급정지하고 Space로 점프합니다. 드래그로 시점을 돌리고 휠로 확대합니다. P로 멈추고 화살표로 한 프레임씩 확인합니다.
 
