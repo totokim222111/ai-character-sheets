@@ -4,6 +4,10 @@
 
 [**3D 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/final.html)　·　[모델 목록과 SHA-256](final-models.json)　·　[Three.js 연동](../physics/README.md)
 
+**NeDO 치마 비교**는 젬 기본복·운동복, 클로드 기본복, 그록 기본복, 딥시크 메이드복에서 지원합니다. **나란히**를 켜고 **스쿼트**, **한 무릎 들기**, **앞차기**, **점프 착지**를 선택하세요. 양쪽이 같은 몸동작을 재생하며 오른쪽 재생 시간 옆에 NeDO가 표시됩니다. [게임에 적용하기](../physics/README.md#nedo) · [검수 결과](../physics/nedo-checks.json)
+
+![젬 기본복 스쿼트 108프레임. 왼쪽은 직전 공개본, 오른쪽은 NeDO 적용본](previews/nedo-squat.png)
+
 지피·젬·클로드·그록·딥시크의 기본복과 운동복 12종을 원본과 게임용으로 제공합니다. 지피는 자켓 ON·OFF와 운동복, 클로드는 기본복과 두 기장의 운동복을 고를 수 있습니다.
 
 ![5인 12착장](previews/full.jpg)

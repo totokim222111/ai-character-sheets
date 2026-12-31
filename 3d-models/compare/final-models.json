@@ -1,8 +1,8 @@
 {
-  "tag": "99fbba53b77ec8c92ab392cc7bd771c894677c96",
-  "baseline": "c4a60b1cb0324c408fb25f815bc00ca499ae88e9",
+  "tag": "4ae3726ecd71890f1987f5f0a4775b8f4d791e6b",
+  "baseline": "eef97646e9c5f603a361e911b90f6727e40cf146",
   "runtime": "physics/motion.mjs",
-  "runtimeSha256": "a108805dca596f08fc00ddb12cb540cf46ee5c3919851d58d86613620630e285",
+  "runtimeSha256": "c8c4c1cd974999e4b77bc2e7e8deb481a14512d4d48c2b6e94098b5169cc4a4c",
   "models": [
     {
       "path": "chatjip/original/chatjip-no-jacket-refined.glb",
@@ -82,17 +82,23 @@
       "outfit": "standard",
       "quality": "pbr",
       "viewer": "gem-master",
-      "bytes": 51396976,
-      "sha256": "c40579560ae80c26671ef0ed9bb335fcda0212a839cd851a850191ffe24c9363",
+      "bytes": 54877768,
+      "sha256": "2a839c66f7da48fd40d89a0f27998ed879d7d1c90b655457e051cdef84261493",
       "triangles": 91447,
       "bones": 189,
-      "clips": 13,
-      "revision": "cast-3d-20261227.2",
+      "clips": 16,
+      "revision": "4ae3726ecd71890f1987f5f0a4775b8f4d791e6b",
       "compare": {
         "path": "gemhwang/original/gemhwang-pbr_v5.glb",
-        "sha256": "19f2a5b5487b9d75e1bd8063df676c8604e574df77fab8c71f9865a1b5a18236",
-        "revision": "45715c42aafe10b209a95bc898b47f9a1559d477"
-      }
+        "sha256": "c40579560ae80c26671ef0ed9bb335fcda0212a839cd851a850191ffe24c9363",
+        "revision": "eef97646e9c5f603a361e911b90f6727e40cf146"
+      },
+      "nedo": [
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ]
     },
     {
       "path": "gemhwang/game/gemhwang-game-high_v5.glb",
@@ -100,17 +106,23 @@
       "outfit": "standard",
       "quality": "high",
       "viewer": "gem-high",
-      "bytes": 50039744,
-      "sha256": "da6f76491b2817150f76af78ebf74ba093088b933ca43c7e0c7b97127afd4ebf",
+      "bytes": 53461776,
+      "sha256": "f62645e311d1b680f431983fda427656c6d51439cc3816b70b09ebc9f47eaee9",
       "triangles": 81891,
       "bones": 189,
-      "clips": 13,
-      "revision": "cast-3d-20261227.2",
+      "clips": 16,
+      "revision": "4ae3726ecd71890f1987f5f0a4775b8f4d791e6b",
       "compare": {
         "path": "gemhwang/game/gemhwang-game-high_v5.glb",
-        "sha256": "12aebcdf3e001d43f4a507c8ac1f4168772b191afdee70286e60bf39859e8c75",
-        "revision": "45715c42aafe10b209a95bc898b47f9a1559d477"
-      }
+        "sha256": "da6f76491b2817150f76af78ebf74ba093088b933ca43c7e0c7b97127afd4ebf",
+        "revision": "eef97646e9c5f603a361e911b90f6727e40cf146"
+      },
+      "nedo": [
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ]
     },
     {
       "path": "claude/original/claude-pbr_v9.glb",
@@ -118,17 +130,23 @@
       "outfit": "standard",
       "quality": "pbr",
       "viewer": "claude-master",
-      "bytes": 75404692,
-      "sha256": "f5cd7fc0914192da044e84b8e7c178bf2b19ba88b5b1b3079b78242389240d4b",
+      "bytes": 81032252,
+      "sha256": "ad6e898f55f51d85726bfc188ec0fdc8b2189ccd2dad5d531ad3272f2413cba6",
       "triangles": 342226,
       "bones": 261,
-      "clips": 19,
-      "revision": "cast-3d-20261227.2",
+      "clips": 22,
+      "revision": "4ae3726ecd71890f1987f5f0a4775b8f4d791e6b",
       "compare": {
         "path": "claude/original/claude-pbr_v9.glb",
-        "sha256": "84f142a4de59ccb286761d855403d90d4b8303ad192392e9b307d9f4547fbe4f",
-        "revision": "45715c42aafe10b209a95bc898b47f9a1559d477"
-      }
+        "sha256": "f5cd7fc0914192da044e84b8e7c178bf2b19ba88b5b1b3079b78242389240d4b",
+        "revision": "eef97646e9c5f603a361e911b90f6727e40cf146"
+      },
+      "nedo": [
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ]
     },
     {
       "path": "claude/game/claude-game-high_v9.glb",
@@ -136,17 +154,23 @@
       "outfit": "standard",
       "quality": "high",
       "viewer": "claude-high",
-      "bytes": 60895896,
-      "sha256": "5a81ac09bb3ae564964c7f4abcd538d600438c7b6a4b7720bb123e9ec04df781",
+      "bytes": 66305672,
+      "sha256": "b99e7174018513e1e3b61d536c89d7ecb523ca2233616a8ed4591f4b532d156b",
       "triangles": 155338,
       "bones": 261,
-      "clips": 19,
-      "revision": "cast-3d-20261227.2",
+      "clips": 22,
+      "revision": "4ae3726ecd71890f1987f5f0a4775b8f4d791e6b",
       "compare": {
         "path": "claude/game/claude-game-high_v9.glb",
-        "sha256": "328dcd4881949f69a31d0d6cf562c119dc2af328ffeec9e373ad83deea7dc314",
-        "revision": "45715c42aafe10b209a95bc898b47f9a1559d477"
-      }
+        "sha256": "5a81ac09bb3ae564964c7f4abcd538d600438c7b6a4b7720bb123e9ec04df781",
+        "revision": "eef97646e9c5f603a361e911b90f6727e40cf146"
+      },
+      "nedo": [
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ]
     },
     {
       "path": "grok/grok.glb",
@@ -154,17 +178,23 @@
       "outfit": "standard",
       "quality": "pbr",
       "viewer": "grok-master",
-      "bytes": 94237536,
-      "sha256": "985af837b03e7cec799f1e7b82019b7ae2d05efad4f51c852ef0db2faef417e0",
+      "bytes": 99138996,
+      "sha256": "fa6c4ef152748df878bba5560bb219b269ea7b1f5cfbcb3b5197bfc21bb15256",
       "triangles": 1056065,
       "bones": 146,
-      "clips": 8,
-      "revision": "cast-3d-20261227.2",
+      "clips": 11,
+      "revision": "4ae3726ecd71890f1987f5f0a4775b8f4d791e6b",
       "compare": {
-        "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "grok/grok.glb",
-        "sha256": "348d9093d25f1941ab107c4c139c1b28d901369da18526c3a2d3adb8141f7ced"
-      }
+        "sha256": "985af837b03e7cec799f1e7b82019b7ae2d05efad4f51c852ef0db2faef417e0",
+        "revision": "eef97646e9c5f603a361e911b90f6727e40cf146"
+      },
+      "nedo": [
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ]
     },
     {
       "path": "grok/grok-game-high.glb",
@@ -172,17 +202,23 @@
       "outfit": "standard",
       "quality": "high",
       "viewer": "grok-high",
-      "bytes": 34215464,
-      "sha256": "f9fba7805550ce21558dbbdab51e8d593a6981b715e5cf7acbad19184cf49067",
+      "bytes": 38269408,
+      "sha256": "7aa97e6deeec9a01d5cdb1033d263a307f71aba38d03ae73ba732664a837dfc9",
       "triangles": 630714,
       "bones": 146,
-      "clips": 8,
-      "revision": "cast-3d-20261227.2",
+      "clips": 11,
+      "revision": "4ae3726ecd71890f1987f5f0a4775b8f4d791e6b",
       "compare": {
-        "revision": "29dbfaed8d539673eddca1915636ff0462ab874c",
         "path": "grok/grok-game-high.glb",
-        "sha256": "22415cca09eea91f50ccf296b19fa82c732f52f1646f0701d725786bd6d19179"
-      }
+        "sha256": "f9fba7805550ce21558dbbdab51e8d593a6981b715e5cf7acbad19184cf49067",
+        "revision": "eef97646e9c5f603a361e911b90f6727e40cf146"
+      },
+      "nedo": [
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ]
     },
     {
       "path": "deepseek/deepseek.glb",
@@ -190,17 +226,23 @@
       "outfit": "standard",
       "quality": "pbr",
       "viewer": "deepseek-master",
-      "bytes": 79722160,
-      "sha256": "a4c0a27d889d24bd2c526ba60faa0e1a71875e49c71b16cdd1a62e299923aae2",
+      "bytes": 86120712,
+      "sha256": "0ec556e1ff609ab56b00743fc5ae1430d612254b7946509a5c88b305007df508",
       "triangles": 735567,
       "bones": 252,
-      "clips": 16,
-      "revision": "99fbba53b77ec8c92ab392cc7bd771c894677c96",
+      "clips": 19,
+      "revision": "4ae3726ecd71890f1987f5f0a4775b8f4d791e6b",
       "compare": {
         "path": "deepseek/deepseek.glb",
         "sha256": "a4c0a27d889d24bd2c526ba60faa0e1a71875e49c71b16cdd1a62e299923aae2",
-        "revision": "c4a60b1cb0324c408fb25f815bc00ca499ae88e9"
-      }
+        "revision": "eef97646e9c5f603a361e911b90f6727e40cf146"
+      },
+      "nedo": [
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ]
     },
     {
       "path": "deepseek/deepseek-game-high.glb",
@@ -208,17 +250,23 @@
       "outfit": "standard",
       "quality": "high",
       "viewer": "deepseek-high",
-      "bytes": 23598392,
-      "sha256": "958f8f79a857156a81600491805b6fa97d7db3162120e44f89f40f0d235935ba",
+      "bytes": 28346464,
+      "sha256": "e0e10e8d55343e439512859f3f9b339c2517aa8de24ba66da0787cf3478f3916",
       "triangles": 117199,
       "bones": 252,
-      "clips": 16,
-      "revision": "99fbba53b77ec8c92ab392cc7bd771c894677c96",
+      "clips": 19,
+      "revision": "4ae3726ecd71890f1987f5f0a4775b8f4d791e6b",
       "compare": {
         "path": "deepseek/deepseek-game-high.glb",
-        "sha256": "f683b26d9b2e0d01bdc55c262138980572294723f9deaf41dea83c8552234396",
-        "revision": "c4a60b1cb0324c408fb25f815bc00ca499ae88e9"
-      }
+        "sha256": "958f8f79a857156a81600491805b6fa97d7db3162120e44f89f40f0d235935ba",
+        "revision": "eef97646e9c5f603a361e911b90f6727e40cf146"
+      },
+      "nedo": [
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ]
     },
     {
       "path": "deepseek/deepseek-game-mid.glb",
@@ -226,17 +274,23 @@
       "outfit": "standard",
       "quality": "mid",
       "viewer": "deepseek-mid",
-      "bytes": 13576236,
-      "sha256": "a730842b089e163f5fd5971f545f9cf39d6e88a688d329daecf5ab4d44c8a860",
+      "bytes": 18215884,
+      "sha256": "7d87737ed94213afdb227bd064c7a64e0cce9672a7d94aad77b2eda57325d1f0",
       "triangles": 71620,
       "bones": 252,
-      "clips": 16,
-      "revision": "99fbba53b77ec8c92ab392cc7bd771c894677c96",
+      "clips": 19,
+      "revision": "4ae3726ecd71890f1987f5f0a4775b8f4d791e6b",
       "compare": {
-        "path": "deepseek/deepseek-game-high.glb",
-        "sha256": "f683b26d9b2e0d01bdc55c262138980572294723f9deaf41dea83c8552234396",
-        "revision": "c4a60b1cb0324c408fb25f815bc00ca499ae88e9"
-      }
+        "path": "deepseek/deepseek-game-mid.glb",
+        "sha256": "a730842b089e163f5fd5971f545f9cf39d6e88a688d329daecf5ab4d44c8a860",
+        "revision": "eef97646e9c5f603a361e911b90f6727e40cf146"
+      },
+      "nedo": [
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ]
     },
     {
       "path": "deepseek/deepseek-game-low.glb",
@@ -244,17 +298,23 @@
       "outfit": "standard",
       "quality": "low",
       "viewer": "deepseek-low",
-      "bytes": 10058860,
-      "sha256": "d707d81ab14a28951d52a0ef2e276fe6c00c76bd5822f93278dc231acbc623f1",
+      "bytes": 14616032,
+      "sha256": "0d8a36464cc1fcc0476cf747ba4f65d2978acdadc2bb6ff0a81c7b96cfd9c776",
       "triangles": 40484,
       "bones": 252,
-      "clips": 16,
-      "revision": "99fbba53b77ec8c92ab392cc7bd771c894677c96",
+      "clips": 19,
+      "revision": "4ae3726ecd71890f1987f5f0a4775b8f4d791e6b",
       "compare": {
-        "path": "deepseek/deepseek-game-high.glb",
-        "sha256": "f683b26d9b2e0d01bdc55c262138980572294723f9deaf41dea83c8552234396",
-        "revision": "c4a60b1cb0324c408fb25f815bc00ca499ae88e9"
-      }
+        "path": "deepseek/deepseek-game-low.glb",
+        "sha256": "d707d81ab14a28951d52a0ef2e276fe6c00c76bd5822f93278dc231acbc623f1",
+        "revision": "eef97646e9c5f603a361e911b90f6727e40cf146"
+      },
+      "nedo": [
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ]
     },
     {
       "path": "gemhwang/workout/gemhwang-workout.glb",
@@ -262,17 +322,23 @@
       "outfit": "workout",
       "quality": "pbr",
       "viewer": "gemsport-master",
-      "bytes": 56116416,
-      "sha256": "add9651764dd0de87390f9fb110143bcfc4e20ebe2a44ea6be84825200d7c23c",
+      "bytes": 59601916,
+      "sha256": "490938a00c305095653afced85f7ca63b859426ffd460790fcbdb009f8c03458",
       "triangles": 194228,
       "bones": 189,
-      "clips": 13,
-      "revision": "cast-3d-20261227.2",
+      "clips": 16,
+      "revision": "4ae3726ecd71890f1987f5f0a4775b8f4d791e6b",
       "compare": {
         "path": "gemhwang/workout/gemhwang-workout.glb",
-        "sha256": "c0a7f67d80268aa7ba0e24c93c60d1cd169bddb213534943b18fcaac5af06de9",
-        "revision": "45715c42aafe10b209a95bc898b47f9a1559d477"
-      }
+        "sha256": "add9651764dd0de87390f9fb110143bcfc4e20ebe2a44ea6be84825200d7c23c",
+        "revision": "eef97646e9c5f603a361e911b90f6727e40cf146"
+      },
+      "nedo": [
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ]
     },
     {
       "path": "gemhwang/workout/gemhwang-workout-game-mid.glb",
@@ -280,17 +346,23 @@
       "outfit": "workout",
       "quality": "mid",
       "viewer": "gemsport-high",
-      "bytes": 50664024,
-      "sha256": "4dd17610d71963f4839783fc0250ebf5953778d326dfa403200d70ac3b347cca",
+      "bytes": 53945124,
+      "sha256": "c8778b0ec6b278ee56b30d082fa7f4742eb7abb80a3ed51e71ffc5c8e7d835ef",
       "triangles": 113629,
       "bones": 189,
-      "clips": 13,
-      "revision": "cast-3d-20261227.2",
+      "clips": 16,
+      "revision": "4ae3726ecd71890f1987f5f0a4775b8f4d791e6b",
       "compare": {
         "path": "gemhwang/workout/gemhwang-workout-game-mid.glb",
-        "sha256": "f148030304c764a11fa002c694608f84911a2333df42ff702094eaeb066e9fbf",
-        "revision": "45715c42aafe10b209a95bc898b47f9a1559d477"
-      }
+        "sha256": "4dd17610d71963f4839783fc0250ebf5953778d326dfa403200d70ac3b347cca",
+        "revision": "eef97646e9c5f603a361e911b90f6727e40cf146"
+      },
+      "nedo": [
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ]
     },
     {
       "path": "claude/workout/claude-workout.glb",

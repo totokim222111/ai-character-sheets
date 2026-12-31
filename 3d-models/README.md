@@ -4,6 +4,8 @@
 
 [**3D 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/final.html)　·　[모델 목록과 SHA-256](compare/final-models.json)　·　[Three.js 연동](physics/README.md)
 
+젬 기본복과 운동복, 클로드와 그록 기본복, 딥시크 메이드복에는 [NeDO 치마 동작 4종](physics/README.md#nedo)을 담았습니다. 게임에서는 해당 GLB와 최신 [motion.mjs](physics/motion.mjs)를 함께 사용하세요.
+
 젬·클로드의 기본복과 운동복, 지피 운동복, 딥시크 기본복과 운동복은 [Google GNM](https://github.com/google/GNM)의 체형을 바탕으로 상체와 의상을 캐릭터별로 편집했습니다. [GNM 라이선스](chatjip/GNM-LICENSE.txt)
 
 지피·젬·클로드·그록·딥시크의 기본복과 운동복 12종을 원본과 게임용으로 제공합니다. 지피는 자켓 ON·OFF와 운동복, 클로드는 기본복과 두 기장의 운동복을 고를 수 있습니다.
