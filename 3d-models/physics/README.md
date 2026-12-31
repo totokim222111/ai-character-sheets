@@ -1,5 +1,49 @@
 # Three.js 캐릭터 실시간 물리
 
+## NeDO
+
+젬 기본복·운동복, 클로드 기본복, 그록 기본복, 딥시크 메이드복의 [최종 모델 목록](../compare/final-models.json)에 등록된 원본과 게임용 등급 12개에 적용했습니다. 최신 GLB와 [motion.mjs](motion.mjs)를 함께 교체하세요. 캐시한 모델도 갱신하세요.
+
+| 동작 | GLB 클립 | 핵심 프레임 | 길이 |
+|---|---|---:|---:|
+| 스쿼트 | `squat` | 108 | 3.6초 |
+| 한 무릎 들기 | `knee` | 78 | 3초 |
+| 앞차기 | `kick` | 66 | 2.6초 |
+| 점프 착지 | `jump` | 87 | 2.7초 |
+
+일반 GLB 플레이어에서도 네 몸 동작이 재생됩니다. 치맛단과 앞치마를 포함한 보정은 Three.js의 `createMotion`이 적용합니다. GLB의 `scene.extras.nedoSkirt`에 60 Hz로 저장한 천의 위치를 보간하고 실제 다리 위치에 맞춰 옷감을 조정합니다. 모델을 다시 내보낼 때는 이 데이터와 `NeDO_`로 시작하는 네 개의 빈 노드 및 해당 이동 트랙을 보존하세요. 별도 모델 가중치나 WebGPU는 필요 없습니다.
+
+```js
+import { createMotion } from './motion.mjs'
+
+// GLTFLoader로 불러온 메이드복 예시
+const root = gltf.scene
+const mixer = new THREE.AnimationMixer(root)
+const motion = createMotion(THREE, root, 'deepseek')
+const action = name => mixer.clipAction(THREE.AnimationClip.findByName(gltf.animations, name))
+const squat = action('squat').play()
+
+function update(dt) {
+  motion.restore()
+  mixer.update(dt)
+  root.updateWorldMatrix(true, true)
+  motion.update(dt)
+}
+
+function kick() {
+  const next = action('kick').reset().play()
+  next.crossFadeFrom(squat, 0.18, false)
+}
+```
+
+- 다른 클립과 섞으면 믹서의 가중치로 두 자세의 결과를 보간합니다. 걷기와 달리기, WASD 조작, 외부 동작에는 기존 실시간 물리가 이어집니다. 외부 동작을 위한 NeDO 데이터는 자동 생성되지 않습니다.
+- 골격에 IK를 적용한다면 믹서와 `motion.update` 사이에 적용하세요. 큰 자세 변경이나 위치 순간 이동에는 `motion.reset()`을 호출하세요. 기록과 다른 자세에서는 접촉을 별도로 확인해야 합니다.
+- 기록만 끄려면 `motion.settings.nedo = false`를 설정하세요. 새 캐릭터로 교체할 때는 `motion.dispose()`를 호출하세요. 딥시크의 프릴과 앞치마는 한 물리망을 공유합니다.
+
+[동작 검수와 파일별 측정값](nedo-checks.json) · [NeDO](https://zhoujingyu.com/nedo/) · [계산에 사용한 three-drape](https://github.com/serdarozturk/three-drape/tree/682ba9aa1f15a6a4fd73a3331c966fac496c8fb4)
+
+네 동작을 시간 순서대로 재생하며 같은 등급의 원래 메시에서 계산한 기준 위치와 비교했습니다. 검수 중 확인한 교차 한 곳은 그록의 스쿼트 138프레임 드레스와 스타킹 사이입니다. 모든 프레임의 관통 여부를 보장하지 않습니다. 시간 측정은 스쿼트 23~200프레임에서 `motion.update()`만 대상으로 했습니다.
+
 ## 최종본 연결
 
 딥시크 메이드복과 운동복은 `createMotion(THREE, root, "deepseek")`로 연결합니다. 모듈이 모델에 맞춰 머리카락과 꼬리의 관성을 계산하고, 메이드복에서는 치맛단도 처리합니다.

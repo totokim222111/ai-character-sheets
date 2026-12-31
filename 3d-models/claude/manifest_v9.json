@@ -9,14 +9,14 @@
  "models": {
   "pbr": {
    "file": "original/claude-pbr_v9.glb",
-   "bytes": 75404692,
-   "sha256": "f5cd7fc0914192da044e84b8e7c178bf2b19ba88b5b1b3079b78242389240d4b",
+   "bytes": 81032252,
+   "sha256": "ad6e898f55f51d85726bfc188ec0fdc8b2189ccd2dad5d531ad3272f2413cba6",
    "triangles": 342226,
    "vertices": 206875,
    "primitives": 41,
    "joints": 261,
    "images": 28,
-   "clips": 19,
+   "clips": 22,
    "validator": {
     "errors": 0,
     "warnings": 0
@@ -24,14 +24,14 @@
   },
   "high": {
    "file": "game/claude-game-high_v9.glb",
-   "bytes": 60895896,
-   "sha256": "5a81ac09bb3ae564964c7f4abcd538d600438c7b6a4b7720bb123e9ec04df781",
+   "bytes": 66305672,
+   "sha256": "b99e7174018513e1e3b61d536c89d7ecb523ca2233616a8ed4591f4b532d156b",
    "triangles": 155338,
    "vertices": 102859,
    "primitives": 41,
    "joints": 261,
    "images": 28,
-   "clips": 19,
+   "clips": 22,
    "validator": {
     "errors": 0,
     "warnings": 0

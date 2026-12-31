@@ -1,15 +1,17 @@
 # 딥시크 메이드복 · Wave
 
+메이드복 원본과 게임용 저·중·고에 스쿼트, 한 무릎 들기, 앞차기, 점프 착지의 치마 움직임을 담았습니다. [Three.js 재생 모듈](../physics/README.md#nedo)을 함께 사용하세요.
+
 머리카락과 꼬리, 주름치마가 움직임에 따라 반응합니다. [운동복](workout/README.md)과 얼굴, 머릿결과 꼬리 색을 맞췄습니다.
 
 | 용도 | GLB | 삼각형 | 용량 |
 |---|---|---:|---:|
-| 편집·렌더링 | [deepseek.glb](deepseek.glb) | 735,567 | 79.72 MB |
-| 게임 저 · 원경 | [deepseek-game-low.glb](deepseek-game-low.glb) | 40,484 | 10.06 MB |
-| 게임 중 · 일반 플레이 | [deepseek-game-mid.glb](deepseek-game-mid.glb) | 71,620 | 13.58 MB |
-| 게임 고 · 근접 | [deepseek-game-high.glb](deepseek-game-high.glb) | 117,199 | 23.60 MB |
+| 편집·렌더링 | [deepseek.glb](deepseek.glb) | 735,567 | 86.12 MB |
+| 게임 저 · 원경 | [deepseek-game-low.glb](deepseek-game-low.glb) | 40,484 | 14.62 MB |
+| 게임 중 · 일반 플레이 | [deepseek-game-mid.glb](deepseek-game-mid.glb) | 71,620 | 18.22 MB |
+| 게임 고 · 근접 | [deepseek-game-high.glb](deepseek-game-high.glb) | 117,199 | 28.35 MB |
 
-네 파일 모두 본 252개, 얼굴 표정 36개, 동작 16개를 담았습니다. 단위는 미터이며 위는 +Y, 정면은 +Z입니다. 각 등급을 별도 파일로 제공하므로 게임에서 화면 크기에 맞춰 선택하세요.
+네 파일 모두 본 252개, 얼굴 표정 36개, 동작 19개를 담았습니다. 단위는 미터이며 위는 +Y, 정면은 +Z입니다. 각 등급을 별도 파일로 제공하므로 게임에서 화면 크기에 맞춰 선택하세요.
 
 ![왼쪽부터 게임용 저·중·고](previews/wave-cover.png)
 

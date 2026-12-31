@@ -2029,7 +2029,217 @@ function sensor(T, root, node, off, reference) {
     grav.y += 9.81;
   } };
 }
+// Cache the bind-space vectors shared by the two views. Only vertices in
+// the seam and fitted upper dress need to evaluate the original skin again.
+function localSkin(T,o,map) {
+ const {geometry:g,skeleton:s,bindMatrix:bind}=o
+ if(!o.isSkinnedMesh||!g.morphTargetsRelative&&g.morphAttributes.position?.length)return null
+ const active=[],A=g.attributes,targets=g.morphAttributes.position||[]
+ const v=new T.Vector3(),basis=new T.Matrix3().setFromMatrix4(bind)
+ const xyz=[],bones=[],weights=[],morphs=targets.map(()=>({indices:[],deltas:[]}))
+ const ids=new T.Vector4(),ws=new T.Vector4()
+ for(let j=0;j<map.length/8;j++){
+
+   active.push(j*3)
+   v.fromBufferAttribute(A.position,j).applyMatrix4(bind).toArray(xyz,xyz.length)
+   ids.fromBufferAttribute(A.skinIndex,j);ws.fromBufferAttribute(A.skinWeight,j)
+   for(let i=0;i<4;i++){bones.push(ids.getComponent(i)*16);weights.push(ws.getComponent(i))}
+   for(let h=0;h<targets.length;h++){
+     v.fromBufferAttribute(targets[h],j)
+     if(!v.lengthSq())continue
+     const m=morphs[h];m.indices.push(xyz.length-3);v.applyMatrix3(basis).toArray(m.deltas,m.deltas.length)
+   }
+ }
+ const rest=Float64Array.from(xyz),p=rest.slice(),M=new Float64Array(s.bones.length*16),inv=new T.Matrix4(),q=new T.Matrix4()
+ return function apply(arr,inverse,all){
+  inv.multiplyMatrices(o.matrixWorld,o.bindMatrixInverse).premultiply(inverse)
+  for(let h=0;h<s.bones.length;h++)
+    q.multiplyMatrices(inv,s.bones[h].matrixWorld).multiply(s.boneInverses[h]).toArray(M,h*16)
+  p.set(rest)
+  for(let i=0;i<morphs.length;i++){
+    const w=o.morphTargetInfluences[i]
+    if(!w)continue
+    const {indices,deltas}=morphs[i]
+    for(let j=0;j<indices.length;j++){
+     const off=indices[j]
+     p[off]+=deltas[j*3]*w;p[off+1]+=deltas[j*3+1]*w;p[off+2]+=deltas[j*3+2]*w
+    }
+  }
+  for(let j=0;j<active.length;j++){
+    if(!all && map[8*j+4]===1)continue
+    const x=p[j*3],y=p[j*3+1],z=p[j*3+2]
+    let a=0,b=0,c=0
+    for(let i=4*j;i<4*j+4;i++){
+      const w=weights[i];if(!w)continue
+      const h=bones[i]
+      a+=(M[h]*x+M[h+4]*y+M[h+8]*z+M[h+12])*w
+      b+=(M[h+1]*x+M[h+5]*y+M[h+9]*z+M[h+13])*w
+      c+=(M[h+2]*x+M[h+6]*y+M[h+10]*z+M[h+14])*w
+    }
+    const h=active[j];arr[h]=a;arr[h+1]=b;arr[h+2]=c
+  }
+ }
+}
+
+
+// Embedded NeDO clip playback. The four mixer tracks carry (weight, weighted phase, 0).
+// Cage samples are int16 in hip space, one unit = 20 micrometres.
+function attachNeDO(T,root,rigId,motion,options){
+ const spec=root.userData?.nedoSkirt
+ if(!spec||spec.v!==1||options.bake||options.nedo===false)return motion
+ const k=spec.id,stride=spec.count*3,N=spec.ring
+ const inv=new T.Matrix4(),local=new T.Matrix4(),hip=joint(root,rigId,'Hips')
+ const vec=()=>new T.Vector3(),temp=vec(),dir=vec(),normal=vec(),across=vec(),p=vec()
+ const legs=['L','R'].map(side=>({
+   top:joint(root,rigId,'UpperLeg',side),knee:joint(root,rigId,'LowerLeg',side),
+   a:vec(),d:vec(),invLen:0
+ }))
+ function array(type,str,length){
+   let b
+   if(Uint8Array.fromBase64)b=Uint8Array.fromBase64(str)
+   else{const raw=atob(str);b=new Uint8Array(raw.length);for(let i=0;i<b.length;i++)b[i]=raw.charCodeAt(i)}
+   if(b.length!==length*type.BYTES_PER_ELEMENT)throw Error('NeDO clip data length')
+   return new type(b.buffer,b.byteOffset,length)
+ }
+ const clips=spec.clips.map(c=>({name:c.name,marker:root.getObjectByName(c.marker),max:c.count-1,data:array(Int16Array,c.points,stride*c.count)}))
+ if(clips.some(c=>!c.marker)||!hip)return motion
+ const shell=new T.Group();shell.name='NeDO_Playback';shell.visible=false
+ const parts=spec.patches.map(b=>{
+   const o=root.getObjectByName(b.mesh)
+   if(!o||!o.isSkinnedMesh)throw Error('Missing NeDO mesh '+b.mesh)
+   const g=o.geometry,n=g.attributes.position.count,geo=new T.BufferGeometry()
+   const map=array(Float32Array,b.bind,n*8),skin=localSkin(T,o,map)
+   const pos=new Float32Array(3*n),norm=new Float32Array(pos.length)
+   const dyn=a=>new T.BufferAttribute(a,3).setUsage(T.DynamicDrawUsage)
+   for(const [key,z]of Object.entries(g.attributes))if(!['skinWeight','skinIndex','position','normal','tangent'].includes(key))geo.setAttribute(key,z)
+   geo.setIndex(g.index);geo.setAttribute('position',dyn(pos));geo.setAttribute('normal',dyn(norm))
+   const out=new T.Mesh(geo,o.material)
+   out.name='NeDO_'+o.name;out.frustumCulled=false;out.renderOrder=o.renderOrder
+   shell.add(out)
+   return {o,map,skin,pos,norm,geo,out,vis:o.visible}
+ })
+ root.add(shell)
+ const faces=[],points=new Float32Array(stride),normals=new Float32Array(stride)
+ for(let j=1;j<spec.count/N;j++)for(let i=0;i<N;i++){
+   const c=(j-1)*N+i,d=(j-1)*N+(i+1)%N
+   if((i+j)%2)faces.push(c,c+N,d,d,c+N,d+N)
+   else faces.push(c,c+N,d+N,c,d+N,d)
+ }
+ const clamp=x=>Math.min(1,Math.max(0,x)),smooth=x=>(x=clamp(x),x*x*(3-2*x))
+ function recalc(index,v,n){
+   n.fill(0)
+   for(let t=0;t<index.length;t+=3){
+     const a=index[t]*3,b=index[t+1]*3,c=index[t+2]*3
+     const x=v[b]-v[a],y=v[b+1]-v[a+1],z=v[b+2]-v[a+2]
+     const X=v[c]-v[a],Y=v[c+1]-v[a+1],Z=v[c+2]-v[a+2]
+     const nx=y*Z-z*Y,ny=z*X-x*Z,nz=x*Y-y*X
+     n[a]+=nx;n[a+1]+=ny;n[a+2]+=nz;n[b]+=nx;n[b+1]+=ny;n[b+2]+=nz;n[c]+=nx;n[c+1]+=ny;n[c+2]+=nz
+   }
+   for(let i=0;i<n.length;i+=3){
+     const x=n[i],y=n[i+1],z=n[i+2],s=1/(Math.sqrt(x*x+y*y+z*z)||1)
+     n[i]=x*s;n[i+1]=y*s;n[i+2]=z*s
+   }
+ }
+ const radius=k==='deepseek'?.081:k==='claude'?.085:.084
+ function transfer(part,blend){
+   const {map,pos,norm,geo,o,out,skin}=part,A=points,B=normals,row=N*3
+   if(skin)skin(pos,inv,blend<1)
+   else{
+     local.multiplyMatrices(inv,o.matrixWorld)
+     for(let i=0;i<pos.length;i+=3)o.getVertexPosition(i/3,p).applyMatrix4(local).toArray(pos,i)
+   }
+   for(let t=0,h=0;t<map.length;t+=8,h+=3){
+     const gain=map[t+4]
+     if(!gain)continue
+     const a=map[t],b=map[t+1],c=a+row,d=b+row,u=map[t+2],s=1-u,f=map[t+3],q=clamp(f),r=1-q
+     for(let axis=0;axis<3;axis++){
+       const i=a+axis,j=b+axis,l=c+axis,m=d+axis
+       const x=s*A[i]+u*A[j],y=s*A[l]+u*A[m]
+       p.setComponent(axis,x+(y-x)*f)
+       dir.setComponent(axis,x-y)
+       across.setComponent(axis,(A[j]-A[i])*r+(A[m]-A[l])*q)
+       normal.setComponent(axis,(s*B[i]+u*B[j])*r+(s*B[l]+u*B[m])*q)
+     }
+     p.addScaledVector(normal.normalize(),map[t+5]).addScaledVector(dir.normalize(),map[t+6]).addScaledVector(across.normalize(),map[t+7])
+     if(gain!==1)p.lerp(temp.fromArray(pos,h),1-gain)
+     for(let z=0;z<2;z++){
+       const leg=legs[z],v=clamp(temp.subVectors(p,leg.a).dot(leg.d)*leg.invLen)
+       temp.addScaledVector(leg.d,-v)
+       const reach=k==='grok'?Math.max(.099-.03*smooth((v-.22)/.5),.0935-.028*clamp((v-.18)/.82)):radius*(1.068-.32*smooth((v-.16)/.88))+.004+(k==='claude'?.0185*smooth((.69-v)/.21):0)
+       const ds=temp.lengthSq()
+       if(ds<reach*reach&&ds>1e-12)p.addScaledVector(temp,gain*(reach/Math.sqrt(ds)-1))
+     }
+     if(blend<1)p.lerp(temp.fromArray(pos,h),1-blend)
+     p.toArray(pos,h)
+   }
+   recalc(geo.index.array,pos,norm)
+   geo.attributes.position.needsUpdate=geo.attributes.normal.needsUpdate=true
+   out.material=o.material;out.castShadow=o.castShadow;out.receiveShadow=o.receiveShadow
+   out.layers.mask=o.layers.mask;out.visible=part.vis
+ }
+ function hide(){
+   if(!shell.visible)return
+   shell.visible=false
+   for(const t of parts)t.o.visible=t.vis
+ }
+ const state={shell,active:false,weight:0,clip:null}
+ function apply(){
+   let total=0,top=0;state.clip=null
+   if(motion.settings.nedo!==false)for(const clip of clips){
+     const {x,y}=clip.marker.position
+     const w=clamp(x*1000)
+     if(w<=1e-6)continue
+     if(!total)points.fill(0)
+     if(w>top){state.clip=clip.name;top=w}
+     const at=clamp(y/x)*clip.max,i=Math.floor(at),f=at-i
+     const a=i*stride,b=Math.min(i+1,clip.max)*stride,D=clip.data
+     for(let j=0;j<stride;j++)points[j]+=w*(D[a+j]+f*(D[b+j]-D[a+j]))
+     total+=w
+   }
+   state.active=total>1e-6;state.weight=Math.min(1,total)
+   if(!state.active){hide();return}
+   inv.copy(root.matrixWorld).invert()
+   local.multiplyMatrices(inv,hip.matrixWorld)
+   const scale=1/(50000*total)
+   for(let i=0;i<stride;i+=3)p.fromArray(points,i).multiplyScalar(scale).applyMatrix4(local).toArray(points,i)
+   recalc(faces,points,normals)
+   for(const leg of legs){
+     leg.a.setFromMatrixPosition(leg.top.matrixWorld).applyMatrix4(inv)
+     leg.d.setFromMatrixPosition(leg.knee.matrixWorld).applyMatrix4(inv).sub(leg.a)
+     leg.invLen=1/Math.max(1e-9,leg.d.lengthSq())
+   }
+   for(const t of parts){
+     if(!shell.visible)t.vis=t.o.visible
+     transfer(t,total>.99999?1:total)
+     t.o.visible=false
+   }
+   shell.visible=true
+ }
+ // A time seek must not be interpreted as several metres of motion in one tick.
+ let lastMarker=null,previousTime=0
+ function syncClock(dt){
+   let weight=.0009,active=null,at=0
+   for(const c of clips){
+     const {x,y}=c.marker.position
+     if(x>weight){weight=x;active=c.marker;at=c.max*clamp(y/x)/spec.hz}
+   }
+   if(active&&lastMarker===active&&Math.abs(at-previousTime)>Math.max(.10,4*dt))motion.reset()
+   lastMarker=active;previousTime=at
+ }
+ motion.settings.nedo=true
+ return {...motion,nedo:state,
+   restore(){hide();motion.restore()},
+   update(dt,air){syncClock(dt);motion.update(dt,air);apply()},
+   reset(){hide();lastMarker=null;state.clip=null;state.weight=0;state.active=false;motion.reset()},
+   dispose(){hide();shell.removeFromParent();for(const t of parts)t.geo.dispose();motion.dispose?.()}
+ }
+}
+
 function createMotion(T, root, id, options = {}) {
+  const motion = createBaseMotion(T,root,id,options)
+  return attachNeDO(T,root,id,motion,options)
+}
+function createBaseMotion(T,root,id,options) {
   if (id === "deepseek" && !options.bake && (root.userData?.Tide2 || root.getObjectByName("hips")?.userData?.Tide2))
     return createTide(T, root, id, options, createMotionBase);
   return createMotionBase(T, root, id, options);

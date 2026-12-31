@@ -5,8 +5,8 @@
   "license": "Unlicense",
   "files": {
     "gemhwang-workout.glb": {
-      "bytes": 56116416,
-      "sha256": "add9651764dd0de87390f9fb110143bcfc4e20ebe2a44ea6be84825200d7c23c",
+      "bytes": 59601916,
+      "sha256": "490938a00c305095653afced85f7ca63b859426ffd460790fcbdb009f8c03458",
       "triangles": 194228,
       "meshes": 9,
       "bones": 189,
@@ -24,12 +24,15 @@
         "GemV4_Disagree_Loop",
         "GemV4_PhoneTalk_Loop",
         "GemV4_SpellFocus_Loop",
-        "squat"
+        "squat",
+        "knee",
+        "kick",
+        "jump"
       ]
     },
     "gemhwang-workout-game-mid.glb": {
-      "bytes": 50664024,
-      "sha256": "4dd17610d71963f4839783fc0250ebf5953778d326dfa403200d70ac3b347cca",
+      "bytes": 53945124,
+      "sha256": "c8778b0ec6b278ee56b30d082fa7f4742eb7abb80a3ed51e71ffc5c8e7d835ef",
       "triangles": 113629,
       "meshes": 9,
       "bones": 189,
@@ -47,7 +50,10 @@
         "GemV4_Disagree_Loop",
         "GemV4_PhoneTalk_Loop",
         "GemV4_SpellFocus_Loop",
-        "squat"
+        "squat",
+        "knee",
+        "kick",
+        "jump"
       ]
     }
   }

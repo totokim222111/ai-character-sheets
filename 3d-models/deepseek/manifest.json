@@ -5,8 +5,8 @@
   "license": "Unlicense",
   "files": {
     "deepseek.glb": {
-      "bytes": 79722160,
-      "sha256": "a4c0a27d889d24bd2c526ba60faa0e1a71875e49c71b16cdd1a62e299923aae2",
+      "bytes": 86120712,
+      "sha256": "0ec556e1ff609ab56b00743fc5ae1430d612254b7946509a5c88b305007df508",
       "triangles": 735567,
       "meshes": 40,
       "bones": 252,
@@ -27,12 +27,15 @@
         "surprise",
         "shy",
         "twirl",
-        "squat"
+        "squat",
+        "knee",
+        "kick",
+        "jump"
       ]
     },
     "deepseek-game-high.glb": {
-      "bytes": 23598392,
-      "sha256": "958f8f79a857156a81600491805b6fa97d7db3162120e44f89f40f0d235935ba",
+      "bytes": 28346464,
+      "sha256": "e0e10e8d55343e439512859f3f9b339c2517aa8de24ba66da0787cf3478f3916",
       "triangles": 117199,
       "meshes": 24,
       "bones": 252,
@@ -53,12 +56,15 @@
         "surprise",
         "shy",
         "twirl",
-        "squat"
+        "squat",
+        "knee",
+        "kick",
+        "jump"
       ]
     },
     "deepseek-game-mid.glb": {
-      "bytes": 13576236,
-      "sha256": "a730842b089e163f5fd5971f545f9cf39d6e88a688d329daecf5ab4d44c8a860",
+      "bytes": 18215884,
+      "sha256": "7d87737ed94213afdb227bd064c7a64e0cce9672a7d94aad77b2eda57325d1f0",
       "triangles": 71620,
       "meshes": 24,
       "bones": 252,
@@ -79,12 +85,15 @@
         "surprise",
         "shy",
         "twirl",
-        "squat"
+        "squat",
+        "knee",
+        "kick",
+        "jump"
       ]
     },
     "deepseek-game-low.glb": {
-      "bytes": 10058860,
-      "sha256": "d707d81ab14a28951d52a0ef2e276fe6c00c76bd5822f93278dc231acbc623f1",
+      "bytes": 14616032,
+      "sha256": "0d8a36464cc1fcc0476cf747ba4f65d2978acdadc2bb6ff0a81c7b96cfd9c776",
       "triangles": 40484,
       "meshes": 24,
       "bones": 252,
@@ -105,7 +114,10 @@
         "surprise",
         "shy",
         "twirl",
-        "squat"
+        "squat",
+        "knee",
+        "kick",
+        "jump"
       ]
     }
   }

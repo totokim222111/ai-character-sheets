@@ -1,0 +1,881 @@
+{
+  "models": [
+    {
+      "id": "gem-master",
+      "path": "gemhwang/original/gemhwang-pbr_v5.glb",
+      "rig": "gem",
+      "quality": "pbr",
+      "bytes": 54877768,
+      "sha256": "2a839c66f7da48fd40d89a0f27998ed879d7d1c90b655457e051cdef84261493",
+      "addedBytes": 3480792,
+      "clips": [
+        "Sitting_Idle_Loop",
+        "UAL1_Sitting_Enter",
+        "UAL1_Sitting_Idle_Loop",
+        "UAL1_Sitting_Exit",
+        "GemV4_Walk_Loop",
+        "GemV4_Jog_Loop",
+        "GemV4_Sprint_Loop",
+        "GemV4_ExitToWalk",
+        "GemV4_StandBreathe_Loop",
+        "GemV4_Disagree_Loop",
+        "GemV4_PhoneTalk_Loop",
+        "GemV4_SpellFocus_Loop",
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ],
+      "controlPoints": 360,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "previousWarnings": 0
+      },
+      "comparison": [
+        {
+          "name": "squat",
+          "frames": 217,
+          "points": 2002910,
+          "rmsMM": 0.0054,
+          "maxMM": 0.0235,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "knee",
+          "frames": 181,
+          "points": 1670630,
+          "rmsMM": 0.0054,
+          "maxMM": 0.0233,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "kick",
+          "frames": 157,
+          "points": 1449110,
+          "rmsMM": 0.0054,
+          "maxMM": 0.0243,
+          "maxJointMM": 0.0003
+        },
+        {
+          "name": "jump",
+          "frames": 163,
+          "points": 1504490,
+          "rmsMM": 0.0054,
+          "maxMM": 0.0208,
+          "maxJointMM": 0.0002
+        }
+      ]
+    },
+    {
+      "id": "gem-high",
+      "path": "gemhwang/game/gemhwang-game-high_v5.glb",
+      "rig": "gem",
+      "quality": "high",
+      "bytes": 53461776,
+      "sha256": "f62645e311d1b680f431983fda427656c6d51439cc3816b70b09ebc9f47eaee9",
+      "addedBytes": 3422032,
+      "clips": [
+        "Sitting_Idle_Loop",
+        "UAL1_Sitting_Enter",
+        "UAL1_Sitting_Idle_Loop",
+        "UAL1_Sitting_Exit",
+        "GemV4_Walk_Loop",
+        "GemV4_Jog_Loop",
+        "GemV4_Sprint_Loop",
+        "GemV4_ExitToWalk",
+        "GemV4_StandBreathe_Loop",
+        "GemV4_Disagree_Loop",
+        "GemV4_PhoneTalk_Loop",
+        "GemV4_SpellFocus_Loop",
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ],
+      "controlPoints": 360,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "previousWarnings": 0
+      },
+      "comparison": [
+        {
+          "name": "squat",
+          "frames": 217,
+          "points": 1706488,
+          "rmsMM": 0.0053,
+          "maxMM": 0.0213,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "knee",
+          "frames": 181,
+          "points": 1423384,
+          "rmsMM": 0.0053,
+          "maxMM": 0.0233,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "kick",
+          "frames": 157,
+          "points": 1234648,
+          "rmsMM": 0.0053,
+          "maxMM": 0.0243,
+          "maxJointMM": 0.0003
+        },
+        {
+          "name": "jump",
+          "frames": 163,
+          "points": 1281832,
+          "rmsMM": 0.0053,
+          "maxMM": 0.0208,
+          "maxJointMM": 0.0002
+        }
+      ],
+      "squat": {
+        "id": "gem-high",
+        "samples": 178,
+        "totalMotionP50ms": 3.152,
+        "totalMotionP95ms": 4.646,
+        "worldTransformDeviationMM": 0
+      }
+    },
+    {
+      "id": "claude-master",
+      "path": "claude/original/claude-pbr_v9.glb",
+      "rig": "claude",
+      "quality": "pbr",
+      "bytes": 81032252,
+      "sha256": "ad6e898f55f51d85726bfc188ec0fdc8b2189ccd2dad5d531ad3272f2413cba6",
+      "addedBytes": 5627560,
+      "clips": [
+        "folio",
+        "idle",
+        "walk",
+        "run",
+        "sprint",
+        "leap",
+        "crouch",
+        "low",
+        "sit",
+        "sitdown",
+        "standup",
+        "seattalk",
+        "talk",
+        "dance",
+        "interact",
+        "cast",
+        "nod",
+        "distance",
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ],
+      "controlPoints": 360,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "previousWarnings": 0
+      },
+      "comparison": [
+        {
+          "name": "squat",
+          "frames": 217,
+          "points": 2324287,
+          "rmsMM": 0.0057,
+          "maxMM": 0.0307,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "knee",
+          "frames": 181,
+          "points": 1938691,
+          "rmsMM": 0.0057,
+          "maxMM": 0.03,
+          "maxJointMM": 0.0001
+        },
+        {
+          "name": "kick",
+          "frames": 157,
+          "points": 1681627,
+          "rmsMM": 0.0057,
+          "maxMM": 0.0553,
+          "maxJointMM": 0.0003
+        },
+        {
+          "name": "jump",
+          "frames": 163,
+          "points": 1745893,
+          "rmsMM": 0.0057,
+          "maxMM": 0.0296,
+          "maxJointMM": 0.0002
+        }
+      ]
+    },
+    {
+      "id": "claude-high",
+      "path": "claude/game/claude-game-high_v9.glb",
+      "rig": "claude",
+      "quality": "high",
+      "bytes": 66305672,
+      "sha256": "b99e7174018513e1e3b61d536c89d7ecb523ca2233616a8ed4591f4b532d156b",
+      "addedBytes": 5409776,
+      "clips": [
+        "folio",
+        "idle",
+        "walk",
+        "run",
+        "sprint",
+        "leap",
+        "crouch",
+        "low",
+        "sit",
+        "sitdown",
+        "standup",
+        "seattalk",
+        "talk",
+        "dance",
+        "interact",
+        "cast",
+        "nod",
+        "distance",
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ],
+      "controlPoints": 360,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "previousWarnings": 0
+      },
+      "comparison": [
+        {
+          "name": "squat",
+          "frames": 217,
+          "points": 1224531,
+          "rmsMM": 0.0056,
+          "maxMM": 0.0292,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "knee",
+          "frames": 181,
+          "points": 1021383,
+          "rmsMM": 0.0057,
+          "maxMM": 0.03,
+          "maxJointMM": 0.0001
+        },
+        {
+          "name": "kick",
+          "frames": 157,
+          "points": 885951,
+          "rmsMM": 0.0057,
+          "maxMM": 0.0553,
+          "maxJointMM": 0.0003
+        },
+        {
+          "name": "jump",
+          "frames": 163,
+          "points": 919809,
+          "rmsMM": 0.0056,
+          "maxMM": 0.0292,
+          "maxJointMM": 0.0002
+        }
+      ],
+      "squat": {
+        "id": "claude-high",
+        "samples": 178,
+        "totalMotionP50ms": 2.791,
+        "totalMotionP95ms": 3.811,
+        "worldTransformDeviationMM": 0
+      }
+    },
+    {
+      "id": "grok-master",
+      "path": "grok/grok.glb",
+      "rig": "grok",
+      "quality": "pbr",
+      "bytes": 99138996,
+      "sha256": "fa6c4ef152748df878bba5560bb219b269ea7b1f5cfbcb3b5197bfc21bb15256",
+      "addedBytes": 4901460,
+      "clips": [
+        "Idle_Loop",
+        "Walk_Loop",
+        "Jog_Fwd_Loop",
+        "Sprint_Loop",
+        "Crouch_Idle_Loop",
+        "Sitting_Idle_Loop",
+        "Idle_Talking_Loop",
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ],
+      "controlPoints": 280,
+      "validator": {
+        "errors": 0,
+        "warnings": 22,
+        "previousWarnings": 22
+      },
+      "comparison": [
+        {
+          "name": "squat",
+          "frames": 217,
+          "points": 10954377,
+          "rmsMM": 0.0041,
+          "maxMM": 0.0272,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "knee",
+          "frames": 181,
+          "points": 9137061,
+          "rmsMM": 0.0042,
+          "maxMM": 0.0293,
+          "maxJointMM": 0.0001
+        },
+        {
+          "name": "kick",
+          "frames": 157,
+          "points": 7925517,
+          "rmsMM": 0.0042,
+          "maxMM": 0.0308,
+          "maxJointMM": 0.0003
+        },
+        {
+          "name": "jump",
+          "frames": 163,
+          "points": 8228403,
+          "rmsMM": 0.0042,
+          "maxMM": 0.0296,
+          "maxJointMM": 0.0002
+        }
+      ]
+    },
+    {
+      "id": "grok-high",
+      "path": "grok/grok-game-high.glb",
+      "rig": "grok",
+      "quality": "high",
+      "bytes": 38269408,
+      "sha256": "7aa97e6deeec9a01d5cdb1033d263a307f71aba38d03ae73ba732664a837dfc9",
+      "addedBytes": 4053944,
+      "clips": [
+        "Idle_Loop",
+        "Walk_Loop",
+        "Jog_Fwd_Loop",
+        "Sprint_Loop",
+        "Crouch_Idle_Loop",
+        "Sitting_Idle_Loop",
+        "Idle_Talking_Loop",
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ],
+      "controlPoints": 280,
+      "validator": {
+        "errors": 0,
+        "warnings": 22,
+        "previousWarnings": 22
+      },
+      "comparison": [
+        {
+          "name": "squat",
+          "frames": 217,
+          "points": 7079625,
+          "rmsMM": 0.0039,
+          "maxMM": 0.0272,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "knee",
+          "frames": 181,
+          "points": 5905125,
+          "rmsMM": 0.0039,
+          "maxMM": 0.0298,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "kick",
+          "frames": 157,
+          "points": 5122125,
+          "rmsMM": 0.0039,
+          "maxMM": 0.0298,
+          "maxJointMM": 0.0003
+        },
+        {
+          "name": "jump",
+          "frames": 163,
+          "points": 5317875,
+          "rmsMM": 0.0039,
+          "maxMM": 0.0297,
+          "maxJointMM": 0.0002
+        }
+      ],
+      "squat": {
+        "id": "grok-high",
+        "samples": 178,
+        "totalMotionP50ms": 7.648,
+        "totalMotionP95ms": 10.667,
+        "worldTransformDeviationMM": 0
+      }
+    },
+    {
+      "id": "deepseek-master",
+      "path": "deepseek/deepseek.glb",
+      "rig": "deepseek",
+      "quality": "pbr",
+      "bytes": 86120712,
+      "sha256": "0ec556e1ff609ab56b00743fc5ae1430d612254b7946509a5c88b305007df508",
+      "addedBytes": 6398552,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ],
+      "controlPoints": 440,
+      "validator": {
+        "errors": 0,
+        "warnings": 39,
+        "previousWarnings": 39
+      },
+      "comparison": [
+        {
+          "name": "squat",
+          "frames": 217,
+          "points": 9538669,
+          "rmsMM": 0.0088,
+          "maxMM": 0.1209,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "knee",
+          "frames": 181,
+          "points": 7956217,
+          "rmsMM": 0.0088,
+          "maxMM": 0.1177,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "kick",
+          "frames": 157,
+          "points": 6901249,
+          "rmsMM": 0.0087,
+          "maxMM": 0.1195,
+          "maxJointMM": 0.0003
+        },
+        {
+          "name": "jump",
+          "frames": 163,
+          "points": 7164991,
+          "rmsMM": 0.0704,
+          "maxMM": 1.0469,
+          "maxJointMM": 0.0002
+        }
+      ]
+    },
+    {
+      "id": "deepseek-high",
+      "path": "deepseek/deepseek-game-high.glb",
+      "rig": "deepseek",
+      "quality": "high",
+      "bytes": 28346464,
+      "sha256": "e0e10e8d55343e439512859f3f9b339c2517aa8de24ba66da0787cf3478f3916",
+      "addedBytes": 4748072,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ],
+      "controlPoints": 440,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "previousWarnings": 0
+      },
+      "comparison": [
+        {
+          "name": "squat",
+          "frames": 217,
+          "points": 1518783,
+          "rmsMM": 0.0066,
+          "maxMM": 0.0432,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "knee",
+          "frames": 181,
+          "points": 1266819,
+          "rmsMM": 0.0066,
+          "maxMM": 0.0384,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "kick",
+          "frames": 157,
+          "points": 1098843,
+          "rmsMM": 0.0066,
+          "maxMM": 0.044,
+          "maxJointMM": 0.0003
+        },
+        {
+          "name": "jump",
+          "frames": 163,
+          "points": 1140837,
+          "rmsMM": 0.0601,
+          "maxMM": 1.0464,
+          "maxJointMM": 0.0002
+        }
+      ],
+      "squat": {
+        "id": "deepseek-high",
+        "samples": 178,
+        "totalMotionP50ms": 3.644,
+        "totalMotionP95ms": 5.158,
+        "worldTransformDeviationMM": 0
+      }
+    },
+    {
+      "id": "deepseek-mid",
+      "path": "deepseek/deepseek-game-mid.glb",
+      "rig": "deepseek",
+      "quality": "mid",
+      "bytes": 18215884,
+      "sha256": "7d87737ed94213afdb227bd064c7a64e0cce9672a7d94aad77b2eda57325d1f0",
+      "addedBytes": 4639648,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ],
+      "controlPoints": 440,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "previousWarnings": 0
+      },
+      "comparison": [
+        {
+          "name": "squat",
+          "frames": 217,
+          "points": 967386,
+          "rmsMM": 0.0067,
+          "maxMM": 0.0432,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "knee",
+          "frames": 181,
+          "points": 806898,
+          "rmsMM": 0.0066,
+          "maxMM": 0.0384,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "kick",
+          "frames": 157,
+          "points": 699906,
+          "rmsMM": 0.0066,
+          "maxMM": 0.044,
+          "maxJointMM": 0.0003
+        },
+        {
+          "name": "jump",
+          "frames": 163,
+          "points": 726654,
+          "rmsMM": 0.0585,
+          "maxMM": 1.0304,
+          "maxJointMM": 0.0002
+        }
+      ],
+      "squat": {
+        "id": "deepseek-mid",
+        "samples": 178,
+        "totalMotionP50ms": 2.798,
+        "totalMotionP95ms": 4.097,
+        "worldTransformDeviationMM": 0
+      }
+    },
+    {
+      "id": "deepseek-low",
+      "path": "deepseek/deepseek-game-low.glb",
+      "rig": "deepseek",
+      "quality": "low",
+      "bytes": 14616032,
+      "sha256": "0d8a36464cc1fcc0476cf747ba4f65d2978acdadc2bb6ff0a81c7b96cfd9c776",
+      "addedBytes": 4557172,
+      "clips": [
+        "stand",
+        "idle",
+        "walk",
+        "run",
+        "greet",
+        "curtsy",
+        "wave",
+        "talk",
+        "explain",
+        "happy",
+        "idea",
+        "glance",
+        "surprise",
+        "shy",
+        "twirl",
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ],
+      "controlPoints": 440,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "previousWarnings": 0
+      },
+      "comparison": [
+        {
+          "name": "squat",
+          "frames": 217,
+          "points": 549661,
+          "rmsMM": 0.0066,
+          "maxMM": 0.0432,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "knee",
+          "frames": 181,
+          "points": 458473,
+          "rmsMM": 0.0066,
+          "maxMM": 0.0384,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "kick",
+          "frames": 157,
+          "points": 397681,
+          "rmsMM": 0.0066,
+          "maxMM": 0.044,
+          "maxJointMM": 0.0003
+        },
+        {
+          "name": "jump",
+          "frames": 163,
+          "points": 412879,
+          "rmsMM": 0.0587,
+          "maxMM": 1.0479,
+          "maxJointMM": 0.0002
+        }
+      ],
+      "squat": {
+        "id": "deepseek-low",
+        "samples": 178,
+        "totalMotionP50ms": 2.066,
+        "totalMotionP95ms": 2.841,
+        "worldTransformDeviationMM": 0
+      }
+    },
+    {
+      "id": "gemsport-master",
+      "path": "gemhwang/workout/gemhwang-workout.glb",
+      "rig": "gem",
+      "quality": "pbr",
+      "bytes": 59601916,
+      "sha256": "490938a00c305095653afced85f7ca63b859426ffd460790fcbdb009f8c03458",
+      "addedBytes": 3485500,
+      "clips": [
+        "Sitting_Idle_Loop",
+        "UAL1_Sitting_Enter",
+        "UAL1_Sitting_Idle_Loop",
+        "UAL1_Sitting_Exit",
+        "GemV4_Walk_Loop",
+        "GemV4_Jog_Loop",
+        "GemV4_Sprint_Loop",
+        "GemV4_ExitToWalk",
+        "GemV4_StandBreathe_Loop",
+        "GemV4_Disagree_Loop",
+        "GemV4_PhoneTalk_Loop",
+        "GemV4_SpellFocus_Loop",
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ],
+      "controlPoints": 360,
+      "validator": {
+        "errors": 0,
+        "warnings": 3,
+        "previousWarnings": 3
+      },
+      "comparison": [
+        {
+          "name": "squat",
+          "frames": 217,
+          "points": 2002910,
+          "rmsMM": 0.0055,
+          "maxMM": 0.0218,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "knee",
+          "frames": 181,
+          "points": 1670630,
+          "rmsMM": 0.0055,
+          "maxMM": 0.02,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "kick",
+          "frames": 157,
+          "points": 1449110,
+          "rmsMM": 0.0055,
+          "maxMM": 0.0223,
+          "maxJointMM": 0.0003
+        },
+        {
+          "name": "jump",
+          "frames": 163,
+          "points": 1504490,
+          "rmsMM": 0.0055,
+          "maxMM": 0.0197,
+          "maxJointMM": 0.0002
+        }
+      ]
+    },
+    {
+      "id": "gemsport-high",
+      "path": "gemhwang/workout/gemhwang-workout-game-mid.glb",
+      "rig": "gem",
+      "quality": "mid",
+      "bytes": 53945124,
+      "sha256": "c8778b0ec6b278ee56b30d082fa7f4742eb7abb80a3ed51e71ffc5c8e7d835ef",
+      "addedBytes": 3281100,
+      "clips": [
+        "Sitting_Idle_Loop",
+        "UAL1_Sitting_Enter",
+        "UAL1_Sitting_Idle_Loop",
+        "UAL1_Sitting_Exit",
+        "GemV4_Walk_Loop",
+        "GemV4_Jog_Loop",
+        "GemV4_Sprint_Loop",
+        "GemV4_ExitToWalk",
+        "GemV4_StandBreathe_Loop",
+        "GemV4_Disagree_Loop",
+        "GemV4_PhoneTalk_Loop",
+        "GemV4_SpellFocus_Loop",
+        "squat",
+        "knee",
+        "kick",
+        "jump"
+      ],
+      "controlPoints": 360,
+      "validator": {
+        "errors": 0,
+        "warnings": 3,
+        "previousWarnings": 3
+      },
+      "comparison": [
+        {
+          "name": "squat",
+          "frames": 217,
+          "points": 965867,
+          "rmsMM": 0.0054,
+          "maxMM": 0.0195,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "knee",
+          "frames": 181,
+          "points": 805631,
+          "rmsMM": 0.0053,
+          "maxMM": 0.0196,
+          "maxJointMM": 0.0002
+        },
+        {
+          "name": "kick",
+          "frames": 157,
+          "points": 698807,
+          "rmsMM": 0.0053,
+          "maxMM": 0.0192,
+          "maxJointMM": 0.0003
+        },
+        {
+          "name": "jump",
+          "frames": 163,
+          "points": 725513,
+          "rmsMM": 0.0053,
+          "maxMM": 0.0197,
+          "maxJointMM": 0.0002
+        }
+      ],
+      "squat": {
+        "id": "gemsport-high",
+        "samples": 178,
+        "totalMotionP50ms": 2.564,
+        "totalMotionP95ms": 3.06,
+        "worldTransformDeviationMM": 0
+      }
+    }
+  ],
+  "outfits": 5,
+  "clips": 48,
+  "frames": 8616,
+  "jointMaxMM": 0.0003,
+  "clothMaxMM": 1.0479,
+  "runtime": "motion.mjs",
+  "runtimeSha256": "c8c4c1cd974999e4b77bc2e7e8deb481a14512d4d48c2b6e94098b5169cc4a4c",
+  "source": "eef97646e9c5f603a361e911b90f6727e40cf146",
+  "method": "Three.js mixer at 60 Hz, embedded post-solve hip-space samples, CPU motion timings excluding mixer and rendering",
+  "bake": "NeDO via three-drape 682ba9aa1f15a6a4fd73a3331c966fac496c8fb4"
+}

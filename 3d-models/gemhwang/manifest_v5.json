@@ -8,8 +8,8 @@
  "models": {
   "pbr": {
    "file": "original/gemhwang-pbr_v5.glb",
-   "bytes": 51396976,
-   "sha256": "c40579560ae80c26671ef0ed9bb335fcda0212a839cd851a850191ffe24c9363",
+   "bytes": 54877768,
+   "sha256": "2a839c66f7da48fd40d89a0f27998ed879d7d1c90b655457e051cdef84261493",
    "triangles": 91447,
    "vertices": 121308,
    "primitives": 17,
@@ -17,7 +17,7 @@
    "joints": 189,
    "images": 28,
    "maxTexture": 4096,
-   "clips": 13,
+   "clips": 16,
    "morphs": 108,
    "extensions": [
     "KHR_materials_specular",
@@ -51,8 +51,8 @@
   },
   "high": {
    "file": "game/gemhwang-game-high_v5.glb",
-   "bytes": 50039744,
-   "sha256": "da6f76491b2817150f76af78ebf74ba093088b933ca43c7e0c7b97127afd4ebf",
+   "bytes": 53461776,
+   "sha256": "f62645e311d1b680f431983fda427656c6d51439cc3816b70b09ebc9f47eaee9",
    "triangles": 81891,
    "vertices": 112783,
    "primitives": 17,
@@ -60,7 +60,7 @@
    "joints": 189,
    "images": 28,
    "maxTexture": 4096,
-   "clips": 13,
+   "clips": 16,
    "morphs": 108,
    "extensions": [
     "KHR_materials_sheen",
