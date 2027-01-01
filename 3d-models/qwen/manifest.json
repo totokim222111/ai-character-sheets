@@ -1,0 +1,273 @@
+{
+  "name": "Qwen Plum",
+  "edition": 20,
+  "default": "Qwen-20.glb",
+  "game": {
+    "high": "game/Qwen-high.glb",
+    "medium": "game/Qwen-medium.glb",
+    "low": "game/Qwen-low.glb"
+  },
+  "viewer": "Qwen-20.html",
+  "optionalProps": [
+    "Qwen-Capybara.glb",
+    "Qwen-Fan.glb"
+  ],
+  "runtime": "qwen-secondary.mjs",
+  "files": {
+    "Qwen-Performance-20.glb": {
+      "sha256": "3f145de684b35e64236e0869c9dcc40896f50aae6cda93ed71d114f43bca9062",
+      "bytes": 58670516,
+      "triangles": 720552,
+      "vertices": 368787,
+      "primitives": 46,
+      "joints": 818,
+      "islands": 732,
+      "morphs": [
+        "blinkL",
+        "blinkR",
+        "joyL",
+        "joyR",
+        "lookL",
+        "lookR",
+        "lookUp",
+        "lookDown",
+        "smile",
+        "grin",
+        "aa",
+        "ih",
+        "ou",
+        "ee",
+        "oh",
+        "browUp",
+        "browSad",
+        "wide"
+      ],
+      "maxKeys": {
+        "bloom": 121,
+        "idle": 121,
+        "walk": 37,
+        "squat": 109,
+        "knee": 91,
+        "kick": 79,
+        "jump": 82,
+        "salute": 112
+      }
+    },
+    "Qwen-20.glb": {
+      "sha256": "05e1ddc9f0dea167c9b5ae40302eff41732e2e916eadc0c668887010e0925275",
+      "bytes": 54932080,
+      "triangles": 684968,
+      "vertices": 350713,
+      "primitives": 44,
+      "joints": 818,
+      "islands": 623,
+      "morphs": [
+        "blinkL",
+        "blinkR",
+        "joyL",
+        "joyR",
+        "lookL",
+        "lookR",
+        "lookUp",
+        "lookDown",
+        "smile",
+        "grin",
+        "aa",
+        "ih",
+        "ou",
+        "ee",
+        "oh",
+        "browUp",
+        "browSad",
+        "wide"
+      ],
+      "maxKeys": {
+        "idle": 121,
+        "walk": 37,
+        "squat": 109,
+        "knee": 91,
+        "kick": 79,
+        "jump": 82,
+        "salute": 112
+      }
+    },
+    "game/Qwen-high.glb": {
+      "sha256": "c1adf7c616dce243df9b4176aabf2616dafcba9516a6774ca5ed07e1c3982e3e",
+      "bytes": 23288668,
+      "triangles": 154109,
+      "vertices": 82784,
+      "primitives": 44,
+      "joints": 818,
+      "islands": 623,
+      "morphs": [
+        "blinkL",
+        "blinkR",
+        "joyL",
+        "joyR",
+        "lookL",
+        "lookR",
+        "lookUp",
+        "lookDown",
+        "smile",
+        "grin",
+        "aa",
+        "ih",
+        "ou",
+        "ee",
+        "oh",
+        "browUp",
+        "browSad",
+        "wide"
+      ],
+      "maxKeys": {
+        "idle": 121,
+        "walk": 37,
+        "squat": 109,
+        "knee": 91,
+        "kick": 79,
+        "jump": 82,
+        "salute": 112
+      }
+    },
+    "game/Qwen-medium.glb": {
+      "sha256": "239c774e16f54055453af2d0f586f8ad7922efcac7559a9084439132b51d637f",
+      "bytes": 20601368,
+      "triangles": 104533,
+      "vertices": 57775,
+      "primitives": 44,
+      "joints": 818,
+      "islands": 623,
+      "morphs": [
+        "blinkL",
+        "blinkR",
+        "joyL",
+        "joyR",
+        "lookL",
+        "lookR",
+        "lookUp",
+        "lookDown",
+        "smile",
+        "grin",
+        "aa",
+        "ih",
+        "ou",
+        "ee",
+        "oh",
+        "browUp",
+        "browSad",
+        "wide"
+      ],
+      "maxKeys": {
+        "idle": 121,
+        "walk": 37,
+        "squat": 109,
+        "knee": 91,
+        "kick": 79,
+        "jump": 82,
+        "salute": 112
+      }
+    },
+    "game/Qwen-low.glb": {
+      "sha256": "53301c404a4e686ace659ffe79ce99c999331bd30185be7bbd0d5a65a6554b2c",
+      "bytes": 19685052,
+      "triangles": 81822,
+      "vertices": 46265,
+      "primitives": 44,
+      "joints": 818,
+      "islands": 623,
+      "morphs": [
+        "blinkL",
+        "blinkR",
+        "joyL",
+        "joyR",
+        "lookL",
+        "lookR",
+        "lookUp",
+        "lookDown",
+        "smile",
+        "grin",
+        "aa",
+        "ih",
+        "ou",
+        "ee",
+        "oh",
+        "browUp",
+        "browSad",
+        "wide"
+      ],
+      "maxKeys": {
+        "idle": 121,
+        "walk": 37,
+        "squat": 109,
+        "knee": 91,
+        "kick": 79,
+        "jump": 82,
+        "salute": 112
+      }
+    },
+    "Qwen-Fan.glb": {
+      "sha256": "1dc6969b88d5ed5c829a95dd4bbae76bf4e5419989af257a395d56ddbc6a44b4",
+      "bytes": 188052
+    },
+    "Qwen-Capybara.glb": {
+      "sha256": "778c8918a6c3744ad115fd4bc63f65877191c127985eb382f1eebc3742b779cc",
+      "bytes": 750984
+    },
+    "Qwen-20.html": {
+      "sha256": "042d5535160cf1eb68fdeb00cbccd0a5da811ae8dd07d34d693714bd8be62a2b",
+      "bytes": 95225386
+    },
+    "qwen-secondary.mjs": {
+      "sha256": "4ccaec09071443e3958550182125abc36af3054a39073a2034c768173abff585",
+      "bytes": 5872
+    },
+    "Three.md": {
+      "sha256": "3a13360ebaef9197db66f69f6bc27db5914962f5b07b6477b3c9f3e2a6e1bf90",
+      "bytes": 2273
+    },
+    "README.md": {
+      "sha256": "77da2e590d3ac09c604048ab45f736c06d55fee39f2dfe0027cc113471afe2da",
+      "bytes": 3731
+    },
+    "GNM-LICENSE.txt": {
+      "sha256": "cac9be4ebd1aec4121e07a888d527b84035c4ffbd335aca442b19be9a30f28cc",
+      "bytes": 12822
+    },
+    "Front-points.csv": {
+      "sha256": "3968d6d37f53e9ac3a48234f7f9455c62e2f314486f280534bd8abe1aea3db19",
+      "bytes": 1687
+    },
+    "Front-curves.png": {
+      "sha256": "68e74017304487700b10234e0e6f925eb298fd78b26f410d36f2d5c95e554d04",
+      "bytes": 711488
+    },
+    "Directions.csv": {
+      "sha256": "8aa83d507b52df5cb82763bab0f5ed6d7c713c6a068e7cf6210b05418dcdf135",
+      "bytes": 23855
+    },
+    "Preview.png": {
+      "sha256": "9ad4d6dba9a7c265814ecb3b8e72ba459882f24d3f3737fa35209e2d341ffc14",
+      "bytes": 699498
+    },
+    "Levels.png": {
+      "sha256": "9f0b6fd912c56513359c5623c7a46f4a53d67ff4f9425f26944098128c613e5e",
+      "bytes": 1253266
+    },
+    "Angles.png": {
+      "sha256": "3834121033fc1789cd0891aff5d89c8165a3c3d8ebf84d1fee3d186d7d4155f0",
+      "bytes": 904652
+    },
+    "Motions.png": {
+      "sha256": "184bf27560e95c1dcdb10c2cdddc65f294f801461a1b27bca0d0c995e4450c87",
+      "bytes": 614000
+    },
+    "Detail.png": {
+      "sha256": "62d394c57e8ffb3e4ea28199e0223f318e5829359239892f2cc19db4d09f002b",
+      "bytes": 382343
+    },
+    "validation.json": {
+      "sha256": "c0ccce6c1d0cc2ad29c416c0c08a719c7cbb4a9437c23966fd69905704b62db7",
+      "bytes": 12935
+    }
+  }
+}

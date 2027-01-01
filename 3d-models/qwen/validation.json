@@ -1,0 +1,554 @@
+{
+  "scope": "Strict transverse triangle intersections at stored keys and midpoints. No claim about untested retargets, continuous collision, containment or device frame time.",
+  "master": {
+    "glb": "3f145de684b35e64236e0869c9dcc40896f50aae6cda93ed71d114f43bca9062",
+    "clips": 8,
+    "keys": 752,
+    "midpoints": 744,
+    "pairSamples": 14669,
+    "intersections": 0,
+    "problemFrames": 0
+  },
+  "masterPairs": [
+    "skirt-leg",
+    "armwear-leg",
+    "armwear-skirt",
+    "braid-bodice",
+    "skirt-under",
+    "armwear-upper",
+    "braid-upper",
+    "braid-skirt",
+    "upper-skirt"
+  ],
+  "masterExtras": {
+    "bloom": [
+      "props-upper",
+      "props-armwear",
+      "props-braid",
+      "props-bodice",
+      "props-skirt"
+    ]
+  },
+  "viewer": {
+    "sha256": "042d5535160cf1eb68fdeb00cbccd0a5da811ae8dd07d34d693714bd8be62a2b",
+    "test": "jsdom, real Three.js loader, AnimationMixer, OrbitControls, no WebGL renderer",
+    "embedded": {
+      "master": "3f145de684b35e64236e0869c9dcc40896f50aae6cda93ed71d114f43bca9062",
+      "high": "c1adf7c616dce243df9b4176aabf2616dafcba9516a6774ca5ed07e1c3982e3e",
+      "medium": "239c774e16f54055453af2d0f586f8ad7922efcac7559a9084439132b51d637f",
+      "low": "53301c404a4e686ace659ffe79ce99c999331bd30185be7bbd0d5a65a6554b2c"
+    },
+    "switchAtFixedPose": true
+  },
+  "models": {
+    "Qwen-Performance-20.glb": {
+      "sha256": "3f145de684b35e64236e0869c9dcc40896f50aae6cda93ed71d114f43bca9062",
+      "validator": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "eyes": {
+        "poses": 69,
+        "raysPerPose": 204544,
+        "worstClosedMM": 0.00017
+      },
+      "front": {
+        "widthPx": 297,
+        "limitPx": 1.485,
+        "pairs": 96,
+        "pointMaxPx": 0.20804605741536006,
+        "curveMaxPx": 1.1572909313505477
+      },
+      "views": {
+        "fail": 23,
+        "hold": 73
+      },
+      "bySeries": {
+        "yaw": {
+          "fail": 6,
+          "hold": 18
+        },
+        "pitch": {
+          "fail": 8,
+          "hold": 16
+        },
+        "oblique": {
+          "fail": 6,
+          "hold": 18
+        },
+        "arc": {
+          "fail": 3,
+          "hold": 21
+        }
+      }
+    },
+    "Qwen-20.glb": {
+      "sha256": "05e1ddc9f0dea167c9b5ae40302eff41732e2e916eadc0c668887010e0925275",
+      "validator": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "eyes": {
+        "poses": 69,
+        "raysPerPose": 204544,
+        "worstClosedMM": 0.00017
+      },
+      "front": {
+        "widthPx": 297,
+        "limitPx": 1.485,
+        "pairs": 96,
+        "pointMaxPx": 0.20804605741536006,
+        "curveMaxPx": 1.1572909313505477
+      },
+      "views": {
+        "fail": 23,
+        "hold": 73
+      },
+      "bySeries": {
+        "yaw": {
+          "fail": 6,
+          "hold": 18
+        },
+        "pitch": {
+          "fail": 8,
+          "hold": 16
+        },
+        "oblique": {
+          "fail": 6,
+          "hold": 18
+        },
+        "arc": {
+          "fail": 3,
+          "hold": 21
+        }
+      }
+    },
+    "game/Qwen-high.glb": {
+      "sha256": "c1adf7c616dce243df9b4176aabf2616dafcba9516a6774ca5ed07e1c3982e3e",
+      "validator": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "eyes": {
+        "poses": 69,
+        "raysPerPose": 204544,
+        "worstClosedMM": 0.00017
+      },
+      "front": {
+        "widthPx": 297,
+        "limitPx": 1.485,
+        "pairs": 96,
+        "pointMaxPx": 0.20804605741536006,
+        "curveMaxPx": 1.1572909313505477
+      },
+      "views": {
+        "fail": 23,
+        "hold": 73
+      },
+      "bySeries": {
+        "yaw": {
+          "fail": 6,
+          "hold": 18
+        },
+        "pitch": {
+          "fail": 8,
+          "hold": 16
+        },
+        "oblique": {
+          "fail": 6,
+          "hold": 18
+        },
+        "arc": {
+          "fail": 3,
+          "hold": 21
+        }
+      },
+      "motion": {
+        "keys": 631,
+        "mid": 624,
+        "pairs": [
+          "skirt-leg",
+          "armwear-leg",
+          "armwear-skirt",
+          "braid-bodice",
+          "skirt-under",
+          "armwear-upper",
+          "braid-upper",
+          "braid-skirt",
+          "upper-skirt",
+          "braid-armwear",
+          "band-upper",
+          "band-head",
+          "band-curls",
+          "charm-head",
+          "charm-curls",
+          "charm-armwear",
+          "under-silk"
+        ],
+        "groups": {
+          "skirt": [
+            "Violet petals",
+            "Box pleats",
+            "Petticoat",
+            "Ivory welting",
+            "Petal piping",
+            "Belt tabs",
+            "Plum brocade",
+            "Pendant tassel"
+          ],
+          "leg": [
+            "Thigh",
+            "Stockings",
+            "Stocking cuff",
+            "Stocking bow",
+            "Mary Janes",
+            "Soles",
+            "Heel"
+          ],
+          "armwear": [
+            "Bell sleeves",
+            "Sleeve bands",
+            "Sleeve borders",
+            "Sleeve plum",
+            "Sleeve clasp",
+            "Sleeve tassels"
+          ],
+          "braid": [
+            "Plait",
+            "Wisteria",
+            "Flyaways"
+          ],
+          "bodice": [
+            "Peony satin",
+            "Gilt piping"
+          ],
+          "under": [
+            "Ivory silk",
+            "Lilac ribbon"
+          ],
+          "upper": [
+            "Shoulders and hands"
+          ],
+          "band": [
+            "Choker",
+            "Pendant",
+            "Trim",
+            "Pearls"
+          ],
+          "head": [
+            "Skin"
+          ],
+          "silk": [
+            "Sash",
+            "Peony satin",
+            "Gilt piping"
+          ],
+          "charm": [
+            "Charm"
+          ],
+          "curls": [
+            "Fringe",
+            "Roots",
+            "Crown",
+            "Wisteria",
+            "Flyaways",
+            "Plait"
+          ]
+        },
+        "tests": 21335,
+        "intersections": 0,
+        "seamPairs": [
+          127,
+          238
+        ],
+        "maxSeamGapMM": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "game/Qwen-medium.glb": {
+      "sha256": "239c774e16f54055453af2d0f586f8ad7922efcac7559a9084439132b51d637f",
+      "validator": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "eyes": {
+        "poses": 69,
+        "raysPerPose": 204544,
+        "worstClosedMM": 0.00017
+      },
+      "front": {
+        "widthPx": 297,
+        "limitPx": 1.485,
+        "pairs": 96,
+        "pointMaxPx": 0.20804605741536006,
+        "curveMaxPx": 1.1572909313505477
+      },
+      "views": {
+        "fail": 23,
+        "hold": 73
+      },
+      "bySeries": {
+        "yaw": {
+          "fail": 6,
+          "hold": 18
+        },
+        "pitch": {
+          "fail": 8,
+          "hold": 16
+        },
+        "oblique": {
+          "fail": 6,
+          "hold": 18
+        },
+        "arc": {
+          "fail": 3,
+          "hold": 21
+        }
+      },
+      "motion": {
+        "keys": 631,
+        "mid": 624,
+        "pairs": [
+          "skirt-leg",
+          "armwear-leg",
+          "armwear-skirt",
+          "braid-bodice",
+          "skirt-under",
+          "armwear-upper",
+          "braid-upper",
+          "braid-skirt",
+          "upper-skirt",
+          "braid-armwear",
+          "band-upper",
+          "band-head",
+          "band-curls",
+          "charm-head",
+          "charm-curls",
+          "charm-armwear",
+          "under-silk"
+        ],
+        "groups": {
+          "skirt": [
+            "Violet petals",
+            "Box pleats",
+            "Petticoat",
+            "Ivory welting",
+            "Petal piping",
+            "Belt tabs",
+            "Plum brocade",
+            "Pendant tassel"
+          ],
+          "leg": [
+            "Thigh",
+            "Stockings",
+            "Stocking cuff",
+            "Stocking bow",
+            "Mary Janes",
+            "Soles",
+            "Heel"
+          ],
+          "armwear": [
+            "Bell sleeves",
+            "Sleeve bands",
+            "Sleeve borders",
+            "Sleeve plum",
+            "Sleeve clasp",
+            "Sleeve tassels"
+          ],
+          "braid": [
+            "Plait",
+            "Wisteria",
+            "Flyaways"
+          ],
+          "bodice": [
+            "Peony satin",
+            "Gilt piping"
+          ],
+          "under": [
+            "Ivory silk",
+            "Lilac ribbon"
+          ],
+          "upper": [
+            "Shoulders and hands"
+          ],
+          "band": [
+            "Choker",
+            "Pendant",
+            "Trim",
+            "Pearls"
+          ],
+          "head": [
+            "Skin"
+          ],
+          "silk": [
+            "Sash",
+            "Peony satin",
+            "Gilt piping"
+          ],
+          "charm": [
+            "Charm"
+          ],
+          "curls": [
+            "Fringe",
+            "Roots",
+            "Crown",
+            "Wisteria",
+            "Flyaways",
+            "Plait"
+          ]
+        },
+        "tests": 21335,
+        "intersections": 0,
+        "seamPairs": [
+          127,
+          238
+        ],
+        "maxSeamGapMM": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "game/Qwen-low.glb": {
+      "sha256": "53301c404a4e686ace659ffe79ce99c999331bd30185be7bbd0d5a65a6554b2c",
+      "validator": "2.0.0-dev.3.10",
+      "errors": 0,
+      "warnings": 0,
+      "eyes": {
+        "poses": 69,
+        "raysPerPose": 204544,
+        "worstClosedMM": 0.00017
+      },
+      "front": {
+        "widthPx": 297,
+        "limitPx": 1.485,
+        "pairs": 96,
+        "pointMaxPx": 0.20804605741536006,
+        "curveMaxPx": 1.1572909313505477
+      },
+      "views": {
+        "fail": 23,
+        "hold": 73
+      },
+      "bySeries": {
+        "yaw": {
+          "fail": 6,
+          "hold": 18
+        },
+        "pitch": {
+          "fail": 8,
+          "hold": 16
+        },
+        "oblique": {
+          "fail": 6,
+          "hold": 18
+        },
+        "arc": {
+          "fail": 3,
+          "hold": 21
+        }
+      },
+      "motion": {
+        "keys": 631,
+        "mid": 624,
+        "pairs": [
+          "skirt-leg",
+          "armwear-leg",
+          "armwear-skirt",
+          "braid-bodice",
+          "skirt-under",
+          "armwear-upper",
+          "braid-upper",
+          "braid-skirt",
+          "upper-skirt",
+          "braid-armwear",
+          "band-upper",
+          "band-head",
+          "band-curls",
+          "charm-head",
+          "charm-curls",
+          "charm-armwear",
+          "under-silk"
+        ],
+        "groups": {
+          "skirt": [
+            "Violet petals",
+            "Box pleats",
+            "Petticoat",
+            "Ivory welting",
+            "Petal piping",
+            "Belt tabs",
+            "Plum brocade",
+            "Pendant tassel"
+          ],
+          "leg": [
+            "Thigh",
+            "Stockings",
+            "Stocking cuff",
+            "Stocking bow",
+            "Mary Janes",
+            "Soles",
+            "Heel"
+          ],
+          "armwear": [
+            "Bell sleeves",
+            "Sleeve bands",
+            "Sleeve borders",
+            "Sleeve plum",
+            "Sleeve clasp",
+            "Sleeve tassels"
+          ],
+          "braid": [
+            "Plait",
+            "Wisteria",
+            "Flyaways"
+          ],
+          "bodice": [
+            "Peony satin",
+            "Gilt piping"
+          ],
+          "under": [
+            "Ivory silk",
+            "Lilac ribbon"
+          ],
+          "upper": [
+            "Shoulders and hands"
+          ],
+          "band": [
+            "Choker",
+            "Pendant",
+            "Trim",
+            "Pearls"
+          ],
+          "head": [
+            "Skin"
+          ],
+          "silk": [
+            "Sash",
+            "Peony satin",
+            "Gilt piping"
+          ],
+          "charm": [
+            "Charm"
+          ],
+          "curls": [
+            "Fringe",
+            "Roots",
+            "Crown",
+            "Wisteria",
+            "Flyaways",
+            "Plait"
+          ]
+        },
+        "tests": 21335,
+        "intersections": 0,
+        "seamPairs": [
+          127,
+          238
+        ],
+        "maxSeamGapMM": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

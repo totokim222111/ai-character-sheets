@@ -2,6 +2,8 @@
 
 모든 캐릭터는 만 20세 이상의 성인입니다. 원본과 게임용 모델, 치비(SD) 모델에 같은 연령 설정을 적용합니다.
 
+[**퀜 · 매화 20**](qwen/README.md) · [원본과 게임용 고·중·저](qwen/Levels.png) · [오프라인 뷰어 받기](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/qwen/Qwen-20.html)
+
 [**3D 비교 뷰어 다운로드**](https://github.com/totokim222111/ai-character-sheets/raw/refs/heads/main/3d-models/compare/final.html)　·　[모델 목록과 SHA-256](compare/final-models.json)　·　[Three.js 연동](physics/README.md)
 
 젬 기본복과 운동복, 클로드와 그록 기본복, 딥시크 메이드복에는 [NeDO 치마 동작 4종](physics/README.md#nedo)을 담았습니다. 게임에서는 해당 GLB와 최신 [motion.mjs](physics/motion.mjs)를 함께 사용하세요.
@@ -24,12 +26,13 @@
 
 [![네 착장의 게임 동작과 얼굴](compare/cast.jpg)](compare/README.md)
 
-캐릭터별 3D 모델(`chatjip`, `chatjip-chibi`, `chatjip-chibi-v4`, `gemhwang`, `gemhwang-chibi`, `deepseek`, `deepseek-chibi`, `grok`, `grok-chibi`, `claude`, `claude-chibi`)과 제작에 사용한 AI 에이전트 3D 스킬(`skills_astra`, `skills_fable`, `skills_neon`)을 함께 정리했습니다. 이 폴더 아래의 모델과 스킬 문서는 [Unlicense](https://unlicense.org)로 공개합니다.
+캐릭터별 3D 모델(`qwen`, `chatjip`, `chatjip-chibi`, `chatjip-chibi-v4`, `gemhwang`, `gemhwang-chibi`, `deepseek`, `deepseek-chibi`, `grok`, `grok-chibi`, `claude`, `claude-chibi`)과 제작에 사용한 AI 에이전트 3D 스킬(`skills_astra`, `skills_fable`, `skills_neon`)을 함께 정리했습니다. 이 폴더 아래의 모델과 스킬 문서는 [Unlicense](https://unlicense.org)로 공개합니다.
 
 ## 캐릭터별 3D 모델
 
 | 캐릭터 | 폴더 | 상태 | 포함 파일 |
 |---|---|---|---|
+| **퀜짱** (`qwen`) | [파일](qwen/README.md) | **매화 20** | [기본 원본](qwen/Qwen-20.glb), 소품 원본, 게임용 3등급, NeDO 동작과 표정 18개 |
 | **지피짱** (`chatjip`) | [파일](chatjip/README.md) | **v1 기반 최종본** | 자켓 ON·OFF 각각 원본 PBR 4동작, 게임용 고품질 36동작, 중품질·경량 35동작, [운동복](chatjip/workout/README.md), [시선·표정 모듈](chatjip/chatjip-life.mjs) |
 | **지피짱 치비** (`chatjip-chibi`) | [`chatjip-chibi/`](chatjip-chibi/README.md) | **v3.1 Astra Orbit 최종본** | [자켓 PBR](chatjip-chibi/final/chatjip-chibi-jacket_v3.1-astra.glb), [모션 8개 포함](chatjip-chibi/final/chatjip-chibi-review_v3.1-astra.glb), [비교 영상](chatjip-chibi/qa/README.md), 원본과 다른 착장 |
 | **지피짱 치비 v4** (`chatjip-chibi-v4`) | [`chatjip-chibi-v4/`](chatjip-chibi-v4/README.md) | **애니메이션용 완성본** (v3.1과 다른 SD 모델) | [PBR GLB](chatjip-chibi-v4/chatjip-chibi-v4.glb)(시선·눈·입·효과 셰이프 키 47개, 시트 표정 12종 포함 동작 18개), [조작 화면](chatjip-chibi-v4/viewer.html) |
